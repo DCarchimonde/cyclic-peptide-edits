@@ -1,0 +1,5 @@
+scope,head,folds,selected,top_ties,observed_top,top1_credit,random_top1
+all_eight,chem_site,8,MP1,1,MP4,0.0,0.2
+all_eight,explicit_edit,8,MP1,1,MP4,0.0,0.2
+linked_series_held_out,chem_site,1,MP3,1,MP4,0.0,0.2
+linked_series_held_out,explicit_edit,1,MP2,1,MP4,0.0,0.2

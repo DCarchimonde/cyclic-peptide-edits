@@ -23,6 +23,9 @@ python -X utf8 run_b.py quick
 | B_09_Measured_Squares | 在冻结实测表内找齐同方案的母体、两个单点和双点，比较四者的 PAMPA | summary.json、squares.csv |
 | B_10_Square_Selection | 已知两个单点的实测值时，对同一母体的多个双点候选进行盲选对照 | summary.json、by_series.csv |
 | B_11_Source_Panels | 在冻结表以外的文献来源中寻找单点位点对照，保存四个冻结模型的预测 | summary.json、source_panels.csv、source_options.csv、predictions.csv |
+| B_12_Pairwise_Rank | 同母体成对排序及逐系列留出 | paired_regret.csv、site_scores.csv、fitted/ |
+| B_13_Hosono_Panel | 复用 B_12 比较 CP1 的五个单点变体 | panel_choices.csv、frozen_overlap.csv |
+| B_14_Support_Design | 用已有测量回放两种等预算校准策略，CPU 离线 | paired_effects.csv、design_overview.csv |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -82,3 +85,25 @@ B_13 使用 Hosono 等图 2 的一个母体 CP1 和五个单点 N-甲基变体 M
 在 PyCharm 选择 `B_13_Hosono_Panel`。手动配置用 `run_b.py` 和形参 `hosono-panel`。程序使用 CPU，读取 `B_PAMPA/runs` 下最近一次完成的 B_12 的权重。要指定旧批次，可在形参后加 `--b12-run "完整的 B_12 运行目录"`。输出保存于新的运行目录。
 
 `panel_choices.csv` 给出两种模型的首选、并列数、命中和折数。先查看 `summary.json` 及 `frozen_overlap.csv` 确认六个结构是否见于原 PAMPA 快照，或与冻结系列共享结构、去甲基骨架或达到原规则的相似度门槛。出现重合时，`all_eight` 属于相关系列案例。若有在拟合和早停时均未使用关联系列的外折，另列 `linked_series_held_out`。这个回顾性实验的实验单位是一个母体；八折给同一母体打分，只产生一次位点选择。回传 `B_HOSONO_PANEL_OK ...` 与 `panel_choices.csv`。
+
+[回传结果](results/hosono_panel/panel_choices.csv) 显示两个模型按八折平均名次均选 MP1。排除拟合和早停阶段用过关联系列的折后，还剩一折，化学模型选 MP3，融合模型选 MP2。两者均未命中 MP4。六个结构在旧 PAMPA 快照均有匹配，这个案例不增加独立外部系列数。
+
+## B_14 固定预算下先测哪些位点
+
+用 GitHub ZIP 中的 B_PAMPA 合并更新本地同名目录，保留原有 runs 和 cache。在 PyCharm 打开 B_PAMPA，使用 cyc_b 和 **B_14_Support_Design**，手动配置为 `run_b.py`、形参 `support-design`。本步独立读取仓库里的测量和留出预测，无需重新编码、下载权重、重跑 B_12 或做新实验。请回传 `B_SUPPORT_DESIGN_OK ...` 和本次运行的 `paired_effects.csv`。异常时发最后十行。
+
+### 问题和比较
+
+拿到一个已有部分 PAMPA 数据的新系列，如果只能先看 16 个母体各两个位点的测量，按结构挑选这 16 组，能否比随机挑选更准确地为其余骨架选位？该问题允许用同系列的少量标签，原来的完全未见系列任务单列。这里回放的是已收录且两个变体均可定量的面板。实际开展实验时的合成失败、检测限和协议成本没有计入预算。
+
+- 只用可支持批量分组的 Townsend（636 个母体）和 Kelly（458 个母体）。按去 N-甲基后保留手性的骨架分五折，重复 20 次。每一轮每个母体恰好被留出一次。逐一核对母体、变体不跨骨架和原始零样本损失。其他小系列留在既有零样本报告中。
+- 每折从另四折中有双选面板的每个骨架随机取一个双选母体，作为两种策略共用的候选池。同一母体的两个位点必须同协议。挑选时不使用数值、预测误差或测试折的结构分布。两种策略都取各自顺序的前 4、16、32 组，对应每折 8、32、64 个不同变体的已有测量，均无需母体实测值。每折单独模拟一笔预算。
+- 对每个选项计算三个带手性的 Morgan 计数表示。半径 2 的母体结构、半径 3 的变体减母体有符号差、以编辑氮为中心到半径 6 的环境。每类归一化后取余弦相似度。选项核为后两项的均值乘以（1 + 母体相似度）/ 2。面板的表示取两个选项之差。
+- 随机策略均匀打乱共用候选池。结构策略在同一池内逐步选择能最大幅度降低所有候选面板差值总剩余方差的面板。以差值核矩阵 C 开始，候选 j 的下降量是第 j 列的平方和除以 C[j,j] + 0.25，选中后减去该列与自身外积除以同一分母。此量由结构计算，用于选样。
+- 揭开已选面板的测量后，同一核岭回归拟合两位点实测差与预测差之间的残差，正则固定 0.25，无截距。加回原预测后作选择。原预测来自留出整个目标系列的 chem_site、explicit_edit 和同折重训的 CycDelta。no_prior 仅用校准样本，零预算时等同均匀随机选位。B_12 的序数分数保留在原独立实验中。
+
+### 阅读输出
+
+本轮事先指定的主比较是每折 16 个双选面板，固定 chem_site，结构选样相对随机选样的首选损失差。两系列各一行，见 paired_effects.csv 的 primary=True。**负值**代表减少损失。另查与冻结模型的差以判断增加实测信息本身是否有用。若两系列方向不一致，按系列报告差异。融合和化学模型在相同预算、相同样本上的差另列。不能把回顾性校准成绩当成独立外部验证。
+
+首选损失是实测最优与所选变体的 log10 PAMPA 差，越小越好。命中率越高越好，按原基准规则处理并列。主要结果按母体等权，另报骨架等权结果。split_p10 和 split_p90 描述重复划分的波动。重复划分共享分子，不能将 20 次划分当成 20 个独立系列或据此推断显著性。design_overview.csv 记录每种方法的绝对表现。by_repeat.csv、分折清单、校准顺序和压缩的逐选项分数可用于复核。
