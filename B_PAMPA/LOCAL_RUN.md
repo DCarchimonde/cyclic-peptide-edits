@@ -26,6 +26,7 @@ python -X utf8 run_b.py quick
 | B_12_Pairwise_Rank | 同母体成对排序及逐系列留出 | paired_regret.csv、site_scores.csv、fitted/ |
 | B_13_Hosono_Panel | 复用 B_12 比较 CP1 的五个单点变体 | panel_choices.csv、frozen_overlap.csv |
 | B_14_Support_Design | 用已有测量回放两种等预算校准策略，CPU 离线 | paired_effects.csv、design_overview.csv |
+| B_15_Support_Challenge | 复核 B_14 并留出整批子库，对照其他选样策略，CPU 离线 | challenge.csv、replay_check.csv |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -107,3 +108,21 @@ B_13 使用 Hosono 等图 2 的一个母体 CP1 和五个单点 N-甲基变体 M
 本轮事先指定的主比较是每折 16 个双选面板，固定 chem_site，结构选样相对随机选样的首选损失差。两系列各一行，见 paired_effects.csv 的 primary=True。**负值**代表减少损失。另查与冻结模型的差以判断增加实测信息本身是否有用。若两系列方向不一致，按系列报告差异。融合和化学模型在相同预算、相同样本上的差另列。不能把回顾性校准成绩当成独立外部验证。
 
 首选损失是实测最优与所选变体的 log10 PAMPA 差，越小越好。命中率越高越好，按原基准规则处理并列。主要结果按母体等权，另报骨架等权结果。split_p10 和 split_p90 描述重复划分的波动。重复划分共享分子，不能将 20 次划分当成 20 个独立系列或据此推断显著性。design_overview.csv 记录每种方法的绝对表现。by_repeat.csv、分折清单、校准顺序和压缩的逐选项分数可用于复核。
+
+## B_15 选样策略的对照与跨子库评估
+
+在原来的 B_PAMPA 工程使用 cyc_b 运行 **B_15_Support_Challenge**。手动配置用 `run_b.py`，形参 `support-challenge`。仓库已包含 B_14 实测回放的[汇总表](results/support_design/paired_effects.csv)以及原始输入。无需重新训练编码器或下载新数据。请回传 `B_SUPPORT_CHALLENGE_OK ...` 及 `challenge.csv`。若输出 REVIEW，请同时发 `replay_check.csv`。如果报错，请发日志末十行。
+
+本轮固定每次 16 个双选面板，合计 32 个变体测量。先按 B_14 的 20 轮五折划分复算，核对两个系列中结构选样与随机选样的损失和命中率、骨架等权损失差及获胜次数。然后以 protocol_id 为单位逐一留出完整实验子库，校准候选池再排除测试子库内出现过的全部去甲基骨架。每次划分从剩余每个可用骨架抽一个双选面板，所有选样策略共用候选池和相同的 chem_site 残差校准器。
+
+| 方法 | 选样规则 |
+|---|---|
+| coverage | 沿用 B_14，逐步最大化候选池中位点差的总方差降幅 |
+| parent_maxmin | 首个母体随机，此后选择与已入选集合最不相似的母体，以带手性、半径 2、2048 位 Morgan 指纹的最大 Tanimoto 相似度衡量 |
+| contrast_d_opt | 在同一位点差核上逐步选条件方差最大的面板，作贪心 D 最优对照 |
+| quota_random | 固定 coverage 从各子库选取的个数，在对应子库内无放回随机抽取 |
+| random | 均匀无放回选样 |
+
+B_15 的主比较在看到 B_14 后指定。看 `primary=True` 的两行，分别回答两个系列中整子库留出时 coverage 能否优于 parent_maxmin。d_regret 为前者减后者，负值有利。d_hit 为命中率差，正值有利。d_backbone、d_sublibrary 分别对骨架和子库等权。omit_min 和 omit_max 在固定预测下依次删去一个测试子库的评分贡献，描述结果是否由单一子库驱动。另列未校准的化学预测、无先验、显式融合和 CycDelta 对照，其中后三者使用与 coverage 完全相同的测量。
+
+每个子库作为测试集一次，20 轮只改变校准面板抽取及选样中的随机选择。不同折可以复用训练样本。该回顾性评估使用原来的两个化学系列，不能当作外部队列验证。逐母体、逐子库和逐轮结果、分折清单与选样顺序保存在同一目录。
