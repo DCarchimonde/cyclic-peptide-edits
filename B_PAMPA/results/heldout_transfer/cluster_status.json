@@ -1,0 +1,14 @@
+{
+  "status": "OK",
+  "draws": 5000,
+  "seed": 2026121229,
+  "replay": 96,
+  "checks": 96,
+  "parents": 1094,
+  "threshold": 0.3010299956639812,
+  "primary_upper_below_zero": 0,
+  "method": "Within each study, average 20 losses per parent. Resample whole evaluation clusters with replacement.",
+  "primary": "Protocol-cluster reweighting for 16 variants, gap coverage minus query trace, regret.",
+  "secondary": "Separate backbone reweighting. Large loss means tie-averaged log10 regret >= log10(2).",
+  "scope": "Conditional on fixed predictions. Shared donor dependence, adaptive method choice, and new study uncertainty are not estimated."
+}

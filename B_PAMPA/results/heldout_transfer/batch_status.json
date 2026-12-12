@@ -1,0 +1,118 @@
+{
+  "status": "OK",
+  "optional": "B30",
+  "steps": {
+    "B28": {
+      "status": "OK",
+      "targets": 2,
+      "repeats": 20,
+      "blocks": 200,
+      "failed_blocks": 0,
+      "budgets": [
+        4,
+        8,
+        16
+      ],
+      "primary_budget": 16,
+      "prior": "chem_site",
+      "policies": [
+        "cover_gap_binary",
+        "query_trace_binary",
+        "query_nearest_binary",
+        "d_opt_binary",
+        "parent_maxmin_binary",
+        "margin_binary",
+        "random_binary",
+        "cover_uniform_binary",
+        "cold"
+      ],
+      "focal": "cover_gap_binary",
+      "primary": "query_trace_binary",
+      "lower": 1,
+      "seed": 2026121222,
+      "min_eligible_backbones": 126,
+      "unit": "separate budget per test fold, nested purchases, cold spends zero",
+      "by_target": {
+        "2020_Townsend": {
+          "delta_regret": 0.001704402515723273,
+          "delta_hit": -0.002830188679245283,
+          "lower_repeats": 10,
+          "lower": false
+        },
+        "2021_Kelly": {
+          "delta_regret": -0.004508733624454145,
+          "delta_hit": 0.0016375545851528383,
+          "lower_repeats": 11,
+          "lower": true
+        }
+      },
+      "code_sha256": "60c5b9e7bcebe795f2d73d17ff210dec42fa832c03fc5badc3d875f361e93490",
+      "sha256": {
+        "heldout_parents.csv.gz": "d0af48da0d38b1f2482016e1e55a570b8c275899bee9e909b7cfe026951ebe0b",
+        "heldout_purchases.csv.gz": "8969a8e6b0626a6dfedcdcde2f44cd6ae1ee05b1ec7b4f4bc2ebe9e42e7cdcd3",
+        "heldout_summary.csv": "aab9391b40689803e4bbaea145b1e7db697d8b51d8c79cd47d247790027dc21a",
+        "heldout_feasibility.csv": "6f3e28051b054ffb43cd78077d7c72915e037c353ea872e808a86f72452a8b0a"
+      }
+    },
+    "B29": {
+      "status": "OK",
+      "draws": 5000,
+      "seed": 2026121229,
+      "replay": 96,
+      "checks": 96,
+      "parents": 1094,
+      "threshold": 0.3010299956639812,
+      "primary_upper_below_zero": 0
+    },
+    "B31": {
+      "status": "OK",
+      "budget": 16,
+      "policies": [
+        "cover_gap_binary",
+        "query_trace_binary"
+      ],
+      "assignments_per_fold": 256,
+      "scope": "Within each fixed eight-panel purchase, exchange the two values within any subset of pairs. The observed order is included. Average losses over masks, then weight folds by test parents. Differences subtract the comparator. No hypothesis test.",
+      "tolerance": 1e-07,
+      "code": "2b457df57fb0facd77013d28f37a728b5801f50d8a9bd533666301c584551f35",
+      "replay": 87520,
+      "checks": 87520,
+      "cold_replay": 43760,
+      "cold_checks": 43760,
+      "folds_by_policy": 400,
+      "sha256": {
+        "heldout_parents.csv.gz": "d0af48da0d38b1f2482016e1e55a570b8c275899bee9e909b7cfe026951ebe0b",
+        "heldout_purchases.csv.gz": "8969a8e6b0626a6dfedcdcde2f44cd6ae1ee05b1ec7b4f4bc2ebe9e42e7cdcd3",
+        "heldout_status.json": "ecb638deba6bfc122981e2241e211b8886137b05a633620ce9bef0bfce705500"
+      },
+      "lower_vs_direction_mean": 4,
+      "comparisons": 4
+    },
+    "B30": {
+      "status": "OK",
+      "pdf": true,
+      "xlsx": true,
+      "sheets": 27,
+      "index_hits": 21,
+      "assay_labels_used": 0,
+      "validated_panels": 0
+    }
+  },
+  "sha256": {
+    "heldout_plan.json": "a3936e321ddebf6f93116c24fd31ebae51998e98a831477118e554e77248d53d",
+    "heldout_status.json": "ecb638deba6bfc122981e2241e211b8886137b05a633620ce9bef0bfce705500",
+    "heldout_summary.csv": "aab9391b40689803e4bbaea145b1e7db697d8b51d8c79cd47d247790027dc21a",
+    "heldout_feasibility.csv": "6f3e28051b054ffb43cd78077d7c72915e037c353ea872e808a86f72452a8b0a",
+    "cluster_status.json": "44dd39e406bf0fb5f363255a5e0200a6826b2e4136642db88d1d95b968a6538b",
+    "cluster_replay.csv": "24592dd420aea9f5a03a39f342910ab9be71bb7043ce801ac2e17f36b6321b3a",
+    "cluster_curves.csv": "a6544254ce9323d440afc5606098cadea1a3437e386063fcec1d70a035e11677",
+    "cluster_effects.csv": "739beb934b75bde7bd1e1c90296f4fa0970c435a9a5c919713749392d9085e61",
+    "cluster_strata.csv": "694c405f0f77fa4a5c79a04851e51f6fae90fc6b2fd069ee5b657c5d46c7e5c7",
+    "direction_status.json": "2cc78787606c9a1b5f8d8c0abdb55e52e779861e9bffc2da051c7479a281db72",
+    "direction_summary.csv": "545919f4e43a351a1b3997b9e92aca0d07e5331cda53633ace84c1bb2157feb1",
+    "direction_folds.csv": "526eeb722431ad33f498867aa935d10fb3f49a75241bc4f0a1993df695389f73",
+    "recovery_status.json": "7e503988f86fb01ab7cc1a69dd9835fa964fa5c3dcc5bd0c5c4f2e5f8375d7ad",
+    "mata_sheets.csv": "8838d86a75942435ceb66abfa4021ed90bd27987ae150335963be3b15ad16d91",
+    "mata_index.csv": "23098ad7bd8d87a64a8ecd2ec1570f1e55e56629a06664e48635ffe061808ed1"
+  }
+}

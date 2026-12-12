@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "targets": 2,
+  "repeats": 20,
+  "blocks": 200,
+  "failed_blocks": 0,
+  "budgets": [
+    4,
+    8,
+    16
+  ],
+  "primary_budget": 16,
+  "prior": "chem_site",
+  "policies": [
+    "cover_gap_binary",
+    "query_trace_binary",
+    "query_nearest_binary",
+    "d_opt_binary",
+    "parent_maxmin_binary",
+    "margin_binary",
+    "random_binary",
+    "cover_uniform_binary",
+    "cold"
+  ],
+  "focal": "cover_gap_binary",
+  "primary": "query_trace_binary",
+  "lower": 1,
+  "seed": 2026121222,
+  "min_eligible_backbones": 126,
+  "unit": "separate budget per test fold, nested purchases, cold spends zero",
+  "by_target": {
+    "2020_Townsend": {
+      "delta_regret": 0.001704402515723273,
+      "delta_hit": -0.002830188679245283,
+      "lower_repeats": 10,
+      "lower": false
+    },
+    "2021_Kelly": {
+      "delta_regret": -0.004508733624454145,
+      "delta_hit": 0.0016375545851528383,
+      "lower_repeats": 11,
+      "lower": true
+    }
+  },
+  "code_sha256": "60c5b9e7bcebe795f2d73d17ff210dec42fa832c03fc5badc3d875f361e93490",
+  "sha256": {
+    "heldout_parents.csv.gz": "d0af48da0d38b1f2482016e1e55a570b8c275899bee9e909b7cfe026951ebe0b",
+    "heldout_purchases.csv.gz": "8969a8e6b0626a6dfedcdcde2f44cd6ae1ee05b1ec7b4f4bc2ebe9e42e7cdcd3",
+    "heldout_summary.csv": "aab9391b40689803e4bbaea145b1e7db697d8b51d8c79cd47d247790027dc21a",
+    "heldout_feasibility.csv": "6f3e28051b054ffb43cd78077d7c72915e037c353ea872e808a86f72452a8b0a"
+  }
+}

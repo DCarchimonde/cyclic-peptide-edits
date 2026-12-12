@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "budget": 16,
+  "policies": [
+    "cover_gap_binary",
+    "query_trace_binary"
+  ],
+  "assignments_per_fold": 256,
+  "scope": "Within each fixed eight-panel purchase, exchange the two values within any subset of pairs. The observed order is included. Average losses over masks, then weight folds by test parents. Differences subtract the comparator. No hypothesis test.",
+  "tolerance": 1e-07,
+  "code": "2b457df57fb0facd77013d28f37a728b5801f50d8a9bd533666301c584551f35",
+  "replay": 87520,
+  "checks": 87520,
+  "cold_replay": 43760,
+  "cold_checks": 43760,
+  "folds_by_policy": 400,
+  "sha256": {
+    "heldout_parents.csv.gz": "d0af48da0d38b1f2482016e1e55a570b8c275899bee9e909b7cfe026951ebe0b",
+    "heldout_purchases.csv.gz": "8969a8e6b0626a6dfedcdcde2f44cd6ae1ee05b1ec7b4f4bc2ebe9e42e7cdcd3",
+    "heldout_status.json": "ecb638deba6bfc122981e2241e211b8886137b05a633620ce9bef0bfce705500"
+  },
+  "lower_vs_direction_mean": 4,
+  "comparisons": 4
+}

@@ -35,6 +35,7 @@ python -X utf8 run_b.py quick
 | B_22_Coverage_Challenge | 结构覆盖选样在新分组、等开销和跨子库下的表现，CPU | B_return_22.zip |
 | B_25_Entity_Audit | 审计购买清单，限定实付分子数做八种选样对比，尝试建立新来源附件索引 | B_return_25.zip |
 | B_28_Heldout | 隔离选样池与评估子库，比较选位损失、分组不确定性和实测标签方向，重试附件 | B_return_28.zip |
+| B_32_Decision | 同等预算下比较预排与逐对更新，重复随机选样，离线核对公开附件 | B_return_32.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -282,3 +283,18 @@ B_27 尝试从 PMC 或出版社获取 [Mata 等人的论文附件](https://pmc.n
 
 若 B_28 的购买池无法满足预定预算，保留可行性表并停止依赖它的比较。请照常回传压缩包。B_25 至 B_26 已完成的结果说明在 [identity_audit](results/identity_audit/README.md)。
 
+
+## B_32 至 B_35 · 先选哪两个位点，再测哪一对
+
+本批在原环境中运行。将压缩包内的 B_PAMPA 内容合并入原工程，包含 .run 和 results/heldout_transfer。保留旧 runs、cache、data 和 results 目录。在 PyCharm 中选 B_32_Decision，或在 B_PAMPA 下运行以下命令。
+
+~~~bat
+python -X utf8 run_b.py decision-batch --threads 2
+~~~
+
+本批完全离线。已完成旧版 B_28 至 B_31 的机器直接启动。B_32 和 B_33 使用原研究的冻结模型输入以及随仓库发布的 [B28 归档](results/heldout_transfer/README.md)。大表留在本地。B_RETURN 指向 B_return_32.zip，状态 REVIEW 时仍保留已完成的报告。
+
+- B_32 对原来 1,094 个母体沿用两研究各 20 次整子库五折划分，共 200 个测试折。按折设置 4、8、16 个变体的嵌套预算。先核对历史 288 个汇总量。主比较是各研究 16 个变体下 kg_adaptive 减 kg_fixed 的母体平均损失差，负值有利于逐对更新。主表为 kg_summary.csv，另看 kg_curves、kg_overlap、kg_clusters 和 kg_replay。
+- 两组首对相同，均用同一个预测器和结构核。选样采用[相关正态知识梯度](https://people.orie.cornell.edu/pfrazier/pub/CorrelatedKG.pdf)，计算下一对观测对各测试母体最佳位点预测值的平均预期增益。固定组按观测等于条件期望预排八对，逐对组只在选定后读取该对实测差值，用它更新下一步。最终两组均使用所购真实标签评估。固定组是一种具体预排方案。结构核与正则尺度是设计假设，未经测量噪声校准。
+- B_33 在相同折和预算下重放原随机对照，新增 32 组随机选样。random_summary.csv 和 random_repeats.csv 衡量随机选样本身的波动。重复划分与随机种子都不增加独立研究数。B_32 或 B_33 的 OK 表示重放与报告完整，与哪组胜出无关。
+- B_34、B_35 在 data/raw/mata_2026 只读核对前一批已下载附件的校验值、表头、行结构及编号线索。无本地附件或 PDF 无法定位时，单项标记 REVIEW，B 的总状态由 B_32 和 B_33 决定。未使用这些附件的测定值做选样或评估。须独立确认母体、编辑和测量条件后才能纳入外部验证。
