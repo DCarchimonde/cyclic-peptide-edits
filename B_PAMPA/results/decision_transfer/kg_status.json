@@ -1,0 +1,18 @@
+{
+  "status": "OK",
+  "replay": 288,
+  "checks": 288,
+  "folds": 200,
+  "orders": 2000,
+  "primary": [
+    "kg_adaptive",
+    "kg_fixed",
+    16
+  ],
+  "lower": 1,
+  "sha256": {
+    "kg_parents.csv.gz": "9a8c316f79231541af5c372d9dedf3c69152b97e6adf7e60073321c159be244b",
+    "kg_purchases.csv.gz": "f2110180bdd6ee7e9cc203eb8dbb37d2d0b856251c777271fee07cb9ef799eea",
+    "kg_summary.csv": "97e643d3551ee329693414b1d8a2ca112df8a6173f20f119e449e85a7b5f8eda"
+  }
+}

@@ -36,6 +36,7 @@ python -X utf8 run_b.py quick
 | B_25_Entity_Audit | 审计购买清单，限定实付分子数做八种选样对比，尝试建立新来源附件索引 | B_return_25.zip |
 | B_28_Heldout | 隔离选样池与评估子库，比较选位损失、分组不确定性和实测标签方向，重试附件 | B_return_28.zip |
 | B_32_Decision | 同等预算下比较预排与逐对更新，重复随机选样，离线核对公开附件 | B_return_32.zip |
+| B_36_Switch | 校准后的改判、逐对删除复核、全部测量子集和两个外部来源排查 | B_return_36.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -298,3 +299,22 @@ python -X utf8 run_b.py decision-batch --threads 2
 - 两组首对相同，均用同一个预测器和结构核。选样采用[相关正态知识梯度](https://people.orie.cornell.edu/pfrazier/pub/CorrelatedKG.pdf)，计算下一对观测对各测试母体最佳位点预测值的平均预期增益。固定组按观测等于条件期望预排八对，逐对组只在选定后读取该对实测差值，用它更新下一步。最终两组均使用所购真实标签评估。固定组是一种具体预排方案。结构核与正则尺度是设计假设，未经测量噪声校准。
 - B_33 在相同折和预算下重放原随机对照，新增 32 组随机选样。random_summary.csv 和 random_repeats.csv 衡量随机选样本身的波动。重复划分与随机种子都不增加独立研究数。B_32 或 B_33 的 OK 表示重放与报告完整，与哪组胜出无关。
 - B_34、B_35 在 data/raw/mata_2026 只读核对前一批已下载附件的校验值、表头、行结构及编号线索。无本地附件或 PDF 无法定位时，单项标记 REVIEW，B 的总状态由 B_32 和 B_33 决定。未使用这些附件的测定值做选样或评估。须独立确认母体、编辑和测量条件后才能纳入外部验证。
+
+## B_36 至 B_40 · 新增测量何时应该改变选位
+
+合并 ZIP 中 B_PAMPA 内的全部文件，保留原工程和本地数据，特别是 .run、data、cache、runs、results 和新版 results/decision_transfer。用原 cyc_b 解释器运行 B_36_Switch。等价命令如下。
+
+~~~bat
+python -X utf8 run_b.py switch-batch --threads 2
+~~~
+
+这批完全离线。回传 B_RETURN 指向的 B_return_36.zip。B_BATCH 的主计算状态由 B36、B37 和 B38 决定。B_EXTERNAL_AUDIT 独立显示 B39 和 B40 的状态。外部检查完成只代表可以进一步复核来源，不能据此增加验证样本数。可直接查阅[上一批归档](results/decision_transfer/README.md)。
+
+### 预先固定的比较
+
+- B36 沿用 B28 的整子库划分和隔离规则。在每个研究的 20 次五折划分上，固定 4、8、16 个变体的预算。主比较是 16 个变体下预先用 query_trace_binary 选择八对，再比较是否采用逐对删除检查。若删除任意一对后，更新模型的最高分位点集合始终保持相同，接受更新。否则退回未校准选择。两组使用完全相同的测量。主差值为检查后减全量更新的平均选位损失，负值有利于检查后策略。在得到测试标签之前确定所有选择。原始梯度选样依赖历史观测，本轮选择只用事先排定的顺序。
+- 除 Trace 外，另报近邻、差距加权覆盖和旧随机顺序。覆盖度不同的情况下，同时报告原始模型、半量修正和完整修正。先在 switch_replay.csv 核对 144 个历史量，查看 switch_summary.csv。该问题由此前两研究的结果启发，属于探索性分析。
+- B37 的 guard_changes.csv 分开记录未改判、接受改判和拒绝改判的次数、收益与损失。对每一折都另做两项对照，接受完全相同数量的改判，按随机或模型前两名分差选择。对随机选择及边界并列取期望。guard_effects.csv 和 guard_clusters.csv 报告差值。先在母体内对重复划分取平均，再做子库或骨架的条件重加权。两倍量级的损失以 log10(2) 为阈值。
+- B38 分别对 Trace、近邻、差距加权覆盖的八对测量枚举 256 个子集，比较原顺序前 k 对与同样数量随机子集，记录每一对的 Shapley 贡献。正值表示平均损失减少。subset_curves.csv、subset_roles.csv 和 subset_folds.csv 只用于事后分析。子集的范围是已经选出的八对，不能据此事后剔除不利测量重报主结果。
+- B39 在已校验的 [Mata 等论文](https://doi.org/10.1038/s41467-026-71641-3)工作簿中核对第 12 张表及其他标有 PAMPA 的位置。第 25 张表含时间列，S5–S23 标识本身无法确认 PAMPA 终点。上批 B35 的 PDF 定位仍待人工核实。本步只读取表格布局和限定的标识信息。
+- B40 根据 [Thorpe 等论文](https://doi.org/10.1039/D4SC02758B) 图中的主链标记重建两组暂定全酰胺环。逐一检查 4.5 至 4.3/4.4、5.5 至 5.3/5.4 的单点编辑、旋转等价性、原始快照和旧配对集重叠。需要 B_01 等早期步骤的 data/processed/pampa.csv。两个母体按同一骨架家族处理。测量值未引入代码，立体化学和独立性仍需确认。

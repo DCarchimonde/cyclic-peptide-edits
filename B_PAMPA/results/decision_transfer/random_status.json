@@ -1,0 +1,23 @@
+{
+  "status": "OK",
+  "seed": 2026121333,
+  "streams": 32,
+  "layouts": 20,
+  "budgets": [
+    4,
+    8,
+    16
+  ],
+  "primary": "kg_adaptive",
+  "primary_budget": 16,
+  "replay": 262560,
+  "checks": 262560,
+  "lower": 2,
+  "input_sha256": "9a8c316f79231541af5c372d9dedf3c69152b97e6adf7e60073321c159be244b",
+  "code_sha256": "e2a973878fc7bb0b684c043514f3e7892687c450c30cba651148393558ab545a",
+  "sign": "Method minus mean random. Negative regret and positive hit differences favor the method.",
+  "rule": "Permute eligible menus and keep the first eight distinct backbones. Use nested prefixes.",
+  "pairing": "Compare each parent after averaging over 20 layouts and, for random, 32 new independent streams.",
+  "replay_scope": "All random_binary and cold parent losses and hits, every layout and budget. Original stream excluded.",
+  "uncertainty": "MCSE is the standard error of the 32 random stream means, conditional on the same fixed designs. Omissions reweight evaluation parents only. Neither measures external study uncertainty."
+}
