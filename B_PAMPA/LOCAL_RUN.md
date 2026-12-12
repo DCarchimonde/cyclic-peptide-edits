@@ -34,6 +34,7 @@ python -X utf8 run_b.py quick
 | B_20_Evidence_Batch | 一次运行 B_20 结构支持匹配和 B_21 已测母体信息复用，CPU | B_return_20.zip |
 | B_22_Coverage_Challenge | 结构覆盖选样在新分组、等开销和跨子库下的表现，CPU | B_return_22.zip |
 | B_25_Entity_Audit | 审计购买清单，限定实付分子数做八种选样对比，尝试建立新来源附件索引 | B_return_25.zip |
+| B_28_Heldout | 隔离选样池与评估子库，比较选位损失、分组不确定性和实测标签方向，重试附件 | B_return_28.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -265,4 +266,19 @@ B_16 可以使用待测子库以外的同系列实测值。B_17 改为在 Kelly 
 ### 可选的外部来源核查
 
 B_27 尝试从 PMC 或出版社获取 [Mata 等人的论文附件](https://pmc.ncbi.nlm.nih.gov/articles/PMC13243568/)，保存在 data/raw/mata_2026/。两个原名分别是 41467_2026_71641_MOESM1_ESM.pdf 和 41467_2026_71641_MOESM4_ESM.xlsx。原件留在本地。回传包只附检查记录、工作表和关键词位置索引。没有用实测数值选面板。需进一步人工核实母体、单点改造及测量协议，当前 validated_panels 固定为 0。附件不可用时 B_27 单独标记 REVIEW，不影响 B_25 和 B_26 的汇总状态。完全离线可用 `python -X utf8 run_b.py audit-batch --threads 2 --offline`。
+
+
+## B_28 至 B_31 · 分开选样池与评估子库
+
+将最新 ZIP 中的 B_PAMPA 合并到原目录，保留 results、cache、runs 和 data。使用原 cyc_b 解释器点 **B_28_Heldout**，等价于 `python -X utf8 run_b.py heldout-batch --threads 2`。只需 CPU。加 `--offline` 可跳过外部附件。启动器在分析完成后打印 B_BATCH 状态和 B_RETURN 路径。回传 B_return_28.zip。保留更大的本地逐母体表供后续分析。
+
+### 评估目标
+
+- B_28 在 Townsend、Kelly 内分别做 20 次整子库五折划分。每次一个完整折作测试，其余四折作为可购买池。对当前折先排除与测试母体共享骨架、分子 ID 或含立体信息分子图的购买候选。每折单独给预算。测试结构和冻结预测可见，测试实测值只用于回顾评价。8 种策略限定每次选二选项母体，各自选 2、4、8 个不同骨架，分别用 4、8、16 个独立变体。cold 不追加测量。
+- 主指标为 16 个变体下 cover_gap_binary 减 query_trace_binary 的测试折平均 regret。两个研究集分开报告。所有方法使用同一批未测母体。负值有利于前者。其余预算、命中率及对照只作补充。全体方法的表现见 cluster_curves.csv。方案在这两个研究集上经历过开发，不能把再次划分写成独立外部验证。
+- B_29 先在每个母体内平均 20 次结果，再按测试子库整体有放回重抽 5,000 次，另按骨架重抽。查看 cluster_effects.csv 主比较的 regret、重加权区间及逐组剔除范围。区间只反映给定预测时更换评估群体权重的波动，未包含重新训练、共享已购信息和方法选择带来的不确定性。cluster_strata.csv 单列二选项与多选项母体，另看 regret 至少为 log10(2) 的比例差。
+- B_31 对主比较双方各自已选的 8 对数据，枚举 256 种保留或交换一对实测值的方式。原方向逐母体重放通过后比较真实、交换平均、全部反向、每对取平、无新增测量。看 direction_summary.csv。方向扰动只检验方法如何使用实测信息，不提供统计显著性。
+- B_30 放在最后尝试。优先验证本地缓存，再试欧洲 PMC、NIH 和出版社。附件原件只留在本地。失败会单独标记 B30=REVIEW。下载成功也只代表附件可用，面板资格仍须核实。两条路径和文件名见上一节。
+
+若 B_28 的购买池无法满足预定预算，保留可行性表并停止依赖它的比较。请照常回传压缩包。B_25 至 B_26 已完成的结果说明在 [identity_audit](results/identity_audit/README.md)。
 

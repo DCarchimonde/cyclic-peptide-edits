@@ -1,0 +1,12 @@
+{
+  "status": "OK",
+  "replay": 42,
+  "checks": 42,
+  "primary_estimable": 6,
+  "blocks": 1000,
+  "duplicate_blocks": 211,
+  "graph_overlap_occurrences": 4974,
+  "identity": "RDKit canonical isomeric SMILES, atom maps removed",
+  "budget_unit": "independent purchase block",
+  "foreign": "either endpoint recorded in another series of the frozen edit table"
+}

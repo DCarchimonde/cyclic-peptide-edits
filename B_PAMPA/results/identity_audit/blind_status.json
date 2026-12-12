@@ -1,0 +1,41 @@
+{
+  "status": "OK",
+  "blocks": 200,
+  "failed_blocks": 0,
+  "targets": 2,
+  "lower": 2,
+  "by_target": {
+    "2020_Townsend": {
+      "delta_regret": -0.0035141509433962216,
+      "delta_hit": 0.008018867924528302,
+      "lower_repeats": 14,
+      "lower": true
+    },
+    "2021_Kelly": {
+      "delta_regret": -0.006105895196506551,
+      "delta_hit": 0.004148471615720524,
+      "lower_repeats": 11,
+      "lower": true
+    }
+  },
+  "budget": 16,
+  "menus": 8,
+  "repeats": 20,
+  "primary": "query_trace_binary",
+  "policies": [
+    "cover_gap_binary",
+    "query_trace_binary",
+    "query_nearest_binary",
+    "d_opt_binary",
+    "parent_maxmin_binary",
+    "margin_binary",
+    "random_binary",
+    "cover_uniform_binary"
+  ],
+  "seed": 2026121222,
+  "focal": "cover_gap_binary",
+  "primary_scope": "all",
+  "lower_if_delta_regret_below": -1e-07,
+  "strict_scope": "common_no_variant_overlap",
+  "sha256": "7f1aae0f989b0483fc79093aff8f86062115e2bcc5e590f652873f3652c964de"
+}
