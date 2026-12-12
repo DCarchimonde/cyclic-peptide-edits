@@ -1,0 +1,49 @@
+{
+  "seed": 2026121222,
+  "redraws": 20,
+  "caps": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "focus": 16,
+  "reference": "f40acbaf516052f1a8a758289d62dacb311b1be840924478fda043f14d4db1bd",
+  "prior": "chem_site",
+  "ridge": 0.25,
+  "policies": [
+    "cover_gap",
+    "margin_matched",
+    "random_matched",
+    "quota_matched",
+    "cover_uniform"
+  ],
+  "threads": 2,
+  "code": {
+    "coverage_challenge": "4b0afd64ad71350e97abbbe91ec5c188264ccb8df0cf93512b1e76d98a4ba4fa",
+    "coverage_rules": "fb1ad9f00a1a49d9203d713fd8fc246aba8375c64f86a466886dab4b55a362eb",
+    "coverage_report": "caa7d74b8e22028ff069e8cf267809878570210175585f7c35b707be01ac9b79",
+    "measure_reuse": "450c0334861ac0866ae3d9e0e612648202b862fba2bd8463c38a4d3fe7163008",
+    "decision_budget": "4ef97eb4edc7a4e04edf3fa89594cb251285ae84cd51a3cc54839ec248fc95b7",
+    "budget_report": "5aba5a3b5464c78ca50f3f49e35eb5ea474bc5ad8f7239e5b1171981ee366cd7",
+    "query_design": "df04e61f7297bfc9a903c85e41acb7638ffa1c9514427d2511d8275883ea8736",
+    "source_swap": "285b07f0c4dcafd7f401884fe8b58d0c4b36564d5014e0e025f4bf954c3ad136",
+    "support_challenge": "c5817116580f40ed608f3b4f4356dd9fe4b72fa213566438f957a209fc36d95a",
+    "support_design": "eb25524e899e91421c897d42b705572a7beea63d8d1456e6f82170d2afe3877e",
+    "edit_metrics": "1f600754352c4b8303f7c45d3558ef19be2fb0dbf077f44ef38441a6646efb92"
+  },
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "versions": [
+    "3.12.16",
+    "2.3.5",
+    "2.2.3",
+    "1.17.0",
+    "1.8.0",
+    "2026.09.2"
+  ]
+}

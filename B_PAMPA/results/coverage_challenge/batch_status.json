@@ -1,0 +1,34 @@
+{
+  "status": "OK",
+  "replay": 640,
+  "checks": 640,
+  "reused": 0,
+  "repeats": 20,
+  "primary_budget": 16,
+  "targets": 2,
+  "by_target": {
+    "2020_Townsend": {
+      "b22_delta": -0.01835402684563758,
+      "b22_lower_repeats": 20,
+      "b23_delta": -0.015536949685534584,
+      "b24_delta": -0.009715604026845633
+    },
+    "2021_Kelly": {
+      "b22_delta": -0.034127990430622,
+      "b22_lower_repeats": 19,
+      "b23_delta": -0.018925764192139736,
+      "b24_delta": -0.02463277511961722
+    }
+  },
+  "b22_lower": 2,
+  "b23_lower": 2,
+  "b24_lower": 2,
+  "sha256": {
+    "coverage_plan.json": "4f9c2eb1a58c47e7021156aeba8b5d628f8c6844480771064e695ffc1beb012b",
+    "coverage_replay.csv": "6f3a06b545a4c608e7d701afbbb917a4ca39079bc71b8a38f43489f72a53f9d0",
+    "coverage_summary.csv": "268e8367c79fd3df5b74ab3c6f68c37fceffa1a680186a85d147e4a85c1b1857",
+    "coverage_equal_cost.csv": "42e58dc886a9dc051a59b66dfe11c33776f913d6f64a454a971754a539af212c",
+    "coverage_transfer.csv": "a6cac3bf65a722774b35be05353709aa9e4bcd0684db56cf516fff7a5e9ba6c7",
+    "coverage_libraries.csv": "5da120133890db561d581be6c50f702efd682dbbaf1d36557c1c7a4e0b3b04e0"
+  }
+}

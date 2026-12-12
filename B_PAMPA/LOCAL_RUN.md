@@ -33,6 +33,7 @@ python -X utf8 run_b.py quick
 | B_19_Budget_Batch | 包含 B_18，依次比较 10 种选位与测量策略，CPU | B_return.zip |
 | B_20_Evidence_Batch | 一次运行 B_20 结构支持匹配和 B_21 已测母体信息复用，CPU | B_return_20.zip |
 | B_22_Coverage_Challenge | 结构覆盖选样在新分组、等开销和跨子库下的表现，CPU | B_return_22.zip |
+| B_25_Entity_Audit | 审计购买清单，限定实付分子数做八种选样对比，尝试建立新来源附件索引 | B_return_25.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -248,4 +249,20 @@ B_16 可以使用待测子库以外的同系列实测值。B_17 改为在 Kelly 
 每个来源分别汇报，主均值按合格的母体出现次数等权，附子库等权、骨架等权、命中率、改善及受损比例。lower_repeats 表示 20 次分组中有多少次平均损失更低。coverage_libraries.csv 中删一子库范围只去掉评价行，购买清单及预测不变。重复间共享同一批观测，不能充当 20 项独立研究。区间和方向计数仅作敏感性检查。新分组也不能替代外部数据。
 
 每个研究每个划分完成即核对并保存文件摘要，使用同一版本重新运行可续接。逐母体结果在 cache/coverage_challenge 中，逐轮表及购买账本留在本机运行目录。B_BATCH_OK 表示回放和计算完成，效果还需看比较结果。
+
+
+## B_25 至 B_27 · 独立分子成本与选样比较
+
+在本项目目录使用 cyc_b，点 **B_25_Entity_Audit**，等价于 `python -X utf8 run_b.py audit-batch --threads 2`。已有冻结文件，主分析无需重新训练。保留整个 results/coverage_challenge 归档目录。两项主计算独立记录异常。回传 B_RETURN 指向的 B_return_25.zip 及 B_BATCH 状态行即可。
+
+### 两项主计算
+
+- B_25 重新构建上批 20 次布局、每次 5 个独立预算区组。先核对三项比较在两个研究集上的 42 个数值。对每一购买策略统计测量条目、独立变体 ID、独立含立体信息分子图、方案与分子图的组合数。计算以每个预算区组为单位。原子映射号移除，保留记录中的电荷与立体信息。相同分子图并不保证不同方案下的测量可互换。
+- 主要敏感性分析在同一对策略均未购买的母体中，排除任一候选变体按 ID 或分子图出现在任一策略已购清单的情形。看 entity_effects.csv 的 no_purchased_variant 行。graph_disjoint 进一步排除母体交叉、相同母体和在其他系列记录过的分子图，属于探索检查。该分析改变了被评价的人群，与包含已购母体的总决策收益分开解释。
+- B_26 在每个区组只允许每个策略选八个不同骨架的双选项母体，实付 16 个独立变体，所有母体仍进入总收益评价。选样前可见区组结构和冻结预测。主比较为 cover_gap_binary 与 query_trace_binary 的全体平均 regret 之差，负值有利于前者。另报告共同未购、共同未购且变体无交叉两个子集。并列出最近邻覆盖、D 最优、母体多样性、分差、随机、均匀覆盖对照。任一区组预算条件不成立会给出 REVIEW 和可行性表，不降低要求或选择性删除区组。
+- B_25、B_26 使用同一批历史数据。重复布局只表示对划分的敏感性。不能将它们用于声称获得了 20 组独立外部验证。OK 表示计算通过，不指定胜方。
+
+### 可选的外部来源核查
+
+B_27 尝试从 PMC 或出版社获取 [Mata 等人的论文附件](https://pmc.ncbi.nlm.nih.gov/articles/PMC13243568/)，保存在 data/raw/mata_2026/。两个原名分别是 41467_2026_71641_MOESM1_ESM.pdf 和 41467_2026_71641_MOESM4_ESM.xlsx。原件留在本地。回传包只附检查记录、工作表和关键词位置索引。没有用实测数值选面板。需进一步人工核实母体、单点改造及测量协议，当前 validated_panels 固定为 0。附件不可用时 B_27 单独标记 REVIEW，不影响 B_25 和 B_26 的汇总状态。完全离线可用 `python -X utf8 run_b.py audit-batch --threads 2 --offline`。
 
