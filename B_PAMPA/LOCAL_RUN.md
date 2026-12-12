@@ -27,6 +27,7 @@ python -X utf8 run_b.py quick
 | B_13_Hosono_Panel | 复用 B_12 比较 CP1 的五个单点变体 | panel_choices.csv、frozen_overlap.csv |
 | B_14_Support_Design | 用已有测量回放两种等预算校准策略，CPU 离线 | paired_effects.csv、design_overview.csv |
 | B_15_Support_Challenge | 复核 B_14 并留出整批子库，对照其他选样策略，CPU 离线 | challenge.csv、replay_check.csv |
+| B_16_Query_Design | 为给定的一批待预测结构挑选 16 个校准面板，整子库留出 | query_design.csv、challenge_replay.csv |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -126,3 +127,17 @@ B_13 使用 Hosono 等图 2 的一个母体 CP1 和五个单点 N-甲基变体 M
 B_15 的主比较在看到 B_14 后指定。看 `primary=True` 的两行，分别回答两个系列中整子库留出时 coverage 能否优于 parent_maxmin。d_regret 为前者减后者，负值有利。d_hit 为命中率差，正值有利。d_backbone、d_sublibrary 分别对骨架和子库等权。omit_min 和 omit_max 在固定预测下依次删去一个测试子库的评分贡献，描述结果是否由单一子库驱动。另列未校准的化学预测、无先验、显式融合和 CycDelta 对照，其中后三者使用与 coverage 完全相同的测量。
 
 每个子库作为测试集一次，20 轮只改变校准面板抽取及选样中的随机选择。不同折可以复用训练样本。该回顾性评估使用原来的两个化学系列，不能当作外部队列验证。逐母体、逐子库和逐轮结果、分折清单与选样顺序保存在同一目录。
+
+[B_15 的回传汇总](results/support_challenge/challenge.csv) 显示，留出整批实验子库时，Kelly 的 coverage 优于母体 MaxMin 和位点差 D-最优设计。Townsend 的 D-最优设计在这三者中损失最低。
+
+## B_16 已知待预测结构时的校准选样
+
+在原 B_PAMPA 工程使用 cyc_b 运行 **B_16_Query_Design**。手动配置用 `run_b.py`，形参 `query-design`。这是看到 B_15 后确定的探索性实验。此次使用仓库已有数据，CPU 离线运行。回传 `B_QUERY_DESIGN_OK ...` 和 `query_design.csv`。如收到 REVIEW，回传 `challenge_replay.csv`。如遇异常，发最后十行。
+
+实际交给模型的是一批具体母体和各自可测的改造位点。B_16 在选校准样本时开放这些结构与位点清单，测试 PAMPA 数值仅用于评价。校准池排除目标子库及其全部骨架，固定选 16 个双位点面板。沿用 B_15 的折、候选池、随机抽样、chem_site 预测和正则项，对六种既有方法在两个系列上的损失和命中率进行 24 项复核。
+
+query_trace 把每个目标母体的位点两两组成结构差向量。每个母体总权重相同，在其所有选项对间均分。每一步为候选双选面板 j 计算它和每个目标位点差的条件协方差，将平方按上述权重求和，再除以 j 的条件方差加 0.25。选增益最大的面板，更新条件协方差，直至用完预算。模型里的方差用于结构设计，数值的下降与实测选位损失的变化分别输出。
+
+query_nearest 同样读取目标结构，在每一步最大化各目标位点差与已选面板的最高平方余弦相似度的加权增量，作为简单位点近邻对照。当增益数值归零，按既定 D-最优顺序补齐，记录补齐项数。其余方法沿用 B_15 的选样规则。每种策略选完全部面板后，用实测位点差校准同一模型。各子库仍只覆盖作者实际测量并进入冻结基准的选项。
+
+两项主比较均在同一预算下进行，分别与 B_14 的 coverage 和同核上的 D-最优设计比较。查看两系列中 `primary=True` 的四行。每个系列的两项 d_regret 都小于 −1e-7 才计入 `lower_vs_both`。负值表示 query_trace 的实测首选损失更低。其余列给出命中率、骨架或子库等权差值、逐一移除测试子库后的范围和重复划分的胜出次数。选样顺序、逐母体及逐子库结果随本次运行保存。本轮结论适用于给定目标结构的回顾性校准，跨系列零样本选位沿用原有评价。
