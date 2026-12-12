@@ -1,0 +1,51 @@
+{
+  "archive": {
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8"
+  },
+  "caps": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "code": {
+    "budget_report.py": "5aba5a3b5464c78ca50f3f49e35eb5ea474bc5ad8f7239e5b1171981ee366cd7",
+    "decision_budget.py": "4ef97eb4edc7a4e04edf3fa89594cb251285ae84cd51a3cc54839ec248fc95b7",
+    "edit_metrics.py": "1f600754352c4b8303f7c45d3558ef19be2fb0dbf077f44ef38441a6646efb92",
+    "query_design.py": "df04e61f7297bfc9a903c85e41acb7638ffa1c9514427d2511d8275883ea8736",
+    "source_swap.py": "285b07f0c4dcafd7f401884fe8b58d0c4b36564d5014e0e025f4bf954c3ad136",
+    "support_challenge.py": "c5817116580f40ed608f3b4f4356dd9fe4b72fa213566438f957a209fc36d95a",
+    "support_design.py": "eb25524e899e91421c897d42b705572a7beea63d8d1456e6f82170d2afe3877e"
+  },
+  "methods": [
+    "adaptive_kg",
+    "static_kg",
+    "adaptive_gap",
+    "query_trace",
+    "query_nearest",
+    "contrast_d_opt",
+    "random",
+    "frozen",
+    "direct_margin",
+    "direct_random"
+  ],
+  "nodes": 15,
+  "query_table": "fac88bf16b7b1e7a6aaf7b75235bc4ddb53e3b46f6ca52a12232b03197b810ae",
+  "repeats": 20,
+  "ridge": 0.25,
+  "runner": "ed5c75eef4447f2a131cd9fb1682ba7007a5e920c836aaffbe81e3533a30cc5e",
+  "seed": 20261212,
+  "shared_folds": 5,
+  "threads": 2,
+  "versions": [
+    "3.12.16 | packaged by conda-forge | (main, Oct 26 2026, 11:29:01) [MSC v.1944 64 bit (AMD64)]",
+    "2.3.5",
+    "2.2.3",
+    "2026.09.2",
+    "1.17.0"
+  ]
+}

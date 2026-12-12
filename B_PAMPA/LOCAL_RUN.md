@@ -31,6 +31,7 @@ python -X utf8 run_b.py quick
 | B_17_External_Transfer | 只用 Kelly 的测量为 Ly 三个母体选择位点，CPU | external_transfer.csv、external_parents.csv |
 | B_18_Source_Swap | 固定待测子库与预算，互换校准数据来源，CPU | source_swap.csv、prior_ablation.csv、ly_margins.csv（有本地 B_17 时） |
 | B_19_Budget_Batch | 包含 B_18，依次比较 10 种选位与测量策略，CPU | B_return.zip |
+| B_20_Evidence_Batch | 一次运行 B_20 结构支持匹配和 B_21 已测母体信息复用，CPU | B_return_20.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -204,4 +205,25 @@ B_16 可以使用待测子库以外的同系列实测值。B_17 改为在 Kelly 
 - [CycDelta 的成对通透性预测](https://github.com/cyclontx/CycDelta)
 - [Frazier 等的相关正态知识梯度](https://doi.org/10.1287/ijoc.1080.0314)
 - [Fiez 等关于可测集合与决策集合分开的顺序设计](https://papers.nips.cc/paper/2019/hash/8ba6c657b03fc7c8dd4dff8e45defcd2-Abstract.html)
+
+
+## B_20 和 B_21 一次运行
+
+已有环境时，将 GitHub ZIP 中 B_PAMPA 的内容合并到原目录，保留 runs、cache、data。需要归档表 results/budget_comparison/ 及原有 results 下的冻结输入。无需重跑 B_19。用已有 cyc_b 解释器选 **B_20_Evidence_Batch**，或在 B_PAMPA 下运行 `python -X utf8 run_b.py evidence-batch --threads 2`。两项会依次执行，失败会单独记录。成功完成且文件与输入哈希吻合的步骤可在同一配置再次启动时复用。回传 `B_RETURN=` 指向的 B_return_20.zip。逐母体明细、抽样与购买账本留在 runs 下。OK 表示技术回放通过，科学结论需读表。
+
+### B_20 同研究优势是否受结构覆盖影响
+
+- 回放 B_18 的同研究与跨研究结果，两个来源各核对两种来源条件下的损失、命中率，共八项。
+- 固定跨研究的 16 对支持面板，每对含两个位点。仅凭结构为每对匹配一个不同的同研究面板，使用最小代价分配。匹配特征记录各目标位点对的归一化核协方差，允许位点方向互换。检测联合方差削减比例之差和最近支持相似度的加权逐对绝对差，阈值均为 0.05。
+- overlap_summary.csv 的主行要求同一子库全部 20 轮均达标。看纳入的母体数和子库数，再看同研究减跨研究的 d_regret。无重叠则 estimable=False，不放宽标准。其余范围均为探索性。即便匹配后还有差异，也不能据此归因于某个实验条件。
+- overlap_signs.csv 保持结构和选样不变，在 128 套负对照中随机交换支持面板内的测量方向，每套对同一面板复用相同方向。分位数描述人为扰动，不作置信区间。overlap_balance.csv 记录各子库的覆盖情况。
+
+### B_21 已测结果还能帮多少未测母体
+
+沿用 B_19 共享预算的五个区组和 2、4、8、16、32 次测量上限。每个区组在读取任何目标测量值前选好要测的完整母体菜单。每个菜单的花费等于全部备选位点数。已购菜单的最优选项对每个方法都可见。对其他菜单，只能借用不同去甲基骨架的已购数据。没有合格供体时保持原预测。跨骨架限制用于校正这一步。
+
+1. 主比较固定为预算 16，direct_margin，按冻结模型两个最优位点的预测差从小到大购买。比较复用实测偏差 reuse_residual 和只直接解答 direct_only。二者购买同一批菜单。主指标为剩余未测母体的平均损失差 delta_remaining，负值代表复用有利。先合计母体和重复，再除以未测母体出现总数。两来源分别报告。omit_min 和 omit_max 为依次去掉一个区组后的差值范围。
+2. 对每个已测母体，使用正交零和对比消去均值。二选一时该对比为 [1, -1]。沿用结构核和 0.25 岭项。reuse_residual 在冻结的 chem_site 预测上加偏差校正。reuse_zero 在有异骨架供体时直接估计位点差。flat_donor 以供体均值替代各位点标签，仅保留先验收缩。vs_flat_remaining 评估真实位点方向相对于该对照的贡献。
+3. direct_random 和 cover_gap 是辅助策略。后者按两个预测最佳位点的差距加权，逐步购买单位花费新增结构覆盖最大的母体。确定性方案复用相同计划。重复次数不等于独立样本数。
+4. reuse_replay.csv 对两种旧购买规则逐来源、预算复核损失、命中率、已测比例、平均开销，共 80 项。reuse_summary.csv 同时列出实际花费、未测比例对应的平均人数、符合异骨架条件的比例和命中率。reuse_blocks.csv 给出区组结果。比较不同购买策略时只用全体母体的 regret 和 delta_all_vs_*，避免拿不同剩余子集直接对比。B_20 和 B_21 都是在读过 B_18、B_19 后设计的回顾性分析。
 
