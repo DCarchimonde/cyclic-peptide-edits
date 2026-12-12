@@ -1,0 +1,67 @@
+{
+  "plan": {
+    "stage": "B20",
+    "threads": 2,
+    "python": "3.12.16",
+    "versions": {
+      "pandas": "2.2.3",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "rdkit": "2026.9.2",
+      "threadpoolctl": "3.8.0"
+    },
+    "rdkit": "2026.09.2",
+    "code": {
+      "support_design": "eb25524e899e91421c897d42b705572a7beea63d8d1456e6f82170d2afe3877e",
+      "query_design": "df04e61f7297bfc9a903c85e41acb7638ffa1c9514427d2511d8275883ea8736",
+      "source_swap": "285b07f0c4dcafd7f401884fe8b58d0c4b36564d5014e0e025f4bf954c3ad136",
+      "support_challenge": "c5817116580f40ed608f3b4f4356dd9fe4b72fa213566438f957a209fc36d95a",
+      "edit_metrics": "1f600754352c4b8303f7c45d3558ef19be2fb0dbf077f44ef38441a6646efb92",
+      "evidence_batch": "d4951a626c345f3de5de0200c00e9ac170aea039fb09e3118d1b50fce7587571",
+      "support_overlap": "673c8403c7a0fdb167c550d92a2d0a1ae3502a736f57be3cf2bf60f053b4e2a8"
+    },
+    "inputs": {
+      "pairs/edits.csv": "c35bc14c0ae71ac2f73a2f4cc51a39d776e87b53546e19bea706647fdcd6f735",
+      "model/series_sensitivity/out_of_series_predictions.csv": "8028b06db20034bb787089529d070fb8aa0bf3bafba8981a1bb52c841bc084da",
+      "references_series/cycdelta/matched_outer_predictions.csv": "0485df64af862748c7eb2551214ad3a34a697c89a977097a335e38623dfe92cd",
+      "references_series/comparison_per_parent.csv": "7bab5c4359f6eccf8fdb29847af24047be828260a1d1e9e0ed728a154ee099af",
+      "budget_comparison/source_swap.csv": "ac77864a399f2c0f9179e56183e11aef6e3e9765ad56d5d95859550140849474"
+    }
+  },
+  "result": {
+    "status": "OK",
+    "replay": 8,
+    "checks": 8,
+    "panels": 16,
+    "parents": 1094,
+    "libraries": 55,
+    "balanced_libraries": 31,
+    "balanced_parents": 568,
+    "balanced_draws": 816,
+    "total_draws": 1100,
+    "by_target": {
+      "2020_Townsend": {
+        "parents": 533,
+        "libraries": 29,
+        "d_regret": -0.022538461538461545
+      },
+      "2021_Kelly": {
+        "parents": 35,
+        "libraries": 2,
+        "d_regret": -0.0016571428571428594
+      }
+    }
+  },
+  "outputs": {
+    "2020_Townsend_overlap_design.csv.gz": "f5355ff92138194f9948e1334a313e09fbe6e8f2ff5b17b10b754f9e852689e2",
+    "2020_Townsend_overlap_parents.csv.gz": "ec45433941d5177ac6ae3c92ffae793334a81c1bf6391197e21e2e5579b62f04",
+    "2021_Kelly_overlap_design.csv.gz": "bf9382c6205f894bd0907540ee8137502f0bff24db21bb8f58f77ee32a668f19",
+    "2021_Kelly_overlap_parents.csv.gz": "06b27844f5d6d4aa964f38e7423731d8d32fa6b2d53061c397c224cbe17526b4",
+    "overlap_balance.csv": "fef353c165851bdf70405886fc213d223929500cb5911e0d95e5c28cbbbc1ff8",
+    "overlap_replay.csv": "f07cfb0f8f4af4a6d0d1fbec7229f2f4bfd6aad031b162e08146d3a1a99de841",
+    "overlap_signs.csv": "477c08f35b582ee15cbe2af4b406cf2cc98dc3c11366d5654980a5f86a32e217",
+    "overlap_status.json": "9d2c0b74310583ba738895aa2c457d659d0b1364cf2008d27450e6f6233045a2",
+    "overlap_summary.csv": "704b3b4f5cda3b2f29b34bac8d0dec5134958d34101a8d7db207cee5de73f989"
+  }
+}

@@ -32,6 +32,7 @@ python -X utf8 run_b.py quick
 | B_18_Source_Swap | 固定待测子库与预算，互换校准数据来源，CPU | source_swap.csv、prior_ablation.csv、ly_margins.csv（有本地 B_17 时） |
 | B_19_Budget_Batch | 包含 B_18，依次比较 10 种选位与测量策略，CPU | B_return.zip |
 | B_20_Evidence_Batch | 一次运行 B_20 结构支持匹配和 B_21 已测母体信息复用，CPU | B_return_20.zip |
+| B_22_Coverage_Challenge | 结构覆盖选样在新分组、等开销和跨子库下的表现，CPU | B_return_22.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -226,4 +227,25 @@ B_16 可以使用待测子库以外的同系列实测值。B_17 改为在 Kelly 
 2. 对每个已测母体，使用正交零和对比消去均值。二选一时该对比为 [1, -1]。沿用结构核和 0.25 岭项。reuse_residual 在冻结的 chem_site 预测上加偏差校正。reuse_zero 在有异骨架供体时直接估计位点差。flat_donor 以供体均值替代各位点标签，仅保留先验收缩。vs_flat_remaining 评估真实位点方向相对于该对照的贡献。
 3. direct_random 和 cover_gap 是辅助策略。后者按两个预测最佳位点的差距加权，逐步购买单位花费新增结构覆盖最大的母体。确定性方案复用相同计划。重复次数不等于独立样本数。
 4. reuse_replay.csv 对两种旧购买规则逐来源、预算复核损失、命中率、已测比例、平均开销，共 80 项。reuse_summary.csv 同时列出实际花费、未测比例对应的平均人数、符合异骨架条件的比例和命中率。reuse_blocks.csv 给出区组结果。比较不同购买策略时只用全体母体的 regret 和 delta_all_vs_*，避免拿不同剩余子集直接对比。B_20 和 B_21 都是在读过 B_18、B_19 后设计的回顾性分析。
+
+
+## B_22 至 B_24 结构覆盖选样复核
+
+已运行 B_20 后，把最新 GitHub ZIP 中 B_PAMPA 的内容合并到原工程，同名文件覆盖，保留缓存。确认 results/support_reuse/B21_reuse_blocks.csv 存在。用原 cyc_b 解释器点击 **B_22_Coverage_Challenge**，或在 B_PAMPA 下运行 `python -X utf8 run_b.py coverage-challenge --threads 2`。计算使用仓库中的冻结数据和 CPU，不用新增环境。只回传 B_RETURN 指向的 B_return_22.zip 及完成行。
+
+### 本轮问题与主比较
+
+上轮按最小预测差选择母体的主分析一好一坏。结构覆盖加权的方案只在探索分析中同时改善两个来源。下面预先固定下一次分析口径。全部使用已测数据回顾性模拟。本批不据结果重新选择先验、预算和主对照。
+
+- **B_22** 在每个区组给定 16 次单个位点测量上限。冻结上轮 cover_gap 的结构覆盖与预测差距权重。比较同一张购买清单上，使用已购母体的实测偏差校正和只直接解决已购母体。主指标是未购买母体的平均 regret 差。看 coverage_summary.csv 的 primary 行。差值为前者减后者，负值有利。
+- **B_23** 购买的母体数、实付位点数、每种备选位点数的母体数量全部与 cover_gap 一致。主要对照 margin_matched 按最小预测差优先，双方使用同样的偏差校正，在全体母体上比较，包括已购母体。另列双方都未测的人群。random_matched 在相同大小内随机选购，quota_matched 还匹配子库组成，cover_uniform 保持前两名位点和结构覆盖，但移除预测差距权重，保留尺寸配额。读 coverage_equal_cost.csv。
+- **B_24** 在同一张 cover_gap 购买清单上，对每个未测母体额外禁止来自同一子库的参照。对比完全不校正的冻结规则，仍然包括没有合格供体而回退的母体。另报与全部异骨架参照的差距、去标签方向对照、零先验等诊断。读 coverage_transfer.csv。这里测试的是同一研究内跨子库的信息复用。
+
+### 如何解读
+
+先用原分组复核 2 个来源 × 4 个上限 × 5 个区组 × 4 个模式 × 4 项指标，共 640 项。该原分组仅供回放。对每个研究另外随机排列完整子库，逐个分配到当前母体数最少的区组，平局随机。每轮五个区组，20 轮，每个母体每轮仅在一个区组出现。各组独立选购。任何未购目标都排除相同去甲基骨架的供体。每一策略先在不知道实验值时决定全部购买项，随后只把已购测量交给更新函数。4、8、32 次预算仅为敏感性分析。
+
+每个来源分别汇报，主均值按合格的母体出现次数等权，附子库等权、骨架等权、命中率、改善及受损比例。lower_repeats 表示 20 次分组中有多少次平均损失更低。coverage_libraries.csv 中删一子库范围只去掉评价行，购买清单及预测不变。重复间共享同一批观测，不能充当 20 项独立研究。区间和方向计数仅作敏感性检查。新分组也不能替代外部数据。
+
+每个研究每个划分完成即核对并保存文件摘要，使用同一版本重新运行可续接。逐母体结果在 cache/coverage_challenge 中，逐轮表及购买账本留在本机运行目录。B_BATCH_OK 表示回放和计算完成，效果还需看比较结果。
 

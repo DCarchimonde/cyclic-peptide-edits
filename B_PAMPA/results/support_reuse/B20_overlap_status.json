@@ -1,0 +1,49 @@
+{
+  "status": "OK",
+  "replay": 8,
+  "checks": 8,
+  "panels": 16,
+  "parents": 1094,
+  "libraries": 55,
+  "balanced_libraries": 31,
+  "balanced_parents": 568,
+  "balanced_draws": 816,
+  "total_draws": 1100,
+  "by_target": {
+    "2020_Townsend": {
+      "parents": 533,
+      "libraries": 29,
+      "d_regret": -0.022538461538461545
+    },
+    "2021_Kelly": {
+      "parents": 35,
+      "libraries": 2,
+      "d_regret": -0.0016571428571428594
+    }
+  },
+  "prior": "none",
+  "method": "query_trace",
+  "ridge": 0.25,
+  "sign_draws": 128,
+  "seed": 20261212,
+  "repeats": 20,
+  "magnitude_weight": 0.01,
+  "joint_limit": 0.05,
+  "profile_limit": 0.05,
+  "primary_scope": "all_draws_balanced",
+  "primary_local_arm": "matched",
+  "versions": [
+    "2.3.5",
+    "2.2.3",
+    "1.17.0",
+    "2026.09.2"
+  ],
+  "sha256": {
+    "support_overlap.py": "673c8403c7a0fdb167c550d92a2d0a1ae3502a736f57be3cf2bf60f053b4e2a8",
+    "support_design.py": "eb25524e899e91421c897d42b705572a7beea63d8d1456e6f82170d2afe3877e",
+    "support_challenge.py": "c5817116580f40ed608f3b4f4356dd9fe4b72fa213566438f957a209fc36d95a",
+    "query_design.py": "df04e61f7297bfc9a903c85e41acb7638ffa1c9514427d2511d8275883ea8736",
+    "source_swap.py": "285b07f0c4dcafd7f401884fe8b58d0c4b36564d5014e0e025f4bf954c3ad136",
+    "source_swap.csv": "ac77864a399f2c0f9179e56183e11aef6e3e9765ad56d5d95859550140849474"
+  }
+}

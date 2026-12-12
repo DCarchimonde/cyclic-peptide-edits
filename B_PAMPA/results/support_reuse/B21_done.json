@@ -1,0 +1,51 @@
+{
+  "plan": {
+    "stage": "B21",
+    "threads": 2,
+    "python": "3.12.16",
+    "versions": {
+      "pandas": "2.2.3",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "rdkit": "2026.9.2",
+      "threadpoolctl": "3.8.0"
+    },
+    "rdkit": "2026.09.2",
+    "code": {
+      "support_design": "eb25524e899e91421c897d42b705572a7beea63d8d1456e6f82170d2afe3877e",
+      "query_design": "df04e61f7297bfc9a903c85e41acb7638ffa1c9514427d2511d8275883ea8736",
+      "source_swap": "285b07f0c4dcafd7f401884fe8b58d0c4b36564d5014e0e025f4bf954c3ad136",
+      "support_challenge": "c5817116580f40ed608f3b4f4356dd9fe4b72fa213566438f957a209fc36d95a",
+      "edit_metrics": "1f600754352c4b8303f7c45d3558ef19be2fb0dbf077f44ef38441a6646efb92",
+      "evidence_batch": "d4951a626c345f3de5de0200c00e9ac170aea039fb09e3118d1b50fce7587571",
+      "measure_reuse": "450c0334861ac0866ae3d9e0e612648202b862fba2bd8463c38a4d3fe7163008",
+      "decision_budget": "4ef97eb4edc7a4e04edf3fa89594cb251285ae84cd51a3cc54839ec248fc95b7",
+      "budget_report": "5aba5a3b5464c78ca50f3f49e35eb5ea474bc5ad8f7239e5b1171981ee366cd7"
+    },
+    "inputs": {
+      "pairs/edits.csv": "c35bc14c0ae71ac2f73a2f4cc51a39d776e87b53546e19bea706647fdcd6f735",
+      "model/series_sensitivity/out_of_series_predictions.csv": "8028b06db20034bb787089529d070fb8aa0bf3bafba8981a1bb52c841bc084da",
+      "references_series/cycdelta/matched_outer_predictions.csv": "0485df64af862748c7eb2551214ad3a34a697c89a977097a335e38623dfe92cd",
+      "references_series/comparison_per_parent.csv": "7bab5c4359f6eccf8fdb29847af24047be828260a1d1e9e0ed728a154ee099af",
+      "budget_comparison/budget_curve.csv": "8a8c97c857913b88f9571ed6bb84d1e1f3ce264fd1cb433bac36d633062c8d0b"
+    }
+  },
+  "result": {
+    "status": "OK",
+    "replay": 80,
+    "checks": 80,
+    "parents": 1094,
+    "primary_budget": 16,
+    "primary_sources": 2,
+    "lower": 1
+  },
+  "outputs": {
+    "2020_Townsend_menu_choices.csv.gz": "4c983bf3fc8f1eef38e9a1093466bd61784e43425cae6156a6b7e9445e9def3f",
+    "2021_Kelly_menu_choices.csv.gz": "0d2af084239f023ec7b57fa97d1ba589d9fffeb135498e03008e5bd7ca936fb3",
+    "reuse_blocks.csv": "f40acbaf516052f1a8a758289d62dacb311b1be840924478fda043f14d4db1bd",
+    "reuse_parents.csv.gz": "d250bf424bea5efb9ee3f827cdfc12919c4e69839e50ddb49ecbda749ddfc38a",
+    "reuse_replay.csv": "ff869367e1311ee20dbbfece433e3b6ce7140203fcf65e38a3e50385f90b4a49",
+    "reuse_summary.csv": "f307f2c87ebecb2d81ba8729a4560e72308951302af069658bfab5b7e60864e0"
+  }
+}
