@@ -28,6 +28,7 @@ python -X utf8 run_b.py quick
 | B_14_Support_Design | 用已有测量回放两种等预算校准策略，CPU 离线 | paired_effects.csv、design_overview.csv |
 | B_15_Support_Challenge | 复核 B_14 并留出整批子库，对照其他选样策略，CPU 离线 | challenge.csv、replay_check.csv |
 | B_16_Query_Design | 为给定的一批待预测结构挑选 16 个校准面板，整子库留出 | query_design.csv、challenge_replay.csv |
+| B_17_External_Transfer | 只用 Kelly 的测量为 Ly 三个母体选择位点，CPU | external_transfer.csv、external_parents.csv |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -141,3 +142,15 @@ query_trace 把每个目标母体的位点两两组成结构差向量。每个�
 query_nearest 同样读取目标结构，在每一步最大化各目标位点差与已选面板的最高平方余弦相似度的加权增量，作为简单位点近邻对照。当增益数值归零，按既定 D-最优顺序补齐，记录补齐项数。其余方法沿用 B_15 的选样规则。每种策略选完全部面板后，用实测位点差校准同一模型。各子库仍只覆盖作者实际测量并进入冻结基准的选项。
 
 两项主比较均在同一预算下进行，分别与 B_14 的 coverage 和同核上的 D-最优设计比较。查看两系列中 `primary=True` 的四行。每个系列的两项 d_regret 都小于 −1e-7 才计入 `lower_vs_both`。负值表示 query_trace 的实测首选损失更低。其余列给出命中率、骨架或子库等权差值、逐一移除测试子库后的范围和重复划分的胜出次数。选样顺序、逐母体及逐子库结果随本次运行保存。本轮结论适用于给定目标结构的回顾性校准，跨系列零样本选位沿用原有评价。
+
+[B_16 的实际结果](results/query_design/README.md) 给出两个系列的平均损失、两项主对照和简单位点近邻对照。
+
+## B_17 从 Kelly 向 Ly 三个母体迁移
+
+将 GitHub ZIP 中的 `B_PAMPA` 合并到原 `D:\Research\cyclic-peptide-edits-main\B_PAMPA`，使用原来的 `runs`、`cache` 和 `data/raw`。PyCharm 右上角选择 **B_17_External_Transfer**，解释器为 `D:\anaconda\envs\cyc_b\python.exe`。手动配置用 `run_b.py`，形参 `external-transfer`，工作目录为 B_PAMPA。回传 `B_EXTERNAL_TRANSFER_OK ...`、`external_transfer.csv` 和 `external_parents.csv`。若报错，发异常末十行。
+
+B_16 可以使用待测子库以外的同系列实测值。B_17 改为在 Kelly 中选 16 个双位点面板，向 Ly 的三个相关母体同时提供一笔 32 个变体测量的预算。固定 B_04 的 chem_site 模型作为校准前的预测，检查 Kelly 在该模型中全属测试集，重新对原 B_08 的六个选项作预测。有匹配的旧 B_08 目录时逐项复核旧预测。只使用已经通过单处主链编辑结构核对的 c、d 选项。三个母体共同决定取哪些校准样本。所有方法共享候选池、预测起点和固定残差核模型，B_16 的两种目标选样策略及所有对照沿用原实现。20 次重复只改变 Kelly 候选池抽样与平局顺序。
+
+本次预设问题为目标选样能否同时胜过零校准的冻结模型和相同预算的 D-最优设计。另报近邻、位点覆盖、母体多样性和两种随机选样。脚本先逐次保存预测，再读发表的 −log₁₀Pe 数值并按更小更优评价。每个母体在每次模拟中出一个选择，预测平局按均匀选择的期望计分。主表先对重复取平均，再对三个母体等权；逐母体表另给实测差距及论文所列误差范围是否重叠。这三个母体出自同一篇已查阅的论文，属于回顾性外部案例，不等于三项独立研究。论文的点估计排序与实验误差分开解释。
+
+原始结构文件位置及离线补取方式见 B_08。两个比较表的实验值分别取自 Ly 等的表 3 与表 4，完整原文与作者结构附件见[原文及 Supporting Information](https://doi.org/10.1021/acs.jmedchem.3c02162)。
