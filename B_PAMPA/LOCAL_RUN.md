@@ -29,6 +29,7 @@ python -X utf8 run_b.py quick
 | B_15_Support_Challenge | 复核 B_14 并留出整批子库，对照其他选样策略，CPU 离线 | challenge.csv、replay_check.csv |
 | B_16_Query_Design | 为给定的一批待预测结构挑选 16 个校准面板，整子库留出 | query_design.csv、challenge_replay.csv |
 | B_17_External_Transfer | 只用 Kelly 的测量为 Ly 三个母体选择位点，CPU | external_transfer.csv、external_parents.csv |
+| B_18_Source_Swap | 固定待测子库与预算，互换校准数据来源，CPU | source_swap.csv、prior_ablation.csv、ly_margins.csv（有本地 B_17 时） |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -154,3 +155,17 @@ B_16 可以使用待测子库以外的同系列实测值。B_17 改为在 Kelly 
 本次预设问题为目标选样能否同时胜过零校准的冻结模型和相同预算的 D-最优设计。另报近邻、位点覆盖、母体多样性和两种随机选样。脚本先逐次保存预测，再读发表的 −log₁₀Pe 数值并按更小更优评价。每个母体在每次模拟中出一个选择，预测平局按均匀选择的期望计分。主表先对重复取平均，再对三个母体等权；逐母体表另给实测差距及论文所列误差范围是否重叠。这三个母体出自同一篇已查阅的论文，属于回顾性外部案例，不等于三项独立研究。论文的点估计排序与实验误差分开解释。
 
 原始结构文件位置及离线补取方式见 B_08。两个比较表的实验值分别取自 Ly 等的表 3 与表 4，完整原文与作者结构附件见[原文及 Supporting Information](https://doi.org/10.1021/acs.jmedchem.3c02162)。
+
+## B_18 校准数据换一个来源，位点选择会怎样
+
+把新版 GitHub ZIP 中的 `B_PAMPA` 合并到现有 `D:\Research\cyclic-peptide-edits-main\B_PAMPA`。保留旧 `runs`、`cache` 和 `data/raw`。用 PyCharm 在原工程选择 **B_18_Source_Swap**。若列表未刷新，复制 B_17 配置，保留解释器 `D:\anaconda\envs\cyc_b\python.exe`、脚本 `run_b.py` 和工作目录，形参改为 `source-swap`。只用本机 CPU，无需联网、训练或重跑之前的步骤。
+
+先核对 B_16 留出子库的 16 个结果值，覆盖两个系列、四种选样方法各自的平均选位损失和命中率。另用相同的完整候选池与 query_trace 选样比较有无 chem_site 先验，结果见 `prior_ablation.csv`。这里的损失为同一母体上最优实测 log₁₀Pe 减去所选位点的实测值，越低越好。
+
+主比较固定 Townsend 的 636 个母体与 Kelly 的 458 个母体，分别留出一个完整子库作为待测集合。每次给它提供两组可用校准数据，一组来自同系列其他子库，另一组来自另一研究。两组分别排除测试母体涉及的全部去 N-甲基骨架，每个可用骨架随机取一个双位点面板，再等量抽取到较小候选池的大小。每次选样可以看到待测结构，不使用待测结果。两组均从零先验开始，避免带入已在另一研究上训练的预测。沿用相同结构核和 0.25 岭参数。两研究的化学空间及测量协议仍可能不同。
+
+主指标固定为 `query_trace`、16 个双位点面板（32 个变体测量），每个母体先平均 20 次抽样，母体等权。`source_swap.csv` 里 `primary=True` 的两行分别对应两个待测系列。`d_regret` 为同系列减另一系列，负值表示同系列校准的选位损失更小，`same_lower` 统计出现该方向的系列数。另报 4、8 个面板、近邻、D-最优及随机选样，轮流去掉一个子库的结果范围、骨架等权差值和结构核下的方差减少比例。方差减少只描述设计对待测结构的覆盖程度。此项为看到 B_17 后制定的回顾性诊断，20 次抽样共用同一批母体。
+
+若本机留有 B_17 的 `runs/external-transfer_*/transfer_predictions.csv` 及同目录的 `summary.json`，程序还会检查复现的位点选择，输出 `ly_margins.csv`。分差取实测更好选项的预测值减另一选项的预测值。`mean_change` 为校准后分差相对冻结模型的变化，正值代表往实测排序的方向移动。分差仍为负时可能一直选错。缺少可核对的旧预测时显示 `ly=unavailable`，主比较照常输出。
+
+回传 `B_SOURCE_SWAP_OK` 或 `B_SOURCE_SWAP_REVIEW` 整行、最新 `runs/source-swap_*` 内的 `source_swap.csv`、`prior_ablation.csv` 和有生成时的 `ly_margins.csv`。若为 REVIEW 加发 `b16_replay.csv`，若报错发异常末十行。
