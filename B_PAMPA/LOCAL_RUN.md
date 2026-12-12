@@ -30,6 +30,7 @@ python -X utf8 run_b.py quick
 | B_16_Query_Design | 为给定的一批待预测结构挑选 16 个校准面板，整子库留出 | query_design.csv、challenge_replay.csv |
 | B_17_External_Transfer | 只用 Kelly 的测量为 Ly 三个母体选择位点，CPU | external_transfer.csv、external_parents.csv |
 | B_18_Source_Swap | 固定待测子库与预算，互换校准数据来源，CPU | source_swap.csv、prior_ablation.csv、ly_margins.csv（有本地 B_17 时） |
+| B_19_Budget_Batch | 包含 B_18，依次比较 10 种选位与测量策略，CPU | B_return.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -169,3 +170,38 @@ B_16 可以使用待测子库以外的同系列实测值。B_17 改为在 Kelly 
 若本机留有 B_17 的 `runs/external-transfer_*/transfer_predictions.csv` 及同目录的 `summary.json`，程序还会检查复现的位点选择，输出 `ly_margins.csv`。分差取实测更好选项的预测值减另一选项的预测值。`mean_change` 为校准后分差相对冻结模型的变化，正值代表往实测排序的方向移动。分差仍为负时可能一直选错。缺少可核对的旧预测时显示 `ly=unavailable`，主比较照常输出。
 
 回传 `B_SOURCE_SWAP_OK` 或 `B_SOURCE_SWAP_REVIEW` 整行、最新 `runs/source-swap_*` 内的 `source_swap.csv`、`prior_ablation.csv` 和有生成时的 `ly_margins.csv`。若为 REVIEW 加发 `b16_replay.csv`，若报错发异常末十行。
+
+## B_19 一次完成来源互换和测量预算实验
+
+更新原工程并保留 `runs`、`data` 和 `cache`。只运行 **B_19_Budget_Batch**，解释器使用 `D:\anaconda\envs\cyc_b\python.exe`，脚本为工程根目录下的 `run_b.py`，形参为 `budget-batch`。不要另开 B_18。需要既有 B 环境与仓库内归档表，无需新下载数据或重新训练。B_18 的结果在本次目录的 `source_swap` 中，B_19 的结果在本次目录顶层。回传 `B_BATCH_OK` 或 `B_BATCH_REVIEW` 和 `B_RETURN=` 指向的 `B_return.zip`。若没生成回传包，保留报错最后 15 行。
+
+### 先固定问题
+
+对新的一批环肽母体，若只能额外测少数变体，如何决定先测哪些参照，才能减少选错主链 N-甲基化位点的代价？在目标本身也能直接测时，校准参照能否更省？以下方案在获得本次结果前固定。它沿用了既往分析过的两个系列，属于回顾性比较。
+
+- 每个目标母体只在有实测的位点中选一个。选位损失为该母体的最佳实测 log₁₀Pe 减所选值，越低越好。预测并列沿用均匀分摊规则。初始分数用归档的跨系列 chem_site 预测。
+- `single` 每次拿出一个完整子库，重现 B_16。主场景 `shared` 按母体数由多到少将完整子库分配给当前最小的组，每个系列形成 5 组，依次留出一组。每组只花一笔预算。同一批目标在所有方法间固定。排除所有涉及待测去甲基化骨架的参照，每个剩余骨架随机抽取一个双位点面板。
+- **一个预算单位指一个变体的测量**。每笔上限为 2、4、8、16、32 个变体。测一个参照面板花 2 个单位，使用两个变体的通透性差。历史母体值、已有建模成本和周转时间均不计费。该模拟无法替代前瞻验证。
+- 主比较固定在 `shared` 每组 16 个变体，即 8 对参照。每个系列分别考察 `adaptive_kg` 相对 `query_trace` 和 `query_nearest` 的损失差。负值表示前者较低。`lower_both` 表示同时低于两个对照的系列数。另列使用 16 个变体对比原方法 32 个的结果。即使点估计更低，也不能直接宣称等效或节省一半成本。
+
+### 十种策略与公平性
+
+1. `adaptive_kg` 使用经典知识梯度的思想。候选参照面板 j 的一次新观测会同时改变多个待测母体的选位。对每个母体，计算更新后的最大预测分数的期望减去当前最大分数，再对母体取等权平均。所有位点共享同一个标准正态扰动，响应系数由与面板差的条件协方差除以面板差预测标准差给出。二选一用解析积分，多选一用 15 点 Gauss–Hermite 求积。按预期收益挑选下一对，选定后才读取其标签。
+2. `static_kg` 沿用同一选样目标，规划时只更新协方差，所有分数均值保持冻结。选完后按各预算前缀重新估计分数。它可以一次下单，便于分辨多轮反馈的价值。
+3. `adaptive_gap` 同样逐轮读取反馈，优先降低当前前两名预测接近时的分差方差。两种逐轮策略在每个预算点都与一次性矩阵求解交叉核对。
+4. `query_trace`、`query_nearest`、`contrast_d_opt`、`random` 使用 B_16 的结构选样逻辑。以上七种方法均使用同一结构核、0.25 岭参数和同一可用池。核尺度只用于选样启发，未校准预测区间。
+5. `frozen` 不追加测量。其余两种策略单列为允许直接测目标时的项目决策。`direct_margin` 先测冻结模型前两名最接近的母体，`direct_random` 随机排母体。给定上限时逐个测完一个母体的全部位点，若余量不足则跳过，逐档独立装入。已测完的母体直接采用实测最佳，其余沿用冻结模型。报告实际支出。这里假设历史测量可以无误差复用，不能将含已揭晓目标的命中率解释为未测泛化能力。
+
+### 读表和恢复
+
+- `primary.csv` 同时检查主比较、方法消融和不同预算的比较。`budget_curve.csv` 给出全部场景与预算，`practical.csv` 单列可直接测目标的对照。两个场景每笔覆盖的母体数不同，比较时核对总成本和每个母体摊到的测量数。
+- `rescue_harm.csv` 以冻结模型为基线，分别看平均损失下降和上升的母体数以及收益、代价。命中增减采用重复平均后的分数，可含小数。先对每个母体平均 20 次抽样，再在母体间等权汇总。另报骨架与子库等权、逐组删去汇总以及损失最高的 10% 母体。20 次抽样只刻画策略随机性。
+- `budget_replay.csv` 核对原 B_16 的四种对照、两个系列、两项指标。单次运行的完整选样次序、逐母体结果和支出账本仅保留在本机。B_18 整步成功后可复用，B_19 每个系列和场景每完成一次重复即写入缓存。同一配置重启时校验固定输入和版本。若某一步失败，另一部分仍会尝试完成。程序成功与研究假设是否成立分开报告。
+
+### 相关方法
+
+- [CycSite 的位点表示与家族内排序评估](https://doi.org/10.1186/s13321-026-01315-1)
+- [CycDelta 的成对通透性预测](https://github.com/cyclontx/CycDelta)
+- [Frazier 等的相关正态知识梯度](https://doi.org/10.1287/ijoc.1080.0314)
+- [Fiez 等关于可测集合与决策集合分开的顺序设计](https://papers.nips.cc/paper/2019/hash/8ba6c657b03fc7c8dd4dff8e45defcd2-Abstract.html)
+
