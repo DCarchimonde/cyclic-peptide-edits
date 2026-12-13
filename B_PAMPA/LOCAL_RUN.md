@@ -414,3 +414,15 @@ B65 复核 L’Exact 等人的六个半肽大环面板，锁定预测并保留�
 B74 检查多位点比较与矩阵计算，B75 在读取本方向评分前固定所有采购顺序，B76 复核 192 项历史对照。用相同预算比较原始两种 D-opt 和能够追加测量的 D-opt。internal_support 对应三种对照共六次比较，reuse_support 单独检查追加测量是否有帮助。B73 事后检查前轮 6,110 条方案，按折比较可改进空间和实际选样损失。为防止其结果影响本轮设计，B73 排在新方案锁定之后。
 
 B77 仅检查文献工作簿的元数据和少量表头词。B78 通过 Europe PMC 检索候选文献并查重。检索中断报告 lookup=REVIEW，核心结果另行记录。追加 --offline 可跳过两项检索。保留原工作簿缓存，不对外分发。回传 B_PRIMARY 和 B_RETURN 指向的 B_return_73.zip。详见[测量设计与判据](PANEL_DESIGN.md)和[前轮报告](results/policy_review/README.md)。
+
+## B79 先测两对，再一次选定后六对
+
+从完成 B73 的同一台电脑继续，保留 runs、cache、results 和 data。尤其要保留 B68 的 policy-experiment_*、B73 的 panel-experiment_* 和 cache/inventory_77。使用 cyc_b，在 PyCharm 运行 B_79_Pilot，也可在 B_PAMPA 下运行
+
+    python -X utf8 run_b.py pilot-experiment --threads 2
+
+B79 检查公式。B80 在原有 6,110 个方案内选择与两对试测相符的后续方案。B81 逐项核对 192 个旧对照，并比较两种原始 D-opt。B82 只在评分后分析固定试测的代价。internal_support 检查主比较，feedback_support 单独检查试测反馈是否胜过不看反馈和改变反馈方向的版本。两项研究均为开发数据。
+
+B83–B85 单独检查旧工作簿编号、85 条文献线索的附件清单和可读结构列。外部数据查找需要联网，追加 --offline 可跳过。lookup=REVIEW 时保留现有回传包，先看 core、audit 和外部记录。B85 只报告结构筛查结果，无法确认独立验证成功。
+
+回传 B_PRIMARY 和 B_RETURN 指向的 B_return_79.zip。参见[比较方案](PILOT_DESIGN.md)和[上一轮结果](results/panel_review/README.md)。

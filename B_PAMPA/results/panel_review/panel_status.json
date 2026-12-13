@@ -1,0 +1,101 @@
+{
+  "status": "OK",
+  "verifications": 192,
+  "parents": 1094,
+  "lower_greedy": 0,
+  "lower_exchange": 0,
+  "lower_matched": 2,
+  "extended_folds": {
+    "2020_Townsend": 100,
+    "2021_Kelly": 100
+  },
+  "internal_support": false,
+  "reuse_support": false,
+  "comparisons": {
+    "2020_Townsend": {
+      "projected_pairs": {
+        "delta": 0.02565811713836475,
+        "upper": 0.041080584056441494,
+        "protocol_equal": 0.023998321858285387,
+        "backbone_equal": 0.024173410177595618,
+        "support": false
+      },
+      "volume_panels": {
+        "delta": -0.01975167059748431,
+        "upper": -0.006047570463438501,
+        "protocol_equal": -0.014974387719608566,
+        "backbone_equal": -0.017753291617876667,
+        "support": true
+      },
+      "d_opt_binary": {
+        "delta": 0.03708136792452826,
+        "upper": 0.05215198215050973,
+        "protocol_equal": 0.03492462390550371,
+        "backbone_equal": 0.033565946038251346,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.03385966981132074,
+        "upper": 0.048721333576974654,
+        "protocol_equal": 0.0308478900470307,
+        "backbone_equal": 0.029508894174473044,
+        "support": false
+      }
+    },
+    "2021_Kelly": {
+      "projected_pairs": {
+        "delta": 0.020276814956331872,
+        "upper": 0.03920219310241386,
+        "protocol_equal": 0.01928225877057804,
+        "backbone_equal": 0.02143103125853124,
+        "support": false
+      },
+      "volume_panels": {
+        "delta": -0.007602551855895196,
+        "upper": 0.008103347920351802,
+        "protocol_equal": -0.009510735721737176,
+        "backbone_equal": -0.010465351365976365,
+        "support": false
+      },
+      "d_opt_binary": {
+        "delta": 0.02542494541484716,
+        "upper": 0.06192070102927012,
+        "protocol_equal": 0.03128250080285323,
+        "backbone_equal": 0.021585488633926148,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.03164055676855897,
+        "upper": 0.06779907354354965,
+        "protocol_equal": 0.03641106346467588,
+        "backbone_equal": 0.026975841352716353,
+        "support": false
+      }
+    }
+  },
+  "ledger_sha256": {
+    "2020_Townsend": "a8e57dc2897a45ed87d47aeaec7279362710c8461a674d5ff3edc43d06d7dfdd",
+    "2021_Kelly": "5bb24714fedb7ba821ed73e3102d5bab559e2c2dcf39bec17fdecbc6612ff029"
+  },
+  "plan_sha256": "8ea6b64b9d583469bfd80c374d37f71c7017a13e522fd589ac64897decfc980f",
+  "baseline_sha256": "83cf13618f14c08f51631a70d13c4d0551cfbb1e553efd589a961f94b76d7c0b",
+  "draws": 5000,
+  "seed": 2026121357,
+  "sha256": {
+    "panel_effects.csv": "1d5163be56e0d50b1778072336dbb43e57a93b4f9d6e10597fab8bbcda3b7443",
+    "panel_intervals.csv": "d74ad60b08cce42ac0380a861948357b255c39dde19d71a1b8a2061f6f3c3d53",
+    "panel_costs.csv": "ec874fd8150179a2ead3ff836a75f04a18f26e2e3c35cd2479b9621f7ae6a9ab",
+    "panel_replay.csv": "712a5afd9bf65a993b3b90e73379c33b8e89c345285438d7a40781c6ce1aabdb",
+    "panel_coverage.csv": "4f29744a8819fe859afd7acf173843fa2e0f99b079997168aaa406df36278c03"
+  },
+  "primary": "Integrated regret of projected_panels versus binary D-opt, exchange D-opt and matched volume_panels in each study.",
+  "rule": "Each difference below -1e-7 with protocol upper limit below zero and both equally weighted cluster differences below zero. Secondary effects and individual budgets cannot replace these six comparisons.",
+  "required": [
+    "d_opt_binary",
+    "d_opt_exchange",
+    "volume_panels"
+  ],
+  "reuse_control": "projected_pairs",
+  "reuse_rule": "Apply the same criterion to projected_panels versus projected_pairs in each study. At least one fold must actually extend a menu in each study. Differences include order changes.",
+  "limits": "Conditional reweighting of the recorded decisions. Two development studies. No external labels accessed."
+}

@@ -1,0 +1,29 @@
+{
+  "status": "OK",
+  "folds": 200,
+  "designs": 1000,
+  "extended": 200,
+  "methods": [
+    "projected_panels",
+    "projected_pairs",
+    "projected_binary",
+    "volume_pairs",
+    "volume_panels",
+    "learned_swap",
+    "d_opt_binary",
+    "d_opt_exchange",
+    "query_trace_binary"
+  ],
+  "core_inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "plans_sha256": "8ea6b64b9d583469bfd80c374d37f71c7017a13e522fd589ac64897decfc980f",
+  "diagnostics_sha256": "269773e5bdf51b8c31da8b5b7b3811f75637270d4186c3b6ab8ba16c02a5efce",
+  "previous_sha256": "ea806260d3c30c63c9932075f4920ae1c422bbf8b6ff7eda7f778705ff400807",
+  "search_width": 6,
+  "spare_states": 2,
+  "rule": "Lock all variant row indices before scoring. No outcome enters the five new designs."
+}
