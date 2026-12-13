@@ -390,7 +390,17 @@ B_PRIMARY 分开显示内部计算状态、主比较结果和查找状态。B_BA
 
 B62 在本地检查公式。B63 优先复用上一轮 choice-experiment 目录中哈希一致的 choice_orders_local.json，没有时只重建旧选样顺序。B64 核对 B57 的 192 项历史对照，同时比较原始及换样优化后的 D-opt。详见[比较方案](TARGET_EXCHANGE.md)。即使执行成功，也要看 internal_support 才知道新规则是否达到内部标准。
 
-B65 复核 Comeau 的六个半肽大环面板，锁定预测并保留真实结果。B66 检索 2022 年及以前的研究。B67 仅在找到可以复核的显式母体时锁定历史数据预测。网络中断可保留缓存。同一研究中的面板不能视为独立验证集。追加 --offline 可只运行 B62 至 B64。
+B65 复核 L’Exact 等人的六个半肽大环面板，锁定预测并保留真实结果。B66 检索 2022 年及以前的研究。B67 仅在找到可以复核的显式母体时锁定历史数据预测。网络中断可保留缓存。同一研究中的面板不能视为独立验证集。追加 --offline 可只运行 B62 至 B64。
 
 回传 B_PRIMARY、B_EXTERNAL 和 B_RETURN 指向的 B_return_62.zip。请将完整的选样记录、预测与缓存保留在本机。
 
+
+## B68 用另一项研究的历史得失选择测量顺序
+
+在已有的 cyc_b 里运行 B_68_Policy，或在 B_PAMPA 运行
+
+    python -X utf8 run_b.py policy-experiment --threads 2
+
+请保留原 runs、data、results 和 cache。B68 从 B63 复用已固定的结构顺序，缺少时只重建结构顺序。B69 重建历史换样的得失。B70 在两个研究间交叉学习并固定新顺序。B71 核对 B64 的 192 项对照，分别报告双基线比较和三项对照。B72 独立查找尚未用过的研究，仅获取标识和结构，网络中断会保留缓存。追加 --offline 仅执行 B68 至 B71。
+
+回传 B_PRIMARY、B_EXTERNAL 和 B_RETURN 指向的 B_return_68.zip。完整特征、历史训练样本、逐母体结果和未公开的结构留在本地。详见[方案与判据](POLICY_DESIGN.md)和[上一批结果](results/exchange_review/README.md)。

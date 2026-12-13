@@ -1,0 +1,58 @@
+{
+  "status": "OK",
+  "verifications": 192,
+  "parents": 1094,
+  "lower_greedy": 1,
+  "lower_exchange": 0,
+  "internal_support": false,
+  "comparisons": {
+    "2020_Townsend": {
+      "d_opt_binary": {
+        "delta": 0.004681603773584912,
+        "upper": 0.009140484675480757,
+        "protocol_equal": 0.004517536168373704,
+        "backbone_equal": 0.004520882611241218,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.00145990566037736,
+        "upper": 0.0074116229515165674,
+        "protocol_equal": 0.00044080230990069,
+        "backbone_equal": 0.0004638307474629209,
+        "support": false
+      }
+    },
+    "2021_Kelly": {
+      "d_opt_binary": {
+        "delta": -0.0016558406113537081,
+        "upper": 0.0034820191128672687,
+        "protocol_equal": 0.0010315269151776358,
+        "backbone_equal": -0.0020152012645762627,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.00455977074235808,
+        "upper": 0.009814921361539435,
+        "protocol_equal": 0.0061600895770002875,
+        "backbone_equal": 0.0033751514542139545,
+        "support": false
+      }
+    }
+  },
+  "ledger_sha256": {
+    "2020_Townsend": "9b7c787a5b251e8e4f65ecbc765a5ca4608ad82bf33cdfd5a9ec268dcbebb21f",
+    "2021_Kelly": "a91031081f7cc8434db475470f21cfdde47002b9e34cb640ba29a6cec2ff9315"
+  },
+  "plan_sha256": "fc711ce29af5e5f197b6b4c4fab7e66c9a3be7c1acfbdc561d5ed6653eda59e8",
+  "baseline_sha256": "ee2047470679ebaaf7187c6c0a09808e115c06229b17901e546df998f221101f",
+  "draws": 5000,
+  "seed": 2026121357,
+  "sha256": {
+    "exchange_effects.csv": "d1a9e41f099c75b0f78563a9ecfad6b3203492f4dea61fc44ad3f9c8a778e71d",
+    "exchange_intervals.csv": "c4d697fa3ad2cee4e782ffa1d25f266ff3e0120ffd1b7939734d16a56f30c01f",
+    "exchange_costs.csv": "71bb95d5cd3b41a02ace437bd641dd1c6c8779bec0cc5557a15d9f276404bc91",
+    "exchange_replay.csv": "fbf118aa11f0cc4d1069282e4d138ec50f78b81c58af7c1ccef80bc78c98e9e1"
+  },
+  "primary": "Protocol exchange must improve integrated regret over both frozen D-opt alternatives in both studies.",
+  "limits": "Conditional reweighting only. Two development studies. All external measurements sealed."
+}

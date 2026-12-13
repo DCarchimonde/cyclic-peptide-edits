@@ -17,7 +17,7 @@ from pair_chemistry import canonical, edits_for, eligible, identity, write_csv
 REPORTS = ("historical_screen.csv", "historical_status.json")
 LOCAL = "historical_structures_local.csv"
 LIMIT, SECONDS = 400, 600
-# All 28 published DOI keys in the B60 metadata. One additional citation has
+# The B60 DOI keys plus Wang 2015 from the protocol registry. One additional citation has
 # no DOI and zero reversible edges. It still requires manual alias checking.
 KNOWN = c.KNOWN | set("""
 10.1021/acs.jmedchem.2c00611 10.1016/j.bmcl.2021.127847 10.1016/j.bmc.2020.115818
@@ -29,7 +29,7 @@ KNOWN = c.KNOWN | set("""
 10.1021/acs.jmedchem.1c00607 10.1016/j.bmcl.2012.02.039 10.1016/j.bmcl.2017.04.008
 10.1021/acs.jmedchem.0c00013 10.1016/j.bmcl.2021.128354 10.1002/anie.202206866
 10.1021/acs.jnatprod.8b00592 10.4155/fmc.15.78 10.1016/j.bmcl.2016.08.088
-10.1021/acs.jmedchem.1c02090
+10.1021/acs.jmedchem.1c02090 10.1016/j.ejmech.2015.04.049
 """.split())
 COLUMNS = [*c.COLUMNS, "observed_parent", "source_parent", "counted"]
 
@@ -61,7 +61,8 @@ def acquire(client, docs, completed, counts):
                 counts["undated_documents"] += 1
             elif year>=2023:
                 counts["recent_documents"] += 1
-            elif doi in KNOWN or str(row["pubmed_id"]) in {"37400050","38417040"}:
+            elif (doi in KNOWN or key=="CHEMBL3425496" or
+                  str(row["pubmed_id"]) in {"37400050","38417040","25974856"}):
                 counts["previous_documents"] += 1
             else:
                 docs[key] = dict(row,doi=doi,year=year)
