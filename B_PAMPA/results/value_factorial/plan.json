@@ -1,0 +1,46 @@
+{
+  "batches": {
+    "2020_Townsend": "ca7da4e3229fe2e8b8339cbf30a3c284cf32c9464c4c2a3308ff4f07618a7545",
+    "2021_Kelly": "9eeef23c438d05b8c234461e26e1bee6fc3670362f5c4f5baf2406071b9acc2e"
+  },
+  "input_blobs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "folds_per_study": 100,
+  "random_streams": 32,
+  "random_seed": 2026121346,
+  "split_seed": 2026121222,
+  "draws": 5000,
+  "draw_seed": 2026121357,
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "decoders": [
+    "full",
+    "sign",
+    "diagonal",
+    "diagonal_sign"
+  ],
+  "methods": [
+    "d_opt_binary",
+    "d_opt_exchange",
+    "random_binary"
+  ],
+  "primary": "Full ridge D-opt vs random, both designs on each study, mean across eight budgets.",
+  "source_sha256_lf": "4d011bd5106e8cac8d672e0b922571c71ff800636365eb47dc910fb6abafb769",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "rdkit": "2026.09.3",
+  "threads": 1
+}

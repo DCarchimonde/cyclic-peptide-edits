@@ -1,0 +1,22 @@
+{
+  "models": {
+    "2020_Townsend": {
+      "donor": "2021_Kelly",
+      "sha256": "82186ead1073de35bf8dfeca43ac002872ca2bd4e2a1edfa765fa7b7ea43e224",
+      "folds": 100,
+      "rows": 806,
+      "columns": 551,
+      "content_sha256": "446c50fcdd3b6c9512bda2b53774276692b93366d66157a97966955189fb6af9"
+    },
+    "2021_Kelly": {
+      "donor": "2020_Townsend",
+      "sha256": "3f24ada7ee337ccf728520a7b247f06a41539a10c9fb1b36f13458ad3c08bc27",
+      "folds": 100,
+      "rows": 588,
+      "columns": 399,
+      "content_sha256": "dea0ce1ebdc1f13119c136df5ff2aefa70f6c911472de0deb7a86e96fc821d3d"
+    }
+  },
+  "training_lf_sha256": "c16643a18eaa291ea1730d5312da05ed217a62318e3d87c17a28d11778dbe970",
+  "sklearn_fit": "1.8.0"
+}

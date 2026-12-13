@@ -1,0 +1,42 @@
+{
+  "source_commit": "5ea4bbbbd5fff02681852289b8db7fafe445cc0a",
+  "python": "3.12.16",
+  "platform": "Linux x86_64",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "rdkit": "2026.9.3",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.6.0",
+    "joblib": "1.5.3"
+  },
+  "threads_per_process": 1,
+  "reweighting_seed": 2026121357,
+  "reweightings": 5000,
+  "workload": [
+    "rebuild_path",
+    "value_factorial",
+    "value_sampling",
+    "ring_context",
+    "ring_context_controls",
+    "reference_stability",
+    "reference_stability_subsets",
+    "moment_decoder",
+    "moment_decoder_random",
+    "contrast_precision",
+    "reference_context",
+    "expanded_census",
+    "signed_rank",
+    "pool_size",
+    "prior_benchmark",
+    "state_ablation",
+    "pool_factorial",
+    "verify_reference_context",
+    "cross_study",
+    "query_heterogeneity",
+    "paired_omission",
+    "transfer_pools"
+  ]
+}

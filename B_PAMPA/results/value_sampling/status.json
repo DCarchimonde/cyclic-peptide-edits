@@ -1,0 +1,10 @@
+{
+  "status": "OK",
+  "replay": 288,
+  "contrasts": 28,
+  "sha256": {
+    "plan.json": "79328199c84f149177ed25b799cbbf0b4693f62f34c552f63acf09d48c991721",
+    "integrated.csv": "6a6d0f6d601bea3062dbaf4e462698748942e7d881134c768a345c9951de0a22",
+    "contrasts.csv": "1bb84db3b4d022ef9cb6de64a0514fd300574496ba453cfedd50b309efaf8c2b"
+  }
+}

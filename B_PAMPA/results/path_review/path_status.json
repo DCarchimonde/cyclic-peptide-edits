@@ -1,0 +1,213 @@
+{
+  "status": "OK",
+  "verifications": 192,
+  "parents": 1094,
+  "lower_greedy": 1,
+  "lower_exchange": 0,
+  "lower_dp": 1,
+  "lower_volume": 1,
+  "supported_primary": 0,
+  "internal_support": false,
+  "stronger_support": false,
+  "transfer_support": false,
+  "comparisons": {
+    "2020_Townsend": {
+      "free_path": {
+        "delta": -0.009087362421383652,
+        "upper": -0.004739179579207918,
+        "protocol_equal": -0.008132342882802682,
+        "gain_at_16": 0.004474056603773584,
+        "delta_hit_at_16": 0.004009433962264151,
+        "backbone_equal": -0.005370530103434815,
+        "support": true
+      },
+      "locked_transfer": {
+        "delta": -0.009438875786163516,
+        "upper": -0.0029798326323168616,
+        "protocol_equal": -0.010051360989429542,
+        "gain_at_16": -0.0004237421383647818,
+        "delta_hit_at_16": -0.0021226415094339622,
+        "backbone_equal": -0.00824814988290398,
+        "support": true
+      },
+      "locked_volume": {
+        "delta": 0.0018213443396226418,
+        "upper": 0.006726933239466475,
+        "protocol_equal": 0.0016655052532694213,
+        "gain_at_16": -0.006378930817610061,
+        "delta_hit_at_16": -0.007547169811320753,
+        "backbone_equal": 0.0022125426912568305,
+        "support": false
+      },
+      "rank_sum": {
+        "delta": -0.0014752358490566044,
+        "upper": 0.0011056596725282728,
+        "protocol_equal": -0.0015152894401833804,
+        "gain_at_16": 0.0013773584905660357,
+        "delta_hit_at_16": 0.0011006289308176083,
+        "backbone_equal": -0.0007528461651053858,
+        "support": false
+      },
+      "geometry_path": {
+        "delta": 0.004952731918238998,
+        "upper": 0.012614682967930562,
+        "protocol_equal": 0.0060115062377165815,
+        "gain_at_16": -0.008139937106918236,
+        "delta_hit_at_16": -0.011949685534591194,
+        "backbone_equal": 0.005971855240046837,
+        "support": false
+      },
+      "transport_dp": {
+        "delta": -0.02974100825471695,
+        "upper": -0.017191471761539887,
+        "protocol_equal": -0.02482446094658428,
+        "gain_at_16": 0.012474056603773586,
+        "delta_hit_at_16": 0.014386792452830189,
+        "backbone_equal": -0.02533967310694769,
+        "support": true
+      },
+      "d_opt_dp": {
+        "delta": 0.003083628144654091,
+        "upper": 0.007568705692127018,
+        "protocol_equal": 0.002564166964131628,
+        "gain_at_16": -0.007785377358490565,
+        "delta_hit_at_16": -0.011006289308176102,
+        "backbone_equal": 0.00294445599141296,
+        "support": false
+      },
+      "d_opt_binary": {
+        "delta": 0.0062037146226415095,
+        "upper": 0.015195566999374762,
+        "protocol_equal": 0.006571674393142447,
+        "gain_at_16": -0.006393867924528299,
+        "delta_hit_at_16": -0.005267295597484276,
+        "backbone_equal": 0.0068245708918813364,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.0029820165094339604,
+        "upper": 0.007276776738129849,
+        "protocol_equal": 0.002494940534669432,
+        "gain_at_16": -0.007868710691823898,
+        "delta_hit_at_16": -0.011242138364779873,
+        "backbone_equal": 0.0027675190281030446,
+        "support": false
+      }
+    },
+    "2021_Kelly": {
+      "free_path": {
+        "delta": -0.004598867358078609,
+        "upper": 0.003217121494236752,
+        "protocol_equal": -0.008139578802374337,
+        "gain_at_16": -0.0005807860262008745,
+        "delta_hit_at_16": -0.002401746724890832,
+        "backbone_equal": -0.010078609429234435,
+        "support": false
+      },
+      "locked_transfer": {
+        "delta": 0.007207628275109171,
+        "upper": 0.013223087146412366,
+        "protocol_equal": 0.004650047610410616,
+        "gain_at_16": -0.016421397379912665,
+        "delta_hit_at_16": -0.025982532751091705,
+        "backbone_equal": 0.005180222946160447,
+        "support": false
+      },
+      "locked_volume": {
+        "delta": -0.0027768831877729248,
+        "upper": 0.004482950432169176,
+        "protocol_equal": -0.0014418588579787272,
+        "gain_at_16": -0.01201855895196507,
+        "delta_hit_at_16": -0.005021834061135369,
+        "backbone_equal": -0.008972004650754649,
+        "support": false
+      },
+      "rank_sum": {
+        "delta": -0.001578329694323142,
+        "upper": 0.00019422657606337057,
+        "protocol_equal": -0.0019286477179392557,
+        "gain_at_16": -0.0018067685589519655,
+        "delta_hit_at_16": -0.002074235807860262,
+        "backbone_equal": -0.0026726602414102406,
+        "support": false
+      },
+      "geometry_path": {
+        "delta": -0.002541894104803493,
+        "upper": 0.0043031192161513115,
+        "protocol_equal": -0.00183471030142598,
+        "gain_at_16": -0.009111353711790398,
+        "delta_hit_at_16": 0.0019650655021834058,
+        "backbone_equal": -0.009129320509633004,
+        "support": false
+      },
+      "transport_dp": {
+        "delta": 0.001918326965065497,
+        "upper": 0.013899516501604323,
+        "protocol_equal": -0.004994289137029007,
+        "gain_at_16": -0.018356986899563322,
+        "delta_hit_at_16": -0.028930131004366814,
+        "backbone_equal": -0.004953507834132837,
+        "support": false
+      },
+      "d_opt_dp": {
+        "delta": -0.000582901200873359,
+        "upper": 0.010064434725614886,
+        "protocol_equal": -0.0033035174690499566,
+        "gain_at_16": -0.01201855895196507,
+        "delta_hit_at_16": -0.005021834061135369,
+        "backbone_equal": -0.010255076135388633,
+        "support": false
+      },
+      "d_opt_binary": {
+        "delta": -0.002430813318777294,
+        "upper": 0.0055779817139737994,
+        "protocol_equal": -0.0015364446301064302,
+        "gain_at_16": -0.007807860262008736,
+        "delta_hit_at_16": 0.00480349344978166,
+        "backbone_equal": -0.009967877386314883,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.0037847980349345034,
+        "upper": 0.010538291958313531,
+        "protocol_equal": 0.0035921180317162226,
+        "gain_at_16": -0.00976637554585153,
+        "delta_hit_at_16": -0.00131004366812227,
+        "backbone_equal": -0.004577524667524668,
+        "support": false
+      }
+    }
+  },
+  "ledger_sha256": {
+    "2020_Townsend": "80af99b69d986de50856137c633ef378e92e1727059cd23fde7caae4e5c9e2ba",
+    "2021_Kelly": "d878bb17ffb301b62d30b9e7de1e2ffef51ba4817f5a3ba6c28ee86aa7a87896"
+  },
+  "plan_sha256": "c81008a60a02e1daa40d44deafc66daf4e105b825e26b678582d40ea27327a26",
+  "selection_sha256": "cb9eb7c3729523db198763eaa20fff9376a749674fa8d1dd1124390e9aedff15",
+  "baseline_sha256": "daab6756859d703f3a2876a150a71d76ce44f753dae98043163a43f795d64db6",
+  "baseline_sha256_lf": "c580840f5efe4764b6540dffdbd0e538bb8e7b0f360b7e34ede07e203df0cc7d",
+  "draws": 5000,
+  "seed": 2026121357,
+  "sha256": {
+    "path_effects.csv": "921c058effe8716028f4e50745326b0609d3f58518892cd081f2dc04ce96c387",
+    "path_intervals.csv": "717ef230b6af642f3e7e860297372d0f3b2e18bbe39bde5ea4cff1c34c93cef9",
+    "path_costs.csv": "929be725bc858796a1ecbec0f7150bac52cb2d70ac6d86dcd7b934d4a5932db9",
+    "path_replay.csv": "c1a118929868273755e34ba9208277ece76d3057d69135e892006f8453a642e5",
+    "path_folds.csv": "e07ac9ebf261daeab0955a513449ae1bfc63eeb9c398fa18aa0efd9b12145cf3"
+  },
+  "primary": "Integrated regret of balanced_path minus each original D-opt control in each study.",
+  "rule": "Each difference below -1e-7 with protocol upper limit below zero and both equal-cluster differences below zero. All four primary comparisons must pass.",
+  "required": [
+    "d_opt_binary",
+    "d_opt_exchange"
+  ],
+  "stronger": [
+    "d_opt_dp",
+    "locked_volume"
+  ],
+  "transfer": [
+    "geometry_path"
+  ],
+  "diagnostics": "A positive gain is control regret minus policy regret. All delta columns are policy minus control. Orders have eight disjoint pairs, two distinct variants per pair. A fold contributes in proportion to query count. Report all eight prefixes equally.",
+  "limits": "Conditional reweighting at fixed orders in two development studies. Secondary comparisons, menu sizes, hit rate and individual budgets cannot replace the primary comparison. The shared pool may already depend on donor scores. Geometry and locked volume isolate scoring within that pool. No external labels scored."
+}

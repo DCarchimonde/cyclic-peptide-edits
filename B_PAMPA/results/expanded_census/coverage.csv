@@ -1,0 +1,5 @@
+target,design,historical,all_rankable,added,added_protocols,added_backbones,options_checked,greedy_orders_with_additions,greedy_distinct_additions,greedy_largest_addition_count,exchange_orders_with_additions,exchange_distinct_additions,exchange_largest_addition_count,random_orders_with_additions,random_distinct_additions,random_largest_addition_count
+2020_Townsend,fixed,636,645,9,5,9,1375,0,0,0,0,0,0,0,0,0
+2020_Townsend,reselected,636,645,9,5,9,1375,88,3,70,88,3,70,462,9,65
+2020_Townsend,rebuilt,636,645,9,5,9,1375,85,3,67,85,3,67,451,9,65
+2021_Kelly,fixed,458,458,0,0,0,979,0,0,0,0,0,0,0,0,0

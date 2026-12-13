@@ -1,0 +1,37 @@
+{
+  "contrast": "Quantitative ring mixture minus original at fixed exchange purchases.",
+  "availability": [
+    "32",
+    "full"
+  ],
+  "inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "schedules": {
+    "2020_Townsend": {
+      "purchases": "0143e48abb26aa9febe4fed9aa2bc51d0564da9ee5ebb208d84a8a1b618e4904",
+      "availability": "8d7ef98120303c33f7294a207d14706959229c0e8eb94f40e967e4d07a2ea018"
+    },
+    "2021_Kelly": {
+      "purchases": "e06222fe4d8b54a53c1fdf5483db17ca687a705945988ed63b62689446b43a46",
+      "availability": "ce75999f8dafbb41befdad21f0195cb5d123d9af5ee772bf1dbbb3a78eaa46fb"
+    }
+  },
+  "B108_sha256_lf": {
+    "means": "8522915bf66633a6b5b143995151c13b5d5fbccbd191212f4a06b73499f5ffaa",
+    "contrasts": "41e2e9ea1158cc0420710c4cdf3cb531299d7ecfa5ea32aa94bdfcd3b22b93a4"
+  },
+  "draws": 5000,
+  "seed": 2026121357,
+  "bands": "Maximum absolute centered deviation over 8 budgets within each study and availability.",
+  "omission": "Remove one query sublibrary from the mean. Do not redesign purchases.",
+  "code_sha256_lf": {
+    "query_heterogeneity.py": "9b6faef33642fa3ce80553db0858380bdcbe1a787d9a99316877272457be7f40",
+    "pool_factorial.py": "879488dcc44d705e64121da024cd67588bba0f144ce82ddc8c29c5e4fcfcf770",
+    "pool_size.py": "740b3c5349d7abb12d468f51347c08ae0eff2ef7e5f575442c3e2a32cbc204b4",
+    "decision_compare.py": "3c3e609581bc9dca72bbdab105b550f8791a9c0fa9612574f8f48d783a93f257"
+  }
+}

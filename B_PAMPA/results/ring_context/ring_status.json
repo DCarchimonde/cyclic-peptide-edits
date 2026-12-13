@@ -1,0 +1,48 @@
+{
+  "status": "OK",
+  "parents": 1094,
+  "replays": 96,
+  "primary_passed": 2,
+  "internal_support": false,
+  "checks": {
+    "2020_Townsend": {
+      "d_opt_binary": {
+        "delta": -0.015588148584905672,
+        "upper": -0.009086774083474504,
+        "equal_protocol": -0.01714143138829623,
+        "equal_backbone": -0.013230097092115534,
+        "support": true
+      },
+      "d_opt_exchange": {
+        "delta": -0.01880984669811322,
+        "upper": -0.009028548160651196,
+        "equal_protocol": -0.02121816524676924,
+        "equal_backbone": -0.017287148955893828,
+        "support": true
+      }
+    },
+    "2021_Kelly": {
+      "d_opt_binary": {
+        "delta": -0.004643558951965061,
+        "upper": 0.015184678200188617,
+        "equal_protocol": -0.00048671822122435445,
+        "equal_backbone": 0.002055061790686789,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.0015720524017467233,
+        "upper": 0.022615789761572715,
+        "equal_protocol": 0.004641844440598298,
+        "equal_backbone": 0.007445414509477005,
+        "support": false
+      }
+    }
+  },
+  "sha256_lf": {
+    "ring_designs.json": "eb2be595a83570450471d352c51fbdcab33c65a386deaef639367586cdc8caae",
+    "ring_intervals.csv": "9467823e4b585d71df6da2879b7e3a9502d5c8e86e84d33746e1e65fb53cb3a5",
+    "ring_metrics.csv": "8beb45510ddbc569709f74cc6f1d508076edcd54e3cfbfed3a8d7b658281af8d",
+    "ring_plan.json": "08fa20ba4c21202b07c1248d185ffc7735d476b3cb6d3c3b4b2d7ed19693a0db",
+    "ring_replay.csv": "5049f3d1bb3bf461b8b7131289993bde1903e85bbd1b9b2f260a788f0dd97bbd"
+  }
+}

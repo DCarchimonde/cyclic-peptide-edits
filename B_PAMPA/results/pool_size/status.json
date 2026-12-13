@@ -1,0 +1,18 @@
+{
+  "status": "OK",
+  "replay": 216,
+  "passed": 1,
+  "joint_support": false,
+  "max_solve_error": {
+    "2020_Townsend": 6.106226635438361e-16,
+    "2021_Kelly": 7.771561172376096e-16
+  },
+  "purchase_schedules_including_repeats": 442000,
+  "sha256_lf": {
+    "contrasts.csv": "9a1a68fd68b0d65dd6482793658e05d2d06cde36ed721739bb3c728c481e7f39",
+    "draws.csv": "3013e57658697000019daaa258c841c7d49274efd24a53912369ae5d39403aa2",
+    "means.csv": "4de6b3a38e4c75ed7038937f9653bd6bda57af575e56a710046e8dbc1cee1605",
+    "plan.json": "007dad171e79ff83f625fffe4bea463fa13b267ff5e69b0f2d6909d312d87c42",
+    "replay.csv": "633798585e0b70c68fbe893e71386043021987ad05bd54911d3d016f68da8c60"
+  }
+}

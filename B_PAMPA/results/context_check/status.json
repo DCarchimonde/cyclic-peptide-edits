@@ -1,0 +1,45 @@
+{
+  "status": "OK",
+  "code_sha256_lf": "f8a913b3ce34710e836b731490036d7e1256e3f53ff0c10d8bb3bc5123cea939",
+  "b55_crlf": "64a7f79d60758fbc51a8a500cdc1582b8d3afb2dd648aa870452d91827f3e46f",
+  "source_blobs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "checked_schedules": 10,
+  "roundoff": {
+    "study": "2020_Townsend",
+    "fold_one_based": 45,
+    "patterns": 256,
+    "changed_exchange_orders": 32,
+    "alternative": "Use greedy covariance arithmetic for exchange as well"
+  },
+  "checks": {
+    "ties": 12,
+    "B103_means": 216,
+    "B103_curves": 864,
+    "B98": 576,
+    "B102": 960,
+    "B103_delta": 96,
+    "B103_intervals": 256,
+    "B100": 48,
+    "B100_menus": 12,
+    "B104_patterns": 3584,
+    "B104_delta": 108,
+    "B104_intervals": 216
+  },
+  "largest_absolute_error": 3.774758283725532e-15,
+  "tolerance": 1e-10,
+  "reference_sha256_lf": {
+    "value_factorial/means.csv": "dee8312fb86b3179d3e82263c15ca87481857f8fe37eddbf2d8db78b82e19a40",
+    "reference_stability/omissions.csv": "7a390358fbfaaf0d83062acf4f71377e40e7e43097463773838c49dd43a234b3",
+    "contrast_precision/metrics.csv": "8233a38d51e22ac49833d24f3cc59fc4a7f1ed827c60723adb17cd170fdb1c04",
+    "reference_context/means.csv": "3855bd1dbf802e69eb20572d0ebcd003bebeba1525d37e6851816bf1b60ac0a5",
+    "reference_context/contrasts.csv": "e07176144f802f12891e2969ef90d9e80885ab48469085ec205873871df0b618",
+    "reference_context/curves.csv": "e33a5e81e0967ec2310ad24b7566cf0b4bf3da553c4513ef1dac06224267c841",
+    "signed_rank/patterns.csv": "877dd47744921c96e065988150e8944eee1535605ce45955c9a1f24bbe489fcf",
+    "signed_rank/contrasts.csv": "d797ca7af034b5b9bc0a45d6eee40524c0ad21d9f59ae3ce962cc6de3f75009b"
+  }
+}

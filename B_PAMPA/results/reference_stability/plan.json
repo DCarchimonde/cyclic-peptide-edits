@@ -1,0 +1,38 @@
+{
+  "question": "Does integrated D-opt minus random regret stay negative after every single donor sublibrary deletion?",
+  "primary": "Full ridge coefficients and raw paired labels under each single sublibrary deletion.",
+  "secondary": "Sign-only labels, single backbone deletion, most reused joint sets and matched controls.",
+  "input_blobs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "B57_lf": "a66e15c2346bf5ae7dc74b813fcc4ae1313d9a6918e8088a79f69e1c548e8a1a",
+  "stream_seed": 2026121346,
+  "streams": 32,
+  "split_seed": 2026121222,
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "matched_seed": 20261214100,
+  "matched_draws": 128,
+  "top": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "order_hashes": {
+    "2020_Townsend": "b1bd85c6d1c112db56b68fc61a7fd80eb1aa4307d5de66212563da4bad81ffc9",
+    "2021_Kelly": "d3b9a76046bff3ad5fee1271c71594842598bfec45c6b4ded25cb7a660f59ad0"
+  },
+  "code_sha256_lf": "43b21da3285066dd1c0c09b87eb446dbf26da05dcc1a221af0d0fd91fdb70d23"
+}

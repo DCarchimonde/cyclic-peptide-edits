@@ -1,0 +1,121 @@
+B55 2020_Townsend 10/100 folds frozen
+B55 2020_Townsend 20/100 folds frozen
+B55 2020_Townsend 30/100 folds frozen
+B55 2020_Townsend 40/100 folds frozen
+B55 2020_Townsend 50/100 folds frozen
+B55 2020_Townsend 60/100 folds frozen
+B55 2020_Townsend 70/100 folds frozen
+B55 2020_Townsend 80/100 folds frozen
+B55 2020_Townsend 90/100 folds frozen
+B55 2020_Townsend 100/100 folds frozen
+B55 2021_Kelly 10/100 folds frozen
+B55 2021_Kelly 20/100 folds frozen
+B55 2021_Kelly 30/100 folds frozen
+B55 2021_Kelly 40/100 folds frozen
+B55 2021_Kelly 50/100 folds frozen
+B55 2021_Kelly 60/100 folds frozen
+B55 2021_Kelly 70/100 folds frozen
+B55 2021_Kelly 80/100 folds frozen
+B55 2021_Kelly 90/100 folds frozen
+B55 2021_Kelly 100/100 folds frozen
+B_ORDERS_OK folds=200 differs_from_dopt=200
+B63 2020_Townsend 10/100 folds frozen
+B63 2020_Townsend 20/100 folds frozen
+B63 2020_Townsend 30/100 folds frozen
+B63 2020_Townsend 40/100 folds frozen
+B63 2020_Townsend 50/100 folds frozen
+B63 2020_Townsend 60/100 folds frozen
+B63 2020_Townsend 70/100 folds frozen
+B63 2020_Townsend 80/100 folds frozen
+B63 2020_Townsend 90/100 folds frozen
+B63 2020_Townsend 100/100 folds frozen
+B63 2021_Kelly 10/100 folds frozen
+B63 2021_Kelly 20/100 folds frozen
+B63 2021_Kelly 30/100 folds frozen
+B63 2021_Kelly 40/100 folds frozen
+B63 2021_Kelly 50/100 folds frozen
+B63 2021_Kelly 60/100 folds frozen
+B63 2021_Kelly 70/100 folds frozen
+B63 2021_Kelly 80/100 folds frozen
+B63 2021_Kelly 90/100 folds frozen
+B63 2021_Kelly 100/100 folds frozen
+B_EXCHANGE_ORDERS_OK folds=200 changed=200 min_retained=0.990003
+B_PILOT_MATH_OK checks=11/11
+B80 2020_Townsend 20/100 folds locked
+B80 2020_Townsend 40/100 folds locked
+B80 2020_Townsend 60/100 folds locked
+B80 2020_Townsend 80/100 folds locked
+B80 2020_Townsend 100/100 folds locked
+B80 2021_Kelly 20/100 folds locked
+B80 2021_Kelly 40/100 folds locked
+B80 2021_Kelly 60/100 folds locked
+B80 2021_Kelly 80/100 folds locked
+B80 2021_Kelly 100/100 folds locked
+B_PILOT_ORDERS_OK eligible=3759/6110 changes_vs_blind=64/200 scramble_agreement=194/200
+B_TRANSPORT_SEARCH_OK checks=12/12
+B87 2021_Kelly -> 2020_Townsend fitting signed and shuffled controls
+B87 2020_Townsend -> 2021_Kelly fitting signed and shuffled controls
+B_TRANSPORT_MOMENTS_OK directions=2 examples=648228
+B88 2020_Townsend 10/100 schedules locked
+B88 2020_Townsend 20/100 schedules locked
+B88 2020_Townsend 30/100 schedules locked
+B88 2020_Townsend 40/100 schedules locked
+B88 2020_Townsend 50/100 schedules locked
+B88 2020_Townsend 60/100 schedules locked
+B88 2020_Townsend 70/100 schedules locked
+B88 2020_Townsend 80/100 schedules locked
+B88 2020_Townsend 90/100 schedules locked
+B88 2020_Townsend 100/100 schedules locked
+B88 2021_Kelly 10/100 schedules locked
+B88 2021_Kelly 20/100 schedules locked
+B88 2021_Kelly 30/100 schedules locked
+B88 2021_Kelly 40/100 schedules locked
+B88 2021_Kelly 50/100 schedules locked
+B88 2021_Kelly 60/100 schedules locked
+B88 2021_Kelly 70/100 schedules locked
+B88 2021_Kelly 80/100 schedules locked
+B88 2021_Kelly 90/100 schedules locked
+B88 2021_Kelly 100/100 schedules locked
+B_TRANSPORT_ORDERS_OK folds=200 states=3647338 changed_vs_det=200
+B89 2020_Townsend 25/100 folds scored
+B89 2020_Townsend 50/100 folds scored
+B89 2020_Townsend 75/100 folds scored
+B89 2020_Townsend 100/100 folds scored
+B89 2021_Kelly 25/100 folds scored
+B89 2021_Kelly 50/100 folds scored
+B89 2021_Kelly 75/100 folds scored
+B89 2021_Kelly 100/100 folds scored
+B_TRANSPORT_READOUT_OK verified=192/192 greedy=1/2 exchange=0/2 dp=1/2 volume=1/2 internal_support=False stronger_support=False transfer_support=False
+B_PATH_SEARCH_OK checks=18/18
+B94 2020_Townsend 10/100 schedules locked
+B94 2020_Townsend 20/100 schedules locked
+B94 2020_Townsend 30/100 schedules locked
+B94 2020_Townsend 40/100 schedules locked
+B94 2020_Townsend 50/100 schedules locked
+B94 2020_Townsend 60/100 schedules locked
+B94 2020_Townsend 70/100 schedules locked
+B94 2020_Townsend 80/100 schedules locked
+B94 2020_Townsend 90/100 schedules locked
+B94 2020_Townsend 100/100 schedules locked
+B94 2021_Kelly 10/100 schedules locked
+B94 2021_Kelly 20/100 schedules locked
+B94 2021_Kelly 30/100 schedules locked
+B94 2021_Kelly 40/100 schedules locked
+B94 2021_Kelly 50/100 schedules locked
+B94 2021_Kelly 60/100 schedules locked
+B94 2021_Kelly 70/100 schedules locked
+B94 2021_Kelly 80/100 schedules locked
+B94 2021_Kelly 90/100 schedules locked
+B94 2021_Kelly 100/100 schedules locked
+B_PATH_ORDERS_OK folds=200 states=729161 changed_vs_det=200 changed_vs_mean=105
+B95 2020_Townsend 25/100 folds scored
+B95 2020_Townsend 50/100 folds scored
+B95 2020_Townsend 75/100 folds scored
+B95 2020_Townsend 100/100 folds scored
+B95 2021_Kelly 25/100 folds scored
+B95 2021_Kelly 50/100 folds scored
+B95 2021_Kelly 75/100 folds scored
+B95 2021_Kelly 100/100 folds scored
+B_PATH_READOUT_OK verified=192/192 greedy=1/2 exchange=0/2 passed=0/4 internal_support=False stronger_support=False transfer_support=False
+B_PATH_AUDIT_OK folds=200 replayed=2000
+B_REBUILD_OK B55 B63 B80 B88 matched, B89 B95 B96 replayed

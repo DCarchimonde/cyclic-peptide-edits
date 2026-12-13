@@ -1,0 +1,48 @@
+{
+  "status": "OK",
+  "checks": {
+    "2020_Townsend": {
+      "greedy_full_p1": {
+        "delta": -0.017221010220125798,
+        "upper": -0.009212285334922308,
+        "equal": -0.018046733050622814,
+        "equal_backbone": -0.017012185304449638,
+        "support": true
+      },
+      "exchange_full_p1": {
+        "delta": -0.020442708333333344,
+        "upper": -0.00915079259996604,
+        "equal": -0.02212346690909582,
+        "equal_backbone": -0.021069237168227953,
+        "support": true
+      }
+    },
+    "2021_Kelly": {
+      "greedy_full_p1": {
+        "delta": -0.019132232532751092,
+        "upper": 0.008224301962127964,
+        "equal": -0.0051443178037363,
+        "equal_backbone": -0.004623099357474348,
+        "support": false
+      },
+      "exchange_full_p1": {
+        "delta": -0.012916621179039304,
+        "upper": 0.01391618621971537,
+        "equal": -1.5755141913654413e-05,
+        "equal_backbone": 0.0007672533613158627,
+        "support": false
+      }
+    }
+  },
+  "passed": 2,
+  "replays": 96,
+  "prefix_solves": 6400,
+  "sha256_lf": {
+    "changes.csv": "9f1c8abe104a9c4b14018fc58236544fbdaab4e6c6df96d2f83f809278234391",
+    "designs.json": "e3e528ed397edb5483dd1bdbd04f469ff34f5ffdf6b73d59e1b33db896bc4d36",
+    "intervals.csv": "7f2e6809cf841912880686a42846e4b1c320aca062de99af3a04bac914f2246c",
+    "metrics.csv": "8233a38d51e22ac49833d24f3cc59fc4a7f1ed827c60723adb17cd170fdb1c04",
+    "plan.json": "84d511eec74753414014eadeb8ca1e80d6fcdb2b51851353dd165ed701a0bc4c",
+    "replay.csv": "c858505f687cd18c1cba5188dba7bddb8542eb3cf3e5933937b3ae9dc47d0538"
+  }
+}

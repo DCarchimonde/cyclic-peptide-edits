@@ -1,0 +1,12 @@
+{
+  "status": "OK",
+  "directions": 2,
+  "prefix_checks": 64,
+  "largest_absolute_error": 3.885780586188048e-16,
+  "sha256_lf": {
+    "designs.json": "4148474f6cac75d38791d9ff2ccf17f6552f6c6b8e69e6f07a30e7f2cd39cb42",
+    "intervals.csv": "14a068f785a1001caf0b329dad121f1585586133a20c606bd8e4df94baa48dc5",
+    "means.csv": "a008eed6da0f3204e560037938166c788d7a888a313382269871e4b97f2db2e2",
+    "plan.json": "3fa253653c73941f32f4b509eded73522ecf8f061c61c7b0719a47e4d86c3726"
+  }
+}

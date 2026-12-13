@@ -1,0 +1,63 @@
+{
+  "status": "OK",
+  "core": "OK",
+  "audit": "OK",
+  "lookup": "SKIPPED",
+  "internal_support": false,
+  "stronger_support": false,
+  "transfer_support": false,
+  "validated_external_panels": 0,
+  "steps": {
+    "B93": {
+      "status": "OK",
+      "checks": 18,
+      "passed": 18
+    },
+    "B94": {
+      "status": "OK",
+      "folds": 200,
+      "states": 729161,
+      "changed_vs_mean": 105,
+      "changed_vs_det": 200,
+      "max_check": 7.105427357601002e-15
+    },
+    "B95": {
+      "status": "OK",
+      "verifications": 192,
+      "parents": 1094,
+      "lower_greedy": 1,
+      "lower_exchange": 0,
+      "lower_dp": 1,
+      "lower_volume": 1,
+      "supported_primary": 0,
+      "internal_support": false,
+      "stronger_support": false,
+      "transfer_support": false
+    },
+    "B96": {
+      "status": "OK",
+      "folds": 200,
+      "replayed": 2000
+    },
+    "B97": {
+      "status": "SKIPPED",
+      "reason": "Offline"
+    }
+  },
+  "sha256": {
+    "path_plan.json": "ec62cf709b66c771ff166e5a6620cc6d58a7c6542c1ca076ad125e5e1a7757d5",
+    "path_checks.json": "0a42107365b4403cd5b8be77e64024af6c9e94027a7dc53d521cd8a4c71db9c8",
+    "path_designs.csv": "cb9eb7c3729523db198763eaa20fff9376a749674fa8d1dd1124390e9aedff15",
+    "path_orders.json": "cd2510e7350cb8d4121463005a39d678f1d22db61a01ee0b5b1e6f234b745582",
+    "path_effects.csv": "921c058effe8716028f4e50745326b0609d3f58518892cd081f2dc04ce96c387",
+    "path_intervals.csv": "717ef230b6af642f3e7e860297372d0f3b2e18bbe39bde5ea4cff1c34c93cef9",
+    "path_costs.csv": "929be725bc858796a1ecbec0f7150bac52cb2d70ac6d86dcd7b934d4a5932db9",
+    "path_replay.csv": "c1a118929868273755e34ba9208277ece76d3057d69135e892006f8453a642e5",
+    "path_folds.csv": "e07ac9ebf261daeab0955a513449ae1bfc63eeb9c398fa18aa0efd9b12145cf3",
+    "path_status.json": "5f7c79f160bb39012c5b0da4ee0607c155ab2583a87d439cf2bb3e10123eb496",
+    "path_audit_folds.csv": "5b3788b4ad53e3cc6a151b4823d3eee584642eaaee27bd573565b14ba63c36af",
+    "path_concentration.csv": "1a2a599b1c97535fda3f15622a2edd79a20aeb13691f585b164213f97092abe0",
+    "path_tails.csv": "66d2722d05c497638836f8a6cdbc7238e0e83304282f30a5193ce0ce92dab86c",
+    "path_audit_status.json": "2b200bc11502f1a5e59900b129c5c766af48cb081441352940261e2b71c59e30"
+  }
+}

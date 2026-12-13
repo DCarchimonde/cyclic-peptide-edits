@@ -1,0 +1,15 @@
+{
+  "status": "OK",
+  "replay": 144,
+  "lower_after_each_deletion": 4,
+  "matched_order_checks": 1600,
+  "distinct_fold_orders_scored": 107682,
+  "sha256": {
+    "concentration.csv": "d57a8587140ce44b8caed859d89da70d09a038a5fdfe88db9ed47a37e9b6d0fb",
+    "omissions.csv": "7a390358fbfaaf0d83062acf4f71377e40e7e43097463773838c49dd43a234b3",
+    "plan.json": "74af31c37fb4c439bbdc2195d620e4cf978ea28e25021c457d65850dd51d477d",
+    "ranges.csv": "845001de8322da048919385fc625dbbe7f3faf1318227ebe91d65b9ec861b566",
+    "replay.csv": "4b5fcd6742133f39c60752dec803bff5a341c6fef52d97248ab77e4cb12bd609",
+    "targeted.csv": "35541f2538012b975d974bc8bc925c995e99b571653e7823947f42e815c0b9c9"
+  }
+}

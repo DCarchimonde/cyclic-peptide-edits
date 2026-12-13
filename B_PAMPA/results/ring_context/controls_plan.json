@@ -1,0 +1,35 @@
+{
+  "scope": "Retrospective dissection of the best mean B99 arm. Same two studies.",
+  "candidate": "no_stereo_channel (state_mix)",
+  "decoders": [
+    "original",
+    "state_mix",
+    "state_only",
+    "donor_binary",
+    "single_offsets",
+    "radius_1",
+    "radius_2",
+    "undirected",
+    "unanchored",
+    "permuted"
+  ],
+  "orders": [
+    "greedy",
+    "exchange"
+  ],
+  "permutation_seed": 2026121499,
+  "permutations": 32,
+  "resamples": 5000,
+  "seed": 2026121357,
+  "archive_sha256_lf": "2fd8e46a174e608ec619e96294e99e14bc1c2347209c9f3dfbc7874093d0aae9",
+  "input_blobs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "scripts_sha256_lf": {
+    "ring_context_controls.py": "fd4af7b15595eeb477a059ea48b296ef33b99fdac5d0aff617ac663eaa69264f",
+    "ring_context.py": "ad477e02fecd2c69ae015e384aeed0a7c19d396726a762f1f532c9ac4640610f"
+  }
+}

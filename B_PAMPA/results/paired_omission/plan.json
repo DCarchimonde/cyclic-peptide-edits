@@ -1,0 +1,15 @@
+{
+  "question": "Does the quantitative ring effect stay negative after removing one sublibrary from queries and donors?",
+  "design": "All single omissions with the B108 32-backbone and full pools. Keep layouts and exclusions. Filter and refill by original backbone priorities, then reselect exchange orders.",
+  "outcomes": "Mean over eight budgets and twenty layouts per retained query, then across queries. Report donor and query components separately.",
+  "criterion": "Maximum joint omission contrast below -1e-7 within each study and pool size. No inference from the count of omissions.",
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "seed": 20261214105,
+  "reference_lf": "98e32ed8f93078502641dee2cdf997d12ec8d3431aea712618b99c5777ebb909",
+  "code_lf": "16087e4edbe45e52582c4c6c54dee228c14db8964aec07b9fdd0acd3c1661f67"
+}

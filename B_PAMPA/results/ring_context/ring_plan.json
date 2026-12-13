@@ -1,0 +1,108 @@
+{
+  "primary": "ring_decode",
+  "controls": [
+    "d_opt_binary",
+    "d_opt_exchange"
+  ],
+  "arms": {
+    "ring_decode": [
+      "greedy",
+      "mixed"
+    ],
+    "d_opt_binary": [
+      "greedy",
+      "full"
+    ],
+    "d_opt_exchange": [
+      "exchange",
+      "full"
+    ],
+    "exchange_decode": [
+      "exchange",
+      "mixed"
+    ],
+    "ring_acquire": [
+      "mixed",
+      "full"
+    ],
+    "ring_both": [
+      "mixed",
+      "mixed"
+    ],
+    "ring_only": [
+      "greedy",
+      "context"
+    ],
+    "no_stereo_channel": [
+      "greedy",
+      "plus_state"
+    ],
+    "no_state_channel": [
+      "greedy",
+      "plus_stereo"
+    ]
+  },
+  "comparisons": [
+    [
+      "ring_decode",
+      "d_opt_binary"
+    ],
+    [
+      "ring_decode",
+      "d_opt_exchange"
+    ],
+    [
+      "exchange_decode",
+      "d_opt_exchange"
+    ],
+    [
+      "ring_acquire",
+      "d_opt_binary"
+    ],
+    [
+      "ring_both",
+      "d_opt_binary"
+    ],
+    [
+      "ring_both",
+      "ring_decode"
+    ],
+    [
+      "ring_only",
+      "d_opt_binary"
+    ],
+    [
+      "ring_decode",
+      "no_stereo_channel"
+    ],
+    [
+      "ring_decode",
+      "no_state_channel"
+    ]
+  ],
+  "endpoint": "Equal average of eight regrets per parent and 20 layouts, then mean over parents.",
+  "rule": "Each study-control pair needs delta < -1e-7, negative upper protocol bound and negative equal-protocol and equal-backbone changes.",
+  "code_sha256_lf": "ad477e02fecd2c69ae015e384aeed0a7c19d396726a762f1f532c9ac4640610f",
+  "inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "baseline_sha256_lf": "c580840f5efe4764b6540dffdbd0e538bb8e7b0f360b7e34ede07e203df0cc7d",
+  "ridge": 0.25,
+  "offsets": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
+  "draws": 5000,
+  "seed": 2026121357,
+  "rdkit": "2026.09.3",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

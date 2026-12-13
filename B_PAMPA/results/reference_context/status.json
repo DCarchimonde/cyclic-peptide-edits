@@ -1,0 +1,13 @@
+{
+  "status": "OK",
+  "passed": 3,
+  "replays": 60,
+  "sha256_lf": {
+    "contrasts.csv": "e07176144f802f12891e2969ef90d9e80885ab48469085ec205873871df0b618",
+    "curves.csv": "e33a5e81e0967ec2310ad24b7566cf0b4bf3da553c4513ef1dac06224267c841",
+    "means.csv": "3855bd1dbf802e69eb20572d0ebcd003bebeba1525d37e6851816bf1b60ac0a5",
+    "plan.json": "e5bdf6c75e2bf149a5af05209ff062cc51ee1e1b5bc56a14d484867a9dd6de66",
+    "replay.csv": "5dc95259f80cf1b817083d0e624df743507025de218307552ea284adc4bf1a06",
+    "schedules.json": "d400b30b40c820a547579fb99595f4849271ad83a1beeae3d279380855468813"
+  }
+}

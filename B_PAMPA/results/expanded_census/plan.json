@@ -1,0 +1,65 @@
+{
+  "archive_blobs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "schedule_hashes": {
+    "2020_Townsend": {
+      "fixed": "17cf50c27cae926ad9e3f7503948e2790d096f08843fe47c5b51c00ab4bad270",
+      "reselected": "4c282670b76737e1389401683c250ff32be8c167a1e7f43b154116476af2632d",
+      "rebuilt": "ab9d30d4d2a5a56597567c149b8d486668bd627277796f703844bf0e37a81c5e"
+    },
+    "2021_Kelly": {
+      "fixed": "9eeef23c438d05b8c234461e26e1bee6fc3670362f5c4f5baf2406071b9acc2e"
+    }
+  },
+  "populations": {
+    "2020_Townsend": 645,
+    "2021_Kelly": 458
+  },
+  "inputs": "All rankable archived menus within the two B98 studies.",
+  "fixed": "Keep B98 protocol assignments and purchases. Evaluate extra queries in their protocol folds.",
+  "reselected": "Retain fixed assignments and reselect with recovered menus eligible as donors.",
+  "rebuilt": "Recreate layouts and purchases on all rankable menus. Kelly is unchanged.",
+  "candidate": "undirected_exchange_sign",
+  "comparisons": [
+    [
+      "original_greedy_raw",
+      "original_random_raw"
+    ],
+    [
+      "original_exchange_raw",
+      "original_random_raw"
+    ],
+    [
+      "undirected_exchange_sign",
+      "original_greedy_raw"
+    ],
+    [
+      "undirected_exchange_sign",
+      "original_exchange_raw"
+    ],
+    [
+      "undirected_exchange_sign",
+      "original_exchange_sign"
+    ],
+    [
+      "undirected_exchange_sign",
+      "original_random_raw"
+    ],
+    [
+      "undirected_exchange_sign",
+      "undirected_random_sign"
+    ]
+  ],
+  "draws": 5000,
+  "seed": 2026121357,
+  "scripts_sha256_lf": {
+    "expanded_census.py": "b82344df5ce1a8f1079fe4cd0ddca2dd475375a65ab5b4f1b377bce06b6d2951",
+    "value_factorial.py": "4d011bd5106e8cac8d672e0b922571c71ff800636365eb47dc910fb6abafb769",
+    "ring_context.py": "ad477e02fecd2c69ae015e384aeed0a7c19d396726a762f1f532c9ac4640610f",
+    "ring_context_controls.py": "fd4af7b15595eeb477a059ea48b296ef33b99fdac5d0aff617ac663eaa69264f"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "status": "OK",
+  "replay": 144,
+  "passed": 3,
+  "joint_support": false,
+  "studies": {
+    "2020_Townsend": {
+      "parents": 636,
+      "backbones": 305,
+      "protocols": 36,
+      "primary": {
+        "d_opt_binary": {
+          "delta": -0.029862901475694426,
+          "protocol_lo": -0.04060306995074335,
+          "protocol_hi": -0.019604853590791862,
+          "equal_protocol": -0.02632906493463016,
+          "equal_backbone": -0.02494029874223425,
+          "supported": true
+        },
+        "d_opt_exchange": {
+          "delta": -0.026641203362486873,
+          "protocol_lo": -0.038109554257994,
+          "protocol_hi": -0.01632012013425088,
+          "equal_protocol": -0.022252331076157147,
+          "equal_backbone": -0.020883246878455948,
+          "supported": true
+        }
+      },
+      "first_sustained_upper_vs_random16": {
+        "d_opt_binary": 16,
+        "d_opt_exchange": 16
+      }
+    },
+    "2021_Kelly": {
+      "parents": 458,
+      "backbones": 185,
+      "protocols": 19,
+      "primary": {
+        "d_opt_binary": {
+          "delta": -0.01724577960107353,
+          "protocol_lo": -0.039564108547962905,
+          "protocol_hi": 0.0068163528280918515,
+          "equal_protocol": -0.025053657649703288,
+          "equal_backbone": -0.018059491445204343,
+          "supported": false
+        },
+        "d_opt_exchange": {
+          "delta": -0.023461390954785312,
+          "protocol_lo": -0.04474412245763164,
+          "protocol_hi": -0.0031947180697868096,
+          "equal_protocol": -0.03018222031152593,
+          "equal_backbone": -0.02344984416399457,
+          "supported": true
+        }
+      },
+      "first_sustained_upper_vs_random16": {
+        "d_opt_binary": null,
+        "d_opt_exchange": null
+      }
+    }
+  },
+  "sha256": {
+    "plan.json": "84c973cdf500669409fe6316d558e4557c45004bfcc00e408a6008db5b86210e",
+    "replay.csv": "0c87ff576d74a411806f6b2402927358a41bec40c165394ceae079f8d4cc51f0",
+    "means.csv": "dee8312fb86b3179d3e82263c15ca87481857f8fe37eddbf2d8db78b82e19a40",
+    "contrasts.csv": "9386062cb6fc5c79df7368c0fabb5bcfdb8ccd09c0c08d05a99e79419fabca1a"
+  }
+}

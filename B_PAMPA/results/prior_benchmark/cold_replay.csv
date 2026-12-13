@@ -1,0 +1,61 @@
+source,prior,parents,checks,max_error,passed
+2015_Bockus_2,random_site_zero_delta,1,2,0.0,2
+2015_Bockus_2,train_median_delta,1,2,0.0,2
+2015_Bockus_2,chem_only,1,2,0.0,2
+2015_Bockus_2,chem_site,1,2,1.1102230246251565e-16,2
+2015_Bockus_2,explicit_edit,1,2,2.220446049250313e-16,2
+2015_Bockus_2,extratrees_abs_diff,1,2,2.220446049250313e-16,2
+2015_Bockus_2,plain_fusion,1,2,0.0,2
+2015_Bockus_2,v01_predict_pair,1,2,2.220446049250313e-16,2
+2015_Bockus_2,CycDelta_matched_refit,1,2,2.220446049250313e-16,2
+2015_Bockus_2,ncAA_RepDistill_matched_readout,1,2,0.0,2
+2015_Wang,random_site_zero_delta,5,10,5.898059818321144e-17,10
+2015_Wang,train_median_delta,5,10,5.898059818321144e-17,10
+2015_Wang,chem_only,5,10,2.7755575615628914e-17,10
+2015_Wang,chem_site,5,10,8.326672684688674e-17,10
+2015_Wang,explicit_edit,5,10,8.326672684688674e-17,10
+2015_Wang,extratrees_abs_diff,5,10,8.326672684688674e-17,10
+2015_Wang,plain_fusion,5,10,2.7755575615628914e-17,10
+2015_Wang,v01_predict_pair,5,10,8.326672684688674e-17,10
+2015_Wang,CycDelta_matched_refit,5,10,8.326672684688674e-17,10
+2015_Wang,ncAA_RepDistill_matched_readout,5,10,8.326672684688674e-17,10
+2018_Lee,random_site_zero_delta,1,2,4.85722573273506e-17,2
+2018_Lee,train_median_delta,1,2,4.85722573273506e-17,2
+2018_Lee,chem_only,1,2,2.7755575615628914e-17,2
+2018_Lee,chem_site,1,2,2.0816681711721685e-17,2
+2018_Lee,explicit_edit,1,2,0.0,2
+2018_Lee,extratrees_abs_diff,1,2,0.0,2
+2018_Lee,plain_fusion,1,2,0.0,2
+2018_Lee,v01_predict_pair,1,2,2.0816681711721685e-17,2
+2018_Lee,CycDelta_matched_refit,1,2,0.0,2
+2018_Lee,ncAA_RepDistill_matched_readout,1,2,2.7755575615628914e-17,2
+2020_Le Roux,random_site_zero_delta,2,4,2.0816681711721685e-17,4
+2020_Le Roux,train_median_delta,2,4,2.0816681711721685e-17,4
+2020_Le Roux,chem_only,2,4,4.163336342344337e-17,4
+2020_Le Roux,chem_site,2,4,0.0,4
+2020_Le Roux,explicit_edit,2,4,4.163336342344337e-17,4
+2020_Le Roux,extratrees_abs_diff,2,4,4.163336342344337e-17,4
+2020_Le Roux,plain_fusion,2,4,4.163336342344337e-17,4
+2020_Le Roux,v01_predict_pair,2,4,4.163336342344337e-17,4
+2020_Le Roux,CycDelta_matched_refit,2,4,0.0,4
+2020_Le Roux,ncAA_RepDistill_matched_readout,2,4,4.163336342344337e-17,4
+2020_Townsend,random_site_zero_delta,636,1272,1.7763568394002505e-15,1272
+2020_Townsend,train_median_delta,636,1272,1.7763568394002505e-15,1272
+2020_Townsend,chem_only,636,1272,2.220446049250313e-16,1272
+2020_Townsend,chem_site,636,1272,2.220446049250313e-16,1272
+2020_Townsend,explicit_edit,636,1272,2.220446049250313e-16,1272
+2020_Townsend,extratrees_abs_diff,636,1272,2.220446049250313e-16,1272
+2020_Townsend,plain_fusion,636,1272,2.220446049250313e-16,1272
+2020_Townsend,v01_predict_pair,636,1272,2.220446049250313e-16,1272
+2020_Townsend,CycDelta_matched_refit,636,1272,2.220446049250313e-16,1272
+2020_Townsend,ncAA_RepDistill_matched_readout,636,1272,2.220446049250313e-16,1272
+2021_Kelly,random_site_zero_delta,458,916,1.8318679906315083e-15,916
+2021_Kelly,train_median_delta,458,916,1.8318679906315083e-15,916
+2021_Kelly,chem_only,458,916,2.220446049250313e-16,916
+2021_Kelly,chem_site,458,916,4.440892098500626e-16,916
+2021_Kelly,explicit_edit,458,916,2.220446049250313e-16,916
+2021_Kelly,extratrees_abs_diff,458,916,4.440892098500626e-16,916
+2021_Kelly,plain_fusion,458,916,4.440892098500626e-16,916
+2021_Kelly,v01_predict_pair,458,916,4.440892098500626e-16,916
+2021_Kelly,CycDelta_matched_refit,458,916,2.220446049250313e-16,916
+2021_Kelly,ncAA_RepDistill_matched_readout,458,916,4.440892098500626e-16,916

@@ -1,0 +1,85 @@
+{
+  "rdkit": "2026.09.3",
+  "workbook": {
+    "doi": "10.1021/acs.jmedchem.4c01956",
+    "sha256": "0d275e7b1012b47276ca3a007533d3d1c19710456bd8b96fd2e159b8b7902c7a",
+    "b90_triggers": [
+      "inflated_member"
+    ],
+    "sheet": 6,
+    "column": "X",
+    "named_missing_cells": [
+      "X20",
+      "X48"
+    ],
+    "missing_marker": "n/a",
+    "available_strings": 186,
+    "rows_with_target_motif": 0
+  },
+  "secondary": {
+    "doi": "10.1016/j.bbamem.2023.184196",
+    "sha256": "5f23a50103e6d43c9a5cea35b9c96df85207dbccbb0ea115d2664e9eb8af5732",
+    "rows": 58,
+    "unique_ids": 58,
+    "unique_graphs": 58,
+    "description_count": 1,
+    "original_endpoint": "Minus_Log Peff",
+    "standardized_endpoint": "Log Peff",
+    "panels": [
+      {
+        "panel": "secondary_291a395e69ab971024",
+        "parent": "ML46",
+        "variants": [
+          "ML50",
+          "ML51"
+        ]
+      },
+      {
+        "panel": "secondary_43b08c8eba4e2062a6",
+        "parent": "ML47",
+        "variants": [
+          "ML50",
+          "ML53"
+        ]
+      },
+      {
+        "panel": "secondary_a5f70e099045f9c01d",
+        "parent": "ML49",
+        "variants": [
+          "ML55",
+          "ML54",
+          "ML52"
+        ]
+      },
+      {
+        "panel": "secondary_a869d918483bc9a98b",
+        "parent": "ML03",
+        "variants": [
+          "ML42",
+          "ML43"
+        ]
+      },
+      {
+        "panel": "secondary_ac3721b65e136072ac",
+        "parent": "ML48",
+        "variants": [
+          "ML51",
+          "ML53"
+        ]
+      },
+      {
+        "panel": "secondary_f811fb05f6bd9b440a",
+        "parent": "ML06",
+        "variants": [
+          "ML46",
+          "ML47",
+          "ML48"
+        ]
+      }
+    ],
+    "panel_graphs": 14,
+    "panel_backbones": 3,
+    "ml102_in_panels": false
+  },
+  "outcomes_scored": 0
+}

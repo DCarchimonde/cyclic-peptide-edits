@@ -1,0 +1,22 @@
+{
+  "units": [
+    "pair",
+    "backbone"
+  ],
+  "schedule_hashes": {
+    "2020_Townsend": [
+      "ca7da4e3229fe2e8b8339cbf30a3c284cf32c9464c4c2a3308ff4f07618a7545",
+      "f282f45bea595521cc41603817930c4e70791f50b4abd131fdc54ae566479687"
+    ],
+    "2021_Kelly": [
+      "9eeef23c438d05b8c234461e26e1bee6fc3670362f5c4f5baf2406071b9acc2e",
+      "ac1d629d92b8c2fc070abcd886f46a72990d55ea7c7e914ad937e6480c08de1f"
+    ]
+  },
+  "backbone_seed": 2026121498,
+  "threads": 1,
+  "draws": 5000,
+  "cluster_seed": 2026121357,
+  "factorial_code_sha256_lf": "4d011bd5106e8cac8d672e0b922571c71ff800636365eb47dc910fb6abafb769",
+  "source_sha256_lf": "6aac81641aa77b991a80ae1337af026d887561c68b9f5017a16422cecd9d57a6"
+}

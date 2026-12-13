@@ -1,0 +1,102 @@
+{
+  "rdkit": "2026.09.3",
+  "assay_sections": {
+    "doi": "10.1038/s41589-026-02237-7",
+    "workbook_sha256": "3e9810a4c0b037a30703e1acf812b0a60045f29726e3102a9675bd04a48acd74",
+    "sheet": 33,
+    "headings": [
+      "A1",
+      "A4",
+      "A15"
+    ],
+    "panel_a_PAMPA": [
+      "23",
+      "30",
+      "30a"
+    ],
+    "panel_b_Caco2": [
+      "23",
+      "30",
+      "30a"
+    ]
+  },
+  "overlap": {
+    "snapshot_blob": "c8bc06e5e2e79e21d4cd252a58c2cc21b108c508",
+    "mirror_sha256": "af478487cffd11d79d0554662fccff40d4bdba9377d70d9ea6087a46db33db20",
+    "exact_stereo_links": [
+      {
+        "ghosh": "10",
+        "hosono": [
+          "CP1"
+        ],
+        "wang": [
+          "Compound.5"
+        ],
+        "snapshot_records": [
+          "CycPeptMPDB_record:1049",
+          "CycPeptMPDB_record:2456"
+        ]
+      },
+      {
+        "ghosh": "10g",
+        "hosono": [
+          "MP3"
+        ],
+        "wang": [
+          "Compound.6"
+        ],
+        "snapshot_records": [
+          "CycPeptMPDB_record:1050",
+          "CycPeptMPDB_record:2464"
+        ]
+      },
+      {
+        "ghosh": "10h",
+        "hosono": [
+          "MP4"
+        ],
+        "wang": [
+          "Compound.7"
+        ],
+        "snapshot_records": [
+          "CycPeptMPDB_record:1051",
+          "CycPeptMPDB_record:2465"
+        ]
+      },
+      {
+        "ghosh": "10i",
+        "hosono": [
+          "MP5"
+        ],
+        "wang": [],
+        "snapshot_records": [
+          "CycPeptMPDB_record:2466"
+        ]
+      },
+      {
+        "ghosh": "10j",
+        "hosono": [
+          "MP1"
+        ],
+        "wang": [
+          "Compound.8"
+        ],
+        "snapshot_records": [
+          "CycPeptMPDB_record:1052",
+          "CycPeptMPDB_record:2462"
+        ]
+      },
+      {
+        "ghosh": "10k",
+        "hosono": [
+          "MP2"
+        ],
+        "wang": [],
+        "snapshot_records": [
+          "CycPeptMPDB_record:2463"
+        ]
+      }
+    ]
+  },
+  "outcomes_scored": 0
+}

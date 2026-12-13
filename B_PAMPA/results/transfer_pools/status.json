@@ -1,0 +1,14 @@
+{
+  "status": "OK",
+  "replay": 28,
+  "orders": 3200,
+  "sha256_lf": {
+    "budgets.csv": "c56588332d9853e45319bfe6d00f60cca14c6ab6472f47123469555302e8ddbd",
+    "contrasts.csv": "0deb7d2e8d8b88604c7e3201c49f46e17ffc52b6b74dd56d588e842b8689fe8a",
+    "designs.json": "c67796b3d42a456c7438a14d08b4631fee589c7d4bd0655204fb75a879ba9015",
+    "draws.csv": "12dd4c4d62906a7ef55633391e7afc997d4b50127c293f31a2cfb6632b65a9f3",
+    "plan.json": "24caa0c9088256efd85dd166127282f835cceba291c83029babc47fdc40bcee5",
+    "protocols.csv": "ffee4a4948ab50d9cac43fd045f068e8734c1c38192b6a280ae7d633fa592b18",
+    "replay.csv": "38b11cdcb480e3cf55fb98aeca4a453590a66d4b366354d59a56a36dfdda7c4a"
+  }
+}

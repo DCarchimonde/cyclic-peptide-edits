@@ -1,0 +1,12 @@
+{
+  "status": "OK",
+  "replay": 2048,
+  "maximum_error": 9.71445146547012e-17,
+  "sha256_lf": {
+    "contrasts.csv": "cecb5b6a9298687ef2d1f20457f6cdf1a8c5267d89cffc175daba0c7e19716dd",
+    "mixtures.csv": "185f71f7defbe84e8ce00bf4d709c92812d0976757d73f5430806960960b8241",
+    "patterns.csv": "4496242f76844bb3ada64576d7bbf466b5dd1c44360e9882d5ba8a97e2ddd75e",
+    "plan.json": "5293f50dd9fc1639dbb93e309417a390b6f87ca4743e97f577fd4e1e4916b86b",
+    "strata.csv": "f672235f86fdff73df30ec61ce35ec81d3420c611a29992e65f4fc9f2dbebe11"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "OK",
+  "passed": 1,
+  "internal_support": false,
+  "cold_values": 22060,
+  "b103_values": 192,
+  "folds": 200,
+  "parents": 1094,
+  "sha256_lf": {
+    "cold_replay.csv": "ef431cdb3f129070917145c87c7901857e541ce8084a289d422e553d0648c4c1",
+    "contrasts.csv": "00573c96fcd219625505a0e6f96f91e0704f86eff963b3d569e89484d71a5118",
+    "kernel_summary.csv": "e8ec08b96a44682487b1c356550f21625f4fbc575363663e0c061313864766e6",
+    "means.csv": "ec25447e38f2a5d8e348a08b0337c3f021381dd7b876994958cf72bf5f249036",
+    "plan.json": "959fffeccd7783395f3a2e6b4081e67a902249a923daa8408d62375de889f138",
+    "replay.csv": "4f9b7e0e7601d6384b65ac9b445e9199ad28d4f1536e42690e1cf70e019d57c6",
+    "schedules.json": "e1621cae43c9e237a0eed73e6cbcdf48f13f825a7ee4a5affd38d2dccca46644"
+  }
+}

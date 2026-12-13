@@ -1,5 +1,7 @@
 # 在 PyCharm 运行 B 线
 
+**[B93–B112 复现说明](REFERENCE_RESULTS.md)**　仅核对实验文件可直接运行 `python -X utf8 run_reference.py`。PyCharm 的 `B_108_Reference` 复算四个核心实验，结果写入新的 `runs/reference_*` 目录。
+
 在 Anaconda Prompt 的仓库根目录运行 `SETUP_WINDOWS.cmd B`。用 PyCharm 单独打开 `B_PAMPA`，绑定 `B_ENV_OK` 后显示的 Python 3.12 解释器，运行 `B_01_Quick`。以下是从 `B_PAMPA` 目录手动安装和运行同一个 CPU 环境的等价命令。
 
 ```bat

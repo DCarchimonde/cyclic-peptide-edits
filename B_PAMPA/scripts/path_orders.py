@@ -24,11 +24,18 @@ PIN = "009ce927d023c23f6d1fe89d76ad7351b4de515b4ac09a60856f594282dbe62f"
 MODEL = "09a898b728f5fa8b53b6095e83586f1d06b6f094d92e3e0c4c2329755f5fac48"
 
 
+# A fresh Linux rebuild also reproduced the archived B89 table byte-for-byte
+# after normalizing line endings. Retain the original Windows pin separately.
+LINUX_PIN = "6fade4b615fe112ffc9971535f54e5477a1bac8a625c1ebce4667b5fb98e8839"
+LINUX_MODEL = "cbaee90feec088858cbea2c8a98e55bf1c70bf5792fc9f086889270b26ba5d61"
+
+
 def prior():
     for p in sorted((base.ROOT.parent/"runs").glob("transport-experiment_*/transport_plans_local.json"),reverse=True):
         folder = p.parent
         header = folder/fit.REPORTS[1]
-        if split.sha(p)!=PIN or not header.is_file() or split.sha(header)!=MODEL:
+        if not header.is_file() or (split.sha(p),split.sha(header)) not in (
+                (PIN,MODEL),(LINUX_PIN,LINUX_MODEL)):
             continue
         meta = json.loads(header.read_bytes())
         if all((folder/f).is_file() for f in [fit.REPORTS[0],*(fit.path(folder,n) for n in base.SOURCES)]):
@@ -113,7 +120,7 @@ def main(out:Path,threads:int):
                   changed_vs_mean=sum(r["differs_mean"] for r in rows),
                   changed_vs_det=sum(r["differs_det"] for r in rows),max_check=max(r["max_check"] for r in rows))
     split.write(out/REPORTS[1],dict(**result,plans_sha256=split.sha(out/FROZEN),methods=METHODS,
-        core_inputs=base.ARCHIVE,selection_sha256=split.sha(out/REPORTS[0]),prior_sha256=PIN,
+        core_inputs=base.ARCHIVE,selection_sha256=split.sha(out/REPORTS[0]),prior_sha256=split.sha(folder/"transport_plans_local.json"),
         model_sha256=split.sha(folder/fit.REPORTS[1]),width=search.WIDTH,
         note="States count distinct feasible sets summed over folds, shared across policies. "
              "Fixed schedules use ranks conditional on the greedy opening pair. "

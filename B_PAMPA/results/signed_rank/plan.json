@@ -1,0 +1,34 @@
+{
+  "primary": "signed_rank",
+  "arms": [
+    "original_greedy_raw",
+    "original_exchange_raw",
+    "undirected_exchange_raw",
+    "undirected_exchange_sign",
+    "signed_rank",
+    "median_clip",
+    "pair_normalized"
+  ],
+  "controls": [
+    "original_greedy_raw",
+    "original_exchange_raw"
+  ],
+  "question": "Does keeping ordinal contrast magnitudes improve the expected loss under variable availability?",
+  "estimand": "Average over all 256 subsets of missing high-use backbones, then compare to both historical KRR designs on the same pools.",
+  "rule": "All four estimates below -1e-7 with negative upper protocol limit and negative equal protocol and backbone differences.",
+  "sensitivity": "Report intact and all-absent separately alongside sign-only, raw and two bounded transforms.",
+  "selection": "Development analysis motivated by B100 and B103. Uniform pattern weights correspond to independent 50% unavailability among these eight only.",
+  "code_lf": "ebe752db0d7ea8bad35f205929da9c0582e1c4377d10211074e14576852b9615",
+  "seed": 2026121357,
+  "inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "prior_orders": {
+    "2020_Townsend": "d6b70998cb92f991d676cb57c9a82bf8a2fc62ae780d6b3ce7116040727bb865",
+    "2021_Kelly": "8fb6656e72e12fe03371488bf8d188a72e2f262f861136c1c70f5ac5bf1ea57b"
+  },
+  "draws": 5000
+}

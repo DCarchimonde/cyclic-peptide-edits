@@ -1,0 +1,62 @@
+{
+  "primary": "B103 sign exchange minus B103 sign random at 32 uniformly drawn eligible backbones.",
+  "required": "Negative integrated regret below -1e-7, negative upper protocol limit and both negative equal-cluster means, in both studies.",
+  "schedules": {
+    "2020_Townsend": {
+      "purchases": "0143e48abb26aa9febe4fed9aa2bc51d0564da9ee5ebb208d84a8a1b618e4904",
+      "availability": "8d7ef98120303c33f7294a207d14706959229c0e8eb94f40e967e4d07a2ea018"
+    },
+    "2021_Kelly": {
+      "purchases": "e06222fe4d8b54a53c1fdf5483db17ca687a705945988ed63b62689446b43a46",
+      "availability": "ce75999f8dafbb41befdad21f0195cb5d123d9af5ee772bf1dbbb3a78eaa46fb"
+    }
+  },
+  "stream_seed": 2026121346,
+  "seed": 20261214105,
+  "repeats": 16,
+  "streams": 32,
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "sizes": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "arms": [
+    "undirected_exchange_sign",
+    "undirected_random_sign",
+    "original_exchange_raw",
+    "original_greedy_raw"
+  ],
+  "source_blobs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "reference_sha256_lf": {
+    "curves": "e33a5e81e0967ec2310ad24b7566cf0b4bf3da553c4513ef1dac06224267c841",
+    "means": "3855bd1dbf802e69eb20572d0ebcd003bebeba1525d37e6851816bf1b60ac0a5"
+  },
+  "curves": "2 to 16 paid variant measurements in each fold",
+  "code_sha256_lf": {
+    "pool_size.py": "740b3c5349d7abb12d468f51347c08ae0eff2ef7e5f575442c3e2a32cbc204b4",
+    "reference_context.py": "108e3cf212a889ea4db40df939b6ae976c56fe6ebf25e1da1d66d54b42bee76a",
+    "ring_context.py": "ad477e02fecd2c69ae015e384aeed0a7c19d396726a762f1f532c9ac4640610f",
+    "ring_context_controls.py": "fd4af7b15595eeb477a059ea48b296ef33b99fdac5d0aff617ac663eaa69264f",
+    "support_design.py": "eb25524e899e91421c897d42b705572a7beea63d8d1456e6f82170d2afe3877e",
+    "heldout_design.py": "60c5b9e7bcebe795f2d73d17ff210dec42fa832c03fc5badc3d875f361e93490",
+    "reference_stability.py": "43b21da3285066dd1c0c09b87eb446dbf26da05dcc1a221af0d0fd91fdb70d23",
+    "decision_compare.py": "3c3e609581bc9dca72bbdab105b550f8791a9c0fa9612574f8f48d783a93f257",
+    "paired_budget.py": "f4ca01dd4cf01bb2611fcb885d299e1195fe2e3ebafa2b6b73b017d4279cf6e6"
+  }
+}

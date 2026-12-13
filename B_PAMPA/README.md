@@ -1,5 +1,9 @@
 # 环肽主链 N-甲基化的位点选择
 
+**[B93–B112 实验总览与中文导读](REFERENCE_RESULTS.md)** · [方法与公式](REFERENCE_METHODS.md) · [早期实验回顾](HISTORY.md)
+
+在 32 个可用参照骨架中选取同样的分子，保留全部实测差值。加入以候选位点为中心的环上状态后，Townsend 和 Kelly 的首选损失分别下降 0.01328 和 0.01327。下文的早期固定测试使用不同的母体范围和测量预算。
+
 在 PyCharm 或 Anaconda Prompt 运行本工程，见 [本地启动说明](LOCAL_RUN.md)。
 
 把一个主链酰胺氮甲基化后，环肽的被动通透性会改变多少？同一母体若有多个可选位点，优先测哪个？本仓库从 CycPeptMPDB 的 PAMPA 数据重建这两个决策。原 v0.1.0 绝对值基线在 `results/legacy/` 中提供逐行复核。

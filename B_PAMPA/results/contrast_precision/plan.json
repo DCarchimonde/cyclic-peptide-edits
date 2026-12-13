@@ -1,0 +1,110 @@
+{
+  "primary": "greedy_plus_state_p0",
+  "controls": [
+    "greedy_full_p1",
+    "exchange_full_p1"
+  ],
+  "question": "Can direction alone and a site-centered state channel improve the original greedy D-opt readout?",
+  "selection": "Development follow-up motivated by B98 sign and B99 state results on the same studies.",
+  "rule": "Four integrated differences below -1e-7 with negative upper protocol limit and negative equal-cluster effects.",
+  "powers": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "methods": [
+    "greedy_full_p0",
+    "greedy_full_p0.25",
+    "greedy_full_p0.5",
+    "greedy_full_p0.75",
+    "greedy_full_p1",
+    "greedy_plus_state_p0",
+    "greedy_plus_state_p0.25",
+    "greedy_plus_state_p0.5",
+    "greedy_plus_state_p0.75",
+    "greedy_plus_state_p1",
+    "exchange_full_p0",
+    "exchange_full_p0.25",
+    "exchange_full_p0.5",
+    "exchange_full_p0.75",
+    "exchange_full_p1",
+    "exchange_plus_state_p0",
+    "exchange_plus_state_p0.25",
+    "exchange_plus_state_p0.5",
+    "exchange_plus_state_p0.75",
+    "exchange_plus_state_p1"
+  ],
+  "seed": 2026121357,
+  "contrasts": [
+    [
+      "greedy_plus_state_p0",
+      "greedy_full_p1"
+    ],
+    [
+      "greedy_plus_state_p0",
+      "exchange_full_p1"
+    ],
+    [
+      "greedy_plus_state_p0",
+      "greedy_full_p0"
+    ],
+    [
+      "greedy_plus_state_p1",
+      "greedy_full_p1"
+    ],
+    [
+      "greedy_full_p0",
+      "greedy_full_p1"
+    ],
+    [
+      "greedy_plus_state_p0",
+      "greedy_plus_state_p1"
+    ],
+    [
+      "exchange_plus_state_p0",
+      "exchange_full_p0"
+    ],
+    [
+      "exchange_plus_state_p1",
+      "exchange_full_p1"
+    ],
+    [
+      "exchange_full_p0",
+      "exchange_full_p1"
+    ],
+    [
+      "exchange_plus_state_p0",
+      "exchange_plus_state_p1"
+    ],
+    [
+      "exchange_plus_state_p0",
+      "greedy_full_p1"
+    ],
+    [
+      "exchange_plus_state_p0",
+      "exchange_full_p1"
+    ]
+  ],
+  "inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "hashes_lf": {
+    "contrast_precision.py": "341f3899a70f5b0e8935dab66f8876f2eb7163b09499b7d9ad4e37c88104971a",
+    "ring_context.py": "ad477e02fecd2c69ae015e384aeed0a7c19d396726a762f1f532c9ac4640610f"
+  }
+}

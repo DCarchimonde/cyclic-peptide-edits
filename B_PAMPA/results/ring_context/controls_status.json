@@ -1,0 +1,22 @@
+{
+  "status": "OK",
+  "replays": 144,
+  "structural_summary": {
+    "2020_Townsend": {
+      "unique_states": 36,
+      "most_frequent_state_size": 79,
+      "identical_within_parent": 0
+    },
+    "2021_Kelly": {
+      "unique_states": 72,
+      "most_frequent_state_size": 69,
+      "identical_within_parent": 0
+    }
+  },
+  "sha256_lf": {
+    "controls_intervals.csv": "07cca86b16498f59df0063c14ed5a5412742c188be6072ee1e060c7e8859ec62",
+    "controls_permutations.csv": "4c1ab5e384838a9252313cfbe5c8661b8c48ab88115986114b99ff6081658a67",
+    "controls_plan.json": "19e62b71deab604ce3f5cebc7fad9966a673279bf73f973284b4a126a9931695",
+    "controls_replay.csv": "7199cbce7bb34382ebf7795055cc3e79714c737be0ec9fbf633f79320ab131db"
+  }
+}

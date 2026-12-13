@@ -1,0 +1,188 @@
+{
+  "doi": "10.1021/acs.jmedchem.4c01956",
+  "version": "PMC11571107.1",
+  "file": "jm4c01956_si_002.xlsx",
+  "expected_bytes": 16689278,
+  "expected_sha256": "0d275e7b1012b47276ca3a007533d3d1c19710456bd8b96fd2e159b8b7902c7a",
+  "expected_md5": "73ec38abc406257a39c97d9765ec94aa",
+  "verified": true,
+  "limits": {
+    "index_bytes": 8388608,
+    "xml_part_bytes": 201326592,
+    "xml_all_passes_bytes": 671088640,
+    "xml_seconds": 300,
+    "sheets": 128,
+    "depth": 96,
+    "elements": 16000000,
+    "selected_cells": 150000,
+    "cells_per_pass": 50000,
+    "literals": 8000,
+    "heading_rows": 24,
+    "network_seconds": 75
+  },
+  "reference_lists": [
+    "mirror",
+    "snapshot"
+  ],
+  "rdkit": "2026.09.3",
+  "xml": {
+    "bytes": 157978828,
+    "visits": [
+      {
+        "part": "xl/workbook.xml",
+        "declared": 3235,
+        "read": 3235
+      },
+      {
+        "part": "xl/_rels/workbook.xml.rels",
+        "declared": 2392,
+        "read": 2392
+      },
+      {
+        "part": "xl/worksheets/sheet1.xml",
+        "declared": 9206,
+        "read": 9206
+      },
+      {
+        "part": "xl/worksheets/sheet2.xml",
+        "declared": 8030,
+        "read": 8030
+      },
+      {
+        "part": "xl/worksheets/sheet3.xml",
+        "declared": 28146,
+        "read": 28146
+      },
+      {
+        "part": "xl/worksheets/sheet4.xml",
+        "declared": 155209541,
+        "read": 155209541
+      },
+      {
+        "part": "xl/worksheets/sheet5.xml",
+        "declared": 79176,
+        "read": 79176
+      },
+      {
+        "part": "xl/worksheets/sheet6.xml",
+        "declared": 350970,
+        "read": 350970
+      },
+      {
+        "part": "xl/worksheets/sheet7.xml",
+        "declared": 119733,
+        "read": 119733
+      },
+      {
+        "part": "xl/worksheets/sheet8.xml",
+        "declared": 53483,
+        "read": 53483
+      },
+      {
+        "part": "xl/worksheets/sheet9.xml",
+        "declared": 221850,
+        "read": 221850
+      },
+      {
+        "part": "xl/worksheets/sheet10.xml",
+        "declared": 358686,
+        "read": 358686
+      },
+      {
+        "part": "xl/worksheets/sheet11.xml",
+        "declared": 72124,
+        "read": 72124
+      },
+      {
+        "part": "xl/worksheets/sheet12.xml",
+        "declared": 20432,
+        "read": 20432
+      },
+      {
+        "part": "xl/sharedStrings.xml",
+        "declared": 108200,
+        "read": 108200
+      },
+      {
+        "part": "xl/worksheets/sheet3.xml",
+        "declared": 28146,
+        "read": 28146
+      },
+      {
+        "part": "xl/worksheets/sheet6.xml",
+        "declared": 350970,
+        "read": 350970
+      },
+      {
+        "part": "xl/worksheets/sheet7.xml",
+        "declared": 119733,
+        "read": 119733
+      },
+      {
+        "part": "xl/worksheets/sheet8.xml",
+        "declared": 53483,
+        "read": 53483
+      },
+      {
+        "part": "xl/worksheets/sheet9.xml",
+        "declared": 221850,
+        "read": 221850
+      },
+      {
+        "part": "xl/worksheets/sheet10.xml",
+        "declared": 358686,
+        "read": 358686
+      },
+      {
+        "part": "xl/worksheets/sheet11.xml",
+        "declared": 72124,
+        "read": 72124
+      },
+      {
+        "part": "xl/worksheets/sheet12.xml",
+        "declared": 20432,
+        "read": 20432
+      },
+      {
+        "part": "xl/sharedStrings.xml",
+        "declared": 108200,
+        "read": 108200
+      }
+    ],
+    "selected_cells": 1814,
+    "literals": 563,
+    "elements": 5365156
+  },
+  "stage": "screen",
+  "received_bytes": 16689278,
+  "sha256": "0d275e7b1012b47276ca3a007533d3d1c19710456bd8b96fd2e159b8b7902c7a",
+  "md5": "73ec38abc406257a39c97d9765ec94aa",
+  "archive": {
+    "entries": 37,
+    "duplicate_names": 0,
+    "declared_total": 157210948,
+    "declared_max": 155209541,
+    "encrypted": 0,
+    "other_methods": 0,
+    "media": 2,
+    "image_files": 2,
+    "drawings": 2,
+    "embedded": 0,
+    "b90_triggers": [
+      "inflated_member"
+    ]
+  },
+  "status": "REVIEW",
+  "reason": "incomplete_column",
+  "sheets": 12,
+  "screens": 8,
+  "explicit": 0,
+  "inferred_only": 0,
+  "validated_panels": 0,
+  "labels_unlocked": false,
+  "report_sha256": {
+    "book26_sheets.csv": "d8053a7ca8f7706eee97f9b2ce73f094fb5be6e4f81ccea167f8a83eec31a8f5",
+    "book26_groups.csv": "90faf64bee57de4fa0a67e10296de0f989300660c4300d31928e05bef4fc971b"
+  },
+  "scope": "Only the B90 #26 workbook. No recheck of the CSV or #27. OK marks technical completion. Markers use sheet titles and fixed words in the first 24 rows. Media, drawings, embedded objects and ID headings are clues only. They do not establish molecular identities. A missing named SMILES column does not exclude structures elsewhere. Each named column is screened separately by reversible single N-methyl edits. Reference checks cover full and demethylated structures with and without stereo. Counts can overlap across columns. No assay values, provenance decisions or validation."
+}

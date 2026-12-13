@@ -1,0 +1,11 @@
+{
+  "status": "OK",
+  "replay": 96,
+  "max_error": 1.8388068845354155e-16,
+  "sha256": {
+    "marginals.csv": "a8e0b31d02c748144559813ca795be713e1822d6413714e63769015809eaffbb",
+    "plan.json": "37829c1351a0f7cf1f3e51be99d32674ac02dc2db36dfef46409f1e5bb4e50fc",
+    "subsets.csv": "462c4b9e7f7e8b3feddd3d4cb33eb6ede0cceca4ff0390b1e6ed4b62f77ba8ff",
+    "summary.csv": "706891a6dfa5dc3ffb9946090653bab26cf51c4aaea5f5d0277dbff2996084ff"
+  }
+}

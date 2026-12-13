@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "checks": {
+    "2020_Townsend": {
+      "d_opt_binary": {
+        "delta": 0.04110406839622641,
+        "upper": 0.05796675080513781,
+        "equal_protocol": 0.03404569201266078,
+        "equal_backbone": 0.03162954161787665,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.04435642688679247,
+        "upper": 0.06259812510443247,
+        "equal_protocol": 0.032416032614879305,
+        "equal_backbone": 0.03167126073380175,
+        "support": false
+      }
+    },
+    "2021_Kelly": {
+      "d_opt_binary": {
+        "delta": -0.004429312227074233,
+        "upper": 0.018500211340550646,
+        "equal_protocol": 0.0142227285561399,
+        "equal_backbone": 0.01185359993516244,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.002957696506550217,
+        "upper": 0.02173623774509804,
+        "equal_protocol": 0.017384851676761796,
+        "equal_backbone": 0.01802914557008307,
+        "support": false
+      }
+    }
+  },
+  "passed": 0,
+  "internal_support": false,
+  "replays": 96,
+  "max_projection_error": {
+    "2020_Townsend": 3.3306690738754696e-16,
+    "2021_Kelly": 3.3306690738754696e-16
+  },
+  "parents": 1094,
+  "sha256_lf": {
+    "decoder_inputs.json": "5e8fdf7c631f1709fa1ea8c0cdb718ab7e8ec3134b0d3c067d5c82c8ee9aea80",
+    "decoder_intervals.csv": "765a3fb1853e413aa40e01232692987f1ad93b228603a23c7f53117ab49d5ab9",
+    "decoder_means.csv": "768cc0ca87d3141873ea03f5a7f8d9e6c73c18a242c33ab92e7c5f77a8f2b7cb",
+    "decoder_plan.json": "644f6f47fb4aab094e1bfa52c88c5a1ac00038c4d89277a3658658ed86a5afec",
+    "decoder_replay.csv": "512b541c2d8bafc63cd1c8b58bdae96d654eff5fb687707ef81b95babca00b45"
+  }
+}

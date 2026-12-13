@@ -1,0 +1,14 @@
+{
+  "basis": "Exploratory response to the joint top-eight reversal in Kelly.",
+  "subset_size": 8,
+  "subsets": 256,
+  "baseline_lf": "7a390358fbfaaf0d83062acf4f71377e40e7e43097463773838c49dd43a234b3",
+  "hashes": {
+    "2020_Townsend": "d6b70998cb92f991d676cb57c9a82bf8a2fc62ae780d6b3ce7116040727bb865",
+    "2021_Kelly": "8fb6656e72e12fe03371488bf8d188a72e2f262f861136c1c70f5ac5bf1ea57b"
+  },
+  "source_lf": {
+    "reference_stability_subsets.py": "432eac30ad96569d531cfaf178819b9ae7a47989eebe4107fd24d54c78f0ef79",
+    "reference_stability.py": "43b21da3285066dd1c0c09b87eb446dbf26da05dcc1a221af0d0fd91fdb70d23"
+  }
+}

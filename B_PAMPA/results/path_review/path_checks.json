@@ -1,0 +1,26 @@
+{
+  "status": "OK",
+  "checks": 18,
+  "passed": 18,
+  "tests": {
+    "joint_None": true,
+    "geometry_None": true,
+    "mean_None": true,
+    "utility_None": true,
+    "volume_None": true,
+    "joint_0": true,
+    "geometry_0": true,
+    "mean_0": true,
+    "utility_0": true,
+    "volume_0": true,
+    "joint_3": true,
+    "geometry_3": true,
+    "mean_3": true,
+    "utility_3": true,
+    "volume_3": true,
+    "ties": true,
+    "constant": true,
+    "monotonic": true
+  },
+  "seed": 93017
+}

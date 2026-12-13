@@ -1,0 +1,12 @@
+{
+  "status": "OK",
+  "matched_hashes": 4,
+  "replay": 88,
+  "sha256_lf": {
+    "budgets.csv": "435b86baf17e2756f56aa8e8cdd7593d67775168c4983c67ea486b15b06d155e",
+    "plan.json": "237d5cd56c571de6ab9db5fc35fae68a91c14bf643f06fd545373b45ac1f534f",
+    "protocols.csv": "c39dd89da9fee14ff5fbe39668866b4a875fef3bc676ee5c1c9c9b2de2d5f33f",
+    "replay.csv": "a5aa6fd26197ab5fb88ef68beec43221128be2316169ccf68040d035d66de44b",
+    "summary.csv": "ec0937383b96aca5a5795ccfde251411e766955afad85d69d46ec9d2fc5cadae"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "choice_orders": {
+    "status": "OK",
+    "folds": 200,
+    "policies": 39,
+    "budget": 16,
+    "max_error": 2.220446049250313e-16,
+    "different_dopt": 200
+  },
+  "B55_crlf": "64a7f79d60758fbc51a8a500cdc1582b8d3afb2dd648aa870452d91827f3e46f",
+  "exchange_orders": {
+    "status": "OK",
+    "folds": 200,
+    "controls_reused": true,
+    "arms": 8,
+    "changed": 200,
+    "min_retained": 0.9900032281445663,
+    "min_omission_gain": 0.016069083110713034
+  },
+  "B63_crlf": "fc711ce29af5e5f197b6b4c4fab7e66c9a3be7c1acfbdc561d5ed6653eda59e8",
+  "pilot_value": {
+    "status": "OK",
+    "passed": 11,
+    "checks": 11
+  },
+  "pilot_orders": {
+    "status": "OK",
+    "folds": 200,
+    "actions": 6110,
+    "eligible": 3759,
+    "changed_from_blind": 64,
+    "changed_from_greedy": 200,
+    "replicate_agreement": 194
+  },
+  "B80_crlf": "0007e0272e289a203b06e989f5edcc78b16fd29b71a31249003166bafa75bf9b",
+  "transport_search": {
+    "status": "OK",
+    "passed": 12,
+    "checks": 12
+  },
+  "transport_moments": {
+    "status": "OK",
+    "directions": 2,
+    "examples": 648228
+  },
+  "transport_orders": {
+    "status": "OK",
+    "folds": 200,
+    "states": 3647338,
+    "changed_vs_det": 200,
+    "max_check": 8.881784197001252e-16
+  },
+  "transport_readout": {
+    "status": "OK",
+    "verifications": 192,
+    "parents": 1094,
+    "lower_greedy": 1,
+    "lower_exchange": 0,
+    "lower_dp": 1,
+    "lower_volume": 1,
+    "internal_support": false,
+    "stronger_support": false,
+    "transfer_support": false
+  },
+  "B88_crlf": "009ce927d023c23f6d1fe89d76ad7351b4de515b4ac09a60856f594282dbe62f",
+  "B89_effects_lf": "c580840f5efe4764b6540dffdbd0e538bb8e7b0f360b7e34ede07e203df0cc7d",
+  "B87_status": "cbaee90feec088858cbea2c8a98e55bf1c70bf5792fc9f086889270b26ba5d61",
+  "path_search": {
+    "status": "OK",
+    "checks": 18,
+    "passed": 18
+  },
+  "path_orders": {
+    "status": "OK",
+    "folds": 200,
+    "states": 729161,
+    "changed_vs_mean": 105,
+    "changed_vs_det": 200,
+    "max_check": 7.105427357601002e-15
+  },
+  "path_readout": {
+    "status": "OK",
+    "verifications": 192,
+    "parents": 1094,
+    "lower_greedy": 1,
+    "lower_exchange": 0,
+    "lower_dp": 1,
+    "lower_volume": 1,
+    "supported_primary": 0,
+    "internal_support": false,
+    "stronger_support": false,
+    "transfer_support": false
+  },
+  "path_audit": {
+    "status": "OK",
+    "folds": 200,
+    "replayed": 2000
+  }
+}

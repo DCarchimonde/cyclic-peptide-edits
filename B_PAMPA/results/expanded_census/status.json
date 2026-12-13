@@ -1,0 +1,14 @@
+{
+  "status": "OK",
+  "replay_b98": 288,
+  "replay_b103": 48,
+  "parents": 1103,
+  "additions": 9,
+  "sha256_lf": {
+    "changes.csv": "a86d6692c1b33383e2db2237ee682b2871d19bc03f5881d06e44b6ba4ee8066d",
+    "contrasts.csv": "98b901309e3f36bdfd842f841b0fdafd2e16290c06d6d25e7a53e0c660bfe977",
+    "coverage.csv": "eab13bcc8749de51815a560c9170769d1becf92e62ff607a42e2ac97e8128374",
+    "means.csv": "f491c1bddbfebd1b6bca6a40d845d5158b71d8ad18c8b86fbf6a9cfc25f27c1a",
+    "plan.json": "9efa646679816d6777d461a260d4ffa071e83af88faca93579e9c70654d16070"
+  }
+}

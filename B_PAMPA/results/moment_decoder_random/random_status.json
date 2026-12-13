@@ -1,0 +1,36 @@
+{
+  "status": "OK",
+  "post_readout": true,
+  "streams": 32,
+  "replays": 96,
+  "draws": 5000,
+  "seed": 2026121357,
+  "inputs": {
+    "models": {
+      "2020_Townsend": {
+        "donor": "2021_Kelly",
+        "sha256": "82186ead1073de35bf8dfeca43ac002872ca2bd4e2a1edfa765fa7b7ea43e224",
+        "folds": 100,
+        "rows": 806,
+        "columns": 551,
+        "content_sha256": "446c50fcdd3b6c9512bda2b53774276692b93366d66157a97966955189fb6af9"
+      },
+      "2021_Kelly": {
+        "donor": "2020_Townsend",
+        "sha256": "3f24ada7ee337ccf728520a7b247f06a41539a10c9fb1b36f13458ad3c08bc27",
+        "folds": 100,
+        "rows": 588,
+        "columns": 399,
+        "content_sha256": "dea0ce1ebdc1f13119c136df5ff2aefa70f6c911472de0deb7a86e96fc821d3d"
+      }
+    },
+    "training_lf_sha256": "c16643a18eaa291ea1730d5312da05ed217a62318e3d87c17a28d11778dbe970",
+    "sklearn_fit": "1.8.0"
+  },
+  "sha256_lf": {
+    "moment_decoder_random.py": "b1da29ef26e654fb5555256f2616a33e7a5a9dfa1bbaaa20838e901e19a05b7f",
+    "moment_decoder.py": "58488518aeeb9722c0ab573fa3df47628bf6b9c0530149882f2db5b839f196d4",
+    "means.csv": "dee8312fb86b3179d3e82263c15ca87481857f8fe37eddbf2d8db78b82e19a40",
+    "random_contrasts.csv": "045e96aedc8d5eb04a2834c7329061960b1cfc7665191327627811d7d342ab2e"
+  }
+}

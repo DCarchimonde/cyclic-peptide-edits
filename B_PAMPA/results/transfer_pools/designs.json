@@ -1,0 +1,24 @@
+[
+  {
+    "target": "2020_Townsend",
+    "donor": "2021_Kelly",
+    "parents": 636,
+    "protocols": 36,
+    "donor_menus": 399,
+    "donor_backbones": 177,
+    "scheduled": 1600,
+    "distinct_orders": 1600,
+    "sha256": "fdf8f86ba8467cf985d510f923814ed63fe6f25358d3e1ad769590ae7b2a8ee9"
+  },
+  {
+    "target": "2021_Kelly",
+    "donor": "2020_Townsend",
+    "parents": 458,
+    "protocols": 19,
+    "donor_menus": 551,
+    "donor_backbones": 295,
+    "scheduled": 1600,
+    "distinct_orders": 1600,
+    "sha256": "cab39f63a6182364594a14a7fa206b88e269c814572d0df3d39beb85c509a33f"
+  }
+]

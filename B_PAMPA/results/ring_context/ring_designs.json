@@ -1,0 +1,18 @@
+{
+  "2020_Townsend": {
+    "options": 1357,
+    "reserialized": 1357,
+    "unique_contexts": 1357,
+    "folds": 100,
+    "mean_shared_pairs": 0.42,
+    "schedules_sha256": "9fc0262a4c5fea36f4e6a734cad24edbe29fa2a866257967b0dd3bf4041ebfcd"
+  },
+  "2021_Kelly": {
+    "options": 979,
+    "reserialized": 979,
+    "unique_contexts": 661,
+    "folds": 100,
+    "mean_shared_pairs": 1.2,
+    "schedules_sha256": "601070c29482ae993a69e95cd1c7eec2c8b7dd7c83fbf6c040073a911e03879e"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "OK",
+  "replay": 306,
+  "matched_design_hashes": 4,
+  "passed": 2,
+  "joint_support": true,
+  "sha256_lf": {
+    "contrasts.csv": "41e2e9ea1158cc0420710c4cdf3cb531299d7ecfa5ea32aa94bdfcd3b22b93a4",
+    "draws.csv": "98e32ed8f93078502641dee2cdf997d12ec8d3431aea712618b99c5777ebb909",
+    "exposure.csv": "cb29294ca7060eaef5a2d1ada368c2fbfa90660a732356213355de4556879c06",
+    "means.csv": "8522915bf66633a6b5b143995151c13b5d5fbccbd191212f4a06b73499f5ffaa",
+    "plan.json": "c58b75318b47ea271310f3fd7559607afb36ee92d668fe4f24ac9c8af97aab38",
+    "replay.csv": "a23971ca56a915d6ce4ea9010ee338fd30bbd5c8b67359acb304fa118fd8de53"
+  }
+}

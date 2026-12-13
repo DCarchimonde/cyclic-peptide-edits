@@ -1,0 +1,43 @@
+{
+  "primary": "(within mixture - original) - (cross mixture - original)",
+  "source": "Within minus cross, holding each quantitative decoder fixed.",
+  "seed": 20261214105,
+  "bootstrap_seed": 2026121357,
+  "bootstrap_draws": 5000,
+  "draws": 16,
+  "available": 32,
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "references_lf": {
+    "pool_factorial/contrasts.csv": "41e2e9ea1158cc0420710c4cdf3cb531299d7ecfa5ea32aa94bdfcd3b22b93a4",
+    "pool_factorial/means.csv": "8522915bf66633a6b5b143995151c13b5d5fbccbd191212f4a06b73499f5ffaa",
+    "pool_factorial/draws.csv": "98e32ed8f93078502641dee2cdf997d12ec8d3431aea712618b99c5777ebb909",
+    "query_heterogeneity/protocols.csv": "c39dd89da9fee14ff5fbe39668866b4a875fef3bc676ee5c1c9c9b2de2d5f33f",
+    "cross_study/designs.json": "4148474f6cac75d38791d9ff2ccf17f6552f6c6b8e69e6f07a30e7f2cd39cb42"
+  },
+  "code_lf": {
+    "transfer_pools.py": "d0a74d91c2e3a6b80135ff3de1ce0f3e4afc3ba80a2b5518b4381ebe09f0e1df",
+    "pool_size.py": "740b3c5349d7abb12d468f51347c08ae0eff2ef7e5f575442c3e2a32cbc204b4",
+    "reference_stability.py": "43b21da3285066dd1c0c09b87eb446dbf26da05dcc1a221af0d0fd91fdb70d23",
+    "ring_context.py": "ad477e02fecd2c69ae015e384aeed0a7c19d396726a762f1f532c9ac4640610f",
+    "ring_context_controls.py": "fd4af7b15595eeb477a059ea48b296ef33b99fdac5d0aff617ac663eaa69264f",
+    "policy_history.py": "cd87b9906b74bd767acfe46c6655a4cd0ae47dee9daa1374f2d905f735921940",
+    "heldout_design.py": "60c5b9e7bcebe795f2d73d17ff210dec42fa832c03fc5badc3d875f361e93490",
+    "cross_study.py": "7916d9cf98399ba1ab6a3b9f6b9932e1227583e287581014a9df3a1c73a31d67",
+    "decision_compare.py": "3c3e609581bc9dca72bbdab105b550f8791a9c0fa9612574f8f48d783a93f257"
+  }
+}

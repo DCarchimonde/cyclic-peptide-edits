@@ -1,0 +1,10 @@
+# Python 3.12, CPU. The numerical experiments run offline from tracked data.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+rdkit==2026.9.3
+threadpoolctl==3.6.0
+joblib==1.5.3
+# Figure export
+matplotlib==3.10.8

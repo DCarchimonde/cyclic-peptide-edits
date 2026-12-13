@@ -1,0 +1,59 @@
+{
+  "orders": "d_opt_exchange",
+  "candidate": [
+    "undirected",
+    "zero_prior_sign"
+  ],
+  "primary_controls": [
+    [
+      "undirected",
+      "CycDelta_matched_refit"
+    ],
+    [
+      "undirected",
+      "ncAA_RepDistill_matched_readout"
+    ]
+  ],
+  "rule": "Integrated regret delta below -1e-7, negative upper 95% protocol limit and negative equal protocol and backbone effects across all four comparisons.",
+  "priors": [
+    "random_site_zero_delta",
+    "train_median_delta",
+    "chem_only",
+    "chem_site",
+    "explicit_edit",
+    "extratrees_abs_diff",
+    "plain_fusion",
+    "v01_predict_pair",
+    "CycDelta_matched_refit",
+    "ncAA_RepDistill_matched_readout"
+  ],
+  "kernels": [
+    "original",
+    "undirected"
+  ],
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "post_readout": "Average paired effects across PRIORS[2:] within each parent before cluster reweighting.",
+  "draws": 5000,
+  "seed": 2026121357,
+  "blobs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc",
+    "references_series/ncaa/matched_outer_predictions.csv": "fb5ab7116efe7d743dd8c4aec0128e6e4dcb1630"
+  },
+  "code_lf": "37a524daca583e65be35343c69541b13e9655d3e3be451519a804b7d26d2ef84",
+  "b103": {
+    "curves.csv": "e33a5e81e0967ec2310ad24b7566cf0b4bf3da553c4513ef1dac06224267c841",
+    "schedules.json": "d400b30b40c820a547579fb99595f4849271ad83a1beeae3d279380855468813"
+  }
+}

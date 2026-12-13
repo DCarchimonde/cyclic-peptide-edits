@@ -1,0 +1,55 @@
+{
+  "candidate": "undirected_exchange_sign",
+  "controls": [
+    "original_greedy_raw",
+    "original_exchange_raw"
+  ],
+  "comparison": "Integrated regret with all references available. Require four negative deltas below -1e-7, negative upper protocol limits and negative equal protocol and backbone effects.",
+  "sensitivity": "Rerank both D-opt methods after removing the top 1, 2, 4, 8 by B100 prefix use. Preserve random streams and query membership.",
+  "development": "Motivated by B99b symmetry, B100 deletion sensitivity and B102 ordinal decoding.",
+  "arms": [
+    "original_greedy_raw",
+    "original_greedy_sign",
+    "original_exchange_raw",
+    "original_exchange_sign",
+    "original_random_raw",
+    "original_random_sign",
+    "state_mix_greedy_raw",
+    "state_mix_greedy_sign",
+    "state_mix_exchange_raw",
+    "state_mix_exchange_sign",
+    "state_mix_random_raw",
+    "state_mix_random_sign",
+    "undirected_greedy_raw",
+    "undirected_greedy_sign",
+    "undirected_exchange_raw",
+    "undirected_exchange_sign",
+    "undirected_random_raw",
+    "undirected_random_sign"
+  ],
+  "inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "seed": 2026121357,
+  "code_lf": {
+    "value_factorial.py": "4d011bd5106e8cac8d672e0b922571c71ff800636365eb47dc910fb6abafb769",
+    "ring_context.py": "ad477e02fecd2c69ae015e384aeed0a7c19d396726a762f1f532c9ac4640610f",
+    "ring_context_controls.py": "fd4af7b15595eeb477a059ea48b296ef33b99fdac5d0aff617ac663eaa69264f",
+    "reference_stability.py": "43b21da3285066dd1c0c09b87eb446dbf26da05dcc1a221af0d0fd91fdb70d23",
+    "contrast_precision.py": "341f3899a70f5b0e8935dab66f8876f2eb7163b09499b7d9ad4e37c88104971a"
+  },
+  "self_lf": "108e3cf212a889ea4db40df939b6ae976c56fe6ebf25e1da1d66d54b42bee76a"
+}

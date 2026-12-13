@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "folds": 200,
+  "replayed": 2000,
+  "plan_sha256": "c81008a60a02e1daa40d44deafc66daf4e105b825e26b678582d40ea27327a26",
+  "sha256": {
+    "path_audit_folds.csv": "5b3788b4ad53e3cc6a151b4823d3eee584642eaaee27bd573565b14ba63c36af",
+    "path_concentration.csv": "1a2a599b1c97535fda3f15622a2edd79a20aeb13691f585b164213f97092abe0",
+    "path_tails.csv": "66d2722d05c497638836f8a6cdbc7238e0e83304282f30a5193ce0ce92dab86c"
+  },
+  "moment_hashes": {
+    "2020_Townsend": "82186ead1073de35bf8dfeca43ac002872ca2bd4e2a1edfa765fa7b7ea43e224",
+    "2021_Kelly": "3f24ada7ee337ccf728520a7b247f06a41539a10c9fb1b36f13458ad3c08bc27"
+  },
+  "note": "Post-readout first-pair diagnostics only. Neither models nor policies change. Use one vote per fold for concentration. HHI is the sum of squared selection shares. Effective count equals 1/HHI. If multiple references tie for most frequent, average availability across them and pool their selections over eligible opportunities. Weight loss, rank and tail summaries by query count. Gains are pool minus selected loss. Rank by mean regret within the eligible pool. Midrank percentile runs from 0 best to 100 worst. Ties use 10 decimal places for regret and 12 for the B92 real score. Top fractions allocate exact mass across tied boundaries. True top means lowest realized regret. Score tails use highest predicted one-pair utility and compare mean regret with uniform and oracle averages. All tail figures are hindsight only. Repeated folds are dependent. This is not an independent validation or a new gate."
+}

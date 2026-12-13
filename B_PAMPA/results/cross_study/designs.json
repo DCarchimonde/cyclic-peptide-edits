@@ -1,0 +1,42 @@
+[
+  {
+    "donor": "2021_Kelly",
+    "target": "2020_Townsend",
+    "parents": 636,
+    "options": 1357,
+    "protocols": 36,
+    "backbones": 305,
+    "donor_parents": 458,
+    "donor_binary": 399,
+    "donor_suitable": 399,
+    "excluded": 0,
+    "shared_backbone": 0,
+    "shared_graph": 0,
+    "shared_compound_id": 0,
+    "available": 399,
+    "available_backbones": 177,
+    "status": "OK",
+    "measured_variants": 16,
+    "order_sha256": "fb96ddf3c98d604d674a873e08d44702a95c2cf3f6f50c0233b8970b9bf2f986"
+  },
+  {
+    "donor": "2020_Townsend",
+    "target": "2021_Kelly",
+    "parents": 458,
+    "options": 979,
+    "protocols": 19,
+    "backbones": 185,
+    "donor_parents": 636,
+    "donor_binary": 551,
+    "donor_suitable": 551,
+    "excluded": 0,
+    "shared_backbone": 0,
+    "shared_graph": 0,
+    "shared_compound_id": 0,
+    "available": 551,
+    "available_backbones": 295,
+    "status": "OK",
+    "measured_variants": 16,
+    "order_sha256": "9b0d766f30c8f7b8e212ccb1ab9361e6ed42906c1511e3f1309bb3fb136a615f"
+  }
+]

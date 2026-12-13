@@ -1,0 +1,291 @@
+{
+  "status": "OK",
+  "basis": "Two offline replay batches using tracked frozen inputs and reference summaries. Elapsed seconds are per step and include concurrent execution.",
+  "batches": [
+    {
+      "jobs": 5,
+      "steps": 18,
+      "tables": 66
+    },
+    {
+      "jobs": 4,
+      "steps": 4,
+      "tables": 14
+    }
+  ],
+  "checks": {
+    "rebuild_path": {
+      "tables": 9,
+      "seconds": 435.43,
+      "byte_identical": [
+        "results/path_review/path_audit_folds.csv",
+        "results/path_review/path_audit_status.json",
+        "results/path_review/path_checks.json",
+        "results/path_review/path_concentration.csv",
+        "results/path_review/path_costs.csv",
+        "results/path_review/path_designs.csv",
+        "results/path_review/path_effects.csv",
+        "results/path_review/path_folds.csv",
+        "results/path_review/path_intervals.csv",
+        "results/path_review/path_orders.json",
+        "results/path_review/path_replay.csv",
+        "results/path_review/path_status.json",
+        "results/path_review/path_tails.csv"
+      ]
+    },
+    "value_factorial": {
+      "tables": 3,
+      "seconds": 31.52,
+      "byte_identical": [
+        "results/value_factorial/contrasts.csv",
+        "results/value_factorial/means.csv",
+        "results/value_factorial/plan.json",
+        "results/value_factorial/replay.csv",
+        "results/value_factorial/status.json"
+      ]
+    },
+    "value_sampling": {
+      "tables": 2,
+      "seconds": 48.79,
+      "byte_identical": [
+        "results/value_sampling/contrasts.csv",
+        "results/value_sampling/integrated.csv",
+        "results/value_sampling/plan.json",
+        "results/value_sampling/status.json"
+      ]
+    },
+    "ring_context": {
+      "tables": 3,
+      "seconds": 18.92,
+      "byte_identical": [
+        "results/ring_context/ring_designs.json",
+        "results/ring_context/ring_intervals.csv",
+        "results/ring_context/ring_metrics.csv",
+        "results/ring_context/ring_plan.json",
+        "results/ring_context/ring_replay.csv",
+        "results/ring_context/ring_status.json"
+      ]
+    },
+    "ring_context_controls": {
+      "tables": 3,
+      "seconds": 21.75,
+      "byte_identical": [
+        "results/ring_context/controls_intervals.csv",
+        "results/ring_context/controls_permutations.csv",
+        "results/ring_context/controls_plan.json",
+        "results/ring_context/controls_replay.csv",
+        "results/ring_context/controls_status.json"
+      ]
+    },
+    "reference_stability": {
+      "tables": 5,
+      "seconds": 91.6,
+      "byte_identical": [
+        "results/reference_stability/concentration.csv",
+        "results/reference_stability/omissions.csv",
+        "results/reference_stability/plan.json",
+        "results/reference_stability/ranges.csv",
+        "results/reference_stability/replay.csv",
+        "results/reference_stability/status.json",
+        "results/reference_stability/targeted.csv"
+      ]
+    },
+    "reference_stability_subsets": {
+      "tables": 3,
+      "seconds": 46.95,
+      "byte_identical": [
+        "results/reference_stability/subsets/marginals.csv",
+        "results/reference_stability/subsets/plan.json",
+        "results/reference_stability/subsets/status.json",
+        "results/reference_stability/subsets/subsets.csv",
+        "results/reference_stability/subsets/summary.csv"
+      ]
+    },
+    "moment_decoder": {
+      "tables": 3,
+      "seconds": 10.61,
+      "byte_identical": [
+        "results/moment_decoder/decoder_inputs.json",
+        "results/moment_decoder/decoder_intervals.csv",
+        "results/moment_decoder/decoder_means.csv",
+        "results/moment_decoder/decoder_plan.json",
+        "results/moment_decoder/decoder_replay.csv",
+        "results/moment_decoder/decoder_status.json"
+      ]
+    },
+    "moment_decoder_random": {
+      "tables": 1,
+      "seconds": 31.81,
+      "byte_identical": [
+        "results/moment_decoder_random/random_contrasts.csv",
+        "results/moment_decoder_random/random_status.json"
+      ]
+    },
+    "contrast_precision": {
+      "tables": 4,
+      "seconds": 18.0,
+      "byte_identical": [
+        "results/contrast_precision/changes.csv",
+        "results/contrast_precision/designs.json",
+        "results/contrast_precision/intervals.csv",
+        "results/contrast_precision/metrics.csv",
+        "results/contrast_precision/plan.json",
+        "results/contrast_precision/replay.csv",
+        "results/contrast_precision/status.json"
+      ]
+    },
+    "reference_context": {
+      "tables": 4,
+      "seconds": 82.05,
+      "byte_identical": [
+        "results/reference_context/contrasts.csv",
+        "results/reference_context/curves.csv",
+        "results/reference_context/means.csv",
+        "results/reference_context/plan.json",
+        "results/reference_context/replay.csv",
+        "results/reference_context/schedules.json",
+        "results/reference_context/status.json"
+      ]
+    },
+    "expanded_census": {
+      "tables": 4,
+      "seconds": 56.25,
+      "byte_identical": [
+        "results/expanded_census/changes.csv",
+        "results/expanded_census/contrasts.csv",
+        "results/expanded_census/coverage.csv",
+        "results/expanded_census/means.csv",
+        "results/expanded_census/plan.json",
+        "results/expanded_census/status.json"
+      ]
+    },
+    "signed_rank": {
+      "tables": 4,
+      "seconds": 47.32,
+      "byte_identical": [
+        "results/signed_rank/contrasts.csv",
+        "results/signed_rank/designs.json",
+        "results/signed_rank/patterns.csv",
+        "results/signed_rank/plan.json",
+        "results/signed_rank/ranges.csv",
+        "results/signed_rank/replay.csv",
+        "results/signed_rank/status.json"
+      ]
+    },
+    "pool_size": {
+      "tables": 4,
+      "seconds": 97.39,
+      "byte_identical": [
+        "results/pool_size/contrasts.csv",
+        "results/pool_size/draws.csv",
+        "results/pool_size/means.csv",
+        "results/pool_size/plan.json",
+        "results/pool_size/replay.csv",
+        "results/pool_size/status.json"
+      ]
+    },
+    "prior_benchmark": {
+      "tables": 5,
+      "seconds": 24.27,
+      "byte_identical": [
+        "results/prior_benchmark/cold_replay.csv",
+        "results/prior_benchmark/contrasts.csv",
+        "results/prior_benchmark/kernel_summary.csv",
+        "results/prior_benchmark/means.csv",
+        "results/prior_benchmark/plan.json",
+        "results/prior_benchmark/replay.csv",
+        "results/prior_benchmark/schedules.json",
+        "results/prior_benchmark/status.json"
+      ]
+    },
+    "state_ablation": {
+      "tables": 4,
+      "seconds": 43.36,
+      "byte_identical": [
+        "results/state_ablation/contrasts.csv",
+        "results/state_ablation/mixtures.csv",
+        "results/state_ablation/patterns.csv",
+        "results/state_ablation/plan.json",
+        "results/state_ablation/status.json",
+        "results/state_ablation/strata.csv"
+      ]
+    },
+    "pool_factorial": {
+      "tables": 5,
+      "seconds": 139.82,
+      "byte_identical": [
+        "results/pool_factorial/contrasts.csv",
+        "results/pool_factorial/draws.csv",
+        "results/pool_factorial/exposure.csv",
+        "results/pool_factorial/means.csv",
+        "results/pool_factorial/plan.json",
+        "results/pool_factorial/replay.csv",
+        "results/pool_factorial/status.json"
+      ]
+    },
+    "verify_reference_context": {
+      "tables": 0,
+      "seconds": 95.42,
+      "byte_identical": [
+        "results/context_check/status.json"
+      ]
+    },
+    "cross_study": {
+      "tables": 2,
+      "seconds": 12.64,
+      "byte_identical": [
+        "results/cross_study/designs.json",
+        "results/cross_study/intervals.csv",
+        "results/cross_study/means.csv",
+        "results/cross_study/plan.json",
+        "results/cross_study/status.json"
+      ]
+    },
+    "query_heterogeneity": {
+      "tables": 4,
+      "seconds": 49.61,
+      "byte_identical": [
+        "results/query_heterogeneity/budgets.csv",
+        "results/query_heterogeneity/plan.json",
+        "results/query_heterogeneity/protocols.csv",
+        "results/query_heterogeneity/replay.csv",
+        "results/query_heterogeneity/status.json",
+        "results/query_heterogeneity/summary.csv"
+      ]
+    },
+    "paired_omission": {
+      "tables": 3,
+      "seconds": 150.12,
+      "byte_identical": [
+        "results/paired_omission/omissions.csv",
+        "results/paired_omission/plan.json",
+        "results/paired_omission/replay.csv",
+        "results/paired_omission/schedules.json",
+        "results/paired_omission/status.json",
+        "results/paired_omission/summary.csv"
+      ]
+    },
+    "transfer_pools": {
+      "tables": 5,
+      "seconds": 20.9,
+      "byte_identical": [
+        "results/transfer_pools/budgets.csv",
+        "results/transfer_pools/contrasts.csv",
+        "results/transfer_pools/designs.json",
+        "results/transfer_pools/draws.csv",
+        "results/transfer_pools/plan.json",
+        "results/transfer_pools/protocols.csv",
+        "results/transfer_pools/replay.csv",
+        "results/transfer_pools/status.json"
+      ]
+    }
+  },
+  "byte_identical_csv": 80,
+  "byte_identical_json": 53,
+  "additional_files": [
+    "results/reference_summary/comparisons.svg",
+    "results/reference_summary/transfer.svg",
+    "HISTORY.md",
+    "results/path_review/rebuild.json"
+  ]
+}

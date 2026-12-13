@@ -1,0 +1,13 @@
+source,sheet,column,heading_row,pampa_marker,mdck_marker,literal_count,skipped_text,formulas_ignored,status,structure_terms,assay_terms,id_marker,drawing_refs,embedded_refs,unsupported_strings
+26_book,1,,,False,False,0,0,0,no_named_column,,,False,1,0,0
+26_book,2,,,False,False,0,0,0,no_named_column,,,True,0,0,0
+26_book,3,U,13,True,True,12,0,0,screened,name|smiles,MDCK|PAMPA,True,1,0,0
+26_book,4,,,False,False,0,0,0,no_named_column,name,,True,0,0,0
+26_book,5,,,False,False,0,0,0,no_named_column,name,,True,0,0,0
+26_book,6,X,1,False,False,186,2,0,screened,name|smiles,,True,0,0,0
+26_book,7,K,1,True,False,192,0,0,screened,name|smiles,PAMPA,True,0,0,0
+26_book,8,K,1,True,False,36,0,0,screened,name|smiles,PAMPA,True,0,0,0
+26_book,9,AC,1,True,False,54,0,0,screened,name|smiles,PAMPA,True,0,0,0
+26_book,10,Y,1,True,False,33,0,0,screened,name|smiles,PAMPA,True,0,0,0
+26_book,11,AB,1,True,False,36,0,0,screened,name|smiles,PAMPA,True,0,0,0
+26_book,12,R,1,True,False,14,0,0,screened,name|smiles,PAMPA,True,0,0,0

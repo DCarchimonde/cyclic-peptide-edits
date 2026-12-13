@@ -1,0 +1,23 @@
+{
+  "question": "Does the ring-state channel help on identical exchange purchases under each of three observation rules?",
+  "focal": "Quantitative differences in both arms. Evaluate intact, every missing count and the uniform distribution over subsets.",
+  "motivation": "B104 showed little incremental benefit of ranks over measured differences in the same kernel.",
+  "contrast": "Ring-state mixture minus original. Each label rule is held fixed in the contrast.",
+  "simultaneous": "95th percentile of maximum absolute protocol or backbone bootstrap error over 9 counts by 3 label rules within study. The same radius bounds mixtures.",
+  "primary_scoring": "All 8 even budgets, then repeated layouts within each parent, then parents. Reweight fixed sublibrary or backbone results.",
+  "inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "seed": 2026121357,
+  "selected_orders": {
+    "2020_Townsend": "d6b70998cb92f991d676cb57c9a82bf8a2fc62ae780d6b3ce7116040727bb865",
+    "2021_Kelly": "8fb6656e72e12fe03371488bf8d188a72e2f262f861136c1c70f5ac5bf1ea57b"
+  },
+  "code": {
+    "state_ablation.py": "cbe0bc8fd3e38a3156051ac71b7e51e9e0fa9862cb89e6c3f1bbfff59ab5890b",
+    "signed_rank.py": "ebe752db0d7ea8bad35f205929da9c0582e1c4377d10211074e14576852b9615"
+  }
+}

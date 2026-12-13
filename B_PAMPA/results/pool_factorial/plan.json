@@ -1,0 +1,82 @@
+{
+  "primary": "Mean regret of undirected minus original with the identical exchange purchases, 32 available backbones, both studies.",
+  "rule": "All quantitative paired labels. Negative difference below -1e-7, upper protocol limit and equal protocol/backbone means all negative.",
+  "interaction": "Decoder effect under exchange minus decoder effect under random purchases.",
+  "exposure": "Descriptive paired fold means under zero vs some high-use backbones, available or purchased. Restricted to folds with both conditions.",
+  "arms": [
+    "undirected_exchange_raw",
+    "undirected_random_raw",
+    "original_exchange_raw",
+    "original_random_raw"
+  ],
+  "contrasts": [
+    "decoder_exchange",
+    "decoder_random",
+    "acquisition_undirected",
+    "acquisition_original",
+    "interaction"
+  ],
+  "matrix": [
+    [
+      1.0,
+      0.0,
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -1.0
+    ],
+    [
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      -1.0,
+      -1.0,
+      1.0
+    ]
+  ],
+  "source_blobs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "expected_orders": {
+    "2020_Townsend": {
+      "purchases": "0143e48abb26aa9febe4fed9aa2bc51d0564da9ee5ebb208d84a8a1b618e4904",
+      "availability": "8d7ef98120303c33f7294a207d14706959229c0e8eb94f40e967e4d07a2ea018"
+    },
+    "2021_Kelly": {
+      "purchases": "e06222fe4d8b54a53c1fdf5483db17ca687a705945988ed63b62689446b43a46",
+      "availability": "ce75999f8dafbb41befdad21f0195cb5d123d9af5ee772bf1dbbb3a78eaa46fb"
+    }
+  },
+  "reference_lf": {
+    "pool_size/plan.json": "007dad171e79ff83f625fffe4bea463fa13b267ff5e69b0f2d6909d312d87c42",
+    "pool_size/means.csv": "4de6b3a38e4c75ed7038937f9653bd6bda57af575e56a710046e8dbc1cee1605",
+    "state_ablation/strata.csv": "f672235f86fdff73df30ec61ce35ec81d3420c611a29992e65f4fc9f2dbebe11"
+  },
+  "reference_b103": {
+    "curves": "e33a5e81e0967ec2310ad24b7566cf0b4bf3da553c4513ef1dac06224267c841",
+    "means": "3855bd1dbf802e69eb20572d0ebcd003bebeba1525d37e6851816bf1b60ac0a5"
+  },
+  "code_sha256_lf": {
+    "pool_factorial.py": "879488dcc44d705e64121da024cd67588bba0f144ce82ddc8c29c5e4fcfcf770",
+    "pool_size.py": "740b3c5349d7abb12d468f51347c08ae0eff2ef7e5f575442c3e2a32cbc204b4",
+    "ring_context_controls.py": "fd4af7b15595eeb477a059ea48b296ef33b99fdac5d0aff617ac663eaa69264f",
+    "reference_stability.py": "43b21da3285066dd1c0c09b87eb446dbf26da05dcc1a221af0d0fd91fdb70d23"
+  }
+}
