@@ -1,0 +1,90 @@
+{
+  "status": "OK",
+  "steps": {
+    "B50": {
+      "status": "OK",
+      "fold_pairs": 400,
+      "feasible": 400,
+      "withheld": [],
+      "complete_studies": 2,
+      "parents": 1094,
+      "lower_vs_swapped": 2
+    },
+    "B51": {
+      "status": "OK",
+      "folds": 200,
+      "budgets": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "streams": 32,
+      "checks": 288,
+      "replay": 288,
+      "first_sustained": {
+        "2020_Townsend": {
+          "protocol_id": {
+            "point": 4,
+            "simultaneous_upper": 8
+          },
+          "backbone_id": {
+            "point": 4,
+            "simultaneous_upper": 6
+          }
+        },
+        "2021_Kelly": {
+          "protocol_id": {
+            "point": 12,
+            "simultaneous_upper": null
+          },
+          "backbone_id": {
+            "point": 12,
+            "simultaneous_upper": 16
+          }
+        }
+      },
+      "lower_integrated": 2
+    },
+    "B52": {
+      "status": "OK",
+      "cases": 5,
+      "donors": 2,
+      "rows": 30,
+      "mapping_changes": 0,
+      "target_labels_used_for_prediction": 0,
+      "validated_panels": 0
+    },
+    "B53": {
+      "status": "OK",
+      "replay": 18,
+      "sources": 2,
+      "omissions": 55,
+      "always_lower_vs_random": 2
+    }
+  },
+  "sha256": {
+    "evidence_plan.json": "ef3c3c5ac1a9ab44f2446b0e432bdeb84d56d0ec8d144a7e796448052bb9d0c1",
+    "swap_effects.csv": "a2f8edd1754fcfe1e67e2cc2a2b3381793757e20d439ee9077f93b3fccb90633",
+    "swap_clusters.csv": "005c9ecd2a0f3fad76e62218ff3eacaae50046953b68e8dd5b446f891d6554e9",
+    "swap_pairs.csv": "66e615860f5a464a0b6285f36b9d3ea993b82b9ffcc54fd91d33003052ba2ed6",
+    "swap_status.json": "5e14153c8f4040c4ce129b4e42bbe72857c32fad036811f8b7df07192a60a8e6",
+    "curve_values.csv": "3748f8ee9597cec56ceb84966c4c4ae30f2fa0388bdd154442ada362b68abf08",
+    "curve_integrated.csv": "9fa15a4393b391b2bbf1d361f67c7ddd42b1ad26cfb8ae57a8e0732659d94c3d",
+    "curve_bands.csv": "c8ef544be04c078539e1610fd1234f7c8b758e61546394b2e9e5b8065d6b46cc",
+    "curve_replay.csv": "c673f568d24b1b85389fde3790eb0fbeb9763969aa2fbdb292e2e740d6e48654",
+    "curve_status.json": "d4d3585a4c29ecf67267a73b276af2c2326163858cdd0a0e314ff0506acba88e",
+    "zero_effects.csv": "ee79614db5ea22749e05bcada512409860ffa0bbdb68899088e1cfe12b90b14d",
+    "zero_sources.csv": "0db30e56471f40f1355beafcbb8dc599c763f5a9bc43806f8e5fc587b3b5ef8c",
+    "zero_maps.csv": "6119891fdc21bc0ec323918cb150f55a58fa2defeede40b17011df8427170fa3",
+    "zero_status.json": "91063eddeb9b3653b4b93fc25c912727f51b1a23023a2258d10e02046d36ef38",
+    "omission_details.csv": "d34ebcc8037142b3dd342e6eceb997f494622ed10814c9f0748178d727754dba",
+    "omission_summary.csv": "e35b8392c6fa33fcf2f8f5f90dabf8aa44c7bf275dc99ce253734f9eb653782b",
+    "omission_replay.csv": "9f93b2040e096a272cb16d048f4f9093e4406f5eef00dc2f88989771aa0378a8",
+    "omission_status.json": "9b524f74eda448f340a430ae837bb416e05f38debbb42be73ccd9b6ec7331fe6"
+  }
+}

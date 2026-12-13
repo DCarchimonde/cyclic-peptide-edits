@@ -1,0 +1,12 @@
+{
+  "status": "OK",
+  "replay": 18,
+  "sources": 2,
+  "omissions": 55,
+  "always_lower_vs_random": 2,
+  "reference": "e8aa963dc173bc7f72192087d9e6f6bc934350417e57dd585f4cbea2a95fced3",
+  "streams": 32,
+  "estimand": "Trace minus comparator with 16 measurements per fold. Negative regret differences favor Trace.",
+  "design": "Delete each protocol as both donor and query. Retain original fold labels and overlap exclusions. Filter the same random permutations, reselect all pairs, and update from zero again.",
+  "limit": "A sensitivity range conditional on two studies. No coverage probability or independent sample claim."
+}

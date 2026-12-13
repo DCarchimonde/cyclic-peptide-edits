@@ -1,0 +1,27 @@
+{
+  "status": "OK",
+  "cases": 5,
+  "donors": 2,
+  "rows": 30,
+  "mapping_changes": 0,
+  "target_labels_used_for_prediction": 0,
+  "validated_panels": 0,
+  "issues": {},
+  "seed": 2026121352,
+  "rdkit": "2026.09.2",
+  "doi": {
+    "Ly": "10.1021/acs.jmedchem.3c02162",
+    "Thorpe": "10.1039/D4SC02758B"
+  },
+  "ly_structure_sha256": "d3e60e89e5d527cb0cf7514e42cba7983f4a70ca11db549c26619c19933c772c",
+  "ly_endpoint_blob": "c95d6a30039097fe672339f00e0eae615aa954cf",
+  "local_sha256": {
+    "zero_orders_local.csv": "bbdf7fc2fbe9d320a0cbeb6a7b22a2dadf2cc803c23949e55d1d19d67d9d77f1",
+    "zero_forecasts_local.csv": "7b0663fe4a6fef0798fb4b4979da75e319bac58f3f5fb61dd8d16fbb2e98aa38"
+  },
+  "budget": "Eight distinct binary panels per policy, donor and query publication.",
+  "rule": "Frozen structural kernel from zero. Average losses over 32 random orders after selecting sites.",
+  "filtering": "Exclude donor backbones containing a flat molecular or stripped match or a chiral whole/stripped fingerprint link >= 0.80. Counts include all options of donor parents.",
+  "mapping": "B49 checks all distinct parent-index assignments in Thorpe. Mapping zero is the B41 default. Recompute acquisition and scores per assignment. Product-side indices do not enter this kernel.",
+  "scope": "Five previously inspected literature panels. No pooling between publications or donors. Heuristic spread overlap is descriptive. Thorpe shares one provisional backbone."
+}

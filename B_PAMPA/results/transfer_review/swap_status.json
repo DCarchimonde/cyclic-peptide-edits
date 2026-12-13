@@ -1,0 +1,21 @@
+{
+  "status": "OK",
+  "fold_pairs": 400,
+  "feasible": 400,
+  "withheld": [],
+  "complete_studies": 2,
+  "parents": 1094,
+  "lower_vs_swapped": 2,
+  "seed": 2026121350,
+  "cluster_draws": 5000,
+  "primary": "Mean regret of Trace for the intended fold minus Trace for the partner fold.",
+  "budget": "Each alternative fit uses 16 measured variants on eight backbones. No union of purchase sets.",
+  "controls": "D-opt uses the common donor structures. Joint Trace sees both folds as one list of parents.",
+  "estimates": "For each parent, average decisions over four partner folds then 20 layouts. Give each parent equal weight. Overlap diagnostics give each unordered fold pair equal weight.",
+  "limits": "Both arms exclude both query folds when filtering the common pool. Only the Trace objective changes. Folds may share backbones with one another. Reweighting conditions on fixed predictions. Repeated layouts and directions are dependent. No independent study is added.",
+  "feasibility": "Withhold all effects for a study if any pair has fewer than eight shared donor backbones.",
+  "local_sha256": {
+    "swap_parents_local.csv.gz": "9ddd02589e85643d73fd376c4d76b449a723204dbd5457721e23b111ba2f42e2",
+    "swap_orders_local.csv.gz": "ab77088bd1776a31544daebb60670311938da4959e0384da5237f9586449662f"
+  }
+}

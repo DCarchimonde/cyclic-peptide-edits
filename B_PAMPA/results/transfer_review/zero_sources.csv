@@ -1,0 +1,5 @@
+publication,donor,query_backbones,donor_eligible,flat_match_backbones,high_similarity_backbones,excluded_backbones,pool,pool_backbones,max_molecule_similarity,max_backbone_similarity,mappings
+Thorpe,2020_Townsend,1,551,0,0,0,551,295,0.36231884057971014,0.29310344827586204,4
+Thorpe,2021_Kelly,1,399,0,0,0,399,177,0.2976190476190476,0.2328767123287671,4
+Ly,2020_Townsend,6,551,0,0,0,551,295,0.5909090909090909,0.5555555555555556,1
+Ly,2021_Kelly,6,399,0,0,0,399,177,0.32967032967032966,0.3,1

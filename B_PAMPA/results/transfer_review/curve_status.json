@@ -1,0 +1,49 @@
+{
+  "status": "OK",
+  "folds": 200,
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "streams": 32,
+  "checks": 288,
+  "replay": 288,
+  "first_sustained": {
+    "2020_Townsend": {
+      "protocol_id": {
+        "point": 4,
+        "simultaneous_upper": 8
+      },
+      "backbone_id": {
+        "point": 4,
+        "simultaneous_upper": 6
+      }
+    },
+    "2021_Kelly": {
+      "protocol_id": {
+        "point": 12,
+        "simultaneous_upper": null
+      },
+      "backbone_id": {
+        "point": 12,
+        "simultaneous_upper": 16
+      }
+    }
+  },
+  "lower_integrated": 2,
+  "archive_sha256": "e8aa963dc173bc7f72192087d9e6f6bc934350417e57dd585f4cbea2a95fced3",
+  "local_sha256": "2fa39837770e7092e00029840df6069760e331412c9bc5e103cd542cf8b30057",
+  "primary": "Mean of the eight within-parent regret differences for Trace minus random at equal budgets.",
+  "order": "Use B46 orders unchanged. Average decisions across layouts within each parent, then across parents.",
+  "bands": "Trace minus random16 regret. Within each study and cluster type, one shared set of cluster weights across all budgets. Radius is the 95th percentile of the maximum absolute shift over eight budgets.",
+  "threshold": "First even budget where the indicated difference or upper band stays nonpositive through 16. Null means no sustained crossing. No monotonic smoothing, equivalence or savings claim.",
+  "limits": "Conditional on these two studies, layouts, orders and predictions. Bands omit refitting and policy selection. Random simulation error is shown separately. Integrated comparator intervals are marginal.",
+  "seed": 2026121351,
+  "draws": 5000
+}
