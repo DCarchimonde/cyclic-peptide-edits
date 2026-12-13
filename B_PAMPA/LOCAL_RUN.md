@@ -426,3 +426,13 @@ B79 检查公式。B80 在原有 6,110 个方案内选择与两对试测相符�
 B83–B85 单独检查旧工作簿编号、85 条文献线索的附件清单和可读结构列。外部数据查找需要联网，追加 --offline 可跳过。lookup=REVIEW 时保留现有回传包，先看 core、audit 和外部记录。B85 只报告结构筛查结果，无法确认独立验证成功。
 
 回传 B_PRIMARY 和 B_RETURN 指向的 B_return_79.zip。参见[比较方案](PILOT_DESIGN.md)和[上一轮结果](results/panel_review/README.md)。
+
+## B86 学习参照位点的作用，同时优化八档预算
+
+在完成 B79 的原工程中保留 runs、cache、data、results。需要 runs/pilot-experiment_*/pilot_plans_local.json 和 cache/inventory_77。使用 cyc_b，在 PyCharm 中运行 B_86_Transport，或在 B_PAMPA 运行
+
+    python -X utf8 run_b.py transport-experiment --threads 2
+
+B86 在本地核查搜索算法。B87 只用另一项研究的历史实测差值学习位点间的关系。B88 在每折固定所有预算下的购买顺序。B89 复核 192 个旧值，再比较十种方案。internal_support 检查能否超过原始两种 D-opt，stronger_support 检查相同候选名单下的两个强化对照，transfer_support 单独检查对结构方法和随机翻转训练方向的优势。B92 在评分后检查首对测量的预测排序。
+
+B90 对三个旧附件重试与复核，B91 分开读取同一列的两个肽编号区段。外部资料查找需要联网，追加 --offline 可跳过两项。lookup=REVIEW 时请看 core 和 audit，无需立即重跑。回传末尾的 B_PRIMARY 以及 B_RETURN 指向的 B_return_86.zip。详见[方案与判据](TRANSPORT_DESIGN.md)和[上轮报告](results/pilot_review/README.md)。

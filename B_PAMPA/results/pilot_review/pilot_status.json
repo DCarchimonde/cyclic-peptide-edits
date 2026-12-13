@@ -1,0 +1,98 @@
+{
+  "status": "OK",
+  "verifications": 192,
+  "parents": 1094,
+  "lower_greedy": 0,
+  "lower_exchange": 0,
+  "internal_support": false,
+  "feedback_support": false,
+  "comparisons": {
+    "2020_Townsend": {
+      "blind_swap": {
+        "delta": 0.0004705188679245286,
+        "upper": 0.0015546831049562688,
+        "protocol_equal": 9.632792098998451e-05,
+        "backbone_equal": 0.0007724687743950045,
+        "support": false
+      },
+      "flip_second": {
+        "delta": 2.260220125786148e-05,
+        "upper": 0.0012759364373791959,
+        "protocol_equal": 5.500843947495871e-05,
+        "backbone_equal": 0.00039034372560499647,
+        "support": false
+      },
+      "d_opt_binary": {
+        "delta": 0.004324587264150943,
+        "upper": 0.008112908419707989,
+        "protocol_equal": 0.004398785852687554,
+        "backbone_equal": 0.004739864607728336,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.0011028891509433972,
+        "upper": 0.006573199807536462,
+        "protocol_equal": 0.0003220519942145403,
+        "backbone_equal": 0.00068281274395004,
+        "support": false
+      }
+    },
+    "2021_Kelly": {
+      "blind_swap": {
+        "delta": 0.002451692139737989,
+        "upper": 0.006650814371552404,
+        "protocol_equal": 0.002751568056671044,
+        "backbone_equal": 0.0024288179575679605,
+        "support": false
+      },
+      "flip_second": {
+        "delta": 0.0006116266375545837,
+        "upper": 0.0019701470814279653,
+        "protocol_equal": 0.00028196061337831476,
+        "backbone_equal": 0.00025431606119106094,
+        "support": false
+      },
+      "d_opt_binary": {
+        "delta": 0.004409934497816597,
+        "upper": 0.013372457383281796,
+        "protocol_equal": 0.006589789072191688,
+        "backbone_equal": 0.006055994720369723,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.010625545851528386,
+        "upper": 0.01961784091971701,
+        "protocol_equal": 0.01171835173401434,
+        "backbone_equal": 0.011446347439159942,
+        "support": false
+      }
+    }
+  },
+  "ledger_sha256": {
+    "2020_Townsend": "c9092c225bdc24e132daf4de8236117a053a654e70b4a6cfb1c0a3d985fc7aa1",
+    "2021_Kelly": "b170b6f0ebb730fb920b39a47fe6946c0a7462a772c3980b687dee55ac99f5e4"
+  },
+  "plan_sha256": "0007e0272e289a203b06e989f5edcc78b16fd29b71a31249003166bafa75bf9b",
+  "baseline_sha256": "83cf13618f14c08f51631a70d13c4d0551cfbb1e553efd589a961f94b76d7c0b",
+  "draws": 5000,
+  "seed": 2026121357,
+  "sha256": {
+    "pilot_effects.csv": "10793492bd086ce0933e28c3ef54368226ceee350d536d8b97b9831b88a4c651",
+    "pilot_intervals.csv": "a3001fa60188c72fcedd585097577a15567392de00f0b111d55aed85abceb2a9",
+    "pilot_costs.csv": "afc349299b670e3e1a256aef5c3ca2da95e907f488e090c03c2f4f36ae87f811",
+    "pilot_replay.csv": "712a5afd9bf65a993b3b90e73379c33b8e89c345285438d7a40781c6ce1aabdb",
+    "pilot_feedback.csv": "e3d17adb7e8dbc0e4eb2f9b1410d7f050ef8bf38cfc1f8a1338695f7699188ac"
+  },
+  "primary": "Integrated regret of conditional_swap minus both D-opt alternatives on both development studies.",
+  "rule": "Each difference below -1e-7 with protocol upper limit below zero and both equally weighted cluster differences below zero. No substitution of secondary or individual budget contrasts.",
+  "required": [
+    "d_opt_binary",
+    "d_opt_exchange"
+  ],
+  "falsifiers": [
+    "blind_swap",
+    "flip_second"
+  ],
+  "falsification": "All four ablation contrasts must independently pass the same numerical rule. This separate check cannot establish a mechanism or rescue the primary gate.",
+  "limits": "Conditional reweighting over fixed decisions. Two pilot pairs are used for choosing the completion. Two development studies. No external labels accessed."
+}

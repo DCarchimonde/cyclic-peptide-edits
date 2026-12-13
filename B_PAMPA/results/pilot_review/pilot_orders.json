@@ -1,0 +1,37 @@
+{
+  "status": "OK",
+  "folds": 200,
+  "actions": 6110,
+  "eligible": 3759,
+  "changed_from_blind": 64,
+  "changed_from_greedy": 200,
+  "replicate_agreement": 194,
+  "methods": [
+    "conditional_swap",
+    "blind_swap",
+    "flip_second",
+    "exchange_pilot",
+    "one_step",
+    "learned_swap",
+    "d_opt_binary",
+    "d_opt_exchange",
+    "query_trace_binary"
+  ],
+  "core_inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "prior_pins": {
+    "proposal_status.json": "28f81064425c7b7a9eec05f939220ff5f3e2420d94803af2886eac694ab27c5d",
+    "policy_decisions.csv": "9db8353bf7ff588b0611e7465a1cd9475ef26f5436e8d6321af799ac383891a0",
+    "policy_calibration.csv": "b96160bdd09873291ffa92fd99ded1d58295c1ba42f4e590623327aa902a76d6",
+    "policy_effects.csv": "83cf13618f14c08f51631a70d13c4d0551cfbb1e553efd589a961f94b76d7c0b"
+  },
+  "plans_sha256": "0007e0272e289a203b06e989f5edcc78b16fd29b71a31249003166bafa75bf9b",
+  "selection_sha256": "90ab1906269cceaed43b821e0260d8d461079f39e9df2cb244affe03a24f0457",
+  "primary": "Greedy pilot of four variants then one frozen six-pair completion. All eight budgets count.",
+  "feedback": "No future outcomes in acquisition. Flip affects the selector alone. The decoder sees real purchases.",
+  "note": "Model utility is in rescaled units. Scramble 2 is a diagnostic only."
+}

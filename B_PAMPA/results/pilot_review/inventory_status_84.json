@@ -1,0 +1,61 @@
+{
+  "status": "REVIEW",
+  "leads": 85,
+  "manifests": 69,
+  "files": 77,
+  "workbooks": 14,
+  "pampa_sheets": 4,
+  "joint_sheets": 1,
+  "labels_unlocked": false,
+  "validated_panels": 0,
+  "expected_leads": 85,
+  "input_source": "article_leads.csv",
+  "expected_sha256": "bbd7ee54ec1654afb4265279c9b6a0d60144ad302f16ef92b063e2682d7fde53",
+  "matched_pin": true,
+  "endpoint": "https://pmc-oa-opendata.s3.amazonaws.com/",
+  "version": 1,
+  "article_counts": {
+    "matched": 69,
+    "unavailable_v1": 4,
+    "no_pmcid": 12
+  },
+  "file_counts": {
+    "metadata_only": 62,
+    "scanned": 14,
+    "size_or_response_limit": 1
+  },
+  "workbook_attempts": 15,
+  "identity_markers": [
+    "amino acid sequence",
+    "canonical smiles",
+    "chemical structure",
+    "compound id",
+    "compound number",
+    "helm",
+    "inchi",
+    "inchikey",
+    "isomeric smiles",
+    "peptide id",
+    "peptide number",
+    "peptide sequence",
+    "sequence",
+    "smiles",
+    "structure"
+  ],
+  "limits": {
+    "manifest_seconds": 150,
+    "workbook_seconds": 100,
+    "per_manifest_bytes": 262144,
+    "candidates_per_article": 64,
+    "workbook_attempts": 16,
+    "archive_bytes": 4194304,
+    "expanded_bytes": 25165824,
+    "header_rows": 24
+  },
+  "sha256": {
+    "pilot_articles.csv": "14557d1dde2c299427c3888c43559bb2058fe4d53f54aa281433c3827c33d4d1",
+    "pilot_files.csv": "ee5107e8969ca38df45bc31ab83f0f2fd654a8cf479857fd369d5c7f17460476",
+    "pilot_headers.csv": "907797a56db50e7286780c9b14534e24488fd736f5ff55c791e48d3c2cc0c9d5"
+  },
+  "scope": "Version 1 only. Unavailable or missing metadata does not rule out other versions or publisher supplements. File basenames are leads only. Only small XLSX files receive the B77 vocabulary scan, one per article before second choices in B78 order. No numerical readouts, raw titles, formulas, structure strings or free text are returned. A joint marker means PAMPA and a possible identifier or structure token on the same sheet, including sheet-name markers. It does not require adjacent columns. No finding establishes measurement coverage, positional edits or independence. Review aliases, previous use, experimental provenance, structures and assay protocols before any external evaluation. REVIEW here concerns only this optional lookup."
+}
