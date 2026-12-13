@@ -1,0 +1,36 @@
+{
+  "status": "OK",
+  "folds": 200,
+  "off_anchor": 176,
+  "methods": [
+    "learned_swap",
+    "learned_anchors",
+    "permuted_swap",
+    "single_swap",
+    "d_opt_binary",
+    "d_opt_exchange",
+    "protocol_exchange",
+    "query_trace_binary"
+  ],
+  "core_inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "parameters": {
+    "n_estimators": 64,
+    "max_features": 0.75,
+    "min_samples_leaf": 96,
+    "max_depth": 9,
+    "random_state": 680071,
+    "n_jobs": 1
+  },
+  "sklearn": "1.8.0",
+  "history_sha256": "2ba1ad02ee41c2ab2c0bed9c467a9bc289bef5e331f0c42bf6d8ddf8e2adddde",
+  "plans_sha256": "ea806260d3c30c63c9932075f4920ae1c422bbf8b6ff7eda7f778705ff400807",
+  "selection_sha256": "9db8353bf7ff588b0611e7465a1cd9475ef26f5436e8d6321af799ac383891a0",
+  "direction": "Only the other development study supplies historical training responses.",
+  "objective": "Maximize expected saving minus expected harm over parents and eight prefixes.",
+  "note": "Importance is a fitted tree diagnostic only. Analytic gain uses a pairwise proxy for nonbinary menus."
+}

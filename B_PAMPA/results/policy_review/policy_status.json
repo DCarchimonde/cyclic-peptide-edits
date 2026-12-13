@@ -1,0 +1,113 @@
+{
+  "status": "OK",
+  "verifications": 192,
+  "parents": 1094,
+  "lower_greedy": 0,
+  "lower_exchange": 0,
+  "internal_support": false,
+  "falsification_pass": false,
+  "comparisons": {
+    "2020_Townsend": {
+      "learned_anchors": {
+        "delta": 0.001714917452830188,
+        "upper": 0.003911919595532983,
+        "protocol_equal": 0.001409436946283516,
+        "backbone_equal": 0.000872179449648711,
+        "support": false
+      },
+      "permuted_swap": {
+        "delta": -0.002967112159329145,
+        "upper": 0.0008029891921768704,
+        "protocol_equal": -0.0008423450023354821,
+        "backbone_equal": -0.0019052798106947721,
+        "support": false
+      },
+      "single_swap": {
+        "delta": 0.0034538128930817584,
+        "upper": 0.007471074617107385,
+        "protocol_equal": 0.004200864320699987,
+        "backbone_equal": 0.003004570160031221,
+        "support": false
+      },
+      "d_opt_binary": {
+        "delta": 0.005022503930817604,
+        "upper": 0.011036716805631775,
+        "protocol_equal": 0.005633889569147776,
+        "backbone_equal": 0.004833306498829032,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.0018008058176100638,
+        "upper": 0.0038851549739689637,
+        "protocol_equal": 0.0015571557106747616,
+        "backbone_equal": 0.0007762546350507397,
+        "support": false
+      }
+    },
+    "2021_Kelly": {
+      "learned_anchors": {
+        "delta": 3.9301310043667154e-05,
+        "upper": 0.0009501143952329721,
+        "protocol_equal": -0.0004159952251114238,
+        "backbone_equal": -0.0004267097373347385,
+        "support": false
+      },
+      "permuted_swap": {
+        "delta": 3.9301310043667154e-05,
+        "upper": 0.0009501143952329721,
+        "protocol_equal": -0.0004159952251114238,
+        "backbone_equal": -0.0004267097373347385,
+        "support": false
+      },
+      "single_swap": {
+        "delta": 0.0011244541484716087,
+        "upper": 0.01686876002526793,
+        "protocol_equal": -0.002586599204348019,
+        "backbone_equal": -0.0033218104061854066,
+        "support": false
+      },
+      "d_opt_binary": {
+        "delta": 3.9301310043667154e-05,
+        "upper": 0.0009501143952329721,
+        "protocol_equal": -0.0004159952251114238,
+        "backbone_equal": -0.0004267097373347385,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.006254912663755458,
+        "upper": 0.013462474056674457,
+        "protocol_equal": 0.0047125674367112305,
+        "backbone_equal": 0.00496364298145548,
+        "support": false
+      }
+    }
+  },
+  "ledger_sha256": {
+    "2020_Townsend": "88af712923dea349e9629b7eae499ea184cb061e3b620be425daea18baeba1bc",
+    "2021_Kelly": "c855e52b3f3442736e64f3335dc5ef3db855974682a053bfd0bfec8a665fbf7c"
+  },
+  "plan_sha256": "ea806260d3c30c63c9932075f4920ae1c422bbf8b6ff7eda7f778705ff400807",
+  "baseline_sha256": "d1a9e41f099c75b0f78563a9ecfad6b3203492f4dea61fc44ad3f9c8a778e71d",
+  "draws": 5000,
+  "seed": 2026121357,
+  "sha256": {
+    "policy_effects.csv": "83cf13618f14c08f51631a70d13c4d0551cfbb1e553efd589a961f94b76d7c0b",
+    "policy_intervals.csv": "778e77a90739632265faaa11b75ed1e78097d9b1dff143fb36e56944ef52ee18",
+    "policy_costs.csv": "a336d2af75ee03a01e565890f79f9d6798c96c8a03dab51c83a1b2c96e51dec6",
+    "policy_replay.csv": "673714768da4fe765429f77b3c4fcda04aea66795e8482f55a1c97dbfe5cc00c",
+    "policy_calibration.csv": "b96160bdd09873291ffa92fd99ded1d58295c1ba42f4e590623327aa902a76d6"
+  },
+  "primary": "Integrated regret of learned_swap minus both D-opt alternatives on both development studies.",
+  "rule": "Each difference below -1e-7 with protocol upper limit below zero and both equally weighted cluster differences below zero. No substitution of secondary or individual budget contrasts.",
+  "required": [
+    "d_opt_binary",
+    "d_opt_exchange"
+  ],
+  "falsifiers": [
+    "learned_anchors",
+    "permuted_swap",
+    "single_swap"
+  ],
+  "falsification": "All six ablation contrasts must independently pass the same numerical rule. This separate check cannot establish a mechanism or rescue the primary gate.",
+  "limits": "Conditional reweighting over fixed decisions. Historical supervision changes the information available to the design policy. Two development studies. No external labels accessed."
+}

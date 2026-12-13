@@ -404,3 +404,13 @@ B65 复核 L’Exact 等人的六个半肽大环面板，锁定预测并保留�
 请保留原 runs、data、results 和 cache。B68 从 B63 复用已固定的结构顺序，缺少时只重建结构顺序。B69 重建历史换样的得失。B70 在两个研究间交叉学习并固定新顺序。B71 核对 B64 的 192 项对照，分别报告双基线比较和三项对照。B72 独立查找尚未用过的研究，仅获取标识和结构，网络中断会保留缓存。追加 --offline 仅执行 B68 至 B71。
 
 回传 B_PRIMARY、B_EXTERNAL 和 B_RETURN 指向的 B_return_68.zip。完整特征、历史训练样本、逐母体结果和未公开的结构留在本地。详见[方案与判据](POLICY_DESIGN.md)和[上一批结果](results/exchange_review/README.md)。
+
+## B73 在相同分子数下比较测量方案
+
+这是在已完成 B68 的本机继续运行的增量实验。保留 runs、cache、data、results，尤其是 runs/policy-experiment_* 目录中的 policy_plans_local.json、features_local 子目录和 B_return_68.zip。绑定 cyc_b 后在 PyCharm 运行 B_73_Panels，或在 B_PAMPA 下执行
+
+    python -X utf8 run_b.py panel-experiment --threads 2
+
+B74 检查多位点比较与矩阵计算，B75 在读取本方向评分前固定所有采购顺序，B76 复核 192 项历史对照。用相同预算比较原始两种 D-opt 和能够追加测量的 D-opt。internal_support 对应三种对照共六次比较，reuse_support 单独检查追加测量是否有帮助。B73 事后检查前轮 6,110 条方案，按折比较可改进空间和实际选样损失。为防止其结果影响本轮设计，B73 排在新方案锁定之后。
+
+B77 仅检查文献工作簿的元数据和少量表头词。B78 通过 Europe PMC 检索候选文献并查重。检索中断报告 lookup=REVIEW，核心结果另行记录。追加 --offline 可跳过两项检索。保留原工作簿缓存，不对外分发。回传 B_PRIMARY 和 B_RETURN 指向的 B_return_73.zip。详见[测量设计与判据](PANEL_DESIGN.md)和[前轮报告](results/policy_review/README.md)。
