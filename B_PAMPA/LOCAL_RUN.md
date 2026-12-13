@@ -41,6 +41,7 @@ python -X utf8 run_b.py quick
 | B_45_Diagnostics | 测量信息、选样预算、结构特征、误差和原子映射 | B_return_45.zip |
 | B_50_Transfer | 交换查询、八档预算、文献案例和逐子库重选 | B_return_50.zip |
 | B_55_Choice | 位点决策价值与 D-opt 同预算比较、外部结构初筛 | B_return_55.zip |
+| B_62_Exchange | 固定 D-opt 信息下限与外部预测锁定 | B_return_62.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -380,3 +381,16 @@ B54 先在本机做数学和实现检查。B55 锁定 200 折的购买顺序。B
 B58 检索 ChEMBL，B59 核查 CycDelta 两个结构清单，B60 检查非肽和半肽大环，B61 对符合结构初筛的 ChEMBL 候选锁定两套供体库的选择结果。B59 至 B61 用到 B11 的 LiteFold 镜像，缺失时尝试补取。网络中断保留 cache。仅跑内部比较可加 --offline。外部来源仍需核对，validated_external=0 是本次主动保留的盲态。
 
 B_PRIMARY 分开显示内部计算状态、主比较结果和查找状态。B_BATCH_REVIEW 可能只涉及外部查找。无需先重跑。请保留 runs 下的新目录，只回传 B_RETURN 所指的 B_return_55.zip。逐母体损失、完整结构、购买顺序和未揭盲预测留在本地。
+
+## B62 在 D-opt 附近做有约束的换样
+
+保留已有 runs、results、cache 和 data。用 cyc_b 在 PyCharm 运行 B_62_Exchange，也可在 B_PAMPA 运行
+
+    python -X utf8 run_b.py exchange-experiment --threads 2
+
+B62 在本地检查公式。B63 优先复用上一轮 choice-experiment 目录中哈希一致的 choice_orders_local.json，没有时只重建旧选样顺序。B64 核对 B57 的 192 项历史对照，同时比较原始及换样优化后的 D-opt。详见[比较方案](TARGET_EXCHANGE.md)。即使执行成功，也要看 internal_support 才知道新规则是否达到内部标准。
+
+B65 复核 Comeau 的六个半肽大环面板，锁定预测并保留真实结果。B66 检索 2022 年及以前的研究。B67 仅在找到可以复核的显式母体时锁定历史数据预测。网络中断可保留缓存。同一研究中的面板不能视为独立验证集。追加 --offline 可只运行 B62 至 B64。
+
+回传 B_PRIMARY、B_EXTERNAL 和 B_RETURN 指向的 B_return_62.zip。请将完整的选样记录、预测与缓存保留在本机。
+

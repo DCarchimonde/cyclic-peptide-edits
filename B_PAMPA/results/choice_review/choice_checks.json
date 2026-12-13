@@ -1,0 +1,58 @@
+{
+  "status": "OK",
+  "checks": 28,
+  "max_error": 1.1102230246251565e-16,
+  "simulations": 6,
+  "seed": 2026121354,
+  "utility": [
+    {
+      "menu": 2,
+      "world": "change_parent",
+      "theory": 0.22503099306790697,
+      "sampled": 0.22618106232369944,
+      "mcse": 0.0038355246993380257,
+      "error": 0.001150069255792474
+    },
+    {
+      "menu": 2,
+      "world": "site_parent",
+      "theory": 0.09540641095864663,
+      "sampled": 0.09692666229788115,
+      "mcse": 0.003207732297857432,
+      "error": 0.0015202513392345157
+    },
+    {
+      "menu": 3,
+      "world": "change_parent",
+      "theory": 0.3695905087057773,
+      "sampled": 0.3708966975223804,
+      "mcse": 0.003090412374305966,
+      "error": 0.0013061888166031044
+    },
+    {
+      "menu": 3,
+      "world": "site_parent",
+      "theory": 0.32836548846959623,
+      "sampled": 0.32601205154016355,
+      "mcse": 0.003191265502878151,
+      "error": 0.002353436929432684
+    },
+    {
+      "menu": 5,
+      "world": "change_parent",
+      "theory": 0.3563198293898617,
+      "sampled": 0.3546248829360447,
+      "mcse": 0.0031356018486441103,
+      "error": 0.001694946453816959
+    },
+    {
+      "menu": 5,
+      "world": "site_parent",
+      "theory": 0.3064988337035683,
+      "sampled": 0.3075912379879975,
+      "mcse": 0.0023819659084965967,
+      "error": 0.0010924042844291937
+    }
+  ],
+  "scope": "Synthetic formula and implementation checks only. No measured outcomes."
+}

@@ -1,0 +1,55 @@
+{
+  "status": "OK",
+  "parents": 1094,
+  "rows": 1400320,
+  "lower_vs_dopt": 0,
+  "provisional_support": false,
+  "study_results": {
+    "2020_Townsend": {
+      "delta_regret": 0.023068887578616356,
+      "protocol_upper": 0.03372936821178953,
+      "equal_protocol": 0.019640479738439885,
+      "equal_backbone": 0.018544317915690865,
+      "support": false
+    },
+    "2021_Kelly": {
+      "delta_regret": 0.005499112991266388,
+      "protocol_upper": 0.029718451462343656,
+      "equal_protocol": 0.00875909131103828,
+      "equal_backbone": 0.0027849531146406244,
+      "support": false
+    }
+  },
+  "ledger_sha256": "0982fd5b45dad838fbcb0f02f97eb4b9c7015e5d9b3f2c34579b859a76f356d9",
+  "seed": 2026121357,
+  "draws": 5000,
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "policies": [
+    "robust_choice",
+    "matched_choice",
+    "d_opt_binary",
+    "query_trace_binary",
+    "query_nearest_binary",
+    "random_binary",
+    "d_opt_exchange",
+    "robust_exchange"
+  ],
+  "primary": "Mean regret across all eight budgets within parent. Robust choice minus greedy D-opt, by study.",
+  "rule": "Both studies require a difference below -1e-7, upper protocol reweighting limit below zero, and negative equal-protocol and equal-backbone estimates. Secondary comparisons cannot qualify.",
+  "effects": "Rows with integrated=true average all eight budgets. Lower counts refer to regret only. Averaged random outcomes use 32 independently scored orders. Positive hit changes are favorable.",
+  "uncertainty": "Fixed purchases and predictions. Resample whole clusters with replacement after averaging 20 layouts per parent. Limits are conditional percentile intervals. Each simultaneous band covers eight prefixes for one contrast, endpoint, grouping and study. Omissions exclude one evaluation cluster with predictions held fixed. No re-selection.",
+  "scope": "These two studies informed development. Support here cannot establish external generalization. The exchange comparison is a separate solver sensitivity analysis.",
+  "sha256": {
+    "decision_effects.csv": "ee2047470679ebaaf7187c6c0a09808e115c06229b17901e546df998f221101f",
+    "decision_intervals.csv": "c0f6a6cf820ee0d54db42d0624a724fbb2959017e6af22cff8c5e404f6a3e79d"
+  }
+}

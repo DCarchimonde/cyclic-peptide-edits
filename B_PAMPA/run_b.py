@@ -47,22 +47,22 @@ def cache_lock(cache):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("task", nargs="?", default="quick",choices=["quick","pairs","baseline","train","series","conformation","external","squares","square-selection","source-panels","pairwise-rank","hosono-panel","support-design","support-challenge","query-design","external-transfer","source-swap","budget-batch","evidence-batch","coverage-challenge","audit-batch","heldout-batch","decision-batch","switch-batch","reference-batch","diagnostic-batch","evidence-check","choice-experiment"])
+    parser.add_argument("task", nargs="?", default="quick",choices=["quick","pairs","baseline","train","series","conformation","external","squares","square-selection","source-panels","pairwise-rank","hosono-panel","support-design","support-challenge","query-design","external-transfer","source-swap","budget-batch","evidence-batch","coverage-challenge","audit-batch","heldout-batch","decision-batch","switch-batch","reference-batch","diagnostic-batch","evidence-check","choice-experiment","exchange-experiment"])
     parser.add_argument("--b12-run", type=Path, help="B_12 result folder for hosono-panel; default is the latest completed run")
     parser.add_argument("--device", choices=["cpu","cuda"], default="cpu",
                         help="Use cuda only for encoder inference in train, series or pairwise-rank")
     parser.add_argument("--threads",type=int,default=2)
-    parser.add_argument("--offline",action="store_true",help="Skip the optional public-source lookup in audit-batch, heldout-batch or choice-experiment")
+    parser.add_argument("--offline",action="store_true",help="Skip the optional public-source lookup in audit-batch, heldout-batch, choice-experiment or exchange-experiment")
     a=parser.parse_args()
-    if a.offline and a.task not in ("audit-batch","heldout-batch","choice-experiment"):
-        parser.error("--offline applies only to audit-batch, heldout-batch or choice-experiment")
+    if a.offline and a.task not in ("audit-batch","heldout-batch","choice-experiment","exchange-experiment"):
+        parser.error("--offline applies only to audit-batch, heldout-batch, choice-experiment or exchange-experiment")
     if a.b12_run is not None and a.task != "hosono-panel":
         parser.error("--b12-run applies only to hosono-panel")
     if a.device!="cpu" and a.task not in ("train","series","pairwise-rank"):
         parser.error("--device cuda applies to the pretrained encoders in train, series or pairwise-rank")
     if a.threads<1:
         parser.error("--threads must be positive")
-    guard = cache_lock(PROJECT / "cache") if a.task in ("pairs", "train", "series", "external", "source-panels", "pairwise-rank", "hosono-panel", "external-transfer", "budget-batch", "evidence-batch", "coverage-challenge", "audit-batch", "heldout-batch", "decision-batch", "switch-batch", "reference-batch", "diagnostic-batch", "evidence-check", "choice-experiment") else nullcontext()
+    guard = cache_lock(PROJECT / "cache") if a.task in ("pairs", "train", "series", "external", "source-panels", "pairwise-rank", "hosono-panel", "external-transfer", "budget-batch", "evidence-batch", "coverage-challenge", "audit-batch", "heldout-batch", "decision-batch", "switch-batch", "reference-batch", "diagnostic-batch", "evidence-check", "choice-experiment","exchange-experiment") else nullcontext()
     with guard:
         dispatch(a)
 
@@ -114,6 +114,8 @@ def dispatch(a):
         run(scripts / "query_design.py", "--out", out, "--threads", a.threads)
     elif a.task=="external-transfer":
         run(scripts / "external_transfer.py", "--out", out, "--threads", a.threads)
+    elif a.task=="exchange-experiment":
+        run(scripts / "exchange_experiment.py", "--out", out, "--threads", a.threads, *(["--offline"] if a.offline else []))
     elif a.task=="choice-experiment":
         run(scripts / "choice_experiment.py", "--out", out, "--threads", a.threads, *(["--offline"] if a.offline else []))
     elif a.task=="evidence-check":

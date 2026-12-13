@@ -1,0 +1,23 @@
+{
+  "status": "OK",
+  "folds": 200,
+  "policies": 39,
+  "budget": 16,
+  "max_error": 2.220446049250313e-16,
+  "different_dopt": 200,
+  "order_sha256": "64a7f79d60758fbc51a8a500cdc1582b8d3afb2dd648aa870452d91827f3e46f",
+  "worlds": [
+    "full",
+    "change_parent",
+    "site_parent"
+  ],
+  "ridge": 0.25,
+  "source_blobs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "menu": "Exact Gaussian binary or triple value. Uniform triple surrogate at four or more.",
+  "evaluation": "All observed options. Equal weights over parents and over eight prefixes."
+}
