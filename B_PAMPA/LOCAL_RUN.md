@@ -436,3 +436,13 @@ B83–B85 单独检查旧工作簿编号、85 条文献线索的附件清单和�
 B86 在本地核查搜索算法。B87 只用另一项研究的历史实测差值学习位点间的关系。B88 在每折固定所有预算下的购买顺序。B89 复核 192 个旧值，再比较十种方案。internal_support 检查能否超过原始两种 D-opt，stronger_support 检查相同候选名单下的两个强化对照，transfer_support 单独检查对结构方法和随机翻转训练方向的优势。B92 在评分后检查首对测量的预测排序。
 
 B90 对三个旧附件重试与复核，B91 分开读取同一列的两个肽编号区段。外部资料查找需要联网，追加 --offline 可跳过两项。lookup=REVIEW 时请看 core 和 audit，无需立即重跑。回传末尾的 B_PRIMARY 以及 B_RETURN 指向的 B_return_86.zip。详见[方案与判据](TRANSPORT_DESIGN.md)和[上轮报告](results/pilot_review/README.md)。
+
+## B93 固定第一对测量，再比较后续七步
+
+保留 RP86 原目录中的 runs、cache、data、results。需要 runs/transport-experiment_*/ 下的 transport_plans_local.json、moment_training.csv、moment_status.json 和两份 *_moments_local.npz。只有上次回传 ZIP 无法恢复这些本地文件。使用 cyc_b，在 PyCharm 运行 B_93_Path 或在 B_PAMPA 运行
+
+    python -X utf8 run_b.py path-experiment --threads 2
+
+B93 在本机用小例子核对两阶段搜索。B94 复用上轮模型输出并锁定顺序。B95 复核 192 个历史值，比较十种策略。B96 检查第一对测量是否集中在少数参照上。B97 只联网复核上次未能读完的工作簿，单独运行 B 时可用 --offline 跳过。
+
+B_PRIMARY 的 passed 表示通过完整判据的比较数，4/4 才达到内部标准。lookup 单独说明工作簿处理状态。无论是否通过，请保留 B_RETURN 指向的 B_return_93.zip。见[设计与比较判据](PATH_DESIGN.md)及[上轮结果](results/transport_review/README.md)。

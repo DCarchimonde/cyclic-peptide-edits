@@ -1,0 +1,158 @@
+{
+  "status": "OK",
+  "verifications": 192,
+  "parents": 1094,
+  "lower_greedy": 1,
+  "lower_exchange": 0,
+  "lower_dp": 1,
+  "lower_volume": 1,
+  "internal_support": false,
+  "stronger_support": false,
+  "transfer_support": false,
+  "comparisons": {
+    "2020_Townsend": {
+      "geometry_dp": {
+        "delta": 0.023249066430817575,
+        "upper": 0.035674848670169845,
+        "protocol_equal": 0.01957249150593384,
+        "gain_at_16": -0.015370283018867921,
+        "delta_hit_at_16": -0.02327044025157232,
+        "backbone_equal": 0.02091790715261512,
+        "support": false
+      },
+      "shuffled_dp": {
+        "delta": 0.019662391902515716,
+        "upper": 0.02787079568791445,
+        "protocol_equal": 0.016871784821324294,
+        "gain_at_16": -0.008158805031446541,
+        "delta_hit_at_16": -0.012499999999999997,
+        "backbone_equal": 0.020634820696721328,
+        "support": false
+      },
+      "transport_volume": {
+        "delta": 0.009674724842767294,
+        "upper": 0.015591437507803155,
+        "protocol_equal": 0.007389527434407239,
+        "gain_at_16": -0.01353066037735849,
+        "delta_hit_at_16": -0.018632075471698116,
+        "backbone_equal": 0.010604384758001562,
+        "support": false
+      },
+      "d_opt_dp": {
+        "delta": 0.03282463639937103,
+        "upper": 0.04591030261441682,
+        "protocol_equal": 0.0273886279107159,
+        "gain_at_16": -0.020259433962264147,
+        "delta_hit_at_16": -0.025393081761006287,
+        "backbone_equal": 0.028284129098360648,
+        "support": false
+      },
+      "d_opt_binary": {
+        "delta": 0.03594472287735849,
+        "upper": 0.048563520965818764,
+        "protocol_equal": 0.03139613533972673,
+        "gain_at_16": -0.018867924528301883,
+        "delta_hit_at_16": -0.01965408805031446,
+        "backbone_equal": 0.032164243998829035,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.03272302476415094,
+        "upper": 0.04600456723263074,
+        "protocol_equal": 0.027319401481253704,
+        "gain_at_16": -0.02034276729559748,
+        "delta_hit_at_16": -0.025628930817610057,
+        "backbone_equal": 0.028107192135050734,
+        "support": false
+      }
+    },
+    "2021_Kelly": {
+      "geometry_dp": {
+        "delta": -0.015419964519650666,
+        "upper": -0.004019163141386707,
+        "protocol_equal": -0.016032136118808795,
+        "gain_at_16": 0.012474890829694323,
+        "delta_hit_at_16": 0.027729257641921388,
+        "backbone_equal": -0.018282557537245038,
+        "support": true
+      },
+      "shuffled_dp": {
+        "delta": -0.0031132641921397335,
+        "upper": 0.009449497250646461,
+        "protocol_equal": 0.0034331045373865946,
+        "gain_at_16": 0.002685589519650653,
+        "delta_hit_at_16": 0.015174672489082962,
+        "backbone_equal": 0.0009307060835185891,
+        "support": false
+      },
+      "transport_volume": {
+        "delta": -0.0028387691048034937,
+        "upper": 0.008721845008770986,
+        "protocol_equal": 0.0012106841772653928,
+        "gain_at_16": 0.0021473799126637554,
+        "delta_hit_at_16": 0.00993449781659388,
+        "backbone_equal": -0.0008852102345852309,
+        "support": false
+      },
+      "d_opt_dp": {
+        "delta": -0.0025012281659388615,
+        "upper": 0.009425279139213653,
+        "protocol_equal": 0.0016907716679790525,
+        "gain_at_16": 0.006338427947598251,
+        "delta_hit_at_16": 0.02390829694323144,
+        "backbone_equal": -0.0053015683012557985,
+        "support": false
+      },
+      "d_opt_binary": {
+        "delta": -0.004349140283842785,
+        "upper": 0.01108394211741426,
+        "protocol_equal": 0.0034578445069225806,
+        "gain_at_16": 0.010549126637554583,
+        "delta_hit_at_16": 0.03373362445414847,
+        "backbone_equal": -0.00501436955218205,
+        "support": false
+      },
+      "d_opt_exchange": {
+        "delta": 0.001866471069869,
+        "upper": 0.014749486813751015,
+        "protocol_equal": 0.008586407168745229,
+        "gain_at_16": 0.008590611353711789,
+        "delta_hit_at_16": 0.027620087336244537,
+        "backbone_equal": 0.0003759831666081694,
+        "support": false
+      }
+    }
+  },
+  "ledger_sha256": {
+    "2020_Townsend": "f92c32783f9cc51555ae3f301a41d0a1b9085a350f4f55c294723073b2a2735e",
+    "2021_Kelly": "e9ddafe784740916806685de1e8819c7859c5f191e8b7835a7039f754d01b937"
+  },
+  "plan_sha256": "009ce927d023c23f6d1fe89d76ad7351b4de515b4ac09a60856f594282dbe62f",
+  "selection_sha256": "66997e462a5f3f4256b96b0ae9d7d81b48ac6c777291a3b28d82e94417a540e6",
+  "baseline_sha256": "10793492bd086ce0933e28c3ef54368226ceee350d536d8b97b9831b88a4c651",
+  "draws": 5000,
+  "seed": 2026121357,
+  "sha256": {
+    "transport_effects.csv": "daab6756859d703f3a2876a150a71d76ce44f753dae98043163a43f795d64db6",
+    "transport_intervals.csv": "16f28f7a5f3b8bdd0521842ae9bb8a1f3dca8b434cffc38513e8245232fd2712",
+    "transport_costs.csv": "6c3dbf58c93514c645f61ac25f8bc90ebc70c5da3a365b718067581ae47c5127",
+    "transport_replay.csv": "ea8b72dc01b368330abc70a765b5f1ed07b57be29a82eb359c0fc34424185c89",
+    "transport_folds.csv": "653ff6547d72cfb08df7f9b8390c3bb37140362225b9fbd66485a12fb7157022"
+  },
+  "primary": "Integrated regret of transport_dp minus each original D-opt control in each study.",
+  "rule": "Each difference below -1e-7 with protocol upper limit below zero and both equal-cluster differences below zero. Apply the criterion separately to each of the three groups.",
+  "required": [
+    "d_opt_binary",
+    "d_opt_exchange"
+  ],
+  "stronger": [
+    "d_opt_dp",
+    "transport_volume"
+  ],
+  "transfer": [
+    "geometry_dp",
+    "shuffled_dp"
+  ],
+  "diagnostics": "A positive gain is control regret minus policy regret. All delta columns are policy minus control. Orders have eight disjoint pairs, two distinct variants per pair. A fold contributes in proportion to query count. Report all eight prefixes equally.",
+  "limits": "Conditional reweighting at fixed orders in two development studies. Secondary groups, menu sizes, hit rate and individual budgets cannot replace the primary comparison. This readout does not score external labels."
+}
