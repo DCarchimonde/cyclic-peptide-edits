@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "replay": 36,
+  "checks": 36,
+  "folds": 200,
+  "streams": 32,
+  "priors_used": 0,
+  "primary": "Trace16 minus random16",
+  "secondary": "Trace8 minus random16",
+  "contrasts": 32,
+  "lower_primary": 2,
+  "lower_secondary": 1,
+  "seed": 2026121346,
+  "draws": 5000,
+  "archive_sha256": "b2fcb53a13b7b89bd374aff2e708659456e3b2d007f0788034649f88a502e41b",
+  "local_sha256": {
+    "budget_parents_local.csv.gz": "600f879d1ad22ac476f9d4f00cb832f333110d1d1489a07c78cc2d5e402bf1cf",
+    "budget_purchases_local.csv.gz": "a7644e3858e0fe046973fa8c2aa23c874655545acc77ee5c29c3c8b73b90b5f0"
+  },
+  "unit": "Measured variants per held-out fold. Take 2, 4 or 8 pairs from a fixed order.",
+  "design": "Structural kernel and zero initial scores for all arms. Use the B28 maxmin order. Shuffle eligible pairs independently 32 times per fold and take one per backbone. Average random outcomes per parent after computing each stream's decision and loss.",
+  "direction": "Trace minus control. Lower regret and large-loss frequency are favorable. Higher hit is favorable.",
+  "limits": "Conditional reweighting of protocols and backbones after averaging within parent across layouts. Repeated use of two studies. Equal performance and budget savings require additional evidence."
+}

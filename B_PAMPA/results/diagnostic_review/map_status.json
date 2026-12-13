@@ -1,0 +1,30 @@
+{
+  "status": "OK",
+  "parents": 1103,
+  "cases": 2,
+  "replay": 16,
+  "checks": 16,
+  "ambiguous": 0,
+  "thorpe45_sensitive": true,
+  "reference_sha256": "7235dc7695305510339e88f3650b18dfed4bc0564c7699a3ed8585bbddd422c2",
+  "checkpoints": {
+    "chem_only": "a82c27744830e444e9b071b92cb23fff2e1b2761c36ad076f860665269ae5336",
+    "plain_fusion": "dd689e026868612bb5ae418e25e0408eac4db1f035fe8b1b03d2f8cf44ada738",
+    "chem_site": "9485f9c99618f57bc36d754719725b5b52befc040566fab211989d85f1dfcb8e",
+    "explicit_edit": "29efbaa6dbb27110a8bee724cdd8c3073e935bf42f30714d0bbc172a03481889"
+  },
+  "rdkit": "2026.09.2",
+  "local_sha256": {
+    "map_census_local.csv.gz": "3046f4f494d26336a576c8beeba75ea4a5918dfe924a5c5c36a7d591e89602f0",
+    "map_panels_local.csv.gz": "915674aa721ca5b715232c283eff0dc7587e401aa483e950a93d2055ad381ebd",
+    "map_scores_local.csv.gz": "b86b5a7a7fb2277a1999207473b0dc3efe75b715538910179625d6636fbab5dc"
+  },
+  "assay_labels_used": 0,
+  "fitted": 0,
+  "score_tie_tolerance": 1e-07,
+  "replay_tolerance": 1e-05,
+  "mapping": "Stereo-canonical match on one tagged nitrogen after methyl removal and after add-back.",
+  "units": "Equal weight per distinct (parent N, product N) index pair within each unique product.",
+  "rules": "Possible top uses any map. Always top includes ties under every map choice. Robust single top is strictly best under all independent choices. Margins are left minus right.",
+  "limits": "Only ambiguous panels undergo inference. Global heads use canonical scores after numerical invariance checks. B04 split roles are separate. Results describe mapping sensitivity only."
+}

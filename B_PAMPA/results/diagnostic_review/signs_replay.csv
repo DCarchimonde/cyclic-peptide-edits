@@ -1,0 +1,13 @@
+target,policy,budget,prior,arm,metric,observed,expected,match
+2020_Townsend,query_trace_binary,16,no_prior,update,regret,0.13699135220125783,0.1369913522012578,True
+2020_Townsend,query_trace_binary,16,no_prior,update,hit,0.5730345911949684,0.5730345911949686,True
+2020_Townsend,query_trace_binary,16,no_prior,update,large_loss,0.17979559748427665,0.1797955974842767,True
+2020_Townsend,query_trace_binary,16,no_prior,cold,regret,0.20244496855345906,0.2024449685534591,True
+2020_Townsend,query_trace_binary,16,no_prior,cold,hit,0.48270440251572355,0.4827044025157233,True
+2020_Townsend,query_trace_binary,16,no_prior,cold,large_loss,0.2531446540880503,0.2531446540880503,True
+2021_Kelly,query_trace_binary,16,no_prior,update,regret,0.20203493449781657,0.2020349344978166,True
+2021_Kelly,query_trace_binary,16,no_prior,update,hit,0.5341703056768562,0.5341703056768559,True
+2021_Kelly,query_trace_binary,16,no_prior,update,large_loss,0.2643013100436681,0.2643013100436681,True
+2021_Kelly,query_trace_binary,16,no_prior,cold,regret,0.2400800582241631,0.240080058224163,True
+2021_Kelly,query_trace_binary,16,no_prior,cold,hit,0.4796215429403207,0.4796215429403201,True
+2021_Kelly,query_trace_binary,16,no_prior,cold,large_loss,0.314410480349345,0.314410480349345,True

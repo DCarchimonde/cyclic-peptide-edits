@@ -1,0 +1,17 @@
+split,role,model,panels,products,ambiguous_products,multi_parent_sites,multi_child_sites,ambiguous_panels,top_set_varies,mean_changes_top,robust_single_among_ambiguous
+literature,related_retrospective_cases,chem_only,2,4,4,2,4,2,0,0,2
+literature,related_retrospective_cases,plain_fusion,2,4,4,2,4,2,0,0,2
+literature,related_retrospective_cases,chem_site,2,4,4,2,4,2,1,0,1
+literature,related_retrospective_cases,explicit_edit,2,4,4,2,4,2,0,0,2
+test,held_out,chem_only,460,983,0,0,0,0,0,0,0
+test,held_out,plain_fusion,460,983,0,0,0,0,0,0,0
+test,held_out,chem_site,460,983,0,0,0,0,0,0,0
+test,held_out,explicit_edit,460,983,0,0,0,0,0,0,0
+train,fitting,chem_only,637,1362,0,0,0,0,0,0,0
+train,fitting,plain_fusion,637,1362,0,0,0,0,0,0,0
+train,fitting,chem_site,637,1362,0,0,0,0,0,0,0
+train,fitting,explicit_edit,637,1362,0,0,0,0,0,0,0
+valid,epoch_selection,chem_only,6,14,0,0,0,0,0,0,0
+valid,epoch_selection,plain_fusion,6,14,0,0,0,0,0,0,0
+valid,epoch_selection,chem_site,6,14,0,0,0,0,0,0,0
+valid,epoch_selection,explicit_edit,6,14,0,0,0,0,0,0,0

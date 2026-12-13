@@ -1,0 +1,23 @@
+{
+  "status": "OK",
+  "replay": 12,
+  "checks": 12,
+  "folds": 200,
+  "masks": 256,
+  "lower_vs_sign_average": 2,
+  "lower_vs_unit": 1,
+  "policy": "query_trace_binary",
+  "budget": 16,
+  "prior": "no_prior",
+  "archive_sha256": "b2fcb53a13b7b89bd374aff2e708659456e3b2d007f0788034649f88a502e41b",
+  "seed": 2026121343,
+  "draws": 5000,
+  "local_sha256": {
+    "signs_parents_local.csv.gz": "c970b583ea88006705829a5b7e01c4090002bb0f3fdb416f8a38e2b09f339c9c",
+    "signs_purchases_local.csv.gz": "234f51951cceb428f14210474ca664ff40f0ede4318767bf1286df03f8814291"
+  },
+  "primary": "Measured minus mean of the 256 within-pair label assignments, scored separately per fold.",
+  "controls": "Reversed exchanges all labels. Unit uses sign of each paired difference, zero for exact ties. Cold scores all sites equally. All comparisons keep the same structures and query menus.",
+  "direction": "Negative favors measured values for regret and large loss. Positive favors measured for hit.",
+  "limits": "Sign masks include the observed orientation and duplicates for tied measurements. Mask counts and fold quantiles describe fixed-purchase perturbations only. They are not p-values. Repeated folds share parents. Cluster intervals condition on the purchases, forecasts and two studies after averaging repeats within each evaluation parent."
+}

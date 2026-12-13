@@ -1,0 +1,91 @@
+{
+  "status": "OK",
+  "steps": {
+    "B45": {
+      "status": "OK",
+      "replay": 12,
+      "checks": 12,
+      "folds": 200,
+      "masks": 256,
+      "lower_vs_sign_average": 2,
+      "lower_vs_unit": 1
+    },
+    "B46": {
+      "status": "OK",
+      "replay": 36,
+      "checks": 36,
+      "folds": 200,
+      "streams": 32,
+      "priors_used": 0,
+      "primary": "Trace16 minus random16",
+      "secondary": "Trace8 minus random16",
+      "contrasts": 32,
+      "lower_primary": 2,
+      "lower_secondary": 1
+    },
+    "B47": {
+      "status": "OK",
+      "folds": 200,
+      "replay": 6,
+      "checks": 6,
+      "kernels": 8,
+      "lower_vs_product": 1
+    },
+    "B48": {
+      "status": "OK",
+      "replay": 18,
+      "checks": 18,
+      "folds": 200,
+      "primary_prior": "no_prior",
+      "priors": [
+        "no_prior",
+        "chem_site",
+        "CycDelta_matched_refit"
+      ],
+      "policy": "query_trace_binary",
+      "budget": 16,
+      "radii": [
+        0.0,
+        0.01,
+        0.025,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "max_affine_error": 7.37257477290143e-16
+    },
+    "B49": {
+      "status": "OK",
+      "parents": 1103,
+      "cases": 2,
+      "replay": 16,
+      "checks": 16,
+      "ambiguous": 0,
+      "thorpe45_sensitive": true
+    }
+  },
+  "sha256": {
+    "diagnostic_plan.json": "372997f19c78099b61a826c73b9a4abc7a0eac55f175fec136ebe1e825021eae",
+    "signs_effects.csv": "35c06f678b0c439dd0563aa6d3dec43a122607c1356410aa916367dcd69bbab2",
+    "signs_clusters.csv": "01824604a4aeec07b16ac398e236461d9ac37a64e34af610679078b9d040f8d0",
+    "signs_folds.csv": "41d5ff8aa022197df727c9cdb603a4a194e2a517497d2d0542aa6c3270d2b99a",
+    "signs_replay.csv": "e9c89bcee248712df4f6d8116aa19c820e168ab74f73bcb5fe811e393fc871ce",
+    "signs_status.json": "897f53f93c3a11a91133c36bb2a81c0e7299fd7b16a48a968523715cfefa27de",
+    "budget_effects.csv": "e8aa963dc173bc7f72192087d9e6f6bc934350417e57dd585f4cbea2a95fced3",
+    "budget_clusters.csv": "1987703afed4e1ba97b05c12ccd306d68bd1f70115cb859415d3268194e87dab",
+    "budget_replay.csv": "aa9b9fe1f1482ba8a4bb7a6c1040022280407c929fc5f2f408c5b057bdf1dc59",
+    "budget_status.json": "891841ddd319b8a60aca18bfb728c10fbd6bf6d26757ccf2513dbdf46bc7ca0b",
+    "feature_effects.csv": "772895afdbf121a1c09cf8407d197616e4b66265c9eef1ba203de239f180f626",
+    "feature_clusters.csv": "ddc5dda5c15ffd2211a567a264448686e1ddbb3fc73aab7a7ef17820d5cd779b",
+    "feature_replay.csv": "b436800e2eeb6605b818b06294d63550cc204d27e101a3a40a2fcc04f2558ab9",
+    "feature_status.json": "85ba782e218192a87155cce75cb8842b5cd7a6f8d8ea60d3c99b91d5bcafee67",
+    "sensitivity_curves.csv": "b2287dfab03dadaf6f8b7316d3f2246f9ffc86a96f6e2e27e5bd2652b08a1979",
+    "sensitivity_layouts.csv": "66268cad8fb3c17dc8e7ad45f56f67da6e69cfcf6d4a0e54460bee42698af3ee",
+    "sensitivity_replay.csv": "5fe69ebcaf78d39ac4844a2b946cbf1961aaffcf36512a6c4e0c1b2dcf7d708f",
+    "sensitivity_status.json": "3a5abd1016b99c044b6964c80bbb754555fb30d7b7b64de71d823cfd56646f3c",
+    "map_summary.csv": "c336c75888846ad25f6370a40e71ef5c9aff3c151b30566acc2c3a57c90faa8d",
+    "map_thorpe.csv": "abbbf872940d4b4c15aeff41da22fe184381571bbc4880c821dfcd91036d624e",
+    "map_replay.csv": "86e7807a8de0b49728907064dc95e029430861582ca7fabbbc5ca568629624f6",
+    "map_status.json": "c4bb2f45ad27e25733810e100ae1eafaf4122444a67a99b462e13e655a21537c"
+  }
+}

@@ -39,6 +39,7 @@ python -X utf8 run_b.py quick
 | B_36_Switch | 校准后的改判、逐对删除复核、全部测量子集和两个外部来源排查 | B_return_36.zip |
 | B_41_Reference | 同一组测量下比较四种初始模型，另做两个关联的文献案例 | B_return_41.zip |
 | B_45_Diagnostics | 测量信息、选样预算、结构特征、误差和原子映射 | B_return_45.zip |
+| B_50_Transfer | 交换查询、八档预算、文献案例和逐子库重选 | B_return_50.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -351,3 +352,18 @@ CPU 运行，依赖已下载的编码器及归档权重。回传 B_RETURN 指向
 5. B49 逐个核对 1,103 个母体和两个关联文献案例的等价映射。只在存在多种映射的面板中重新计算四种 B04 评分。每种产物计一次，分别报告默认映射、等权平均与全部映射下的选择范围。训练、选轮、测试和文献案例分列，不使用实测通透性选择映射。
 
 B45 至 B48 沿用 B43 的两套研究和子库划分，重放旧结果后再解释新比较。选位损失越低越好。重抽样区间反映固定划分与预测下的群体权重变化，无法替代新研究的独立验证。
+
+## B50 至 B53 定向选样的贡献
+
+在 B_PAMPA 内保留已有的 runs、cache、data 和 results。用 cyc_b 运行 PyCharm 配置 B_50_Transfer，或者在同一目录执行
+
+    python -X utf8 run_b.py evidence-check --threads 2
+
+本批在 CPU 上执行。B51 和 B53 读取[上一批预算对照表](results/diagnostic_review/budget_effects.csv)。B52 需要 B08 的 data/raw/ly2024_smiles.csv 和已有的 Thorpe 文件。缺少 Ly 文件时保留 Thorpe 的结果，并在 zero_status.json 中说明原因。可参照 B08 恢复原文件。四项独立执行。回传 B_RETURN 指向的 B_return_50.zip。逐母体预测和选样明细保留在本地。
+
+- B50 固定相同的供体池，给每组测试母体各选 8 对。比较按本组与另一组结构选样的平均损失。还能检查两份清单究竟差多少。
+- B51 读取相同的采购顺序，按 2、4、6、8、10、12、14、16 个测量值回放，等权汇总各档损失差，并对相对随机 16 的整条曲线报告同时区间。
+- B52 分开报告两个来源对 Ly 和 Thorpe 既有样例的迁移，检查原子映射。案例已被查看过，保留探索性定位。
+- B53 每次从供体和测试端移除一个子库，再按原先规则选样，记录全部可行结果与缺失原因。
+
+各项口径和前一轮结果见[诊断记录](results/diagnostic_review/README.md)。运行成功仅表示报告齐全且内部核对通过。

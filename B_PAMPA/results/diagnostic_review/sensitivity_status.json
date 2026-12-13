@@ -1,0 +1,31 @@
+{
+  "status": "OK",
+  "replay": 18,
+  "checks": 18,
+  "folds": 200,
+  "primary_prior": "no_prior",
+  "priors": [
+    "no_prior",
+    "chem_site",
+    "CycDelta_matched_refit"
+  ],
+  "policy": "query_trace_binary",
+  "budget": 16,
+  "radii": [
+    0.0,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "max_affine_error": 7.37257477290143e-16,
+  "archive_sha256": "b2fcb53a13b7b89bd374aff2e708659456e3b2d007f0788034649f88a502e41b",
+  "local_sha256": {
+    "sensitivity_parents_local.csv.gz": "9c045b0dade4a2a194c2167cc026d592b2121f8e7b0fe10c96e34211d62cd1fd"
+  },
+  "tie_tolerance": 1e-07,
+  "radius": "Smallest per-value absolute perturbation allowing another site into the top tie set. Each rival needs (gap - tolerance) / (2 times the L1 norm of the weight difference). Take the minimum. A nominal tie has radius zero. A unique winner with invariant gaps has infinite radius.",
+  "reporting": "Stable iff radius strictly exceeds the hypothetical bound in log10 permeability units. Aggregate over equal-size layouts with each parent represented once per layout. Subgroup means pool nominal decisions within the indicated stratum. Empty strata are blank.",
+  "scope": "Fixed purchases, priors, kernel, structures and query outcomes. The bounds are hypothetical. Assay noise is unknown. Each parent can have a different worst perturbation. Fragile decisions need not change jointly. Stability does not imply accuracy."
+}

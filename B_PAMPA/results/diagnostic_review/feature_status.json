@@ -1,0 +1,40 @@
+{
+  "status": "OK",
+  "folds": 200,
+  "replay": 6,
+  "checks": 6,
+  "kernels": 8,
+  "lower_vs_product": 1,
+  "archive_sha256": "b2fcb53a13b7b89bd374aff2e708659456e3b2d007f0788034649f88a502e41b",
+  "bill_sha256": "d6e3c9fc732c4529d5907e8e63ecfbebe59647b088d18c3c9dcfb61045d744b6",
+  "seed": 2026121347,
+  "draws": 5000,
+  "ridge": 0.25,
+  "rdkit": "2026.09.2",
+  "primary": "Full minus product_r3 mean regret at 16 measurements. Negative favors full.",
+  "features": "Chiral Morgan count cosine. Whole product and signed change use radius 3, site uses radius 6, parent modulation uses one half plus half the radius 2 parent cosine.",
+  "matched": "Product kernel scaled to match mean squared full-kernel donor contrast length per fold.",
+  "scale_factors": {
+    "2020_Townsend": {
+      "minimum": 14.575676239480062,
+      "maximum": 20.794841194763293,
+      "unscaled_folds": 0
+    },
+    "2021_Kelly": {
+      "minimum": 25.64282359090186,
+      "maximum": 30.397470538256396,
+      "unscaled_folds": 0
+    }
+  },
+  "arms": [
+    "full",
+    "product_r3",
+    "change",
+    "site",
+    "no_parent",
+    "change_parent",
+    "site_parent",
+    "product_scale_matched"
+  ],
+  "limits": "All arms use the same eight full-kernel Trace pairs. No feature-specific redesign. Conditional evaluation-cluster sensitivity on these studies after averaging layouts within parent. Shared purchases and method selection are outside the interval calculation."
+}
