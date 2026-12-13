@@ -1,0 +1,22 @@
+{
+  "status": "OK",
+  "folds": 200,
+  "policy_folds": 600,
+  "subsets_per_order": 256,
+  "replay": 108,
+  "checks": 108,
+  "efficiency_max_abs": 8.326672684688674e-17,
+  "policies": [
+    "query_trace_binary",
+    "query_nearest_binary",
+    "cover_gap_binary"
+  ],
+  "reference_sha256": "672eb14e540f202b5d8cc4ebdfbccf7721995684a42beb60b8596ea6c310eb42",
+  "code_sha256": "c060aeeb1a501a2ea6af9bb5f1db8acf2699bf5db618010017bb2b16be43f140",
+  "tie_threshold": 1e-07,
+  "weights": "Weight fold summaries and donor slots by held-out parent count. Layouts reuse parents.",
+  "value": "Mean regret reduction. Negative Shapley values indicate harm averaged over predecessor sets.",
+  "subset": "Uniform among equal-sized subsets of the eight purchases. Fixed observed pool, no reselection.",
+  "redundancy": "Mean squared contrast-kernel cosine to seven others. Grouped by within-order mean.",
+  "scope": "Retrospective diagnostic only. Never use held-out contributions to optimize purchases."
+}

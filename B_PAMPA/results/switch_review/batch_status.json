@@ -1,0 +1,89 @@
+{
+  "status": "OK",
+  "optional": [
+    "B39",
+    "B40"
+  ],
+  "steps": {
+    "B36": {
+      "status": "OK",
+      "checks": 144,
+      "replay": 144,
+      "policies": [
+        "query_trace_binary",
+        "query_nearest_binary",
+        "cover_gap_binary",
+        "random_binary"
+      ],
+      "primary": [
+        "query_trace_binary",
+        16
+      ],
+      "ledger_sha256": "88f60a31ec58c5ac975656dbccca77d974c153fdd3d1a9ab14e46d3ef554ee79",
+      "lower": 0
+    },
+    "B37": {
+      "status": "OK",
+      "groups": 24,
+      "comparisons": 120,
+      "matched": "same count within each policy, budget, study, layout and fold",
+      "lower": 0,
+      "draws": 5000,
+      "conditional": true,
+      "seed": 2026121337
+    },
+    "B38": {
+      "status": "OK",
+      "folds": 200,
+      "policy_folds": 600,
+      "subsets_per_order": 256,
+      "replay": 108,
+      "checks": 108,
+      "efficiency_max_abs": 8.326672684688674e-17
+    },
+    "B39": {
+      "status": "OK",
+      "verified": true,
+      "pampa_sheets": [
+        12
+      ],
+      "sheet12_rows": 16,
+      "validated_panels": 0,
+      "assay_values_exported": 0
+    },
+    "B40": {
+      "status": "OK",
+      "doi": "10.1039/D4SC02758B",
+      "panels": 2,
+      "unique_edges": 4,
+      "positional_edits": 6,
+      "snapshot_exact": 0,
+      "snapshot_no_stereo": 0,
+      "linked_series": 0,
+      "shared_backbones": 1,
+      "mirror": "checked",
+      "validated_panels": 0,
+      "assay_labels_used": 0
+    }
+  },
+  "sha256": {
+    "switch_plan.json": "e8f5b60f367cab115cc33dd8d4a86975bd92b885530f0a6a48f041ea7dea80b8",
+    "switch_status.json": "ebd59ec6e22071ace91beefc4d5ac000872cc29a621fc93c93414b31dcf95202",
+    "switch_replay.csv": "54a75c7f7abbf42c5bf05ef43a9286dba48a94b50f2e3c96ad092e86391beac2",
+    "switch_summary.csv": "3dff6ab9655272cf5172250622c218b906078a7f2d1b52462cff6dce04cc646b",
+    "guard_effects.csv": "c51a12f5d099891f4fd9f0e6a962c9e0a9871407fdddfc79cb6bfdab16e2bee9",
+    "guard_changes.csv": "134eabc39063cef858a8ecfa8d48bf677a02adb16af3126444a3f56e6249c67a",
+    "guard_clusters.csv": "c7017d6ee30fbfe988f355ef4b476537ed19b710f0e1082574a510e95337668f",
+    "guard_status.json": "fa5a05c0c19301c624f96f49e25ff5673990e61d50263cb629aff1aba23b3e0c",
+    "subset_status.json": "df478280adb07810a7efc731f02c39b014b04202316beb8742c31f7040b13981",
+    "subset_curves.csv": "07ebd152cbc1c4e345384c76a361b9453d29ac3850509e0072abb70654b196e3",
+    "subset_roles.csv": "bf9aa868f35f854de494feaa7038946338696bebe7ee13a48a6c36f7811ad418",
+    "subset_folds.csv": "63b9614b9f68337e1fa28c7c36f9ef1f0e127008d76e7729e97f301a6d41a927",
+    "assay_map_status.json": "4bdabe0db99dc96c57f1c575954b0a0875cb8e307295c358c7af36eff0f1a84a",
+    "assay_map_headers.csv": "38fc4b58e0237b1191465a30e7ea7071e550dff31385b2de4e28e49bd3f830d4",
+    "assay_map_rows.csv": "013adcf94522292caba6602b0b5e4dd74bf5422fbeb010511ebc0d16d88409ba",
+    "thorpe_graphs.csv": "439b0e53ca6753e348dc7bd60fe49daebb1bcce38deecbeac8ae9c5d57a17926",
+    "thorpe_sites.csv": "d9cc9ef3a985e3904f42cdaa651bf2813aa60cbecafdf64a58f7753a593b0906",
+    "thorpe_status.json": "f955b4e9f6b16323e8c78680a87202ff7d5d5d688cdb9bfb45567153002f5fb6"
+  }
+}

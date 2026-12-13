@@ -1,0 +1,17 @@
+{
+  "status": "OK",
+  "checks": 144,
+  "replay": 144,
+  "policies": [
+    "query_trace_binary",
+    "query_nearest_binary",
+    "cover_gap_binary",
+    "random_binary"
+  ],
+  "primary": [
+    "query_trace_binary",
+    16
+  ],
+  "ledger_sha256": "88f60a31ec58c5ac975656dbccca77d974c153fdd3d1a9ab14e46d3ef554ee79",
+  "lower": 0
+}

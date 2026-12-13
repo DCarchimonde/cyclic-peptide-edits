@@ -37,6 +37,7 @@ python -X utf8 run_b.py quick
 | B_28_Heldout | 隔离选样池与评估子库，比较选位损失、分组不确定性和实测标签方向，重试附件 | B_return_28.zip |
 | B_32_Decision | 同等预算下比较预排与逐对更新，重复随机选样，离线核对公开附件 | B_return_32.zip |
 | B_36_Switch | 校准后的改判、逐对删除复核、全部测量子集和两个外部来源排查 | B_return_36.zip |
+| B_41_Reference | 同一组测量下比较四种初始模型，另做两个关联的文献案例 | B_return_41.zip |
 
 每次运行都会打印独立的 runs 子目录。quick 和 baseline 的输入已随仓库提供。pairs、train、series 会按需从作者固定版本获取原始测量表，conformation 会获取 4D 描述符表。两个 CSV 的直接下载地址、落盘路径和 SHA-256 均见 [data/sources.json](data/sources.json)。train 和 series 的首次运行需要从 Hugging Face 获取两个模型；权重约 44 MiB，后续沿用本机 cache。可以从能访问模型仓库的机器复制完整 cache/weights 目录，代码会核验权重。CPU 与 GPU 的特征分别缓存，配对构建和两种训练作业按顺序复用同一份缓存。要重新生成特征，可将对应 features 目录改名后再运行。
 
@@ -318,3 +319,18 @@ python -X utf8 run_b.py switch-batch --threads 2
 - B38 分别对 Trace、近邻、差距加权覆盖的八对测量枚举 256 个子集，比较原顺序前 k 对与同样数量随机子集，记录每一对的 Shapley 贡献。正值表示平均损失减少。subset_curves.csv、subset_roles.csv 和 subset_folds.csv 只用于事后分析。子集的范围是已经选出的八对，不能据此事后剔除不利测量重报主结果。
 - B39 在已校验的 [Mata 等论文](https://doi.org/10.1038/s41467-026-71641-3)工作簿中核对第 12 张表及其他标有 PAMPA 的位置。第 25 张表含时间列，S5–S23 标识本身无法确认 PAMPA 终点。上批 B35 的 PDF 定位仍待人工核实。本步只读取表格布局和限定的标识信息。
 - B40 根据 [Thorpe 等论文](https://doi.org/10.1039/D4SC02758B) 图中的主链标记重建两组暂定全酰胺环。逐一检查 4.5 至 4.3/4.4、5.5 至 5.3/5.4 的单点编辑、旋转等价性、原始快照和旧配对集重叠。需要 B_01 等早期步骤的 data/processed/pampa.csv。两个母体按同一骨架家族处理。测量值未引入代码，立体化学和独立性仍需确认。
+
+## B_41 至 B_44 · 固定测量后，初始模型还有多少贡献
+
+保留已有工程的 cache/weights、results 和 runs，合并新版 B_PAMPA，使用 cyc_b 运行 B_41_Reference。也可以在该目录运行以下命令。
+
+    python -X utf8 run_b.py reference-batch --threads 2
+
+CPU 运行，依赖已下载的编码器及归档权重。回传 B_RETURN 指向的 B_return_41.zip。无需重做 B36。见[上轮结果](results/switch_review/README.md)。
+
+- B41 根据 B40 的结构重建记录，用冻结的四个 B04 模型预测四条编辑。若本地保留 B12 的拟合结果，另列排序分数。等价原子映射复核另报状态。
+- B44 先完成两种基于结构的选样顺序，再按 4、8、16 个变体的预算读取 Kelly 已有测量。两个母体共享同一采购顺序。主比较采用 16 个变体。
+- B42 在以上预测存盘后读取 Thorpe 等人表 1 的 log Papp。按母体分别比较两个独立产物的选择损失。近似平局另标。两组共享一个骨架，限于回顾性案例。预测前已查阅文献，不称为前瞻盲测。
+- B43 独立运行。按 B36 的 20 次五折划分，在两项研究中用相同的测量对更新四种初始评分。主比较用 query_trace_binary 与 16 个变体，报告相对各自更新前、更新后的零先验以及两者变化量之差。先复核 108 个归档值。B43 用留系列预测，与案例中的 B04 模型来源不同。
+
+四个分项都完成才会显示 B_BATCH_OK。B41 可选诊断缺失时单独显示 REVIEW。保留回传包内的 errors.txt 便于排查。

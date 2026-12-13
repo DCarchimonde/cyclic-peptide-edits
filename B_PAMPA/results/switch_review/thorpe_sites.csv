@@ -1,0 +1,5 @@
+parent,variant,nominal_position,equivalent_positions,multiplicity,parent_n_idx,variant_n_idx,unique_option
+4.5,4.3,5,1|5,2,8,54,True
+4.5,4.4,3,3,1,23,23,True
+5.5,5.3,4,4|8,2,21,21,True
+5.5,5.4,2,2,1,6,21,True

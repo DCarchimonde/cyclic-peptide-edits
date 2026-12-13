@@ -1,0 +1,10 @@
+{
+  "status": "OK",
+  "groups": 24,
+  "comparisons": 120,
+  "matched": "same count within each policy, budget, study, layout and fold",
+  "lower": 0,
+  "draws": 5000,
+  "conditional": true,
+  "seed": 2026121337
+}
