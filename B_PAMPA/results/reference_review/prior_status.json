@@ -1,0 +1,38 @@
+{
+  "status": "OK",
+  "replay": 108,
+  "checks": 108,
+  "folds": 200,
+  "primary_policy": "query_trace_binary",
+  "primary_budget": 16,
+  "contrasts": 180,
+  "primary_rows": 8,
+  "priors": [
+    "no_prior",
+    "chem_site",
+    "explicit_edit",
+    "CycDelta_matched_refit"
+  ],
+  "lower_by_prior": {
+    "no_prior": 2,
+    "chem_site": 2,
+    "explicit_edit": 2,
+    "CycDelta_matched_refit": 2
+  },
+  "seed": 2026121343,
+  "draws": 5000,
+  "archive_sha256": "3dff6ab9655272cf5172250622c218b906078a7f2d1b52462cff6dce04cc646b",
+  "local_sha256": {
+    "prior_parents_local.csv.gz": "6a41e719550f0d585409d479ac65e362241cb3b8e6d27edeb0c09b88c9911616",
+    "prior_purchases_local.csv.gz": "e5f3d490c29683cd052c88cf3cb73f7c14b7a865a13d532d2522afeebc7dcad9"
+  },
+  "definitions": {
+    "update_minus_cold": "Updated score minus its own cold comparator. Primary on Trace at 16.",
+    "update_minus_no_prior": "Updated score minus the zero-prior update on identical pairs.",
+    "difference_in_updates": "Change from cold minus the corresponding change from zero prior."
+  },
+  "direction": "Negative favors first arm for regret and large loss. Positive favors first arm for hit.",
+  "coverage": "Coverage uses chem_site for acquisition for all arms. Trace and nearest use structure alone.",
+  "zero": "Without a prior or measurements the tie rule averages over all available sites.",
+  "limits": "Conditional cluster reweighting after averaging repeated layouts within parent. Same two studies and frozen plans. No simultaneous inference across priors, designs or budgets."
+}

@@ -1,0 +1,22 @@
+{
+  "status": "OK",
+  "primary": "query_trace_binary_16",
+  "parents": 2,
+  "shared_backbones": 1,
+  "forecasts": 24,
+  "donor": "2021_Kelly",
+  "pool": 399,
+  "excluded_backbones": 0,
+  "budgets": [
+    4,
+    8,
+    16
+  ],
+  "target_labels_used": 0,
+  "prior": "chem_site",
+  "input_sha256": "7235dc7695305510339e88f3650b18dfed4bc0564c7699a3ed8585bbddd422c2",
+  "sha256": {
+    "analog_scores.csv": "c924c2a05132f7a62f7c746b12227db42f254c96b70268703430c5f2f7734108",
+    "analog_orders.csv": "3d1b285b125a7b8822f7444517e3c99089dca3ed0a102c1e40b5c65eca545930"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "panels": 2,
+  "shared_backbones": 1,
+  "transfer_included": true,
+  "case_rows": 52,
+  "near_ties": 1,
+  "optional_heads": 16,
+  "mapping": "OK",
+  "validated_panels": 0,
+  "doi": "10.1039/D4SC02758B",
+  "source": "Fig. 2B and Table 1, PAMPA log Papp",
+  "compare": "chem_site and query_trace_binary_16",
+  "sha256_forecasts": {
+    "thorpe_structure_only.csv": "7235dc7695305510339e88f3650b18dfed4bc0564c7699a3ed8585bbddd422c2",
+    "thorpe_heads.csv": "7c6cad2e42e68c294121f70c32f5646074e9a524414eea5b2ec5f422a9bd9a67",
+    "thorpe_paths.csv": "119ffa8dd517ba73fdb63a95de98411b1300494f147418fee98dec0545458953"
+  },
+  "sha256_transfer": {
+    "analog_scores.csv": "c924c2a05132f7a62f7c746b12227db42f254c96b70268703430c5f2f7734108",
+    "analog_orders.csv": "3d1b285b125a7b8822f7444517e3c99089dca3ed0a102c1e40b5c65eca545930"
+  },
+  "limits": "Retrospective, one provisional backbone. No pooled success rate, independence or novelty claim. Gap relative to SD is descriptive only. Equal selection probability for score ties. No conversion of ordinal margins to permeability. Mapping range uses frozen B04 predictions only."
+}

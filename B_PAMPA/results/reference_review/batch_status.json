@@ -1,0 +1,95 @@
+{
+  "status": "OK",
+  "steps": {
+    "B41": {
+      "status": "OK",
+      "heads": 4,
+      "edges": 4,
+      "panels": 2,
+      "optional_heads": 16,
+      "b12_status": "OK",
+      "path_status": "OK",
+      "path_maps": 8,
+      "parent_sites": 6,
+      "assay_labels_used": 0,
+      "fitted": 0,
+      "sha256": {
+        "thorpe_structure_only.csv": "7235dc7695305510339e88f3650b18dfed4bc0564c7699a3ed8585bbddd422c2",
+        "thorpe_heads.csv": "7c6cad2e42e68c294121f70c32f5646074e9a524414eea5b2ec5f422a9bd9a67",
+        "thorpe_paths.csv": "119ffa8dd517ba73fdb63a95de98411b1300494f147418fee98dec0545458953"
+      }
+    },
+    "B44": {
+      "status": "OK",
+      "primary": "query_trace_binary_16",
+      "parents": 2,
+      "shared_backbones": 1,
+      "forecasts": 24,
+      "donor": "2021_Kelly",
+      "pool": 399,
+      "excluded_backbones": 0,
+      "budgets": [
+        4,
+        8,
+        16
+      ],
+      "target_labels_used": 0,
+      "prior": "chem_site",
+      "input_sha256": "7235dc7695305510339e88f3650b18dfed4bc0564c7699a3ed8585bbddd422c2",
+      "sha256": {
+        "analog_scores.csv": "c924c2a05132f7a62f7c746b12227db42f254c96b70268703430c5f2f7734108",
+        "analog_orders.csv": "3d1b285b125a7b8822f7444517e3c99089dca3ed0a102c1e40b5c65eca545930"
+      }
+    },
+    "B42": {
+      "status": "OK",
+      "panels": 2,
+      "shared_backbones": 1,
+      "transfer_included": true,
+      "case_rows": 52,
+      "near_ties": 1,
+      "optional_heads": 16,
+      "mapping": "OK",
+      "validated_panels": 0
+    },
+    "B43": {
+      "status": "OK",
+      "replay": 108,
+      "checks": 108,
+      "folds": 200,
+      "primary_policy": "query_trace_binary",
+      "primary_budget": 16,
+      "contrasts": 180,
+      "primary_rows": 8,
+      "priors": [
+        "no_prior",
+        "chem_site",
+        "explicit_edit",
+        "CycDelta_matched_refit"
+      ],
+      "lower_by_prior": {
+        "no_prior": 2,
+        "chem_site": 2,
+        "explicit_edit": 2,
+        "CycDelta_matched_refit": 2
+      }
+    }
+  },
+  "sha256": {
+    "reference_plan.json": "99023feb71b2f3bdc5205191ba6c297a52d5c9ebe24b3c617382af735a4a535e",
+    "thorpe_predict_status.json": "cebb0e739f5bb848eacc43964d2e520ececd6f7591114e4381c1456f8e156214",
+    "thorpe_structure_only.csv": "7235dc7695305510339e88f3650b18dfed4bc0564c7699a3ed8585bbddd422c2",
+    "thorpe_heads.csv": "7c6cad2e42e68c294121f70c32f5646074e9a524414eea5b2ec5f422a9bd9a67",
+    "thorpe_paths.csv": "119ffa8dd517ba73fdb63a95de98411b1300494f147418fee98dec0545458953",
+    "analog_status.json": "3eae6495fbf2ce1a0a9058223867e450a62da53de999bbb9867290a6ddec5806",
+    "analog_scores.csv": "c924c2a05132f7a62f7c746b12227db42f254c96b70268703430c5f2f7734108",
+    "analog_orders.csv": "3d1b285b125a7b8822f7444517e3c99089dca3ed0a102c1e40b5c65eca545930",
+    "thorpe_cases_status.json": "b87580586b10425658d48c9bd6dcceaa62a9cc7cf2c82e966e324fdf09cd96b1",
+    "thorpe_primary.csv": "bb11e8ae7ac56d105e4f44eb04880bf1c34bbde4f1402cdff096194b6439907c",
+    "thorpe_cases.csv": "4b9fea1241e20c097d0da0bc454b4671ff16f412d3afb1b9f5809f12bc8c169a",
+    "prior_status.json": "980d5125018c048458576969b25df92773a9739f36096c289e2d50ea3a0b0f33",
+    "prior_effects.csv": "b2fcb53a13b7b89bd374aff2e708659456e3b2d007f0788034649f88a502e41b",
+    "prior_clusters.csv": "d38cd693a324e366851bd1693bf6b98fb0a56ba35a8e3cc154638633be14ea33",
+    "prior_replay.csv": "59a7d48a305e6987010263d130bd10b8c22328ed2ebd7c0c22d45cbdab8b726a"
+  }
+}
