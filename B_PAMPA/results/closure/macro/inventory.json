@@ -1,0 +1,29 @@
+{
+  "blocked_keys": 7939,
+  "groups": 239,
+  "metadata": "f45529a4e6732e1319477d13de658b6d2cfdd3051eeb8684fcf4201232d71336",
+  "original_rows": 3600,
+  "rdkit": "2026.09.3",
+  "screening": {
+    "eligible": 693,
+    "missing_macrocycle": 11,
+    "oversize": 13,
+    "repeated_connectivity": 240,
+    "singleton": 506,
+    "unspecified_stereochemistry": 2137
+  },
+  "singles": "1a12fdc48f681fc69a09a02ee02a96e355fc9537120c884914470b8114a70b6c",
+  "sizes": {
+    "2": 125,
+    "3": 64,
+    "4": 23,
+    "5": 15,
+    "6": 5,
+    "7": 4,
+    "8": 1,
+    "9": 2
+  },
+  "source_sha256": "4c75af7cbace883dfb0bc0106fc68df99dddb765f37a88938721548982445cad",
+  "structure_keys": 3480,
+  "unique_products": 693
+}
