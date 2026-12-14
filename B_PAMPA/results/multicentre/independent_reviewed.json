@@ -1,0 +1,83 @@
+{
+  "clusters": 8,
+  "comparison": {
+    "budgets": {
+      "max_absolute_error": 4.999889391399392e-13,
+      "rows": 208
+    },
+    "clusters": {
+      "max_absolute_error": 5.000444502911705e-13,
+      "rows": 216
+    },
+    "estimates": {
+      "max_absolute_error": 4.999889391399392e-13,
+      "rows": 297
+    },
+    "panels": {
+      "max_absolute_error": 3.347322419244847e-13,
+      "rows": 4784
+    },
+    "reflections": {
+      "max_absolute_error": 4.446720769379908e-13,
+      "rows": 256
+    }
+  },
+  "donor_options": 1900,
+  "excluded": [
+    "2018_Kaneda"
+  ],
+  "external_options": 52,
+  "external_source_compounds": 46,
+  "leading_minus_greedy_by_cluster": {
+    "2013_CHUGAI": -0.03374999999999995,
+    "2015_Marelli": -0.006250000000000089,
+    "2015_Wang": 0.043749999999999956,
+    "2016_Hickey": 0.0,
+    "2018_Lee": 0.003750000000000142,
+    "2020_Barlow": 0.03000000000000007,
+    "2024_Thorpe": -0.14093750000000013,
+    "Sherbrooke": -0.11510416666666665
+  },
+  "manifest_sha256": "7ed0c8c8f66a1027d6f42cf603848b75b7cb6e090f12eb33eac1a19631efc770",
+  "matching_greedy_exchange_paths": 7,
+  "menus": 23,
+  "primary": {
+    "D_fixed": {
+      "hit": 0.45486111111111105,
+      "regret": 0.10622395833333347
+    },
+    "D_nested": {
+      "hit": 0.45225694444444436,
+      "regret": 0.10747395833333345
+    },
+    "exchange": {
+      "hit": 0.45225694444444436,
+      "regret": 0.10809895833333347
+    },
+    "greedy": {
+      "hit": 0.44704861111111105,
+      "regret": 0.10794270833333346
+    },
+    "leading": {
+      "hit": 0.5642361111111112,
+      "regret": 0.08062500000000013
+    },
+    "leading_exact": {
+      "hit": 0.5642361111111112,
+      "regret": 0.08062500000000013
+    },
+    "radius": {
+      "hit": 0.4661458333333333,
+      "regret": 0.09667968750000012
+    },
+    "random": {
+      "hit": 0.41960601806640624,
+      "regret": 0.1333927680121528
+    },
+    "uniform": {
+      "hit": 0.4526620370370371,
+      "regret": 0.12297800925925939
+    }
+  },
+  "sources": 10
+}

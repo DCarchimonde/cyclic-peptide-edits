@@ -1,0 +1,16 @@
+{
+  "schedule_commit": "dc26f9f432f3789bd9ef93385bafed2b257f621d",
+  "protocol_hash": "9d8129fbc534ed284bf68debc118fe37b8573f5f46419f42e719b7e830735d3d",
+  "random_seed": 20261214125,
+  "random_orders_per_instance": 512,
+  "rdkit": "2026.09.3",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "code": "6566b2a9243c0f7468e86df84f1c155bd318c8a9254094e217e52ebc6030b932",
+  "outputs": {
+    "panels.csv": "fa4c9ac16a20d9e3a6b89002fa39cd9bc39e4442df9848370e5c3af7fa5dc2bd",
+    "clusters.csv": "41e6f641a6b54e99cfcd41ce2ac4f955437c697c7f70901902813d76cb3d736b",
+    "estimates.csv": "ef13255a221f2f19ef7d91748d2b8ae5db77faa08d7ad1b9a0cc269885a15c31",
+    "budgets.csv": "86c7123cc545e5b803745d31cf36d11e612273d6dd3f544f708f786870066e3b"
+  }
+}

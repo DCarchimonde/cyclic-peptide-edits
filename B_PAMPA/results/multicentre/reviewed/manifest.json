@@ -1,0 +1,15 @@
+{
+  "budgets.csv": "5000550586884af35b740ffdcc3305895d46aee09f6b1b1a3e7d80adac828ff7",
+  "clusters.csv": "07dee270cb27c508d1c6352e9a77bb16c018748631ece277febbd923968cbc9c",
+  "estimates.csv": "e037d288178a3ccb5d4988ee845d9227e86d63b9703a838f549d39a9b12657b8",
+  "instances.csv": "8dc5e16e0f1548bff9d96a92d872e759bbf7e6f0efbd48639349a9e62383d9a4",
+  "optimality.csv": "91992501a9e36c62d8ef7fa42894266a0df5b95d05bfdbee33695a3378dcfa9a",
+  "orders.csv": "1152921ff397be8f2b5df29fba6bb4666d7bbbe44b5f2368ab255843243e236a",
+  "panels.csv": "8a1596ebedf1070b25a99c5565788c8f471637ebdb3f09a4f92f06d9aa8ca738",
+  "refits.csv": "42309c8acbd1cd99ea099e4cad5041d8b37f915524f9b7ddef1ea8d4eeed0ee9",
+  "reflections.csv": "f7c1b35f685ba5e57bc2142325b38850202c6af655be4eebd6ffe7cbeaf10b88",
+  "reviewed_external.py": "37dc8529a600867d10b6a609a716b089784893c9c2f5843e27288cd3a423fcb3",
+  "multicentre_influence.py": "9f8488e5e50c8b0f14d0fa8c84d9fada9bc1b01889f3f650a2c75853fd98aa7b",
+  "multicentre_score.py": "6566b2a9243c0f7468e86df84f1c155bd318c8a9254094e217e52ebc6030b932",
+  "lock.json": "9d8129fbc534ed284bf68debc118fe37b8573f5f46419f42e719b7e830735d3d"
+}

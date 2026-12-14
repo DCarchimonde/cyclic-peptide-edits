@@ -1,0 +1,76 @@
+{
+  "clusters": 9,
+  "comparison": {
+    "budgets": {
+      "max_absolute_error": 4.939104680801165e-13,
+      "rows": 200
+    },
+    "clusters": {
+      "max_absolute_error": 5.000444502911705e-13,
+      "rows": 225
+    },
+    "estimates": {
+      "max_absolute_error": 4.938272013532696e-13,
+      "rows": 300
+    },
+    "panels": {
+      "max_absolute_error": 3.3451019731955967e-13,
+      "rows": 4800
+    }
+  },
+  "donor_options": 1900,
+  "external_options": 54,
+  "external_source_compounds": 48,
+  "leading_minus_greedy_by_cluster": {
+    "2013_CHUGAI": -0.03374999999999995,
+    "2015_Marelli": 0.031250000000000444,
+    "2015_Wang": 0.043749999999999956,
+    "2016_Hickey": -0.4375,
+    "2018_Kaneda": -0.31874999999999987,
+    "2018_Lee": 0.0050000000000002265,
+    "2020_Barlow": 0.04458333333333346,
+    "2024_Thorpe": 0.07406250000000011,
+    "Sherbrooke": -0.04656249999999998
+  },
+  "matching_greedy_exchange_paths": 9,
+  "menus": 24,
+  "primary": {
+    "D_fixed": {
+      "hit": 0.39390432098765427,
+      "regret": 0.17097993827160493
+    },
+    "D_nested": {
+      "hit": 0.40432098765432095,
+      "regret": 0.16709104938271604
+    },
+    "exchange": {
+      "hit": 0.40432098765432095,
+      "regret": 0.16709104938271604
+    },
+    "greedy": {
+      "hit": 0.40432098765432095,
+      "regret": 0.16709104938271604
+    },
+    "leading": {
+      "hit": 0.5655864197530864,
+      "regret": 0.09621141975308652
+    },
+    "leading_exact": {
+      "hit": 0.5655864197530864,
+      "regret": 0.09621141975308652
+    },
+    "radius": {
+      "hit": 0.3935185185185185,
+      "regret": 0.17056712962962967
+    },
+    "random": {
+      "hit": 0.4189427505304784,
+      "regret": 0.1536366765528549
+    },
+    "uniform": {
+      "hit": 0.4579218106995885,
+      "regret": 0.13764711934156387
+    }
+  },
+  "sources": 11
+}

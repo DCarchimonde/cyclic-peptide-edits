@@ -1,0 +1,8 @@
+end,binary,backbones,flat,future_sources,future_menus,future_teams,excluded_later,feasible
+2013,1,1,1,2015_Marelli|2015_Wang|2016_Hickey|2018_Lee|2020_Barlow|2020_Le Roux|2021_Golosov|2023_LExact|2024_Ly|2024_Thorpe,23,8,,False
+2015,4,4,3,2016_Hickey|2018_Lee|2020_Barlow|2020_Le Roux|2021_Golosov|2023_LExact|2024_Ly|2024_Thorpe,20,6,,False
+2016,5,5,4,2018_Lee|2020_Barlow|2020_Le Roux|2021_Golosov|2023_LExact|2024_Ly|2024_Thorpe,19,5,,False
+2018,5,5,4,2020_Barlow|2020_Le Roux|2021_Golosov|2023_LExact|2024_Ly|2024_Thorpe,18,4,,False
+2020,9,8,7,2021_Golosov|2024_Thorpe,4,2,2023_LExact|2024_Ly,True
+2021,10,9,8,2024_Thorpe,3,1,2023_LExact|2024_Ly,True
+2023,14,11,10,2024_Thorpe,3,1,2024_Ly,True

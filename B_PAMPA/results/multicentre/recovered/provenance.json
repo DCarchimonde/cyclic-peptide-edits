@@ -1,0 +1,42 @@
+{
+  "author_rows": 27,
+  "mirror_rows": 23,
+  "same_identifier_different_graph": [
+    "2a",
+    "2b",
+    "6a"
+  ],
+  "eligible_menus": 1,
+  "same_source_pair": [
+    "2a",
+    "2b"
+  ],
+  "author_file": "aeb695671126b0d3ec0901e278d6d9e22ef279597f4b1f895bd9b090afa3b986",
+  "source_doi": "10.1021/acs.jmedchem.0c01505.s002",
+  "measurements": "Table 1, log Papp",
+  "precursor_observed": false,
+  "coefficient_source": "Unlabelled menus of each donor only",
+  "overlap": {
+    "full": 0,
+    "backbone": 0,
+    "flat_full": 0,
+    "flat_backbone": 0
+  },
+  "development_overlap": {
+    "full": 0,
+    "backbone": 0,
+    "flat_full": 0,
+    "flat_backbone": 0
+  },
+  "alpha": 0.7679089872052367,
+  "eligible_pairs": 19,
+  "eligible_backbones": 15,
+  "optimality": {
+    "subsets": 86102.0,
+    "greedy": 0.0,
+    "exchange": 0.0,
+    "leading": 8.881784197001252e-16,
+    "fixed_larger": 2.0,
+    "fixed_max": 0.03529666740035298
+  }
+}

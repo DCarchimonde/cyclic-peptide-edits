@@ -1,0 +1,11 @@
+{
+  "budget_problems": 64,
+  "joint_radius_checks": 12,
+  "augmented_noise_checks": 32,
+  "admissible_sets": 323299,
+  "tolerance": 2e-07,
+  "gap": 6.477448624697679e-08,
+  "labels_used": false,
+  "orders": "1152921ff397be8f2b5df29fba6bb4666d7bbbe44b5f2368ab255843243e236a",
+  "results": "842107ae865a02c7ae9a7e011f4d6efb72521d1d9e1e4aa608564533336b2fe6"
+}
