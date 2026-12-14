@@ -1,5 +1,9 @@
 # 环肽主链 N-甲基化的位点选择
 
+**[最新 B 线研究与中文导读](BUDGET_DECISIONS.md)** · [11 页英文稿](manuscript/Budgeted_Decisions.pdf) · [6 页理论补充](manuscript/protection.pdf)
+
+对位点选择和测量预算的当前分析采用复核测量时长后的 21 组、42 个产物。以下为早期开发和固定测试记录。
+
 **[B93–B112 实验总览与中文导读](REFERENCE_RESULTS.md)** · [方法与公式](REFERENCE_METHODS.md) · [早期实验回顾](HISTORY.md)
 
 在 32 个可用参照骨架中选取同样的分子，保留全部实测差值。加入以候选位点为中心的环上状态后，Townsend 和 Kelly 的首选损失分别下降 0.01328 和 0.01327。下文的早期固定测试使用不同的母体范围和测量预算。

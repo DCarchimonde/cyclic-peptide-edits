@@ -1,0 +1,57 @@
+Input matches litefold_pampa.jsonl
+Input matches swePAMPA.csv
+Input matches PAMPA.csv
+Input matches ly2024_smiles.csv
+Input matches PMC11348715.1.xml
+Input matches jm0c01505_si_002.csv
+Input matches Rzepiela and Cooper
+PASS replay
+PASS uncertainty
+PASS check_witness
+PASS check
+PASS repeat_bound
+PASS verify_shared_budget
+PASS macro_lottery
+PASS protected_sensitivity
+PASS verify_protection
+PASS formula_screen
+PASS macro_inventory
+PASS macro_plans
+PASS macro_score
+PASS verify_macro
+PASS formula_outcomes
+PASS formula_random
+PASS verify_formula_random
+PASS formula_protection
+PASS check_protection
+PASS macro_dependence
+PASS macro_integration
+PASS macro_controls
+PASS balanced_panels
+PASS macro_flat
+PASS macro_grid
+PASS macro_zero
+PASS shared_budget
+PASS verify_shared_budget
+PASS repeat_transfer
+BUDGET_REPLAY_OK 75 distinct machine outputs matched, full = True
+Plan SHA-256 0a6688eb2e9b88bd61677089102828d780cde8bc98ad5c52213ff51d6b7905d7
+offline tables verified 10
+Plan SHA-256 0a6688eb2e9b88bd61677089102828d780cde8bc98ad5c52213ff51d6b7905d7
+Original archive reproduced for 640 cells. Maximum absolute difference 4.902744876744691e-13
+upstream tables verified 10
+PASS | 1,920 cells, 4 exclusions, 42 included products and four cost profiles verified
+SHARED_BUDGET_VERIFIED 192 exact games, 1836 local subsets, 18 component laws
+      policy cap_per_team  items     criterion  attained_at_zero      low     high
+      direct            4     26          mean                 1 0.015164 0.015164
+      direct            4     26 all_deletions                 1 0.005070 0.005070
+      direct            6     31          mean                 1 0.038481 0.038481
+      direct            6     31 all_deletions                 1 0.033313 0.033313
+        safe            4     26          mean                 0      NaN      NaN
+        safe            4     26 all_deletions                 0      NaN      NaN
+        safe            6     31          mean                 1 0.038481 0.038481
+        safe            6     31 all_deletions                 1 0.033313 0.033313
+full_minimax                  42          mean                 1 0.059258 0.059258
+full_minimax                  42 all_deletions                 1 0.056480 0.056480
+REPEAT_BOUND_OK 256 archived cells verified, 396 profiles, 66 threshold tests
+BUDGET_PAPER_OK 35 distinct rounded page estimates, five vector figures, two PDFs

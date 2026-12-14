@@ -1,0 +1,180 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=17pt,headsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,graphicx,fancyhdr,microtype}
+\usepackage[colorlinks=true]{hyperref}
+\definecolor{navy}{HTML}{193858}\definecolor{sea}{HTML}{007884}
+\hypersetup{linkcolor=sea,urlcolor=sea,pdftitle={How much of a molecular decision can a partial screen protect?},pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}MOLECULAR DESIGN\quad /\quad PAMPA}
+\fancyhead[R]{\small\sffamily\color{navy}Measurement under a fixed budget}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Research draft \quad / \quad 14 December 2026}
+\fancyfoot[R]{\sffamily\color{navy}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\renewcommand{\headrulewidth}{.4pt}\renewcommand{\arraystretch}{1.16}
+\setlength{\emergencystretch}{1em}\linespread{1.215}\raggedbottom
+\newcommand{\sect}[1]{\par{\LARGE\bfseries\color{navy}#1\par}\medskip}
+\newcommand{\sub}[1]{\par\smallskip{\large\bfseries\color{sea}#1\par}\nopagebreak}
+\newcommand{\fig}[3]{\par\medskip{\centering\includegraphics[width=.99\linewidth]{budget_figures/#1.pdf}\par}{\small\textbf{\color{sea}Figure #2.} #3\par}\medskip}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\pos}[1]{\left[#1\right]_+}
+\begin{document}
+{\fontsize{24.88}{28}\selectfont\bfseries\color{navy}How much of a molecular decision can a partial screen protect?\par}
+\medskip
+{\large\color{sea}\sffamily Selection of cyclic peptide variants under shared measurement costs\par}
+\sub{Abstract}
+One measurement can inform several choices in a molecular screen. We ask how much of the improvement available from full measurement can be retained with a fixed budget. We derive a decision rule that preserves the selection probabilities of unread products and transfers probability only across separated measurement intervals. For a static acquisition plan that must work for every prior ranking, the guaranteed fraction of full-read improvement equals the smallest probability of jointly measuring a candidate pair. At the price-ratio upper bound, all products connected by shared decisions must enter the screen together. We construct distributions attaining this bound on two peptide collections with 1,094 site choices.
+
+In a separate historical evaluation of 21 choices across eight publication teams, protected measurements reduced average regret from 0.03720 to 0.00976 log units over eight caps. Model-based updating yielded 0.00892. In 239 equal-formula groups of nonpeptidic macrocycles, reading 173 of 693 products reduced regret from 0.46327 to 0.28243. The advantage over a structural diversity heuristic was 0.01026, with a scaffold-resampling interval spanning zero. In the peptide analysis, allowing repeat deviations of 0.01 instead of 0.005 raised the smallest tested panel meeting a retrospective 0.02 loss target from 26 to 31 products after single-team omissions. These findings distinguish the gain secured by a decision rule from the empirical value of a purchase order.
+
+\sub{What should be measured together?}
+A chemist choosing one backbone N-methylation site can rank products using local chemical information \doi{10.1186/s13321-026-01315-1}{[1]}. A laboratory with material in hand can then measure a subset. If the leading product remains unmeasured, a large value for its challenger alone cannot justify a switch for every possible value of that leader. For several parents, two choices may also share a product. Measuring it twice wastes scarce capacity.
+
+We formalize this problem for the parallel artificial membrane permeability assay (PAMPA). Our endpoint is the within-group difference in $\log_{10}$ permeability between the best recorded product and a recommendation. A difference of 0.3 corresponds to roughly a twofold ratio. Expected regret weights the difference by selection probability. The hit probability gives credit for choosing any maximizer. The two measures can favour different plans.
+
+\sub{A simple case}
+Consider three candidates with initial probabilities 0.6, 0.3 and 0.1. If the first two measured intervals are $[0.4,0.5]$ and $[0.7,0.8]$, moving the first probability to the second guarantees a gain of at least $0.6(0.7-0.5)=0.12$. The third candidate keeps its probability of 0.1. Its unknown value cancels from the comparison.
+\newpage
+\sect{1\quad What partial readings can certify}
+For one choice set $M$, let $p_i$ be the initial probability of recommending product $i$. A measurement reveals an interval $[L_i,U_i]$. Unmeasured outcomes are unrestricted. For a purchased set $S$ write $D=M\cap S$. Let $j$ maximize $L_j$ within $D$. The largest worst-case increase in expected response over $p$ is
+\[
+G_M(S)=\sum_{i\in D}p_i\pos{L_j-U_i},\qquad G_M(\varnothing)=0.
+\]
+When $D$ is empty we keep $p$. Otherwise move the mass of each measured $i$ with $U_i<L_j$ to $j$, retaining every other mass. Any nonzero change to an unmeasured probability permits arbitrarily negative gain. For any alternative on the measured set, the worst case gives every recipient its lower endpoint and every donor its upper endpoint. Each unit removed from $i$ can thus secure at most $L_j-U_i$, and the stated transfer attains the sum of the profitable terms. At exact readings this equals the reduction in regret. For uncertain readings it is a lower bound only when the intervals cover the target values simultaneously.
+
+\sub{From measurements to joint coverage}
+Connect two distinct products if they occur in a common choice. Each positive product cost is paid once. Consider a distribution on purchases chosen before measurements. We require the same distribution to work for every prior, every group and every interval table. Its largest uniform fraction $\rho$ satisfying $\mathbb E G_M(S)\geq\rho G_M(M)$ is
+\[
+\rho=\min_{\{i,j\}\text{ in a common group}}\Pr(i,j\in S).
+\]
+\textit{Proof.} For necessity concentrate a prior on $i$ and use point readings, with $j$ alone at one and all others at zero. The improvement occurs only when both endpoints are available. For sufficiency take a highest lower endpoint $j$ of the full group. Every positive term of its full gain is secured whenever the corresponding pair $i,j$ is measured. Summing expected contributions proves the claim. With a fixed prior and exact readings the pair condition can be stronger than needed.
+
+\sub{When the upper bound is attainable}
+Let $C$ be total cost and $B\le C$ the cap on every draw. Each product is incident to an edge, so every marginal inclusion probability is at least $\rho$. Summing over prices yields $\rho\le B/C$. Equality forces identical marginals, spend $B$ on every draw and identical inclusion events on each edge. Thus entire connected components must be bought together. Conversely, selecting whole components with marginal $B/C$ attains the bound. Theorem 2 in the supplement extends the upper bound to adaptive purchases when each group fits the cap.
+\newpage
+\sect{2\quad Reuse changes the unit of purchase}
+In two development collections \doi{10.26434/chemrxiv.13335941.v1}{[2]}, \doi{10.1021/jacs.0c06115}{[3]}, we found 1,094 choices among variants produced by single backbone N-methylation. A choice requires a common parent structure and at least two eligible sites. The parent can be inferred by removing the edited methyl. This design ranks measured variants and does not require an observed parent response.
+
+{\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Collection & Choices & Option slots & Products & Components & Largest size\\\midrule
+Townsend &636&1,357&1,195&528&3\\
+Kelly &458&979&773&317&6\\\bottomrule
+\end{tabular*}\par}
+\medskip
+For each of nine budgets we obtained a distribution of integer component counts that spends exactly the cap and gives every product the same inclusion probability. At the rounded half budgets the fractions were $597/1195$ and $386/773$. For exact readings, the expected regret of this strategy equals the initial regret multiplied by $1-B/C$. This identity holds for each fixed table. It averages over the purchase draw.
+
+\fig{components}{1}{Equal-marginal component sampling and model-guided partial measurement. Shading shows one standard deviation across random purchases for fixed outcomes. The model uses the opposite development collection for fitting. The two collections share investigators.}
+At half cost the model-guided plan produced lower regret than the balanced design in both collections. At 59 Townsend reads, balancing gave 0.13900 compared with 0.14040 for the model. A stronger benefit came from using partial readings already purchased. For fixed half-budget panels, restricting updates to fully measured choices gave losses of 0.06665 and 0.08100. Allowing certified transfers on partial choices reduced these to 0.05206 and 0.07361. Fifteen and eleven incomplete groups benefited, respectively.
+\newpage
+\sect{3\quad Site selection across publication teams}
+We audited 23 archived choices before interpreting the historical comparison. The methods of Ly et al. \doi{10.1021/acs.jmedchem.3c02162}{[4]} describe a 17-hour assay. Supplementary Table S3 places 14c and 18d under 16 hours, and 14d and 18c under 17 hours. We removed both mixed-duration choices from target and reference pools. The two 19 variants share a 16-hour block. The 18c versus 18d advantage also differs across records, from 0.52 in the CSV to 0.59 in Table S3. The revised inventory contains 21 choices, 48 option slots and 42 distinct products from ten reports in eight author-linked teams. It spans 15 stereospecific backbones. Fifteen choices have a measured parent. Removing the entire Ly source leaves 20 choices.
+
+\fig{peptides}{2}{Reoptimized purchases in the time-screened inventory. Each point averages the eight team losses at the indicated cap. In B, the protected allocator and update both use the indicated half-width. These widths are stress scenarios.}
+A three-feature ranking trained on the development reports gave mean regret 0.037203. With point readings and equal weight over eight caps, a probabilistic direct update reached 0.008921 and protected transfer reached 0.009757. Coverage and exposure rules with the same protected update reached 0.010557 and 0.010452. Five teams improved under protected transfer and three tied their prior. The improvement was 0.027445 (team bootstrap interval 0.00656 to 0.05262). For the direct model minus protected regret it was $[-0.00253,0.00068]$. The robust component design at a cap of six gave 0.013207 with 3.875 reads per team on average.
+
+With the Ly paper entirely removed, starting regret was 0.042408 and protected regret was 0.010728. The earlier agreement rule for purchasing paired references yielded 0.079497 from a flat start in the 21-choice analysis, compared with 0.102630 for two determinant-based orders. Updating the stronger three-feature ranking with those references increased loss to 0.044449.
+\newpage
+\sect{4\quad Which differences survive transfer?}
+Rzepiela et al. \doi{10.1021/acs.jmedchem.1c02090}{[5]} reported permeability for 3,600 nonpeptidic macrocycles. Applying the structural screen identified 239 disjoint groups of two to nine products with common molecular formula. This single study changes both the chemistry and the choice rule. We retained the PAMPA endpoint. Before revealing the 693 target values to the scoring routine we saved the allocations, the predicted scores and the tie-breaking draws. This was an internal retrospective split of public records.
+
+\fig{transfer}{3}{Paired differences at the 173-read cap. The comparison changes when shared Murcko scaffolds determine resampling units. Positive values indicate lower regret under the integrated plan. The diverse-partner control was added after scoring.}
+The integrated plan maximized estimated gain and used 173 reads, fully measuring 33 groups. It changed 47 recommendations. The mean gain of 0.18084 included 0.11419 from 26 incompletely measured groups. Relative to coverage and exposure, regret fell by 0.07532 and 0.07529. Both controls spent 172. Matching all three at 172 preserved both differences. The integrated hit probability of 0.55021 fell below coverage at 0.55439.
+
+An unmeasured uniform choice incurred 0.44442 regret, compared with 0.46327 for the historical forecast. The integrated rule with a flat prior and zero predicted means gave 0.30639 at 173 reads. A simpler alternative that measured the forecast leader and a structurally distant partner achieved 0.29269. Its difference from the integrated plan was 0.01026 with a component interval of $[-0.05511,0.07165]$. The historical forecast alone supplied little evidence of transfer.
+
+{\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Historical forecast at cap 173 & Purchased & Mean regret & Hit probability\\\midrule
+Integrated &173&0.28243&0.55021\\
+Analytic bound &173&0.28901&0.55021\\
+Diverse partner (exploratory)&173&0.29269&0.51464\\
+Coverage &172&0.35775&0.55439\\
+Exposure &172&0.35772&0.52301\\
+Smallest margin &172&0.36539&0.52720\\\bottomrule
+\end{tabular*}\par}
+\newpage
+\sect{5\quad What a second measurement changes}
+We examined whether a choice made from one set of readings improved performance on another. In the same five-site peptide series, Hosono and Ghosh \doi{10.1038/s41467-023-36978-z}{[6]}, \doi{10.1038/s41467-023-41748-y}{[7]} both favoured MP4 over the model's MP3. Using either full panel to decide and the other to score gave zero regret. Across the three variants also reported by Wang \doi{10.1016/j.ejmech.2015.04.049}{[8]}, four of six ordered transfers improved and two worsened by 0.01 log units. These outcomes concern one backbone.
+
+\fig{repeat}{4}{Readout transfer within two Cooper compound series. Each of 71 matched compound-pair and run-pair comparisons contributes two directions. Panel A uses separate target readings for the two versions. Panel B compares a switch with a uniform choice on the second reading.}
+We recovered unfiltered and retained wells from Cooper et al. \doi{10.1021/jacs.6c01490.s001}{[9]}. Only one of five equal-formula groups could be evaluated in full across runs. We therefore examined a broader set of 39 pairs from the same two chemical series with common run coverage. This stress test includes multiple chemical differences. The 71 comparisons share 18 compounds and 11 run pairs. In Table S4, order reversed in 23 comparisons. In the retained wells of Table S3, it reversed in ten. Applying the S3 retention mask to S4 values reproduced all 71 S3 classifications. Retention involved information pooled across runs.
+
+At zero half-width, choosing the larger first reading reduced average loss on the other run from 0.24420 to 0.12507, yet worsened 46 of 142 directed decisions. At 0.10, 27 worsened and 36 were unchanged. A half-width chosen by inspecting these results would require a separate evaluation.
+\newpage
+\sect{6\quad What a repeat can cost}
+A plan that qualifies on historical values can miss its target on a repeat. For the 42 products, we fixed the purchases and recommendations of all 32 point-read policies (four rules at eight caps). We then let every repeat value differ from its archived reading by up to $r$ log units. A product takes one repeat value across every choice using it. These deviations are hypothetical. No distribution was inferred from the Cooper series.
+
+\fig{bound}{5}{Stress test at a retrospective target of 0.02. A shows the largest seven-team mean over all single-team omissions and allowed repeat values. Lines connect evaluated widths. B counts products for all eight teams. Navy denotes the direct model and teal denotes coverage. The minimum is over the 32 fixed plans.}
+At $r=0.01$, the 26-product plan still met the target across all teams (0.01872), but the largest seven-team mean reached 0.02140. The 31-product plan reached 0.01140. The limiting widths were 0.00507 and 0.03331, respectively, under the omission criterion. At 0.05 the smallest qualifying plan measured 39 products. This calculation varies evaluation values after fixing the decisions. Figure 2B changes the decisions at fixed evaluation values.
+
+\sub{An ideal full screen still has limits}
+We gave an ideal decision maker all first readings and allowed a randomized recommendation before the repeat. Within each connected component, let $W$ contain the product weights of every joint choice, one column per choice. At a possible repeat vector $y$, a mixture $p$ has regret $\max_j (y^T W)_j-y^T Wp$. Convexity in $y$ puts a worst case at a corner of the interval box. We minimized the largest corner loss over $p$ by linear programming, checking the dual distribution over corners. Component optima add because products in different components can vary independently.
+
+The best full-screen guarantee reached 0.02 at $r=0.05926$ for the eight-team mean and at $r=0.05648$ under the omission criterion. Beyond the latter width even full first readings cannot secure the stricter target against all allowed repeats.
+\newpage
+\sect{7\quad Implications for experimental design}
+\sub{A budget is a constraint on every draw}
+Suppose ten measurements can be made among 40 products in 16 equal-formula groups. With eight binary and eight ternary groups, selecting two whole groups of each size uniformly gives each candidate probability $1/4$ of inclusion. This is sharp against all possible purchases. Against only the three previously listed plans, a seven-panel distribution guarantees $9/11$ of their best certified improvement. Under an exact spend of ten and a ban on isolated reads the optimal fraction against those plans becomes $5/7$. The technical supplement gives the constructions and matching upper bounds. These fractions concern expected improvement, not hit rates.
+
+A strong worst-case guarantee can coexist with high empirical loss. On the 40-product panel with a common forecast and point readings, the balanced design incurred 0.18161 regret. The seven-panel design gave 0.07419, and the fixed Gaussian plan reached 0.03686. The exposure rule selected the same products as the Gaussian plan. With local budgets across six sources, a lottery matched to the 14 actual purchases and restricted to groups with at least two reads achieved 0.06334 against 0.09994 for the Gaussian plan. The relative value of a purchasing rule depends on how laboratories can pool budgets.
+
+\sub{What the counts imply about costs}
+At a retrospective mean loss threshold of 0.02, the direct model used 26 of 42 distinct products with a cap of four per team. Its mean was 0.01666 and the largest seven-team mean after deleting one team was 0.01904. The Sherbrooke team alone had loss 0.12829. Thus clearing an average target left a substantial local failure. At a cap of six, the direct and protected approaches chose the same 31 products and reached 0.00867. When we also changed the purchasing and updating rules to use a half-width of 0.05, all three protected strategies missed the mean target at every cap on the original readings.
+
+The external one-way PAMPA fee in a public schedule \href{https://ggsypt.cpu.edu.cn/_upload/article/files/4c/c3/d014b40d466ebf84bd685e6f3989/53a92fee-55e0-411a-9aa7-1b6fd6790f4c.pdf}{[10]} is CNY 800 per compound including the specified triplicates. With material in hand, 26 and 31 measurements translate into scenario totals of CNY 20,800 and 24,800. They yield different losses. These totals omit synthesis, failures, reruns, site-specific charges and the separate expense of measuring all candidates to evaluate the policy. No project invoice or realized saving was observed.
+
+\sub{Scope}
+The historical data support making productive use of partial readings. The best allocation rule varied across comparisons. A test of real experimental savings would need independent, previously unseen site choices, a dated plan held separately from the outcomes, replicate measurements for evaluation and itemized costs.
+\newpage
+\sect{8\quad Methods and reproducibility}
+\sub{Choices and weightings}
+We used the archived CycPeptMPDB-derived site graph \doi{10.1021/acs.jcim.2c01573}{[11]} after checking reversible single-site backbone edits, stereochemistry and shared-product identities. The archived source inventory documents additional primary records. For the peptide transfer analysis we averaged choices within each backbone, backbones within sources, sources within author-linked teams and teams equally. A parent can be structurally inferred without its own label. We varied the inventory before reoptimizing each cap. For the two development collections and the Rzepiela study every choice had equal weight. A top tie within $10^{-7}$ split the prior equally. Hit credited each recorded maximum within that tolerance.
+
+The peptide ranking used counts of other NH positions one, two and three residues away. Counts and labels were centered within each choice and fitted by ridge regression with penalty 1.5. The scale for 950 binary development comparisons was 0.42359. The direct model projected shared alternatives onto a consistent product scale and conditioned a Gaussian prior on purchased contrasts. Unlike interval transfer it can revise the ranking of unread products. The protected strategy left unread probabilities unchanged. Its planning objective summed, for each measured incumbent, the largest expected positive gain against a measured alternative, weighted by initial probability. This is a lower bound on expected gain under the working model. Coverage counts complete groups. Exposure sums prior mass measured alongside a competitor.
+
+\sub{Computing plans}
+The integrated plan maximizes expected protected gain. For point readings we evaluated
+\[
+\mathbb E\left[\sum_{i\in D}p_i\Big(\max_{j\in D}X_j-X_i\Big)\right].
+\]
+For two products we integrated the Gaussian difference analytically. For larger sets we used 4,096 scrambled Sobol vectors and their negatives, retaining at least the analytic lower bound. Within a group, covariance was $0.4^2(0.75K+0.25I)$ with $K$ the Tanimoto similarity of chiral radius-two, 2,048-bit Morgan fingerprints. We also tested independent residuals, the analytic bound alone and a smallest-margin rule. A multiple-choice knapsack optimized scores rounded to ten decimal places under each cap. Integer optimization is exact for the supplied utilities. The Gaussian model and the numerical integration are approximations.
+
+For robust designs, maximizing minimum edge coverage is a fractional covering problem \doi{10.1016/j.dam.2025.05.026}{[12]}. We used a dual separation procedure \doi{10.1007/s00453-023-01175-3}{[13]}, maximizing induced edge weight inside each component and combining costs by knapsack. We checked panel probabilities and matching dual witnesses as rational numbers for 192 small games. The larger designs use exact marginal component counts. The contribution is the link from molecular decision gain to coverage and the condition for attaining the cost bound.
+\newpage
+\sect{9\quad Transfer and uncertainty analyses}
+\sub{Inventory and disclosure}
+Of 3,600 Rzepiela rows, the screen excluded 240 entries with repeated connectivity, 2,137 with unspecified potential stereochemistry, 11 without a qualifying macrocycle, 13 in an oversized group and 506 singletons. The remaining 693 candidates were checked against 7,939 historical exclusion keys. The repeated entries included 120 identical-SMILES pairs with a median absolute difference of 0.28498. Their experimental provenance is unresolved. We excluded all of them before fitting or scoring. Removing groups touching either global endpoint left 225 groups and gave loss 0.27451 against an initial 0.43036.
+
+The historical forecast used the two development collections alone, with a centered Tanimoto kernel and ridge penalty 0.125. The second forecast used the additional 506 singleton outcomes instead. They were outside the cap. Of 239 test groups, 156 shared a typed scaffold with those extra examples. The second condition measures same-source calibration. At cap 173 its integrated loss of 0.14554 was higher than the analytic bound's 0.13976 and the margin rule's 0.14434. This failed the specified stability criterion. The 12 supplementary scrambles all reproduced the historical 173-product panel. Four changed the calibrated panel. A larger integration with 65,536 vectors and their negatives gave calibrated loss 0.14726.
+
+\sub{Uncertainty and disclosure of exploratory work}
+The primary comparison used a quarter cap with the historical forecast against both simple protected rules. The pre-score plan also specified an even cap, alternative budgets, paired group resampling, 256 tie reorderings per control and fixed-width stress tests. The historical coverage and exposure reorderings averaged 0.33332 and 0.33575. A uniform lottery over feasible 173-product subsets with no isolated reads gave 0.37707. These figures condition on a single fixed study.
+
+We resampled whole groups or connected groups sharing a typed Murcko scaffold 20,000 times, retaining all members with the sampled multiplicity. The latter analysis, the structural controls, the component lotteries and the source corrections were exploratory. Generic scaffolds connected 177 groups into one of 29 components. For eight teams we enumerated all 6,435 bootstrap count patterns with their multinomial weights. Intervals are descriptive percentile ranges without multiplicity adjustment.
+
+We also allowed the 42 products to change coherently across their shared roles. A numerical search located the simultaneous reversal of the agreement method against both determinant controls between 0.0099930 and 0.0099931 log units of maximum per-item perturbation. This is a sensitivity threshold, not an estimated error rate. The repository provides the witness and the relaxed program. The calculation concerns reference ordering only.
+\newpage
+\sect{10\quad Sources and research materials}
+\sub{Data and code availability}
+The \href{https://github.com/DCarchimonde/cyclic-peptide-edits/tree/main/B_PAMPA}{B\_PAMPA repository} contains the analysis scripts, frozen plans, audit tables, hashes and figure sources. The \href{https://github.com/DCarchimonde/cyclic-peptide-edits/blob/main/B_PAMPA/results/closure/MACRO_PROTOCOL.md}{transfer protocol} and \href{https://github.com/DCarchimonde/cyclic-peptide-edits/blob/main/B_PAMPA/results/closure/macro/lock.json}{purchase manifest} document the internal order of analysis. Files were published in a batch. Neither public preregistration nor third-party blinding occurred. Primary archives remain available from their publishers, subject to the applicable terms. The source register and archived analysis define the full set of historical cohorts and exclusions.
+
+\sub{References}
+{\small
+\newcommand{\refitem}[3]{\par\hangindent=2.6em\noindent\makebox[2.6em][l]{[#1]}#2\enspace #3\par}
+\refitem{1}{Chen M et al. Site-conditioned edit chemistry for cyclic peptide permeability modeling. \textit{J Cheminform} (2026).}{\doi{10.1186/s13321-026-01315-1}{10.1186/s13321-026-01315-1}}
+\refitem{2}{Townsend CE et al. The passive permeability landscape around geometrically diverse hexa- and heptapeptide macrocycles. \textit{ChemRxiv} (2020).}{\doi{10.26434/chemrxiv.13335941.v1}{10.26434/chemrxiv.13335941.v1}}
+\refitem{3}{Kelly CN et al. Geometrically diverse lariat peptide scaffolds reveal an untapped chemical space of high membrane permeability. \textit{J Am Chem Soc} (2021).}{\doi{10.1021/jacs.0c06115}{10.1021/jacs.0c06115}}
+\refitem{4}{Ly HM et al. Insights on structure--passive permeability relationship in pyrrole and furan-containing macrocycles. \textit{J Med Chem} (2024).}{\doi{10.1021/acs.jmedchem.3c02162.s001}{Supplement, Table S3, p. S6}}
+\refitem{5}{Rzepiela AA et al. Conformational effects on the passive membrane permeability of synthetic macrocycles. \textit{J Med Chem} (2022).}{\doi{10.1021/acs.jmedchem.1c02090.s001}{Primary CSV}}
+\refitem{6}{Hosono Y et al. Amide-to-ester substitution as a stable alternative to N-methylation for increasing membrane permeability in cyclic peptides. \textit{Nat Commun} (2023).}{\doi{10.1038/s41467-023-36978-z}{Fig. 2}}
+\refitem{7}{Ghosh P et al. An amide to thioamide substitution improves the permeability and bioavailability of macrocyclic peptides. \textit{Nat Commun} (2023).}{\doi{10.1038/s41467-023-41748-y}{Fig. 4 and source workbook}}
+\refitem{8}{Wang CK et al. Exploring experimental and computational markers of cyclic peptides\char58{} Charting islands of permeability. \textit{Eur J Med Chem} (2015).}{\doi{10.1016/j.ejmech.2015.04.049}{10.1016/j.ejmech.2015.04.049}}
+\refitem{9}{Cooper et al. Bridging heterocycle-mediated hydrogen bonding facilitates permeability of polar macrobicycles. \textit{J Am Chem Soc} (2026).}{\doi{10.1021/jacs.6c01490.s001}{Tables S3 and S4}}
+\refitem{10}{China Pharmaceutical University. \href{https://ggsypt.cpu.edu.cn/_upload/article/files/4c/c3/d014b40d466ebf84bd685e6f3989/53a92fee-55e0-411a-9aa7-1b6fd6790f4c.pdf}{Public experimental platform fee schedule} (2025).}{Attachment 4, pp. 10 and 12, item 9.}
+\refitem{11}{Li J et al. CycPeptMPDB\char58{} A comprehensive database of membrane permeability of cyclic peptides. \textit{J Chem Inf Model} (2023).}{\doi{10.1021/acs.jcim.2c01573}{10.1021/acs.jcim.2c01573}}
+\refitem{12}{Hojny C, Spieksma F and Wessel S. Fairness in graph-theoretical optimization problems. \textit{Discrete Appl Math} (2025).}{\doi{10.1016/j.dam.2025.05.026}{10.1016/j.dam.2025.05.026}}
+\refitem{13}{Kawase Y and Sumita H. Randomized strategies for robust combinatorial optimization with approximate separation. \textit{Algorithmica} (2024).}{\doi{10.1007/s00453-023-01175-3}{10.1007/s00453-023-01175-3}}
+}
+\end{document}
