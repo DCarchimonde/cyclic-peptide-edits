@@ -1,0 +1,15 @@
+DONE formula_screen
+DONE formula_decision freeze
+DONE formula_ref lock
+DONE formula_ivr lock
+Six lock files reproduced before extraction
+DONE formula_outcomes
+DONE formula_decision score
+DONE formula_ties
+DONE formula_source_checks
+DONE formula_ref score
+DONE score_formula_ivr score
+DONE formula_subsets
+DONE check_formula_ref
+DONE formula_matched
+FORMULA_REPLAY_OK 29

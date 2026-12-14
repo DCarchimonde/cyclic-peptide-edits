@@ -1,0 +1,13 @@
+{
+  "checked_ids_and_structures": 40,
+  "n_mirror": 22,
+  "n_swe": 18,
+  "max_abs_log10_micro_identity": {
+    "2024_Hekking": 3.99210442481035e-10,
+    "2025_Luesch": 4.982547707754748e-10,
+    "2026_Cooper": 4.959002097848497e-10
+  },
+  "missing_raw_unit": "2026_Cooper",
+  "endpoints_sha256": "9f7ea57a2727fcebd21ecd82899f903256d6a68c195516733cce9a155b49619f",
+  "structural_sha256": "3f2ba2f9fac600a8e1507e9a419dd4ccd9dde70c6f1834f3b839b3ac6543cb95"
+}

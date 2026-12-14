@@ -1,0 +1,80 @@
+{
+  "supplement": "10.1021/jacs.6c01490.s001",
+  "url": "https://api.figshare.com/v2/file/download/63775486",
+  "sha256": "bf6a499da85b250bf95b66a1ef2b0a99c327597ec2719f59d61f099f1bbd5bc6",
+  "means": "Table S2, pages 45 and 46",
+  "scale": "Figure S12, page 47",
+  "raw_unit": "10^-6 cm/s",
+  "archive_unit_blank": true,
+  "verified_records": 12,
+  "max_mean_error": 0.0,
+  "max_log_error": 4.959002097848497e-10,
+  "variability": {
+    "filtered_table": "Table S3, page 48",
+    "options": 12,
+    "n_valid_wells": 34,
+    "valid_well_range": [
+      2,
+      5
+    ],
+    "available_experiment_range": [
+      1,
+      4
+    ],
+    "one_experiment_only": 6,
+    "max_abs_mean_rounding": 0.004399999999999515,
+    "max_abs_sd_rounding": 0.000492192702041705,
+    "median_filtered_well_cv": 0.18199461593572447,
+    "min_filtered_well_cv": 0.01760230626660668,
+    "max_filtered_well_cv": 1.237553972621004,
+    "well_log_ranges_above_010": 9,
+    "well_log_ranges_above_002": 10,
+    "menus": [
+      {
+        "group_id": "f_347d4ab22d7cfcb48d",
+        "n": 3,
+        "shared_experiments": 1,
+        "shared_winner_matches": 0,
+        "shared_well_columns": 2,
+        "well_winner_matches": 1,
+        "prior_matches_summary": true
+      },
+      {
+        "group_id": "f_43059e1fddeddb251f",
+        "n": 3,
+        "shared_experiments": 1,
+        "shared_winner_matches": 1,
+        "shared_well_columns": 1,
+        "well_winner_matches": 1,
+        "prior_matches_summary": false
+      },
+      {
+        "group_id": "f_60b9e5d28bcb9c51c8",
+        "n": 2,
+        "shared_experiments": 2,
+        "shared_winner_matches": 2,
+        "shared_well_columns": 3,
+        "well_winner_matches": 3,
+        "prior_matches_summary": true
+      },
+      {
+        "group_id": "f_ba8000daa58f96e7b7",
+        "n": 2,
+        "shared_experiments": 1,
+        "shared_winner_matches": 1,
+        "shared_well_columns": 2,
+        "well_winner_matches": 1,
+        "prior_matches_summary": true
+      },
+      {
+        "group_id": "f_fd0a45fe6e16705fd9",
+        "n": 2,
+        "shared_experiments": 1,
+        "shared_winner_matches": 1,
+        "shared_well_columns": 2,
+        "well_winner_matches": 2,
+        "prior_matches_summary": true
+      }
+    ]
+  }
+}

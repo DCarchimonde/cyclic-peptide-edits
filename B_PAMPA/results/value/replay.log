@@ -1,0 +1,25 @@
+REBUILT amlb_transfer
+REBUILT check_amlb
+REBUILT freesolv_transfer
+REBUILT check_freesolv
+REBUILT batch_scale
+REBUILT cpmp_transfer
+REBUILT partial_scale
+REBUILT shared_minimax
+REBUILT decision_baselines
+REBUILT check_scale
+REBUILT shared_minimax_replay
+REBUILT verify_shared_minimax
+REBUILT free_prior
+REBUILT check_free_prior
+REBUILT paired_uncertainty
+REBUILT direct_guarantee
+REBUILT budget_joint
+REBUILT check_budget
+REBUILT value_costs
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.053s
+
+OK
+REPLAY 70 files, differences []

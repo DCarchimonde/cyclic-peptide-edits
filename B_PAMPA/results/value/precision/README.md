@@ -1,0 +1,13 @@
+# Equivalent quality and replication scenarios
+
+The table equal_quality.csv reports the smallest mean cost among the *tested* caps whose eight-team mean regret reaches each descriptive threshold. Ties use the smaller cap. This is a retrospective comparison of strategies deployed at fixed caps across teams. It is unsuitable as a stopping rule based on unobserved performance. Prices use the public external unit fee with available samples. Reference pairs follow the original two-slot charges per backbone. Every target product in the same source is charged once. Prior model training and existing compounds are sunk costs. Each curve describes alternatives, so costs across the eight prefixes should never be summed.
+
+For example, to get below 0.02 log units, NH plus model-based direct purchases required 3.25 measurements on average at a cap of four. NH plus protected purchases and full-menu coverage each used 3.875 on average at a cap of six. At CNY 800 those means translate to CNY 2,600 and CNY 3,100. The smallest untrained agreement-panel regret was 0.021146 at the first pair, so it never reached the 0.02 threshold in this grid. At 0.03 it needed only CNY 1,600 per team. Simple whole-menu coverage with the NH prior then needed CNY 2,200 on average. A blanket economic ranking is unsupported.
+
+## Replication planning
+
+planning.csv uses hypothetical paired menu-loss differences with benefit positive, standard deviation s, common intrateam correlation r, equally sized teams of m menus and independence between teams. Each team mean is Gaussian with standard deviation s times the square root of r+(1-r)/m. The one-sided paired test on team means uses the noncentral t distribution at 0.025. The experiment succeeds only if *all* required comparisons reject. With K comparisons a marginal power of at least 1−0.2/K suffices for at least 80% joint power by the union bound. This intersection-union requirement tests a joint superiority claim. It does not protect an alternative rule that permits any one comparison to succeed.
+
+With a target difference of 0.03 log units, s=0.10, m=10 and K=2, the first team counts reaching that criterion are 14, 25, 46 and 67 at r=0, 0.1, 0.3 and 0.5. These inputs illustrate sensitivity. They are not estimates from the small archive. Shared reference draws must be fixed across independent evaluations or accounted for as an additional dependence source. Unequal sizes, heterogeneous protocols, dropout, and changes in paired variance require new calculations.
+
+Run python scripts/value_precision.py --out runs/precision with the archived tables in place.
