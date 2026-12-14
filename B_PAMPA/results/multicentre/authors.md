@@ -1,0 +1,9 @@
+## Study teams and protocol links
+
+[Source table](author_clusters.tsv) covers 17 articles or preprints and one patent. The 14 entries in the [CycPeptMPDB source list](http://cycpeptmpdb.com/static/download/sources/CycpeptMPDB_Sources_List.csv) use its source keys, DOI or patent links and group affiliations. The [original database supplement](https://doi.org/10.1021/acs.jcim.2c01573.s001) gives the bibliography. For Ly, Ghosh, Thorpe and L’Exact the study links identify the primary reports. The database entry for Hosono points to the 2020 preprint.
+
+Author clusters are connected components of the coauthorship graph in this set. We screened Crossref author lists by surname and first given initial, folded diacritics, reconciled Fröhlich with Froehlich, and checked the links within each collaboration. The patent is grouped by assignee. The 18 records yield 12 clusters. Each of the two development reports shares authors with Bockus and Hosono. Wang and Ramalho share two authors. Le Roux, Ly and L’Exact share three. Institutional names describe publication affiliations. Shared measurement sites, instruments and laboratory subcontractors generally cannot be inferred from affiliations.
+
+Two additional links affect interpretation. Kaneda used a University of Tokyo support service according to the source list. [Thorpe and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC11348715/) attribute conduct of the research to Thorpe and acknowledge advice from Taechalertpaisarn and Lokey on adapting earlier protocols. The [graph audit](../source_followup/README.md) links the Ghosh, Hosono and Wang series independently of authorship.
+
+Source-list SHA-256 `f6921d9a327da25e68db94d573ff4f0ca0c02f18e313236c3a5e0ecf4d64e6d8`. Database supplement SHA-256 `fba1c2d4363a1b3a27aaaee4a149a241f6be9d482779447cea9cbfb8b82a7d45`.

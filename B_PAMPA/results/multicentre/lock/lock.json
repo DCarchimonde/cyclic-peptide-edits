@@ -1,0 +1,12 @@
+{
+  "anchors.csv": "8d2c04c374020746f26060cb1d872a7023364f2e4bf608e6474a5041b6ba5c6c",
+  "orders.csv": "d2bc982f3bc66e346c589683327ebfacf89fcbbb47d78e7951d21173d91e42ef",
+  "inventory.csv": "e5ec264dbb78ddf0795bd9059357a2bab0470b79bc4af3dbf773671d2c9d169c",
+  "pools.csv": "3d42df0804f620d3cf02fde7908614db14921422728f7f6a94f1d3bf2820c0ad",
+  "instances.csv": "c6a3937a656dce2e2b8914663a5b610de4af109c1d40fd8c6884d4e970d3d443",
+  "protocol.md": "c4dd066a60df172f1b861cbcb130dab115051fb80be71e742a131a3f4db5f9cc",
+  "author_clusters.tsv": "952d42d5ea6e9d38a9f97825b8d656c3d90faaa7ea26a6c081c1cebd3a6cf525",
+  "multicentre_lock.py": "62ba7a9520356ea501b0e4e21a2eb7a16cf94710652a37feed2d9e61df9b56a1",
+  "external_menus.py": "99167fac235fa51e6bb9c1238672fb6c34ec1b8841ae6465b798bb13ab2aeb25",
+  "panel_allocation.py": "27eef7daba2fbbbf3347fff078fae89686c7f42c640b2c2f00ccd85568c5a162"
+}

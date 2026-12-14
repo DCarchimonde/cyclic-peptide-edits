@@ -1,0 +1,19 @@
+source	url	author_cluster	study_affiliations	shared_authors	notes
+2020_Townsend	https://doi.org/10.26434/chemrxiv.13335941.v1	UCSC	UC Santa Cruz / Unnatural Products	2021_Kelly (Lokey R, Naylor M, Pye C, Schwochert J, Townsend C) | 2015_Bockus_2 (Lokey R, Pye C, Schwochert J, Townsend C) | 2020_Hosono (Lokey R, Naylor M, Townsend C)	Development source
+2021_Kelly	https://doi.org/10.1021/jacs.0c06115	UCSC	UC Santa Cruz / UCSF / Unnatural Products	2020_Townsend (Lokey R, Naylor M, Pye C, Schwochert J, Townsend C) | 2015_Bockus_2 (Lokey R, Pye C, Schwochert J, Townsend C) | 2020_Hosono (Kelly C, Lokey R, Naylor M, Townsend C)	Development source
+2013_CHUGAI	https://patents.google.com/patent/WO2013100132A1/en	Chugai	Chugai Pharmaceutical	patent	Patent family WO2013100132. Corporate attribution only
+2015_Bockus_2	https://doi.org/10.1021/acs.jmedchem.5b00919	UCSC	UC Santa Cruz / MedImmune	2020_Townsend (Lokey R, Pye C, Schwochert J, Townsend C) | 2021_Kelly (Lokey R, Pye C, Schwochert J, Townsend C) | 2020_Hosono (Lokey R, Townsend C)	Direct overlap with both development author lists
+2015_Marelli	https://doi.org/10.1002/chem.201501270	Munich_Basel	Technical University of Munich / University of Basel	none found	Check endpoint separately from Caco-2
+2015_Wang	https://doi.org/10.1016/j.ejmech.2015.04.049	Queensland	University of Queensland / Pfizer	2018_Ramalho (Craik D, Wang C)	Some graphs recur in Hosono and Ghosh
+2016_Hickey	https://doi.org/10.1021/acs.jmedchem.6b00222	Toronto	University of Toronto / Encycle Therapeutics	none found	
+2018_Kaneda	https://doi.org/10.1021/acsmedchemlett.8b00028	Kyoto	Kyoto University	none found	PAMPA support by Drug Discovery Initiative at University of Tokyo per database source notes
+2018_Lee	https://doi.org/10.1002/pep2.24063	UNSW	University of New South Wales	none found	
+2018_Ramalho	https://doi.org/10.1021/acs.jnatprod.8b00447	Queensland	UNESP / University of Queensland	2015_Wang (Craik D, Wang C)	Shared authors with Wang
+2020_Barlow	https://doi.org/10.1021/acschembio.0c00218	Monash	Monash University	none found	
+2020_Hosono	https://doi.org/10.26434/chemrxiv.12272861.v1	UCSC	University of Tokyo / UC Santa Cruz	2020_Townsend (Lokey R, Naylor M, Townsend C) | 2021_Kelly (Kelly C, Lokey R, Naylor M, Townsend C) | 2015_Bockus_2 (Lokey R, Townsend C)	Preprint corresponding to 10.1038/s41467-023-36978-z. All six CP1 and MP graphs recur in Ghosh
+2020_Le Roux	https://doi.org/10.1021/acs.jmedchem.0c00013	Sherbrooke	Université de Sherbrooke / Bayer	2023_LExact (Boudreault P, Comeau C, Marsault E) | 2024_Ly (Boudreault P, Comeau C, Marsault E)	Shared authors with Ly and L’Exact
+2021_Golosov	https://doi.org/10.1021/acs.jmedchem.0c01505	Novartis	Novartis / PeptiDream	none found	Check endpoint separately from RRCK
+2023_Ghosh	https://doi.org/10.1038/s41467-023-41748-y	IISc	Indian Institute of Science and collaborators	none found	PMC10539501. The 10 and 10g–10k graphs already occur in Hosono. Four recur in Wang
+2023_LExact	https://doi.org/10.1016/j.bbamem.2023.184196	Sherbrooke	Université de Sherbrooke	2020_Le Roux (Boudreault P, Comeau C, Marsault E) | 2024_Ly (Boudreault P, Comeau C, Frohlich U, Marsault E)	PMID 37400050. Shared authors with Le Roux and Ly
+2024_Ly	https://doi.org/10.1021/acs.jmedchem.3c02162	Sherbrooke	Université de Sherbrooke	2020_Le Roux (Boudreault P, Comeau C, Marsault E) | 2023_LExact (Boudreault P, Comeau C, Frohlich U, Marsault E)	PMC10946398. Shared authors with Le Roux and L’Exact
+2024_Thorpe	https://doi.org/10.1039/D4SC02758B	Vanderbilt	Vanderbilt / Nebraska Medical Center / Lipscomb	none found	PMC11348715 attributes research performance to Thorpe and acknowledges early protocol guidance by Taechalertpaisarn and Lokey

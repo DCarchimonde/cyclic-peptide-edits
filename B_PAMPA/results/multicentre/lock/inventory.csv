@@ -1,0 +1,83 @@
+source,group_id,pair_id,backbone,parent,variant,name,parent_name,status,parent_n_idx,complete,cluster,flat,role
+2013_CHUGAI,m_cd2a882a09aa9e345f,o_05302e7c8470f02782,b_62c3c8fe43222c2fce,,666,DP-701,inferred,point,36,True,2013_CHUGAI,flat_dde402cb2c69d4b705,eligible
+2013_CHUGAI,m_cd2a882a09aa9e345f,o_f93fc122e251a8f86e,b_62c3c8fe43222c2fce,,667,DP-702,inferred,point,56,True,2013_CHUGAI,flat_dde402cb2c69d4b705,eligible
+2015_Bockus_2,m_c2445606832fd1821f,o_27db7b6e4252e7b522,b_8589998a9f5574c483,982,991,cpd.10,cpd.1 (Sanguinamide A),point,38,True,2015_Bockus_2,flat_51322828b537f4c925,shared_authors
+2015_Bockus_2,m_c2445606832fd1821f,o_54cfbe755c293fdeb2,b_8589998a9f5574c483,982,989,cpd.8,cpd.1 (Sanguinamide A),point,43,True,2015_Bockus_2,flat_51322828b537f4c925,shared_authors
+2015_Bockus_2,m_c2445606832fd1821f,o_6330874f72e602ed91,b_8589998a9f5574c483,982,990,cpd.9,cpd.1 (Sanguinamide A),point,20,True,2015_Bockus_2,flat_51322828b537f4c925,shared_authors
+2015_Marelli,m_0a02ff31133dd7c3ff,o_c5d6a20ee592ea7959,b_d8804c7e094dd93f34,,1022,"NMe(1,5)CHA* (2*)",inferred,point,28,True,2015_Marelli,flat_07f441ff6a35331316,eligible
+2015_Marelli,m_0a02ff31133dd7c3ff,o_e53f4800244669ea83,b_d8804c7e094dd93f34,,1020,"NMe(1,6)CHA* (1*)",inferred,point,23,True,2015_Marelli,flat_07f441ff6a35331316,eligible
+2015_Marelli,m_1b4960ed13ac649f3d,o_f5894052c7a2030753,b_6644c5294333833b78,,1019,"NMe(1,6)CHA (1)",inferred,point,23,True,2015_Marelli,flat_07f441ff6a35331316,eligible
+2015_Marelli,m_1b4960ed13ac649f3d,o_f7f379aff2a14bda10,b_6644c5294333833b78,,1021,"NMe(1,5)CHA (2)",inferred,point,28,True,2015_Marelli,flat_07f441ff6a35331316,eligible
+2015_Wang,m_6092f81293aa8bfd9b,o_8864878fe20883cea0,b_e6654d40417bcc53bf,1052,1054,Compound.10,Compound.8,point,13,True,2015_Wang,flat_3c30b2588375196923,shared_skeleton
+2015_Wang,m_6092f81293aa8bfd9b,o_e65a761e2efe8d76d2,b_e6654d40417bcc53bf,1052,1055,Compound.11,Compound.8,point,5,True,2015_Wang,flat_3c30b2588375196923,shared_skeleton
+2015_Wang,m_903699ab856f4de1af,o_38201664ee9c721aaa,b_f5d8cee1a82e41f020,1095,1103,Compound.59,Compound.51,limit,5,False,2015_Wang,flat_d7d5d509f242438699,unquantified
+2015_Wang,m_903699ab856f4de1af,o_f62d26bd6006254ae1,b_f5d8cee1a82e41f020,1095,1104,Compound.60,Compound.51,limit,26,False,2015_Wang,flat_d7d5d509f242438699,unquantified
+2015_Wang,m_aa57638e181d5e470b,o_95be44dd84eab53bd6,b_971d531668a10db5ac,,1085,Compound.41,inferred,point,5,True,2015_Wang,flat_2a9aa1c47247353c6e,eligible
+2015_Wang,m_aa57638e181d5e470b,o_ddcd2f8e7c093723fa,b_971d531668a10db5ac,,1084,Compound.40,inferred,point,21,True,2015_Wang,flat_2a9aa1c47247353c6e,eligible
+2015_Wang,m_c686605da2d001722e,o_5ecc19a7b949a0160c,b_e6654d40417bcc53bf,1049,1050,Compound.6,Compound.5,point,48,True,2015_Wang,flat_3c30b2588375196923,shared_skeleton
+2015_Wang,m_c686605da2d001722e,o_8637489736430e0fd9,b_e6654d40417bcc53bf,1049,1052,Compound.8,Compound.5,point,17,True,2015_Wang,flat_3c30b2588375196923,shared_skeleton
+2015_Wang,m_c686605da2d001722e,o_cc570dcc36478055e6,b_e6654d40417bcc53bf,1049,1051,Compound.7,Compound.5,point,40,True,2015_Wang,flat_3c30b2588375196923,shared_skeleton
+2015_Wang,m_c898e26dbff6284888,o_2a41b3d6584e6a0c7f,b_e6654d40417bcc53bf,1050,1053,Compound.9,Compound.6,point,5,True,2015_Wang,flat_3c30b2588375196923,shared_skeleton
+2015_Wang,m_c898e26dbff6284888,o_d9ef314071cf9b4fc6,b_e6654d40417bcc53bf,1050,1054,Compound.10,Compound.6,point,34,True,2015_Wang,flat_3c30b2588375196923,shared_skeleton
+2015_Wang,m_f1e67542bf040d2ba4,o_2cc0fc4a9313d74689,b_e6654d40417bcc53bf,1051,1053,Compound.9,Compound.7,point,49,True,2015_Wang,flat_3c30b2588375196923,shared_skeleton
+2015_Wang,m_f1e67542bf040d2ba4,o_fb67246fe6ceaf045e,b_e6654d40417bcc53bf,1051,1055,Compound.11,Compound.7,point,17,True,2015_Wang,flat_3c30b2588375196923,shared_skeleton
+2016_Hickey,m_a5c29951c63bf0fe15,o_43b828ac8804ce6208,b_b766668cd71db6cc69,1832,1833,c*[PLL-Sar-F] (13),c*[PLLGF] (12),point,53,True,2016_Hickey,flat_7bd0f642dff7be5163,eligible
+2016_Hickey,m_a5c29951c63bf0fe15,o_d5a1e1c3d88b169b48,b_b766668cd71db6cc69,1832,1834,c*[PLLG-MePhe] (14),c*[PLLGF] (12),point,49,True,2016_Hickey,flat_7bd0f642dff7be5163,eligible
+2018_Kaneda,m_684b49bef28fc04443,o_2c4259a9cdfa5fe7ea,b_b78f6242b47295ee29,,2287,compound.15,inferred,point,35,True,2018_Kaneda,flat_c6d05ad89f3834ace4,eligible
+2018_Kaneda,m_684b49bef28fc04443,o_997c1df5d888ca797f,b_b78f6242b47295ee29,,2288,compound.16,inferred,point,24,True,2018_Kaneda,flat_c6d05ad89f3834ace4,eligible
+2018_Lee,m_d5223aed6d26047fbf,o_0d6afdd7787396e742,b_ddec0e8f186881b944,2289,2292,Compound.11,LB51,point,17,True,2018_Lee,flat_6a93c14598880136ee,eligible
+2018_Lee,m_d5223aed6d26047fbf,o_1588b0f660e55bca28,b_ddec0e8f186881b944,2289,2291,Compound.10,LB51,point,6,True,2018_Lee,flat_6a93c14598880136ee,eligible
+2018_Lee,m_d5223aed6d26047fbf,o_445cec7e07e45b9c0b,b_ddec0e8f186881b944,2289,2293,Compound.12,LB51,point,29,True,2018_Lee,flat_6a93c14598880136ee,eligible
+2018_Lee,m_d5223aed6d26047fbf,o_66da5c16c1438d50d3,b_ddec0e8f186881b944,2289,2294,Compound.13,LB51,point,35,True,2018_Lee,flat_6a93c14598880136ee,eligible
+2018_Lee,m_d5223aed6d26047fbf,o_d895e2a202feef3238,b_ddec0e8f186881b944,2289,2290,Compound.9,LB51,point,43,True,2018_Lee,flat_6a93c14598880136ee,eligible
+2018_Ramalho,m_10dca6bd0fbea5770b,o_5383859f48c2c8da77,b_2859bef220f6a14d73,2376,2379,[NMe-S]-ribifolin (5),ribifolin (1),limit,39,False,2018_Ramalho,flat_d78e0a311f10750fe4,unquantified
+2018_Ramalho,m_10dca6bd0fbea5770b,o_9b35c14c734e978992,b_2859bef220f6a14d73,2376,2378,[NMe-G]-ribifolin(4),ribifolin (1),limit,43,False,2018_Ramalho,flat_d78e0a311f10750fe4,unquantified
+2020_Barlow,m_2f0c3396951f2259c3,o_06948c843917ccd6e1,b_9d56f6634bf1474178,2395,2396,No.3,No.2,point,36,True,2020_Barlow,flat_fe4f7bd13bde93cefa,eligible
+2020_Barlow,m_2f0c3396951f2259c3,o_557a5d5c69b40f19f9,b_9d56f6634bf1474178,2395,2402,No.9,No.2,point,5,True,2020_Barlow,flat_fe4f7bd13bde93cefa,eligible
+2020_Barlow,m_2f0c3396951f2259c3,o_e0ba6c8b2b1c562ff7,b_9d56f6634bf1474178,2395,2401,No.8,No.2,point,28,True,2020_Barlow,flat_fe4f7bd13bde93cefa,eligible
+2020_Barlow,m_6272da3ce37029aa1b,o_78fb1854deb41612b2,b_9d56f6634bf1474178,,2401,No.8,inferred,point,19,True,2020_Barlow,flat_fe4f7bd13bde93cefa,eligible
+2020_Barlow,m_6272da3ce37029aa1b,o_7d629b3523cfa123ab,b_9d56f6634bf1474178,,2400,No.7,inferred,point,36,True,2020_Barlow,flat_fe4f7bd13bde93cefa,eligible
+2020_Barlow,m_7127ff709a89363b59,o_10e681b1a01bd07149,b_9d56f6634bf1474178,,2400,No.7,inferred,point,27,True,2020_Barlow,flat_fe4f7bd13bde93cefa,eligible
+2020_Barlow,m_7127ff709a89363b59,o_e0595b9b162c98c46c,b_9d56f6634bf1474178,,2396,No.3,inferred,point,19,True,2020_Barlow,flat_fe4f7bd13bde93cefa,eligible
+2020_Hosono,m_e8d7a8097e8ee85e60,o_3b46f8b008f57eb43b,b_e6654d40417bcc53bf,2456,2462,MP1,CP1,point,17,True,2020_Hosono,flat_3c30b2588375196923,shared_authors
+2020_Hosono,m_e8d7a8097e8ee85e60,o_4ac07b7f6318d15bff,b_e6654d40417bcc53bf,2456,2465,MP4,CP1,point,40,True,2020_Hosono,flat_3c30b2588375196923,shared_authors
+2020_Hosono,m_e8d7a8097e8ee85e60,o_b2c90121160beaeaa0,b_e6654d40417bcc53bf,2456,2464,MP3,CP1,point,48,True,2020_Hosono,flat_3c30b2588375196923,shared_authors
+2020_Hosono,m_e8d7a8097e8ee85e60,o_e9385c19de98b2e336,b_e6654d40417bcc53bf,2456,2463,MP2,CP1,point,5,True,2020_Hosono,flat_3c30b2588375196923,shared_authors
+2020_Hosono,m_e8d7a8097e8ee85e60,o_f07c6b361a38640480,b_e6654d40417bcc53bf,2456,2466,MP5,CP1,point,32,True,2020_Hosono,flat_3c30b2588375196923,shared_authors
+2020_Le Roux,m_1bf604d3ceca2e6625,o_4e915d8a698c167e87,b_a6eb75fc9215c1da27,2471,2490,nr.24,nr.5,point,10,True,Sherbrooke,flat_0d4e82ca1ba8646cf1,eligible
+2020_Le Roux,m_1bf604d3ceca2e6625,o_a71665cdb6c0585f03,b_a6eb75fc9215c1da27,2471,2488,nr.22,nr.5,point,5,True,Sherbrooke,flat_0d4e82ca1ba8646cf1,eligible
+2020_Le Roux,m_96a60ef1d63fd00ecf,o_3f1b5a7a3a36ba9f4c,b_9ec596feb681f6968c,2499,2504,nr.38,nr.33,point,10,True,Sherbrooke,flat_4dd7e447922dc700d7,eligible
+2020_Le Roux,m_96a60ef1d63fd00ecf,o_a65fc13e945653d2eb,b_9ec596feb681f6968c,2499,2502,nr.36,nr.33,point,5,True,Sherbrooke,flat_4dd7e447922dc700d7,eligible
+2021_Golosov,m_5087010fdedf1dabf9,o_a9a3a2cce9cfea7c7f,b_d3d84bdf90dae7062a,5645,5647,Cmpd.2b,Cmpd.2,point,29,False,2021_Golosov,flat_e6d205abf50f2749de,unquantified
+2021_Golosov,m_5087010fdedf1dabf9,o_f0cc9525ab1d390bbd,b_d3d84bdf90dae7062a,5645,5650,Cmpd.2e,Cmpd.2,limit,21,False,2021_Golosov,flat_e6d205abf50f2749de,unquantified
+2023_Ghosh,m_5c323e51d315b0b0a1,o_0dde50cd11b56d6e39,b_e6654d40417bcc53bf,7452,7462,10j,10,point,17,True,2023_Ghosh,flat_3c30b2588375196923,shared_skeleton
+2023_Ghosh,m_5c323e51d315b0b0a1,o_3dd00fe7d442e8002a,b_e6654d40417bcc53bf,7452,7459,10g,10,point,48,True,2023_Ghosh,flat_3c30b2588375196923,shared_skeleton
+2023_Ghosh,m_5c323e51d315b0b0a1,o_982caffb100dc5b33e,b_e6654d40417bcc53bf,7452,7460,10h,10,point,40,True,2023_Ghosh,flat_3c30b2588375196923,shared_skeleton
+2023_Ghosh,m_5c323e51d315b0b0a1,o_eb63d5f593bf246984,b_e6654d40417bcc53bf,7452,7463,10k,10,point,5,True,2023_Ghosh,flat_3c30b2588375196923,shared_skeleton
+2023_Ghosh,m_5c323e51d315b0b0a1,o_f046976c6313d346a0,b_e6654d40417bcc53bf,7452,7461,10i,10,point,32,True,2023_Ghosh,flat_3c30b2588375196923,shared_skeleton
+2023_LExact,m_4c8806841d4d530c78,o_b85f47eb1af88bbf00,b_7ad680f4fe6f53c888,3410,3416,ML53,ML47,point,39,True,Sherbrooke,flat_2e25ba948778fb2d2b,eligible
+2023_LExact,m_4c8806841d4d530c78,o_e73919b52e6c20e776,b_7ad680f4fe6f53c888,3410,3413,ML50,ML47,point,21,True,Sherbrooke,flat_2e25ba948778fb2d2b,eligible
+2023_LExact,m_6436efdd395a8f6441,o_dab0ad0bcde1939fa3,b_7ad680f4fe6f53c888,3409,3413,ML50,ML46,point,27,True,Sherbrooke,flat_2e25ba948778fb2d2b,eligible
+2023_LExact,m_6436efdd395a8f6441,o_ecbbf34326801d0160,b_7ad680f4fe6f53c888,3409,3414,ML51,ML46,point,39,True,Sherbrooke,flat_2e25ba948778fb2d2b,eligible
+2023_LExact,m_6c47fbc14b1496faf1,o_7d06f5acac0dd66db6,b_7ad680f4fe6f53c888,3379,3411,ML48,ML06,point,38,True,Sherbrooke,flat_2e25ba948778fb2d2b,eligible
+2023_LExact,m_6c47fbc14b1496faf1,o_ce540dd997864255ca,b_7ad680f4fe6f53c888,3379,3410,ML47,ML06,point,26,True,Sherbrooke,flat_2e25ba948778fb2d2b,eligible
+2023_LExact,m_6c47fbc14b1496faf1,o_e16836b88dc57c1905,b_7ad680f4fe6f53c888,3379,3409,ML46,ML06,point,21,True,Sherbrooke,flat_2e25ba948778fb2d2b,eligible
+2023_LExact,m_7adcff1a2a529bb582,o_94a14e8f78cc940460,b_7ad680f4fe6f53c888,3411,3416,ML53,ML48,point,26,True,Sherbrooke,flat_2e25ba948778fb2d2b,eligible
+2023_LExact,m_7adcff1a2a529bb582,o_ed0a6dfb169a04c2f6,b_7ad680f4fe6f53c888,3411,3414,ML51,ML48,point,21,True,Sherbrooke,flat_2e25ba948778fb2d2b,eligible
+2023_LExact,m_b40c367b4863cfe010,o_191164b650b0bcec97,b_0bcd9fa1421bf2ab76,3412,3418,ML55,ML49,point,7,True,Sherbrooke,flat_36a4bf8682e955194d,eligible
+2023_LExact,m_b40c367b4863cfe010,o_1942c0926787102fb5,b_0bcd9fa1421bf2ab76,3412,3417,ML54,ML49,point,19,True,Sherbrooke,flat_36a4bf8682e955194d,eligible
+2023_LExact,m_b40c367b4863cfe010,o_7c6ea21aa105b60ca1,b_0bcd9fa1421bf2ab76,3412,3415,ML52,ML49,point,24,True,Sherbrooke,flat_36a4bf8682e955194d,eligible
+2023_LExact,m_ce21aac79d4a7266ed,o_44116dc452c10f27cf,b_760b27a9272c945a79,3376,3431,ML43,ML03,point,38,True,Sherbrooke,flat_681f65becd490ed8f5,eligible
+2023_LExact,m_ce21aac79d4a7266ed,o_d4423dbabb9a75aa6e,b_760b27a9272c945a79,3376,3430,ML42,ML03,point,33,True,Sherbrooke,flat_681f65becd490ed8f5,eligible
+2024_Ly,m_107ea539aeffe4dd99,o_4b2dacd9c2377f5c9f,b_8e18548083d5378460,8452,8455,19d,19a,point,10,True,Sherbrooke,flat_c1ba46041c1f9b7c41,eligible
+2024_Ly,m_107ea539aeffe4dd99,o_d51481a0077a7e549a,b_8e18548083d5378460,8452,8454,19c,19a,point,5,True,Sherbrooke,flat_c1ba46041c1f9b7c41,eligible
+2024_Ly,m_77868f69e744a9af18,o_a911f5ac8fca26255f,b_cddd25fae508c2f0bd,8447,8450,18d,18a,point,10,True,Sherbrooke,flat_35aed9d4b15d34173f,eligible
+2024_Ly,m_77868f69e744a9af18,o_ae31c10d6e103c8415,b_cddd25fae508c2f0bd,8447,8449,18c,18a,point,5,True,Sherbrooke,flat_35aed9d4b15d34173f,eligible
+2024_Ly,m_f44ba4a3712aaee1da,o_665d57d77b661bf4a2,b_0144ff710283cb321d,8437,8440,14d,14a,point,10,True,Sherbrooke,flat_8ad5a7cca46a5dbc21,eligible
+2024_Ly,m_f44ba4a3712aaee1da,o_beadec089a590aad82,b_0144ff710283cb321d,8437,8439,14c,14a,point,5,True,Sherbrooke,flat_8ad5a7cca46a5dbc21,eligible
+2024_Thorpe,m_bc282117befdc1325a,o_22f61eed6ffd439676,b_6161ca24970e4fb45f,4.5,4.3,4.3,4.5,point,8,True,2024_Thorpe,flat_a29297d176e903c2a5,eligible
+2024_Thorpe,m_bc282117befdc1325a,o_a0b726598539149a8e,b_6161ca24970e4fb45f,4.5,4.4,4.4,4.5,point,23,True,2024_Thorpe,flat_a29297d176e903c2a5,eligible
+2024_Thorpe,m_de287c71b25bb94fc7,o_520f79fe6eecfa70c0,b_9a7559318fd051862f,1.4,1.2,1.2,1.4,point,26,True,2024_Thorpe,flat_fc93d3d7cbefd5348d,eligible
+2024_Thorpe,m_de287c71b25bb94fc7,o_88652a81621dbb17d0,b_9a7559318fd051862f,1.4,1.3,1.3,1.4,point,40,True,2024_Thorpe,flat_fc93d3d7cbefd5348d,eligible
+2024_Thorpe,m_efd576102a89bd095f,o_02e28a3385054e5f05,b_6161ca24970e4fb45f,5.5,5.4,5.4,5.5,point,6,True,2024_Thorpe,flat_a29297d176e903c2a5,eligible
+2024_Thorpe,m_efd576102a89bd095f,o_1bf61bc53cbafd3f1b,b_6161ca24970e4fb45f,5.5,5.3,5.3,5.5,point,21,True,2024_Thorpe,flat_a29297d176e903c2a5,eligible
