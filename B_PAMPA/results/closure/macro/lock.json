@@ -1,0 +1,25 @@
+{
+  "assets": {
+    "plans.csv": "c7c5ccf80c52a7b32337101699853d724492d74aa4859070b082932c166689d6",
+    "prior.csv": "1d2e02339df9d0b5a6a3e127725754c1584085e7bd56050b5091c33fbfb95e93",
+    "ties.csv": "a5c006dbe8264a61648120da242d0bf7413c242dbffae5e8bde06e34799302bd"
+  },
+  "caps": [
+    69,
+    172,
+    173,
+    346,
+    519,
+    693
+  ],
+  "code": {
+    "direct_guarantee.py": "74c7bf8fc52610f245257964733dfc3a7515bdd66ebf3cef0ef72edb64e900d3",
+    "formula_decision.py": "8e79b93ab2339b2660787f3a2c6476c4c12c21565088f6ce44e0a0a829fcb2bb",
+    "macro_inventory.py": "61b26f56f83de02e036b88449fdab8f716e72c59faacbaa07bb144e0e36a0ae7",
+    "macro_plans.py": "76b2ccc5a25e3f0dcb21df01eca7535668a7f9a60aaf33d848b5b1d5fc0e37c0"
+  },
+  "panels": 72,
+  "protocol": "e4afe524964fbe2dee7058824bf2edcd13c5e3641082d0457176f4d9c26db2b7",
+  "source": "4c75af7cbace883dfb0bc0106fc68df99dddb765f37a88938721548982445cad",
+  "tie_panels": 1024
+}
