@@ -1,0 +1,224 @@
+% Six supplementary sections, self-contained hyperlinks to a pinned historical archive.
+\begingroup
+\newcommand{\arcFile}[2]{\href{https://github.com/DCarchimonde/cyclic-peptide-edits/blob/4b9458f7fbee015755ee25e45d48003724e9776c/B_PAMPA/#1}{#2}}
+\newcommand{\arcDOI}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arcNote}[1]{\par\smallskip{\footnotesize #1\par}}
+\newcommand{\arcHead}[1]{\par\medskip{\bfseries #1}\par\nobreak}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.10}
+\section{From a chemical edit to a decision}
+\label{arc:edits}
+We reconstructed single backbone N-methylations from 6,941 PAMPA records in
+\arcDOI{10.1021/acs.jcim.2c01573}{CycPeptMPDB}. Removing one eligible methyl and adding it back had to recover the same stereochemical graph. We grouped products by parent and assay protocol. If the parent lacked a quantitative reading, two observed products could still be ranked. Subtracting a common parent value leaves their order unchanged.
+
+\arcHead{Cohorts and units of analysis}
+The source graph contained 4,322 edits, 3,410 measured parent--product differences and 1,112 rankable parents. Residue alignment failed for 50 training options. The common prediction archive retained 4,272 options, 3,360 differences and 1,103 rankable parents. The two largest series supplied 1,094 of those parents for design development. They have disjoint stereochemical graphs but share investigators.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Development study & Parents & Binary & Option slots & Products & Sublibraries\\
+\midrule
+\arcDOI{10.26434/chemrxiv.13335941.v1}{Townsend} &636 &551 &1,357 &1,195 &36\\
+\arcDOI{10.1021/jacs.0c06115}{Kelly} &458 &399 &979 &773 &19\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\arcNote{A shared molecule occupies one slot per decision in which it appears. Distinct products give the measurement count if a read can be reused within that study.}
+
+\arcHead{Prediction without buying new measurements}
+The fixed test contained 460 rankable parents, including 458 from Kelly. In rotating series holdouts, six of eight series contributed rankings. Regret averages the difference between the best and selected log$_{10}$ permeability over parents. Increment error averages absolute prediction errors over measured differences.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+& Fixed test & \multicolumn{2}{c}{Series holdout}\\
+\cmidrule(l){3-4}
+Model & Regret & Regret & Increment error\\
+\midrule
+Training median, tied sites &0.23925&0.21772&0.36919\\
+Explicit edit model &0.25107&0.21451&0.46544\\
+Chemistry and site &0.24283&0.18609&0.53016\\
+ExtraTrees, predicted differences &0.20714&0.22632&0.41746\\
+\arcDOI{10.64898/2026.09.18.752569}{CycDelta}, fold-specific refit &0.26604&0.19311&0.38048\\
+\arcDOI{10.1186/s13321-026-01311-5}{ncAA-RepDistill}, refitted readout &0.15265&0.22253&0.44639\\
+\bottomrule
+\end{tabular*}
+\end{center}
+CycDelta's released training pool touched at least one endpoint of 1,467 of 1,545 fixed-test edits. We excluded those released weights from the comparison. Unlabelled adaptation of ncAA-RepDistill touched 3,709 of 4,272 edits. Removing every affected decision left 56 rankable parents in the rotating analysis.
+
+On 216 fixed-test Kelly parents with complete \arcDOI{10.1038/s41597-026-07984-9}{conformation summaries}, mean regret was 0.23285 with 2D features, 0.22970 after adding water descriptors and 0.23403 after also adding hexane descriptors. This restricted comparison uses archived simulations.
+\arcNote{Source tables at \texttt{4b9458f} include \arcFile{results/pairs/summary.json}{edit counts}, \arcFile{results/references/comparison.csv}{fixed tests}, \arcFile{results/references_series/comparison_metrics.csv}{series holdouts} and \arcFile{results/conformation/metrics.csv}{conformation controls}.}
+\clearpage
+
+\section{A second edit can change the choice}
+\label{arc:squares}
+For a measured parent, two corresponding single edits and their common double, define
+\[
+   \widehat y_{AB}=y_A+y_B-y_0,\qquad
+   I_{AB}=y_{AB}-\widehat y_{AB}.
+\]
+Each four-product comparison required the same protocol and the same two nitrogen atoms under both paths through the edit graph. These rules yielded 583 complete comparisons on 486 parents with 508 different double products. Townsend supplied 439, Kelly 140, Wang three and Le Roux one. Median $|I_{AB}|$ was 0.34 log units. The double exceeded both singles in 339 comparisons. Shared compounds and readout error complicate a mechanistic interpretation.
+
+\arcHead{Two measurements per parent}
+Seventy-three parents permitted a choice among doubles. Measuring two would settle 50 binary choices exactly under point readings. We therefore evaluated the 22 three-way and one four-way decisions separately. Their 70 doubles were distinct from each other and from the 23 parents and 70 single products in this subset.
+
+In this exploratory replay, we treated the parent and single readings as available and ranked doubles by $\widehat y_{AB}$. We read the two highest scores, a uniformly random pair, or a random prior leader and a uniform remaining challenger. All arms kept the additive prior and transferred mass only between measured candidates. We averaged over all tied plans and random draws, then equally over parents. Each arm used 46 of the 70 double readings.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Source & Parents & Prior only & Random pair & Leader + random & Top two\\
+\midrule
+Townsend &16&0.10281&0.05417&0.02984&0.00688\\
+Kelly &6&0.20667&0.11778&0.07333&0.06833\\
+Wang &1&0&0&0&0\\
+All eligible &23&0.12543&0.06841&0.03989&0.02261\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The top two improved ten decisions over the additive prior. Compared with a random challenger, mean regret changed by $-0.01728$ (descriptive 95\% range $[-0.05398,0.01375]$ from 20,000 resamples of 22 whole backbones). Requiring strict interval separation with half-widths 0.05 and 0.10 raised top-two regret to 0.02978 and 0.04500. These widths control switching. We scored both rules on the original centers.
+
+\arcHead{A reversal in the Townsend heptapeptides}
+Parent 5085 had reading $-5.83$. Singles 5094, 5098 and 5099 gave $-5.85$, $-5.73$ and $-5.34$. The additive scores ranked double 5118 ($-5.24$) ahead of 5114 ($-5.36$) and 5113 ($-5.75$). Reading the leading pair reversed that choice. Product 5114 gave $-5.16$ and 5118 gave $-5.72$. The withheld 5113 gave $-5.90$. The change recovered 0.56 log units.
+\arcNote{Identifiers refer to \arcFile{results/pairs/edits.csv}{CycPeptMPDB records in the edit table}. The 23 multi-option double-edit decisions reuse historical chemistry and are separate from both versions of the cross-team single-edit analysis. The supplementary replay in \texttt{double.py} also masks all double values to verify unchanged plans.}
+\clearpage
+
+\section{Choosing reference pairs for a query set}
+\label{arc:reference}
+Here a read concerns a different parent. Each reference contributes a measured difference between two variants. We assigned each selected pair to a different backbone and scored one to eight pairs, equivalent to two to sixteen measured products. A common ridge decoder used the measured differences to rank each query's options.
+
+\arcHead{Changing only the intended queries}
+An early trace-based design held out two query folds at a time. Both folds drew eight pairs from the same remaining pool. Each fold used its own selection or the one made for its partner, with the same 16-read allowance. Across 20 partitions of five folds per study, each parent had four partner folds per partition. The 400 fold pairs repeatedly use the same parents.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}
+\toprule
+Study & Intended & Swapped & Greedy D-opt & Intended minus swapped\\
+\midrule
+Townsend &0.14207&0.15042&0.13906&$-0.00835\ [-0.01443,-0.00228]$\\
+Kelly &0.20509&0.22418&0.20715&$-0.01909\ [-0.03302,-0.00273]$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\arcNote{Brackets give conditional 95\% intervals from reweighting sublibraries with the predictions held fixed. Targeting helped relative to swapping. Greedy D-opt achieved lower Townsend loss.}
+
+\arcHead{Changing the allocation criterion}
+A later rule combined fingerprint and ring-context information. Let $C$ and $H$ map the reference contrasts to query contrasts in these two feature spaces, $W$ balance pairs within each parent and $A$ be the fingerprint contrast Gram matrix plus $0.25I$. Let $B_+$ keep the positive eigenvalues of $(C^\top WH+H^\top WC)/2$. For prefix $J$, the score was
+\[
+  (1-a)\{\log\det A_J+\operatorname{tr}[A_J^{-1}(B_+)_J]\}
+       +a\sum_{j\in J}\|\Delta x_j\|^2/A_{jj}.
+\]
+The three entries of $\Delta x_j$ compare NH counts one to three units from the edited site. Agreement of the unlabelled representations set $a$ to zero in Townsend and 0.383 in Kelly. Greedy construction and one forward exchange pass optimized the sequence locally.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Query split & Study & Greedy D-opt & Exchange D-opt & Agreement\\
+\midrule
+Repeated five-fold &Townsend&0.14115&0.14437&0.12848\\
+&Kelly&0.20956&0.20334&0.17109\\
+One sublibrary held out &Townsend&0.13028&0.15540&0.13043\\
+&Kelly&0.20891&0.20295&0.16562\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Across the eight nested budgets in the repeated splits, all 32 contrasts favored agreement. Thirty-one pointwise intervals excluded zero. With whole sublibraries held out, both Kelly comparisons passed the original criterion and neither Townsend comparison did. The criterion required negative mean differences under parent, sublibrary and backbone weighting and an upper 95\% limit below zero in 5,000 paired sublibrary resamples. These are development results.
+\arcNote{See the \arcFile{results/transfer_review/swap_effects.csv}{query swap}, \arcFile{manuscript/external.tex}{score definition}, \arcFile{results/structure_strata/effects.csv}{individual budgets} and \arcFile{PROTOCOL_GENERALIZATION.md}{sublibrary criteria}.}
+\clearpage
+
+\section{What reference measurements can resolve}
+\label{arc:geometry}
+The following results concern linear feature scores $\langle x,\phi_i\rangle$ and observations $\langle x,v_j\rangle$. Write $P$ for orthogonal projection onto the measured span $V$. The adversary fixes $x$ before the randomized choice. All guarantees use expected regret at that $x$. Norms and risks here live in feature space.
+
+\arcHead{1. Fixed noiseless information}
+On the unit ball the minimax loss of a randomized recommendation equals the smallest enclosing ball radius of $\{(I-P)\phi_i\}$. For a common parameter and weighted decisions, use the residuals of all weighted sums of one option per decision. The zero transcript gives the lower bound. A recommendation optimized over the probability simplex attains it.
+
+\arcHead{2. Sequential acquisition with bounded errors}
+Suppose $\|x\|^2+\|\epsilon\|_2^2/\lambda\leq1$ with $\lambda>0$. Augment reference $j$ to $(v_j,\sqrt{\lambda}e_j)$ and option $i$ to $(\phi_i,0)$. With deterministic acquisition of exactly $k$ distinct references, index-based feasibility and randomized final choice, the best feasible fixed radius is minimax. Following the zero transcript suffices for the lower bound. Randomized purchases need a separate argument.
+
+\arcHead{3. Strict improvement with a known radius}
+Center actions $a_i$ at the feature mean of a full-support baseline and let $A$ span them. Put $r=\max_i\|a_i\|>0$. For every farthest action compute
+\[
+ T_i=\min\{\|z\|^2:Pz=P(a_i/r),\ z\perp A\},
+\]
+using $+\infty$ for infeasibility. Pointwise protection on the unit ball permits strictly lower worst regret exactly when every such $T_i>1$. For two choices the observed span must capture more than half the squared contrast length.
+
+\arcHead{4. Unknown scale}
+Divide regret by $\|x\|$ for $x\ne0$. Under exact baseline protection the best fixed-panel risk is the directed Hausdorff distance from $C=\operatorname{conv}\{a_i\}$ to $C\cap V$, equal to $\max_i\operatorname{dist}(a_i,C\cap V)$.
+
+\arcHead{5. One randomized observation}
+For a binary unit contrast $u$ outside the span of linearly independent references, permit regret up to $(1+\eta)$ times uniform-choice regret, $0\leq\eta\leq1$. At unknown scale the optimum is $\min_{\|b\|_1\leq\eta}\max_s r_s(1-s^\top b)$, where $r_s$ is half the norm of the projection of $u$ onto the cone $s_j\langle v_j,x\rangle\geq0$ for all $j$. Splitting signed weights gives a linear program.
+
+\arcHead{6. Risk curves with many segments}
+For orthonormal references $e_1,\ldots,e_n$ and $u=\sqrt{c/n}\sum_{j=1}^n e_j+\sqrt{1-c}\,e_{n+1}$, $0<c<1$, this curve has $\lceil n/2\rceil$ strictly decreasing affine pieces before its plateau.
+\arcNote{Proofs and prior work are in the \arcFile{manuscript/Reference_Selection_External.pdf}{radius analysis} and \arcFile{manuscript/Reference_Selection_Frontier.pdf}{risk analysis}. The archive includes \arcFile{results/frontier/cap/checks.json}{54,272 sign cones} across ten date-by-decision instances and \arcFile{results/frontier/orthogonal/checks.json}{480 checks of 48 synthetic geometries}.}
+\clearpage
+\section{Transfer across reports and measurement protocols}
+\label{arc:corrected}
+Nine papers and one patent family contributed to eight teams grouped by shared authors or assignees. Each held-out team supplied all queries in a fold, with the other teams providing eligible references after structural exclusions. We averaged over the eight budgets, then over decisions within backbones, backbones within sources, sources within teams and teams equally. Folds reuse references.
+
+\arcHead{Why the primary population changed}
+The original 23 decisions covered 46 products on 17 stereochemical backbones. In \arcDOI{10.1021/acs.jmedchem.3c02162.s001}{Ly et al., Table S3}, pairs 14c/d and 18c/d each span 16 and 17 hours. We removed them from both query and reference pools before reselection. Pair 19c/d remained at 16 hours. The revised set contains 21 decisions, 48 slots, 42 products and 15 backbones. Fifteen decisions have a measured parent.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Population & Greedy & Exchange & Nested & Agreement & NH alone & NH + refs.\\
+\midrule
+Original 23 &0.10794&0.10810&0.10747&0.08063&0.03936&0.04731\\
+Revised 21 &0.10263&0.10263&0.10263&0.07950&0.03720&0.04445\\
+Omit all Ly, 20 &0.11199&0.11199&0.11199&0.08567&0.04241&0.05344\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\arcNote{The first three columns use D-optimality. Nested maximizes the sum of prefix log determinants. Optimizing separately at each cap gave 0.10154 on the revised set. The original nested search covered 323,299 feasible subsets across folds. NH alone uses a development-trained ranking with no additional reads. The last column adds agreement-selected references to it.}
+
+On the revised population, agreement beat both standard D-optimal controls in four teams, lost in three and tied in one. Adding those references to the stronger NH ranking raised overall regret. A coordinated perturbation of at most 0.0099931 log units per product could reverse both D-optimal comparisons. This calculation reuses the same shift wherever a product occurs. It establishes sensitivity without estimating a probability.
+
+\arcHead{When all available references are insufficient}
+The earlier 23-decision geometry and the separate calendar analysis used the original fingerprint representation. The maximum captured energy over the full eligible banks was 7.73\% and 0.62\%, respectively, even without added noise. Both fell below the binary 50\% threshold. The calendar rule also needed a bias above $t=0.000216659$ to favor either option. Its required fraction $4t/(1+t)^2$ is 0.08663\%. Across the three Thorpe comparisons at three cutoffs the maximum was 0.03584\%. Reordering the bank cannot activate this rule.
+
+In calendar replays, the fingerprint ranking with agreement-selected references yielded regrets of 0.30141, 0.27438 and 0.22531 at the ends of 2020, 2021 and 2023. Uniform choice gave 0.22313, 0.19625 and 0.19625. Only Thorpe remained in the last two tests. These dates reuse known data.
+
+A separate reuse test applied preselected panels to six \arcDOI{10.1016/j.bbamem.2023.184196}{L'Exact} choices. Agreement won one of four comparisons across two donor libraries and two D-optimal controls. These six choices overlap the source archive.
+\arcNote{Sources include the \arcFile{results/closure/source_audit/RESULTS_EN.md}{protocol audit}, \arcFile{results/multicentre/reviewed/optimality.csv}{subset counts}, \arcFile{results/frontier/calibration/ceiling.csv}{energy diagnostics} and \arcFile{results/locked_transfer/means.csv}{reuse analysis}.}
+\clearpage
+
+\section{What a planning objective guarantees}
+\label{arc:approx}
+Let $X_i$ denote an unread measurement under a joint planning law with finite first moments. Assume fixed nonnegative interval half-widths $e_i$ and initial probabilities $p_i$. Define $H_{ij}=[X_j-X_i-e_i-e_j]_+$. For measured set $S$ within one decision, write
+\[
+   G(S)=\sum_{i\in S}p_i\max_{j\in S}H_{ij},\qquad
+   F(S)=\sum_{i\in S}p_i\max_{j\in S}\mathbb E H_{ij}.
+\]
+Both vanish when $|S|\leq1$. The first is the improvement certified by the observed intervals. The second uses the most promising single challenger for each measured incumbent before observing any result.
+
+\arcHead{A sharp comparison}
+For $s=|S|\geq2$, $F(S)\leq\mathbb E G(S)\leq(s-1)F(S)$. The expected maximum dominates the largest expectation and is bounded above by the sum of at most $s-1$ nonzero expectations. Fixed readings attain the first inequality. For the second, set all widths to zero, place initial mass on one zero-valued incumbent and choose one of its competitors uniformly to have value one, keeping all others at zero.
+
+Summing over nonnegative group weights gives a $1/(m-1)$ guarantee relative to the optimal expected certified gain when each decision has at most $m\geq2$ options and both optimizations use the same feasible schedules. This statement concerns an exact maximizer of weighted $F$ under the planning law. Observed regret can follow a different ordering.
+
+\arcHead{Two checks on wider choices}
+Six additional PAMPA sources contributed 40 products in 16 equal-formula groups. The local budgets allowed a total of 16 reads. Pooling allowed ten and shifted reads among sources. In both cases we gave each source equal weight and used the same product-kernel prior and protected update.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+& Local PAMPA & Pooled PAMPA & FreeSolv\\
+Allocation & Regret (reads) & Regret (reads) & Regret (reads)\\
+\midrule
+Prior &0.24214 (0)&0.24214 (0)&0.14876 (0)\\
+Gaussian gain bound &0.09994 (14)&0.03686 (10)&0.07376 (96)\\
+Incumbent exposure &0.09856 (14)&0.03686 (10)&0.10624 (96)\\
+Complete groups &0.09633 (13)&0.09994 (9)&0.10656 (96)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\arcNote{PAMPA entries use within-group log differences under the archived forward tie order. FreeSolv uses kcal/mol, with more negative hydration free energy preferred. Each comparison is confined to one column.}
+
+In \arcDOI{10.1021/acs.jced.7b00104}{FreeSolv}, 385 structures formed 125 formula groups. Starting from computed GAFF scores, an exploratory rule reading both leaders in the 48 groups with the smallest margin gave 0.07672. The paired difference for Gaussian allocation was $-0.00296$ with a group resampling range of $[-0.02864,0.01760]$. The bound can saturate after buying one challenger. At the highest cap it used only 250 reads and left regret 0.01744. Complete coverage used all 385 and reached zero.
+\arcNote{See the \arcFile{manuscript/value.tex}{planning derivation}, \arcFile{results/value/FORMULA_RESULTS.md}{six-source definition and tie checks} and \arcFile{results/value/freesolv/FREESOLV_RESULTS.md}{FreeSolv sensitivity analysis}.}
+\endgroup

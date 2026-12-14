@@ -1,0 +1,35 @@
+\section{Exact transductive designs for direct measurements}
+\label{sec:exactdirect}
+\paragraph{Question.}
+Does the performance of greedy variance reduction reflect a poor approximation to its design objective? We revisited all eight teams and eight equal-price caps using the same corrected 21 choices, NH means, projected covariance and joint Gaussian update. We allowed only direct purchases. This is a finite, fixed-budget comparison, distinct from fixed-confidence best-arm identification.
+
+\paragraph{Feasible panels.}
+Within each connected component of shared products, a panel buys either no product or at least two. A singleton supplies no contrast. For component sizes $n_k$, the number of panels costing at most $B$ is the sum of coefficients through degree $B$ of
+\[
+  \prod_k\big[(1+x)^{n_k}-n_kx\big].
+\]
+We checked these counts and enumerated every permitted subset, including the empty panel. Across teams there were 2,056 distinct panels feasible at the largest cap, and 8,635 panel evaluations counting repeated eligibility across caps. Sherbrooke contributed 1,999 of the 2,056 panels. These counts describe designs, not independent observations.
+
+\paragraph{Two objectives.}
+For panel $S$, stack its measured within-component contrasts against a common paid anchor as rows of $D_S$. With prior covariance $C$, set
+\[
+ C_S=C-CD_S^T(D_SCD_S^T)^{-1}D_SC,
+ \qquad v_{ij}(S)=(e_i-e_j)^TC_S(e_i-e_j).
+\]
+An empty panel leaves $C$ unchanged. We minimized either the largest $v_{ij}$ across all within-choice pairs (G) or their mean within each choice, averaged with the original choice weights (V). We resolved objective ties within $10^{-12}$ by the other criterion, then fewer products and then input order. Two G cases and one V case had primary ties. A second covariance calculation used sequential differences between successive products. The maximum absolute entry discrepancy was below $10^{-15}$. The script saved all assignments before loading outcomes and masked all unpaid products for inference.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Design & Products & Worst variance & Mean variance & Regret & Hit probability\\
+\midrule
+Greedy V & 4.016 & 0.042640 & 0.015074 & 0.005174 & 0.95182\\
+Exact V & 4.016 & 0.042640 & 0.015074 & 0.005174 & 0.95182\\
+Exact G & 4.031 & 0.038643 & 0.018000 & 0.006220 & 0.94922\\
+\bottomrule
+\end{tabular}
+\end{center}
+All columns average team and cap equally. The variance columns report posterior uncertainty under the working model, in squared log units. Regret is evaluated on the historical log readings.
+
+\paragraph{Interpretation.}
+Exact V selected the same products as greedy V in all 64 cases. G changed nine panels and reduced the mean worst contrast variance. Its observed regret was lower for Barlow, higher for Sherbrooke and unchanged for the other six teams. The agreement of greedy and exact V is specific to these small action sets. Optimality for either variance criterion does not imply optimality for observed regret.

@@ -1,0 +1,28 @@
+{
+  "CP1_direction_means_checked": 16,
+  "counts": {
+    "CP1": 16,
+    "bounds": 243,
+    "frontiers": 27,
+    "paired": 54
+  },
+  "development_points_checked": 18,
+  "draws": 8192,
+  "history_cells_checked": 64,
+  "input_sha256_lf": {
+    "results/closure/repeat/checks.json": "f0f0ceee55abea247cc6b4f5a7a0c29b26e6c8c6ec560c564d4d65aa6d1fff37",
+    "results/closure/repeat/directions.csv": "33f17af8d177bafb81e58575bf5b510be459548bb200035cf9794db4ebc219c6",
+    "results/closure/strict_pricing/inputs/outcomes.csv": "3b7e7b64329f5a66e8fc5f1a7aef637beca8bd208809e301c68a23ea4d462357",
+    "results/closure/strict_pricing/inputs/slots.csv": "4e780503ee45261d5359675dc45d2048dea29b83e63e43e71825531fef953264",
+    "results/closure/strict_pricing/results/cells.csv": "589ab5624d0f8ab87cf6686093d8058c0fd55b53e690ae30ec3fab1fbfbaf8be",
+    "results/pairs/edits.csv": "c0b6183aef1a646bb5dd8eb80d1f1211b15176b7f58ef2271703aa2f68c51a24",
+    "results/value/external/results/paired_measurements.tsv": "d56042a608d32c0532d4e6e37e88f89590ac3510e343f7737603b76891a36a27",
+    "results/value/scale/partial_curves.csv": "6e34d4a742fbd99f47254daac44e1de526d22b08cb2c77d16a2319a68173e466",
+    "results/value/scale/partial_orders.json": "7b4f03f5ccda15f6ffff027568f494399f0999ec385eeb4da7262e0b5dda7c84"
+  },
+  "seeds": {
+    "Kelly": 20261216,
+    "Townsend": 20261215,
+    "history": 20261214
+  }
+}

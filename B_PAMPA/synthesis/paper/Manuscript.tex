@@ -1,0 +1,575 @@
+\RequirePackage{fix-cm}
+\documentclass[a4paper,11pt]{article}
+\newcommand{\running}{Research article}
+\input{style}
+\linespread{1.10}
+\hypersetup{pdftitle={When do incomplete molecular screens improve candidate selection?}}
+\begin{document}
+\pdfbookmark[1]{Abstract and introduction}{pageitem0}
+\headtitle{When do incomplete molecular screens improve candidate selection?}
+{\sffamily\large\color{sea}Cyclic peptide permeability and the allocation of limited measurements\par}
+\medskip
+\section*{Abstract}
+A laboratory can spend a fixed budget on a few complete sets of molecular variants
+or spread its measurements across many sets. To distinguish the value of a purchase
+from the value of using its result, we compare decisions on identical measurement
+lists before comparing alternative lists. We derive an update that protects an
+initial ranking whenever the true values lie in stated intervals. With a single
+leader and $m$ of $k$ products measured, the sharp static guarantee retains
+$(m-1)/(k-1)$ of the full certified gain in expectation. We characterize a
+different guarantee shared across rankings and show when sequential purchases
+cannot improve it.
+In 21 historical cyclic peptide site choices, using incomplete groups reduced mean
+regret from 0.01109 to 0.00976 log units on the same lists. Only three choices
+contributed. In 239 groups of nonpeptidic macrocycles, incomplete groups accounted
+for 63\% of the improvement at 173 measurements. In a separate comparison,
+flexible allocation beat complete-group allocation on three exploratory
+physical-property tasks and on one of three subsequent retention-time datasets.
+These results isolate what incomplete measurements contribute and show how
+the value of collecting it depends on the candidate set, initial ranking and
+measurement reliability.
+
+\section*{Introduction}
+A chemist deciding where to methylate a cyclic peptide may have material for
+only two assays. Suppose the predicted leader and one alternative are available.
+If the alternative wins, the chemist can improve on the initial choice without
+measuring every product. Measuring two alternatives while leaving the leader
+unread creates a different problem. Their relative order alone says little about
+whether either can replace the leader.
+
+This distinction matters for site-specific chemistry. Recent work found that
+adding site descriptors can improve some prediction metrics while comparisons
+within molecular families remain difficult [1]. The large libraries of Townsend
+and Kelly [2,3] support many such comparisons. The same product can participate
+in several choices. A separate reference panel may also teach a model how to
+rank an entire series.
+
+We ask three questions. Which changes in a recommendation are justified by
+an incomplete screen? Which products should be measured when several choices
+share the budget? How much of the observed improvement survives changes in
+the experiment or its evaluation? We study these questions using published
+measurements. Each replay treats an outcome as available to the decision rule
+only when the corresponding action is taken.
+
+\clearpage
+\pdfbookmark[1]{Double-edit choices}{pageitem1}
+\section*{Results}
+\subsection*{A second edit can reverse the ranking}
+We connected 4,322 single backbone N-methylations in a graph derived from
+CycPeptMPDB [11]. Residue alignment retained 4,272 options with 1,103
+rankable parents (Section S1). A parent could contribute several decisions
+through its descendants. We traced both orders of two edits to a common
+product, requiring matched sites and protocol along both paths.
+
+\fig{chemistry}{1}{An observed reversal in the Townsend series.
+\textbf{a} The three marked backbone nitrogens of parent 5085 carry residue
+numbers from the archived alignment. \textbf{b} The two highest additive scores
+selected two products for measurement. The dashed line shows the product revealed
+only for evaluation. Numbers refer to CycPeptMPDB records in Section S2.}
+
+For a parent with reading $y_0$ and single products $y_A,y_B$, additivity
+predicts $\widehat y_{AB}=y_A+y_B-y_0$. The median absolute deviation of the
+observed double from this prediction was 0.34 log units across 583 complete
+comparisons on 486 parents. In Fig.~1, two readings changed the preferred
+double from product 5118 to 5114. Its recorded advantage was 0.56 log units.
+This example illustrates a decision error. It cannot distinguish interaction
+between sites from assay variation.
+
+Of 73 parents offering at least two doubles, 50 offered exactly two. We set
+those aside because measuring both would settle the choice. For the remaining
+23 parents, we assumed that parent and single readings were available. Measuring
+the top two doubles used 46 of 70 candidate readings and reduced mean regret
+from 0.12543 to 0.02261. Ten choices improved. Measuring a leader and a random
+challenger gave 0.03989. The difference between these two policies was
+$-0.01728$ with a backbone resampling range of $[-0.05398,0.01375]$. The
+evidence for selecting a particular challenger is weak.
+
+\clearpage
+\pdfbookmark[1]{Protected recommendations}{pageitem2}
+\subsection*{Which partial results justify changing a choice?}
+Let $p_i$ be the probability of initially choosing candidate $i$. A deterministic
+ranking places all mass on the leader. For a measured set $S$, let $b$ maximize
+the lower interval endpoint $L_b$. Move the mass of each measured candidate
+$i$ to $b$ only if its upper endpoint $U_i<L_b$. Leave all other probabilities
+unchanged. The smallest improvement consistent with these intervals is
+\[
+ G(S)=\sum_{i\in S}p_i[L_b-U_i]_+, \qquad G(\varnothing)=0 .
+\]
+Each transfer earns at least its displayed gap. Setting the recipient to its
+lower bound and each donor to its upper bound attains the sum. Transferring
+mass to or from an unmeasured candidate can be arbitrarily harmful if that
+candidate has no bounds. We refer to the interval rule as the protected update.
+
+\fig{design}{2}{Protection and selection with partial measurements.
+\textbf{a} Sharp fraction of the full certified gain for a fixed initial tie,
+averaged over a randomized panel. \textbf{b} Recorded regret with two reads
+per group of at least three. We enumerate the possible pairs and average ties.
+Numbers below the labels count groups. Lower regret is better.}
+
+Consider a single group of $k$ products and $m$ equal-cost reads. With
+a unique leader, measuring it and a uniform sample of $m-1$ alternatives
+retains at least $(m-1)/(k-1)$ of $G$ for the full group in expectation.
+The least frequently paired challenger establishes sharpness. It could be
+the only product better than the leader. When all products tie, the fraction
+falls to $m(m-1)/[k(k-1)]$. Section S7 treats intermediate ties by optimizing
+just two probabilities and verifies the formula against 240 linear programs.
+
+At two reads the optimal static lottery samples uniformly among pairs touching
+at least one initial leader. It improved on uniform sampling of all pairs in
+each collection in Fig.~2b. Taking the two highest predictions worked better
+in both peptide collections and worse in the nonpeptidic collection. The
+worst-case guarantee concerns a fraction of available improvement and gives
+no ordering of mean regret across particular archives.
+
+\clearpage
+\pdfbookmark[1]{Contribution of incomplete groups}{pageitem3}
+\subsection*{The contribution of incomplete groups varies with the chemistry}
+If $y_i$ is the recorded response and $q_i$ is the final choice distribution,
+regret is $\max_i y_i-\sum_i q_i y_i$. For each fixed list of paid products
+we compared the protected update to a rule that only changes the initial ranking
+in completely measured groups. We applied identical point readings to both
+rules, including the score used to evaluate the choice. Any gain from an
+incomplete group is then nonnegative by construction. Its magnitude and
+frequency are empirical.
+
+\paragraph{Table 1. Contribution of incomplete groups on fixed lists.}
+{\small\color{grey}All entries after the read count except the final column
+are mean regrets in log$_{10}$ units. The last column divides the difference
+between the two updates by the total reduction from the prior.\par}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Collection & Groups & Reads & Prior & Complete only & Partial allowed & Share\\
+\midrule
+Townsend &636&597&.14622&.06665&.05206&15.5\%\\
+Kelly &458&386&.17582&.08100&.07361&7.2\%\\
+Eight teams &21&varied&.03720&.01109&.00976&4.9\%\\
+Rzepiela &239&173&.46327&.39662&.28243&63.1\%\\
+Rzepiela &239&346&.46327&.32021&.14394&55.2\%\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Townsend and Kelly provided 1,094 development parents with 2,336 option slots.
+Unique products numbered 1,195 and 773. At roughly half of each full panel,
+incomplete groups improved 15 and 11 decisions. The corresponding uniform
+random lists gave expected regret of 0.10751 and 0.13052 under the protected
+update (Section S7).
+
+The eight historical teams supplied a more stringent test of relevance.
+We removed two choices that compared 16-hour with 17-hour readings [4],
+leaving 17 binary choices, three triples and one group of five. Seventeen
+choices thus had no possible incremental gain. Three of the other four
+improved at least once over eight budgets. Sherbrooke accounted for 74.7\%
+of this gain. Omitting it reduced the mean increment from 0.001337 to
+0.000387 (Section S10). Budgets reuse the same outcomes.
+
+The Rzepiela collection [5] asks which of several macrocycles of identical
+formula has the highest measured permeability. Its 239 groups included 114
+with at least three options. With 173 reads, 33 groups were complete and 26
+incomplete groups improved. The latter supplied 0.11419 of the total reduction
+of 0.18084. The initial forecast itself lost to uniform choice (0.46327 versus
+0.44442). A weak starting choice creates room to improve it.
+
+\clearpage
+\pdfbookmark[1]{References and targets}{pageitem4}
+\subsection*{What changes when the targets can be measured directly?}
+The original design selected reference pairs by combining fingerprint and
+ring-context projections with nearby backbone NH counts. Under reference-only
+access, agreement between representations improved on greedy and exchange
+D-optimality across 32 development comparisons. Both prespecified comparisons
+passed the sublibrary criterion in Kelly and neither passed in Townsend
+(Section S3). With the corrected 21 historical choices, the reference learner
+gave 0.07950 regret against 0.10263 for each D-optimal control. The simpler
+ranking based on three NH counts alone gave 0.03720. Adding the same
+references to this ranking increased regret to 0.04445.
+
+\fig{purchases}{3}{Two different budget questions. \textbf{a} Joint policies
+may purchase a reference pair or target contrasts. Averages give equal weight
+to teams and to eight spending caps. KG maximizes immediate expected decision
+gain and V reduces target contrast variance. \textbf{b} Here we hold the original
+protected purchase lists fixed within each team and cap. The separation between
+curves is the extra value of the incomplete results.}
+
+We therefore gave two Gaussian decision rules access to both references and
+targets. Starting with the NH ranking at equal product prices, both selected
+targets exclusively across all 64 team--cap combinations. Under reference-only
+access KG gave 0.03721 and V gave 0.04051. Under joint access they gave 0.00657
+and 0.00517. Matching the number of products in the single unequal case gave
+0.00658 and 0.00517. Two teams favored V and six tied. At eight times the
+reference price V lost its advantage over the starting choice (Section S9).
+
+The final recommendation matters separately. On the V purchases, updating
+only complete groups gave 0.01015, using protected transfers gave 0.00910
+and updating the entire joint model gave 0.00517. The joint model can revise
+unmeasured candidates. This extrapolation entails a stronger assumption about
+the relationship between products.
+
+\paragraph{Exact design control.}
+We enumerated 2,056 distinct feasible direct panels across teams. Minimizing
+average target contrast variance exactly reproduced every greedy V list.
+Minimizing the largest contrast variance changed nine lists and reduced the
+mean worst variance from 0.04264 to 0.03864. Regret rose to 0.00622.
+Only two teams changed in mean regret, in opposite directions (Section S15).
+
+\clearpage
+\pdfbookmark[1]{Sequential measurement guarantees}{pageitem5}
+\subsection*{When can sequential measurement improve a guarantee?}
+The previous rules use a particular starting forecast. Consider instead a
+panel that must serve every possible initial ranking across a collection
+of groups. The acquisition policy knows the groups and their prices. It
+can observe one reading at a time and use private randomization, subject to
+a hard cap on each path. The terminal recommendation can use the initial
+ranking. We ask which fraction of the full certified gain can be secured
+simultaneously for all groups, rankings and unrestricted real score tables.
+
+For a fixed randomized panel the answer is the minimum probability of
+jointly measuring a pair of products in a common group. Observing a donor
+and a full-group winner suffices to obtain the donor's entire contribution.
+Conversely any pair can be the sole relevant comparison. This connects the
+decision problem to randomized combinatorial optimization [12,13].
+
+\paragraph{Sequential result.}
+For adaptive acquisition, the optimal uniform guarantee equals a finite
+game on the observed ranks of the lower endpoints. An adversary orders the
+products and chooses a group and donor. Success requires measuring the donor
+and the group's highest product. The proof in Section S8 uses an order-invariance
+argument related to work on sequential selection [16]. The worst case can
+separate successive values arbitrarily far while making the policy approximately
+insensitive to their magnitudes.
+
+If every group of size above two is disjoint from every other group and
+has equal costs within the group, adaptation cannot improve on the best
+static lottery. Binary groups may overlap. Equality also holds if at most
+two products are affordable. In the eight-team inventory, 50 of 64 cases
+allowed full measurement and the remaining 14 met these structural conditions.
+We checked 65,642 panels against rational dual bounds and verified the rank
+identity on 5,760 small decision trees.
+
+\paragraph{Average performance can still change.}
+A model using the current readings to choose the next product gave 0.29587
+regret at 173 reads on Rzepiela. Its matched control replaced each innovation
+by zero during acquisition and gave 0.31421. At 346 reads the corresponding
+values were 0.14427 and 0.22263. A stronger static plan that integrated
+expected gain over entire subsets gave 0.28243 and 0.14394, respectively.
+The apparent benefit of adaptation therefore depended on the control.
+Section S12 gives the matched results, including a small exact stopping
+problem and peptide comparisons.
+
+\paragraph{Connection to reference design.}
+The analogous limitation with an indirect reference is the unobserved part
+of a target contrast. Under a bounded linear score model, exact protection
+against uniform binary choice together with a strictly better worst case
+requires more than half the contrast energy. The original fingerprint
+reference banks captured at most 7.73\% in the original 23-choice analysis.
+Sections S4--S5 distinguish this condition from the direct-measurement
+guarantee and derive a separate diagnostic for the Thorpe data.
+
+\clearpage
+\pdfbookmark[1]{Prices and stopping}{pageitem6}
+\subsection*{When does another measurement justify its cost?}
+Let $\lambda$ denote the penalty in regret units for one unit of spending.
+A positive one-step net gain certifies a profitable action under the working
+model. A nonpositive value for every action leaves open the benefit of a
+sequence. To bound that benefit, we give the model all linearly accessible
+contrasts at once. If the resulting upper bound on improvement cannot cover
+even the cheapest action, stopping is optimal at that state (Section S9).
+
+When a target cost twice as much as a reference and $\lambda=0.001$, a
+one-step stopping rule shortened nine of 64 KG runs. All nine also satisfied
+the upper bound. Average spend fell from 6.125 to 5.844 units at unchanged
+regret of 0.01363. At equal prices and $\lambda=0.01$, the one-step rule
+shortened eleven runs, none of which met the upper bound. Ten incurred
+greater regret. These prices are hypothetical.
+
+\fig{stress}{4}{Two uncertainty analyses in the eight teams.
+\textbf{a} Worst extra gain from incomplete groups at fixed purchases when
+choice and evaluation readings may each shift by $r$. \textbf{b} Worst
+mean after one team is omitted, with the choices fixed under V and evaluation
+readings allowed to change. The dashed line is a retrospective target of 0.02.
+Lines connect evaluated radii.}
+
+\subsection*{A promising count depends on how a repeat is scored}
+At equal prices, purchasing two products per team used 16 of 42 products.
+V gave mean regret 0.01444 and a worst seven-team mean of 0.01651. The
+largest individual team loss was 0.05722. Holding the recommendations
+fixed, the worst seven-team mean crossed 0.02 once the common evaluation
+radius exceeded 0.00629 log units. A 26-product V plan tolerated 0.04132.
+At radius 0.05, the smallest qualifying count among the 16 V and KG plans
+was 39. These comparisons count products across eight teams. They do not
+account for synthesis, replication or the cost of a failed assay.
+
+\clearpage
+\pdfbookmark[1]{Readout uncertainty}{pageitem7}
+\subsection*{A sharp margin for acting on uncertain measurements}
+The preceding count calculation perturbed only the evaluation. Suppose
+instead that the first read can differ from an archived value by at most
+$a$ and the evaluation by at most $b$. For any two products, the first
+contrast can then differ from its evaluation by at most $2(a+b)$. A switch
+above this gap is safe. No smaller nonnegative constant threshold works
+uniformly. Both products can move in opposite directions at both stages
+(Section S11).
+
+In the eight teams, when $a=b=0.025$, the worst additional benefit of
+acting on incomplete results was $-0.000063$ under point switching.
+Requiring a first gap greater than 0.10 raised this floor to 0.000781.
+At $a=b=0.05$, the protected floor was zero (Fig.~4a). This is a robustness
+calculation. The data do not identify a common error radius.
+
+\paragraph{Observed disagreements.}
+The five-site CP1 series in two reports [6,7] allowed 20 directed replays
+of two purchases on one peptide backbone. With the NH ranking, eight
+improved on the other report and twelve tied the initial choice. With an
+initially uniform ranking four deteriorated. On the three sites also shared
+with Wang et al. [8], even the NH rule gave two losses in eighteen replays.
+Repeated use of one backbone limits what can be inferred about other peptides.
+
+We also examined 71 comparisons across runs in two chemical series from
+Cooper et al. [9]. They shared 18 compounds and eleven pairs of runs.
+Twenty-three comparisons reversed order in the unfiltered wells and ten
+did so in the retained wells. Applying the retention mask to the unfiltered
+readings reproduced the classifications in the filtered table. The mask
+uses information across runs. The two estimates describe different filters
+on the same observations. These broader comparisons include multiple
+chemical changes.
+
+\subsection*{A new allocation rule after an unsuccessful comparison}
+We next examined groups of at least three equal-formula products from
+melting point, solubility and lipophilicity collections [17--19]. A
+predictor was fitted separately to compounds with singleton formulas.
+We first purchased the predicted leader and one challenger in each group.
+For 279 melting-point groups, choosing on one source tag and scoring on
+another gave mean regret of $14.71\,^{\circ}$C. Concentrating the same 558
+purchases on complete groups selected by a pair-based score gave
+$9.79\,^{\circ}$C.
+
+This result motivated a different allocation. For every group, we estimated
+the expected value of increasing the number of measured products, then
+optimized the combined plans across groups. To isolate the effect of partial
+measurement we gave the complete-group control the same new utility
+estimates and the same total number of reads. We treat the comparisons
+on these three collections as exploratory.
+
+\clearpage
+\pdfbookmark[1]{Transfer across properties}{pageitem8}
+\subsection*{Flexible allocation helps on some properties and loses on others}
+Flexible allocation reduced mean regret relative to complete groups across
+the three exploratory properties (Table~2). For melting point the policy
+completed 60 groups, partially measured 144 and skipped 75. Of 1,343 products
+with two source tags, 266 had identical values and the median absolute
+difference was $1\,^{\circ}$C. Tags may share original measurements. Reversing
+the tags preserved the mean advantage but four switches from the starting
+choice were harmful (Section S13).
+
+\paragraph{Table 2. Allocations at an equal number of measurements.}
+{\small\color{grey}Each row has its own response units. Pair takes two per group.
+Whole can complete or skip a group. Flexible also permits partial groups.\par}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Task & Groups & Reads & Prior & Pair & Whole & Flexible\\
+\midrule
+Melting point ($^\circ$C) &279&558&27.428&14.713&10.264&7.046\\
+Solubility (log molar)&77&154&.2527&.0844&.0914&.0552\\
+Lipophilicity (log $D$)&119&238&.3209&.0903&.1529&.0861\\
+\midrule
+Retention, NIH&40&80&.1369&.0684&.0639&.0775\\
+Retention, MCE&24&48&.2079&.0628&.0305&.0558\\
+Retention, METLIN&243&486&.7420&.2362&.3093&.2629\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\fig{transport}{5}{Allocation across endpoints. \textbf{a} Regrets divided by
+the initial mean within each file. \textbf{b} Differences at fixed plans with
+descriptive 95\% ranges from paired resampling of linked scaffold groups.
+Rows below the divider used the follow-up protocol.}
+
+Before scoring the follow-up, we saved plans for all eligible retention-time
+files under the unchanged allocation algorithm [20--22]. The three included
+files contained 307 groups. Flexible allocation beat whole groups in one
+file. In that file, METLIN, the fixed pair did better still. All three
+scaffold-based ranges for flexible minus whole included zero. Two files
+came from one publication. We found no uniform ordering of acquisition rules.
+
+\clearpage
+\pdfbookmark[1]{Discussion}{pageitem9}
+\section*{Discussion}
+For a chemist with two available measurements the most useful result may be
+the simplest. A prior leader can be challenged directly. If the readouts are
+reliable, this comparison can change a choice even when other variants are
+unavailable. A large number of measured products gives little evidence that
+this opportunity was important. In the historical peptide data, 17 of 21
+groups were binary. There was no partial comparison to exploit in these
+groups. An identical-list control isolated the small contribution of the
+other four. The larger equal-formula groups in Rzepiela provided a setting
+where the same update accounted for most of the improvement.
+
+\subsection*{What the guarantees resolve}
+Two different uncertainties matter. Under a specified initial choice, the
+protective update uses only comparisons that support an improvement across
+the stated intervals. If the initial choice can vary across users, one
+panel must jointly observe many different possible winners and challengers.
+The rank reduction identifies a class of such problems where adapting the
+panel cannot improve the uniform guarantee. Sequential design can still
+change mean performance with an informative forecast, tighter response
+constraints or a different loss.
+
+This work builds on knowledge gradient [14], experimental design with
+distinct measurement and decision sets [15], and randomized selection
+[12,13,16]. The new analysis concerns the fraction of recoverable improvement
+under a protected recommendation. Our V control greedily reduces average
+contrast variance. It does not implement the fixed-confidence elimination
+algorithm of Fiez et al. [15]. The numerical comparisons cannot establish
+dominance over all sequential experimental designs.
+
+The integrated objective is related to multipoint expected improvement
+[23]. Here the incumbent can itself be unknown until purchased, and
+the same paid product can improve several recommendations. The uniform
+problem also differs from choosing between two policies under partial
+identification [24]. It asks how well a single acquisition rule can serve
+multiple possible initial rankings. These distinctions specify the scope
+of the results. They do not establish priority for all related formulations.
+
+\subsection*{What would change a laboratory decision?}
+When targets were available at the same price as references, even the
+joint rules consistently chose targets. The reference-only results may
+still matter when target material is inaccessible or a reference can be
+reused across future projects. Reusing a preselected reference panel won
+only one of four historical comparisons (Section S5). Establishing the
+economic value of reuse requires a specified stream of later decisions.
+
+Published fee schedules [10] do not establish the marginal costs of the
+products studied here. A direct test would use previously unseen groups
+with multiple feasible modifications to one parent. Before releasing
+outcomes, an independent custodian could preserve candidate identities,
+plans, acquisition costs and a separate evaluation read for every product.
+Such a study could compare the total cost of reaching a fixed decision
+quality. The present work establishes conditional guarantees and retrospective
+measurement counts. Its practical scope depends on the available chemistry
+and on the quality of the initial ranking.
+
+\clearpage
+\pdfbookmark[1]{Methods and inventories}{pageitem10}
+\section*{Methods}
+\subsection*{Inventories, outcomes and weights}
+The peptide endpoint was log$_{10}$ permeability measured by a parallel
+artificial membrane permeability assay (PAMPA). Higher values were preferred.
+We recovered single edits by reversing an eligible N-methylation and requiring
+stereochemical reconstruction. We grouped variants by parent and protocol.
+For a shared parent, ranking differences from the parent gives the same
+ordering as ranking products. A parent value is needed for the additive
+double-edit prediction, but two observed variants suffice for a site choice.
+
+We separated the two development series from a literature archive of nine
+papers and one patent family. We grouped reports by shared authors or
+assignees. After removing the two mixed-duration choices from reference and
+target pools, the historical analysis contained 48 slots for 42 distinct
+products on 15 stereochemical backbones. Fifteen of the 21 choices had a
+measured parent. The series were aggregated first over choices within a
+backbone, then over backbones, sources and teams with equal weights at each
+level. The eight separate caps received equal weight. We used equal group
+weights within each development and single-archive analysis.
+
+The nonpeptidic PAMPA screen started with 3,600 records from Rzepiela
+et al. [5]. We excluded 240 records with repeated connectivity, 2,137
+with unspecified potential stereochemistry, eleven without a qualifying
+macrocycle, thirteen in an oversized group and 506 singletons. We retained
+693 products in groups of two to nine. The historical forecast used only
+the two peptide development collections, with a centered Tanimoto kernel
+and ridge penalty 0.125. A separate comparison fitted to the 506 singletons
+used additional in-source outcomes outside the budget. At 173 reads its
+integrated plan gave regret 0.14554, above 0.13976 for the analytic bound.
+
+\subsection*{Predictions and purchases}
+For the historical peptide prior, counts of other NH positions at distances
+one to three residues from the edited site entered a within-group centered
+ridge fit with penalty 1.5. Scores within $10^{-7}$ of the maximum shared
+the initial probability equally. In the historical comparison an action
+could buy two reference products on a different team's backbone or open
+a target component with two products. A further product in an open component
+yielded a contrast against an existing anchor. Each distinct product was
+charged once within a path. We assigned component-consistent prior means
+by projecting centered scores onto distinct products. The joint design
+uses a Gaussian posterior over products and conditions on exact contrasts
+(Section S9). We replayed 1,920 primary paths with unpurchased outcomes
+masked and checked conditioning against batch matrix solutions.
+
+\clearpage
+\pdfbookmark[1]{Planning and reproducibility}{pageitem11}
+\subsection*{Planning with a protected recommendation}
+For a group with initial probabilities $p_i$ and fixed widths $e_i$, let
+$X_i$ denote the unknown measurement under a working model. With $s\ge2$
+measured products define
+\[
+ F(S)=\sum_{i\in S}p_i\max_{j\in S}\mathbb E[(X_j-X_i-e_i-e_j)_+] .
+\]
+The expected maximum of positive differences lies between their largest
+expectation and their sum. Thus $F(S)\leq\mathbb E G(S)\leq(s-1)F(S)$.
+With equal feasible schedules and a maximum group size $k$, an exact
+maximizer of the weighted sum of $F$ retains at least $1/(k-1)$ of optimal
+expected protected gain under the model (Section S6). We used the analytic
+objective for Table~1's peptide lists and integrated gain for Rzepiela.
+For the latter, the covariance was $0.4^2(0.75K+0.25I)$ with chiral
+radius-two Morgan Tanimoto kernel $K$. We evaluated larger subsets by
+4,096 scrambled Sobol draws and their negatives, then optimized rounded
+utilities by multiple-choice knapsack.
+
+\subsection*{Physical properties and retention time}
+We fitted 128-tree extremely randomized ensembles to each archive's
+singleton formulas and used five-fold out-of-fold residuals to set the
+scale of the working Gaussian model. For each predicted leader we chose a
+challenger maximizing expected positive improvement. The flexible method
+appended one product at a time to maximize the simulated marginal gain.
+The optimization over prefixes was exact for the rounded scores. It does
+not optimize over all possible subsets. Sections S13--S14 give inclusion
+rules, provenance, budget checks and source links. The internal follow-up
+used the six largest processed files by byte size in a fixed RepoRT revision.
+Three passed the group and training thresholds. An inventory correction
+left every purchase file byte-identical.
+
+\subsection*{Uncertainty, reproducibility and scope}
+Resampling held fitted models and choices fixed. We report descriptive
+percentile ranges from the resampling unit appropriate to each comparison.
+For the transfer tasks we linked groups sharing a nonempty typed Murcko
+scaffold. The largest component contained 199 of 279 melting-point groups.
+Selection and scoring used the same readout except where the text explicitly
+distinguishes reports, source tags, runs or modeled deviations. Protocol
+records document the analysis sequence. The public values were available
+to the investigators. There was no prospective blind trial.
+
+\paragraph{Data and code.}
+The \href{https://github.com/DCarchimonde/cyclic-peptide-edits/tree/b-integrated-20261214/B_PAMPA/synthesis}{analysis directory}
+contains the code, result tables, checks and source manifests. The
+\href{https://github.com/DCarchimonde/cyclic-peptide-edits/tree/4b9458f7fbee015755ee25e45d48003724e9776c/B_PAMPA}{pinned input archive}
+contains the historical panels. Original data remain subject to source terms.
+\clearpage
+\pdfbookmark[1]{References}{pageitem12}
+\section*{References}
+\begingroup\small\setlength{\parskip}{3pt}\linespread{1.01}\selectfont
+\newcommand{\refitem}[3]{\par\hangindent=2.6em\noindent\makebox[2.6em][l]{[#1]}#2\enspace #3\par}
+\refitem{1}{Chen M et al. Site-conditioned edit chemistry for cyclic peptide permeability modeling. \textit{J Cheminform} (2026).}{\doi{10.1186/s13321-026-01315-1}{10.1186/s13321-026-01315-1}}
+\refitem{2}{Townsend CE et al. The passive permeability landscape around geometrically diverse hexa- and heptapeptide macrocycles. \textit{ChemRxiv} (2020).}{\doi{10.26434/chemrxiv.13335941.v1}{10.26434/chemrxiv.13335941.v1}}
+\refitem{3}{Kelly CN et al. Geometrically diverse lariat peptide scaffolds reveal an untapped chemical space of high membrane permeability. \textit{J Am Chem Soc} (2021).}{\doi{10.1021/jacs.0c06115}{10.1021/jacs.0c06115}}
+\refitem{4}{Ly HM et al. Insights on structure--passive permeability relationship in pyrrole and furan-containing macrocycles. \textit{J Med Chem} (2024).}{\doi{10.1021/acs.jmedchem.3c02162.s001}{Supplement, Table S3, p. S6}}
+\refitem{5}{Rzepiela AA et al. Conformational effects on the passive membrane permeability of synthetic macrocycles. \textit{J Med Chem} (2022).}{\doi{10.1021/acs.jmedchem.1c02090.s001}{Primary CSV}}
+\refitem{6}{Hosono Y et al. Amide-to-ester substitution as a stable alternative to N-methylation for increasing membrane permeability in cyclic peptides. \textit{Nat Commun} (2023).}{\doi{10.1038/s41467-023-36978-z}{Fig. 2}}
+\refitem{7}{Ghosh P et al. An amide to thioamide substitution improves the permeability and bioavailability of macrocyclic peptides. \textit{Nat Commun} (2023).}{\doi{10.1038/s41467-023-41748-y}{Fig. 4 and source workbook}}
+\refitem{8}{Wang CK et al. Exploring experimental and computational markers of cyclic peptides\char58{} Charting islands of permeability. \textit{Eur J Med Chem} (2015).}{\doi{10.1016/j.ejmech.2015.04.049}{10.1016/j.ejmech.2015.04.049}}
+\refitem{9}{Cooper et al. Bridging heterocycle-mediated hydrogen bonding facilitates permeability of polar macrobicycles. \textit{J Am Chem Soc} (2026).}{\doi{10.1021/jacs.6c01490.s001}{Tables S3 and S4}}
+\refitem{10}{China Pharmaceutical University. \href{https://ggsypt.cpu.edu.cn/_upload/article/files/4c/c3/d014b40d466ebf84bd685e6f3989/53a92fee-55e0-411a-9aa7-1b6fd6790f4c.pdf}{Public experimental platform fee schedule} (2025).}{Attachment 4, pp. 10 and 12, item 9.}
+\refitem{11}{Li J et al. CycPeptMPDB\char58{} A comprehensive database of membrane permeability of cyclic peptides. \textit{J Chem Inf Model} (2023).}{\doi{10.1021/acs.jcim.2c01573}{10.1021/acs.jcim.2c01573}}
+\refitem{12}{Hojny C, Spieksma F and Wessel S. Fairness in graph-theoretical optimization problems. \textit{Discrete Appl Math} (2025).}{\doi{10.1016/j.dam.2025.05.026}{10.1016/j.dam.2025.05.026}}
+\refitem{13}{Kawase Y and Sumita H. Randomized strategies for robust combinatorial optimization with approximate separation. \textit{Algorithmica} (2024).}{\doi{10.1007/s00453-023-01175-3}{10.1007/s00453-023-01175-3}}
+\refitem{14}{Frazier P, Powell W and Dayanik S. The knowledge-gradient policy for correlated normal beliefs. \textit{INFORMS J Comput} (2009).}{\doi{10.1287/ijoc.1080.0314}{10.1287/ijoc.1080.0314}}
+\refitem{15}{Fiez T, Jain L, Jamieson KG and Ratliff L. Sequential experimental design for transductive linear bandits.}{\href{https://proceedings.neurips.cc/paper/2019/hash/8ba6c657b03fc7c8dd4dff8e45defcd2-Abstract.html}{NeurIPS 32 (2019).}}
+\refitem{16}{Correa J et al. The secretary problem with independent sampling. \textit{Manage Sci} (2025).}{\doi{10.1287/mnsc.2021.01580}{Article}}
+\refitem{17}{Bradley JC, Williams A and Lang A. Jean-Claude Bradley open melting point dataset. \textit{Figshare} (2014).}{\doi{10.6084/m9.figshare.1031637.v2}{Data, version 2}}
+\refitem{18}{Delaney JS. ESOL\char58{} Estimating aqueous solubility directly from molecular structure. \textit{J Chem Inf Comput Sci} (2004).}{\doi{10.1021/ci034243x}{10.1021/ci034243x}}
+\refitem{19}{AstraZeneca. Experimental lipophilicity data. \textit{ChEMBL}.}{\doi{10.6019/CHEMBL3301361}{CHEMBL3301361}, distributed via \doi{10.1039/C7SC02664A}{MoleculeNet}.}
+\refitem{20}{Kretschmer F et al. RepoRT\char58{} A comprehensive repository for small molecule retention times. \textit{Nat Methods} (2024).}{\doi{10.1038/s41592-023-02143-z}{10.1038/s41592-023-02143-z}}
+\refitem{21}{Brungs C et al. MSnLib\char58{} Efficient generation of open multi-stage fragmentation mass spectral libraries. \textit{Nat Methods} (2025).}{\doi{10.1038/s41592-025-02813-0}{10.1038/s41592-025-02813-0}}
+\refitem{22}{Domingo-Almenara X et al. The METLIN small molecule dataset for machine learning-based retention time prediction. \textit{Nat Commun} (2019).}{\doi{10.1038/s41467-019-13680-7}{10.1038/s41467-019-13680-7}}
+\refitem{23}{Marmin S, Chevalier C and Ginsbourger D. Differentiating the multipoint expected improvement for optimal batch design (2015).}{\href{https://arxiv.org/abs/1503.05509}{arXiv 1503.05509}}
+\refitem{24}{Yata K. Optimal decision rules under partial identification (2025 revision).}{\href{https://arxiv.org/abs/2111.04926}{arXiv 2111.04926}}
+\endgroup
+\end{document}

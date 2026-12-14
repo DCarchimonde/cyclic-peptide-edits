@@ -1,0 +1,50 @@
+\section{Choosing between reference and target measurements}
+\label{sec:jointpurchases}
+\subsection{Feasible actions and controls}
+We replayed 21 site choices in eight teams after removing both mixed-duration Ly comparisons from both roles. A reference action bought one binary contrast from a different team for two units. References were limited to one pair per stereospecific backbone. The reference and target pools shared no backbone connectivity. A direct action bought the first two products in a connected target component and subsequently one product at a time, compared with a paid anchor. Connected products shared a source. A target product cost $r$ units, with $r\in\{1,2,3,4,8\}$. Each product was charged once per replay. Eight separate caps from 2 to 16 in steps of two applied to each team. A policy terminated when it ran out of feasible actions or knew all target values up to component shifts. We added the saturation condition after seeing redundant purchases in an initial replay.
+
+The historical ranking supplied the initial slot means. We used the covariance $\sigma^2(K+0.125I)$ with the archived kernel $K$. The scale $\sigma=0.423588$ came from 950 development comparisons. We projected target scores to unique products by least squares on within-group centered incidence matrices, keeping reference coordinates unchanged. Projection changed no initial within-group contrast by more than $1.2\times 10^{-15}$. An exact paid difference updated the full joint Gaussian model, allowing information to pass between components. This is a stronger assumption than updating one connected component at a time.
+
+Let $(m,C)$ be the current mean and covariance. Before observing contrast $a$, the next posterior mean has distribution $m+bZ$, where $b=Ca/\sqrt{a^TCa}$ and $Z$ is standard normal. For group weights $w_M$ we compared two criteria per unit of action cost:
+\begin{align*}
+g(a)&=\sum_M w_M\left\{\mathbb E\max_{i\in M}(m_i+b_iZ)-\max_{i\in M}m_i\right\},\\
+v(a)&=\sum_M\frac{w_M}{\binom{|M|}{2}}\sum_{i<j\in M}(b_i-b_j)^2 .
+\end{align*}
+The first is a one-step knowledge gradient (KG), integrated over the upper envelope of lines as in \href{https://doi.org/10.1287/ijoc.1080.0314}{Frazier, Powell and Dayanik (2009)}. The second (V) greedily reduces the weighted mean variance of target contrasts. V can select its whole path without responses. Both use posterior means at recommendation time. We repeated each rule with reference-only, direct-only and joint access. We used the same hierarchical team, source, backbone and choice weights for design and evaluation. Predicted ties within $10^{-7}$ shared mass equally.
+
+\subsection{Price and information}
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Mean regret, by price ratio & 1 & 2 & 3 & 4 & 8 \\
+\midrule
+No new measurement & .037203 & .037203 & .037203 & .037203 & .037203\\
+References, KG & .037209 & .037209 & .037209 & .037209 & .037209\\
+References, V & .040512 & .040512 & .040512 & .040512 & .040512\\
+Targets, KG & .006567 & .013869 & .019509 & .024645 & .034983\\
+Joint, KG & .006567 & .013633 & .018655 & .024141 & .034301\\
+Targets, V & .005174 & .011586 & .016853 & .021885 & .034358\\
+Joint, V & .005174 & .012413 & .018433 & .022101 & .037361\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At equal prices neither joint policy purchased a reference. V used 4.016 products per team and cap, KG 4.000. The difference in regret (V minus KG) was $-0.001393$ with a descriptive team bootstrap interval of $[-0.003268,0]$. Two teams favored V and six tied. Tightening the one unequal-spend case until both direct policies used the same count gave mean losses 0.005174 and 0.006576. On the same V lists, requiring complete groups for any update gave 0.010151 and allowing protected partial updates gave 0.009103. The Gaussian model can also change the probabilities of unmeasured products. At cap 16, V reached zero regret while retaining at least one unmeasured product overall. These are comparisons with historical point values. Removing the entire Ly study gave 0.006315 for V and 0.007715 for KG at equal prices, with the free prior at 0.042408. With a flat initial ranking on the 21 choices, reference KG improved the loss from 0.119714 to 0.090195. Reference value thus depended on what the ranking already knew.
+
+\subsection{When can a purchase be ruled out?}
+Let $\lambda$ be a hypothetical penalty in log units per unit of spending. If some $g(a)>\lambda c_a$, the policy can profit in expectation by buying $a$ and then stopping under the working model. The converse need not hold for a sequence of purchases. To bound longer sequences, stack all currently affordable contrasts as rows of $A$ and write
+\[
+P=CA^T(ACA^T)^{\dagger}AC.
+\]
+For each group let $h$ maximize its current mean. Put $d_i=m_h-m_i$ and $s_i^2=P_{ii}+P_{hh}-2P_{ih}$. An upper bound on expected gross improvement is
+\[
+U=\sum_M w_M\sum_{i\in M}\left[s_i\phi(d_i/s_i)-d_i\Phi(-d_i/s_i)\right],
+\]
+where zero variance contributes zero and $\phi,\Phi$ are the standard normal density and distribution function.
+
+\textit{Argument.} Every future reference contrast is already feasible now. Within an unopened target component any later extension is in the span of its initially affordable pairs. Within a component already opened, new contrasts are spanned by affordable extensions to a paid anchor. Revealing $A$ at once therefore includes all information any adaptive continuation could use. The posterior mean with all these contrasts has covariance $P$ before observation. Conditional Jensen's inequality for maxima bounds any continuation by this full-information experiment. The sum of positive challenger advantages bounds the best challenger advantage. Integrating each normal positive part gives $U$. If $U\leq\lambda\min_a c_a$, no continuation has positive expected net value. The statement assumes exact contrasts, the specified joint Gaussian model and no additional actions.
+
+At $r=2$ and $\lambda=0.001$, stopping KG when its best rate failed to exceed the penalty shortened nine of 64 team--cap runs. All nine met the upper-bound condition. Mean spend fell from 6.125 to 5.844 units and regret remained 0.013633. At $r=1$ and $\lambda=0.01$, the same rule shortened eleven runs. None met the upper-bound condition and ten incurred greater loss. Mean spend fell from 4.000 to 3.313 while regret rose from 0.006567 to 0.007934. These hypothetical prices and model-conditional bounds do not establish realized savings.
+
+\paragraph{Checks.} We reproduced 1,920 primary paths with all unbought slots masked, checked sequential conditioning against batch matrix solves and compared 32 Gaussian envelopes with numerical quadrature. The analysis is retrospective. Caps share outcomes, teams reuse reference pools and tuning the penalty on these data would require a separate evaluation.

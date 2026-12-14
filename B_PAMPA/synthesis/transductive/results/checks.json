@@ -1,0 +1,18 @@
+{
+  "distinct_panels": {
+    "2013_CHUGAI": 2,
+    "2015_Marelli": 4,
+    "2015_Wang": 2,
+    "2016_Hickey": 2,
+    "2018_Lee": 27,
+    "2020_Barlow": 12,
+    "2024_Thorpe": 8,
+    "Sherbrooke": 1999
+  },
+  "total": 2056,
+  "max_cov_error": 8.326672684688674e-17,
+  "panels_over_caps": 8635,
+  "greedy_cells_checked": 64,
+  "G_differs_from_V": 9,
+  "V_matches_greedy": 64
+}

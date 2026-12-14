@@ -1,0 +1,47 @@
+\section{When do incomplete groups still help on a second reading?}
+\label{sec:tworead}
+We kept the products fixed and compared two ways of using their measurements. Both update fully measured groups in the same way. Only the second rule uses the observed subset of an incomplete group. Each product has one initial read and one evaluation read across all its uses, including alternative budgets. The evaluation read never enters the decision. This post hoc comparison concerns the \emph{extra} decrease in regret across the original population. Fully measured groups cancel, as does the unknown best product in each group.
+
+\paragraph{Two uncertain readings.}
+Let $x$ denote the archival table, $z$ the first read and $y$ the evaluation read. Suppose $|z_i-x_i|\leq a$ and $|y_i-x_i|\leq b$. The two errors can differ. In an incomplete group, let $j$ maximize $z$ among measured products. Shift each measured donor's probability to $j$ if $z_j-z_i>t$. Sum the resulting probability changes across groups, using the original weights and combining repeated products, to obtain $d$. For a fixed first reading the exact minimum extra gain is
+\[
+  \min_{|y_i-x_i|\leq b} d^\top y=d^\top x-b\lVert d\rVert_1.
+\]
+Choose $y_i=x_i-b\,\mathrm{sign}(d_i)$ to attain it. Combining product weights before taking the norm enforces a common evaluation value for each product.
+
+\paragraph{A sharp switching threshold.}
+A gap threshold $t=2(a+b)$ ensures every transfer improves the evaluation value, since each measured contrast can change by at most $2(a+b)$. Any smaller nonnegative threshold fails uniformly over possible tables. Take two measured products, place the starting probability on the lower one, and let the observed gap lie strictly between $t$ and $2(a+b)$. Move the higher read down by $a$ and the lower read up by $a$ to obtain the archive, then continue by $b$ to obtain the evaluation. The switch loses value. An unread third product can be added with zero initial mass. Thus $4r$ is the smallest universal constant gap for $a=b=r$. This result does not select an error radius from data.
+
+\paragraph{Exact search for small components.}
+For point switching ($t=0$) and strict descending first-read order $\pi$ within a connected component, feasibility in the open box for $a>0$ is equivalent to
+\[
+ a>\tfrac12\max_{i<j}(x_{\pi_j}-x_{\pi_i})_+.
+\]
+Necessity follows from each inversion. For sufficiency take the running minimum of upper endpoints in order. Each value strictly exceeds its lower endpoint, so arbitrarily small increasing downward offsets give strict descent inside the box. Enumerate these orders, minimize the expression above for each component and sum. Components are linked only by co-occurrence in relevant measured subsets. The search is factorial in component size. In these analyses the largest enumerated component has at most six products.
+\newpage
+\subsection{Discrete boundaries and observed heterogeneity}
+For closed boxes we also enumerated tied readings and threshold outcomes. Equal winners use product identifier order. No donor moves on equality with the cutoff. For every ordered list and candidate pattern of transfers, interval limits, order constraints and threshold tests are difference inequalities. After converting to integer units of $10^{-6}$ log, multiply by $n+2$ for $n$ products and subtract one unit from strict upper bounds. A simple cycle has at most $n+1$ edges including the origin, so positive integer cycle sums stay positive and zero sums containing a strict edge become negative. The absence of a negative cycle certifies feasibility. We replayed each feasible witness and checked the point-rule open-box minima against independent order enumeration. The archived priors split top scores within $10^{-7}$.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{Loss of strict positivity} & \multicolumn{2}{c}{Worst gain at $r=.025$}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-7}
+Population & Initial gain & First & Evaluation & Both & Point & $4r$ gap\\
+\midrule
+Townsend & .014591 & .78500 & .30933 & .24083 & .013412 & .013208\\
+Kelly & .007391 & .40000 & .26038 & .10500 & .006496 & .006550\\
+Eight teams & .001337 & .11500 & .03438 & .02339 & $-.000063$ & .000781\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The middle columns give the infimum disturbance radius at which the point-rule minimum over strict first-read orders ceases to be positive. Each column varies the indicated read or reads. At zero first-read error, we retain the archival order. The last columns include ties and closed endpoints. We used the original development half-budget panels and averaged the eight historical teams and eight caps equally. Each radius is a log$_{10}$ displacement from the archive, with no assigned probability.
+
+The gap rule helped at some radii but sacrificed small reliable gains elsewhere. In the history its worst gain was zero at $r=.05$. In Townsend at $r=.025$, requiring a large gap reduced the guaranteed gain. The presence of a uniform safety condition does not establish a uniform advantage.
+
+\paragraph{Distributional comparison.}
+In a separate hypothetical scenario both errors were independent zero-mean Gaussian draws with standard deviation $\sigma$ per product. At $\sigma=.05$ the expected historical increment was .001113 for point switching and .001024 for a gap above $2\sigma$, computed by integrating over the winning read. Among 8,192 paired draws the aggregate increment was negative in 8.04\% and 1.89\%, respectively. This gap is a heuristic for unbounded errors. The percentages describe the simulation.
+
+\paragraph{Measured counterpart.}
+For the single CP1 backbone, reading two of five sites in one report and evaluating on the other gave eight improvements and twelve unchanged choices under the NH prior. Under a uniform prior four of the twenty directions worsened. For the three sites shared with Wang, the NH prior suffered two losses in eighteen two-read replays. These comparisons reuse reports and one backbone. They cannot calibrate either error model.

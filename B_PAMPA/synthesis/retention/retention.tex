@@ -1,0 +1,56 @@
+\section{Testing the allocation rule on retention time}
+\label{sec:retention}
+We fixed the follow-up protocol after the physical-property results.
+From \href{https://github.com/michaelwitting/RepoRT/tree/420b550eca799be282a69c5cd7c2911a1593cbfa}{RepoRT}
+we selected the six largest processed isomeric success files by byte count.
+We required at least 50 singleton training compounds and ten groups of
+3--24 eligible compounds sharing an exact formula. Files 0383, 0382 and
+0063 yielded four, six and one groups, respectively. No other file replaced
+them. Within each method we ranked compounds by later elution. This objective
+provides an ordering task and carries no general preference in chromatography.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+File & Training & Groups & Products & Reads & Completed & Partial\\
+\midrule
+0390 \ \ Brungs NIH &631&40&134&80&17&13\\
+0391 \ \ Brungs MCE &1,564&24&84&48&8&10\\
+0186 \ \ SMRT METLIN &1,869&243&953&486&38&152\\
+\bottomrule
+\end{tabular}
+\end{center}
+Completed and partial counts refer to flexible allocation. The 1,171 entries
+represented 1,169 unique connectivity keys. The first two files originate in
+\doi{10.1038/s41592-025-02813-0}{one publication}. We used each file independently
+for fitting and comparison. The
+\doi{10.1038/s41467-019-13680-7}{SMRT subset} is the processed RepoRT file.
+No raw retention times were averaged across instruments or data sources.
+
+\subsection{Replaying fixed purchases}
+We passed only singleton outcomes and target structures to the unchanged fitting
+and simulation routines from Section S13, using scramble zero. We saved all
+purchases and hashes before calculating regret. A subsequent correction replaced
+addition with assignment for two inventory counts. All three plan files matched
+their original hashes after regeneration. The initial code and manifest remain
+available. Internal records do not establish external blinding.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrl@{}}
+\toprule
+File & Prior & Pair & Whole & Ignore & Flexible & Difference range\\
+\midrule
+0390&.13686&.06835&.06394&.09267&.07750&$[-.02519,.07460]$\\
+0391&.20789&.06277&.03045&.09864&.05576&$[-.04868,.12043]$\\
+0186&.74199&.23619&.30935&.60126&.26289&$[-.14778,.14679]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Entries are mean regrets in the reported units of each file. Ignore uses
+only complete groups on flexible purchases. The last column gives descriptive
+95\% ranges for flexible minus whole from 10,000 paired scaffold-component
+resamples. The three studies had 26, 16 and 107 components with largest sizes
+8, 3 and 29. Flexible allocation beat whole groups in one file. The fixed pair
+beat flexible allocation in that file. Using the available incomplete results
+helped on each fixed list. The measurements used for selecting and scoring
+are identical here, which guarantees the direction of that last comparison.

@@ -1,0 +1,92 @@
+\section{How much does knowing the initial choice buy?}
+\label{sec:ties}
+Consider a single group with $k$ candidates, $m$ equally priced measurements
+($2\le m\le k$), and initial probability divided equally among $t$ leading candidates.
+The acquisition plan can depend on this distribution. A panel is drawn before seeing
+any readings. We seek the largest fraction of full certified gain retained in expectation
+for every reading table. The interval half-widths are fixed, finite and nonnegative.
+The result concerns a local screen with its own budget.
+
+\paragraph{A two-coordinate optimization.}
+Write $A$ for the number of leaders measured. For
+$\max(0,m-k+t)\leq a\leq\min(m,t)$ define
+\[
+ u_a=\frac{a(a-1)}{t(t-1)},\qquad
+ v_a=\frac{a(m-a)}{t(k-t)}.
+\]
+Discard each term whose denominator vanishes. The sharp static fraction is
+\[
+ r_{k,t,m}=\max_{\pi}\min\left\{\sum_a\pi_a u_a,\ \sum_a\pi_a v_a\right\},
+\]
+where $\pi$ is a probability law on the feasible counts. Use exactly $m$ reads
+because adding a measurement cannot decrease certified gain. One can mix at most
+two counts, then sample uniformly within the leaders and the remaining candidates.
+
+\paragraph{Proof.}
+For any static design, choose just one high candidate $j$ with lower endpoint one.
+Give all others upper endpoint zero. With $j$ a leader, the gain ratio is the average
+joint coverage of its edges to the other leaders. With $j$ outside the leaders, it is
+the average coverage of its edges to all leaders. Cases without donors impose no
+constraint. Average each inequality over all possible $j$ in its class. Counting
+edges gives the two upper bounds in the display. The construction makes each edge
+within a class equally likely, so every potential donor is observed jointly with any
+particular full-group winner with probability at least the displayed minimum.
+Summing its expected contribution proves sufficiency. The best point of the convex
+hull of the two-coordinate vectors can be taken on an edge, or at a vertex. This
+proves the support claim. The argument does not assume equal measurement widths.
+
+For one leader this yields $(m-1)/(k-1)$, attained by always taking it and sampling
+$m-1$ challengers. For a complete tie the answer is $m(m-1)/[k(k-1)]$.
+At two reads the optimal law is uniform over pairs touching at least one leader.
+Its guarantee is $1/[\binom t2+t(k-t)]$.
+We checked all 240 triples $(k,t,m)$ up to $k=9$ against unrestricted panel linear
+programs using 52,008 nontrivial binary threshold constraints across these programs.
+Each test assigned a subset high values and its complement low values at zero width.
+\clearpage
+\subsection{An exact uniform-sampling control}
+For $n$ distinct products in the entire collection, draw $b$ uniformly without
+replacement. Products shared by several groups are charged once. At a threshold
+between two ordered values of a group, let $h$ be the number of candidates above
+it and $P$ the initial mass below it. The probability that a particular lower candidate
+is measured together with at least one higher candidate is
+\[
+ q(h)=\frac{b}{n}\left(1-\frac{\binom{n-1-h}{b-1}}{\binom{n-1}{b-1}}\right).
+\]
+It is zero for $b<2$. Condition on including the donor, then remove the chance of
+missing all higher candidates. With ordered point values $y_{(1)}\le\cdots\le y_{(k)}$,
+the expected gain is
+\[
+ \sum_{j=1}^{k-1}(y_{(j+1)}-y_{(j)})\,P_j\,q(k-j),\quad
+ P_j=\sum_{\ell\le j}p_{(\ell)}.
+\]
+Indeed each realized transfer collects the threshold gaps it crosses. To isolate
+gain from incomplete groups, subtract the initial regret times
+$\binom bk/\binom nk$, taking infeasible counts as zero. Linearity of expectation
+permits overlap. This uniform product design permits isolated reads, unlike a
+lottery restricted to panels without isolated products.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Study & Reads & Uniform & Planned & Uniform extra & Planned extra\\
+\midrule
+Townsend &597& .10751& .05206& .00790& .01459\\
+Kelly &386& .13052& .07361& .00605& .00739\\
+Rzepiela &173& .42576& .28243& .02331& .11419\\
+\bottomrule
+\end{tabular}
+\end{center}
+Uniform and planned columns show residual mean regret. Extra columns show the
+decrease from using incomplete groups on the same purchases. The planned lists
+use the analytic objective on peptides and the integrated objective on Rzepiela.
+The cohorts have distinct prices in units of their own full panels.
+
+\subsection{Two measurements within each nonbinary choice}
+This experiment resets the budget at each group. The $t$ prior leaders are tied
+within $10^{-7}$. We evaluated every possible pair, averaging uniformly over
+all pairs, over those touching at least one leader and over those with highest
+predicted sum. Only paid products could exchange probability. The three rules
+spent two reads per group in isolation. Reused products can induce unequal
+batch costs. No cross-group borrowing occurs here. All comparisons use the same
+historical readings for acquisition and scoring. The analytic guarantee concerns
+all tables, whereas the empirical comparison uses a single recorded table.

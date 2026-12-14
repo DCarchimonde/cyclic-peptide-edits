@@ -1,0 +1,123 @@
+{
+  "code": {
+    "lock.py": "f7fd9d68b6789ede803baa31b2a974c81b7c547708b56c8eb8772f5cd5270b80",
+    "plan.py": "563f5f6e857b8d1c89ad39ac0d52a474a45656a4ce64e1c73ef7302ba030fe24",
+    "pooled.py": "5e33e1a43f03cf552254cfd5b3e03c18b00d2bc94770faa6ee0465ef145e25a5",
+    "prepare.py": "94a42cbdab487a2031e47e3ef2b61dc3735eec93c9e7aee6bab7a63cce84c541"
+  },
+  "common_test_connectivities": {
+    "0186_0390": 1,
+    "0186_0391": 0,
+    "0390_0391": 1
+  },
+  "datasets": {
+    "0063": {
+      "counts": {
+        "duplicate_keys": 16,
+        "eligible_binary_groups": 7,
+        "eligible_unpaired_groups": 404,
+        "groups": 1,
+        "keys_before_filter": 437,
+        "name": "RPMMFDA",
+        "products": 3,
+        "raw_rows": 455,
+        "training": 404,
+        "unreadable_charged_or_no_carbon": 2
+      }
+    },
+    "0186": {
+      "counts": {
+        "duplicate_keys": 40,
+        "eligible_binary_groups": 395,
+        "eligible_unpaired_groups": 1869,
+        "groups": 243,
+        "keys_before_filter": 3652,
+        "name": "SMRT_METLIN",
+        "products": 953,
+        "raw_rows": 3700,
+        "training": 1869,
+        "unreadable_charged_or_no_carbon": 5
+      },
+      "plan": "f18aa74384411bec421163dd43bdf65393b43d2e097ba6520caaf7834ddb8200",
+      "scale": 2.4971981638294416
+    },
+    "0382": {
+      "counts": {
+        "duplicate_keys": 20,
+        "eligible_binary_groups": 23,
+        "eligible_unpaired_groups": 382,
+        "groups": 6,
+        "keys_before_filter": 467,
+        "multifragment_or_empty": 1,
+        "name": "AA_LC1",
+        "products": 19,
+        "raw_rows": 499,
+        "training": 382,
+        "unreadable_charged_or_no_carbon": 9
+      }
+    },
+    "0383": {
+      "counts": {
+        "duplicate_keys": 79,
+        "eligible_binary_groups": 15,
+        "eligible_unpaired_groups": 282,
+        "groups": 4,
+        "keys_before_filter": 404,
+        "multifragment_or_empty": 1,
+        "name": "AA_LC2",
+        "products": 13,
+        "raw_rows": 500,
+        "training": 282,
+        "unreadable_charged_or_no_carbon": 8
+      }
+    },
+    "0390": {
+      "counts": {
+        "duplicate_keys": 1209,
+        "eligible_binary_groups": 113,
+        "eligible_unpaired_groups": 631,
+        "groups": 40,
+        "keys_before_filter": 2200,
+        "name": "Brungs_NIH",
+        "products": 134,
+        "raw_rows": 4645,
+        "training": 631,
+        "unreadable_charged_or_no_carbon": 4
+      },
+      "plan": "50f7e52370d38af9360fde7abc7d19727c08947ca51fe651a1fd49865da5218a",
+      "scale": 0.5206366768683652
+    },
+    "0391": {
+      "counts": {
+        "duplicate_keys": 918,
+        "eligible_binary_groups": 88,
+        "eligible_unpaired_groups": 1564,
+        "groups": 24,
+        "keys_before_filter": 2742,
+        "name": "Brungs_MCE",
+        "products": 84,
+        "raw_rows": 4205,
+        "training": 1564,
+        "unreadable_charged_or_no_carbon": 53
+      },
+      "plan": "3af503c782936d2f3bcb23e041f8b6c113611375223887f036210e77a6f7cc64",
+      "scale": 0.7135078102036793
+    }
+  },
+  "distinct_test_connectivities": 1169,
+  "protocol": "9b70d20d558f1fc7dc991d8299503bc8b2c5a2010e2f7cbb39481644a9142968",
+  "source": {
+    "0063_info.tsv": "77916ade3930387994a562bd03ab1954b7ca9a63d5bbf9813950b4c06f8559d2",
+    "0063_rtdata_isomeric_success.tsv": "561bde93cf1d82903b666a6499af97990e69e8fef8bdaafe3be167a9314651f9",
+    "0186_info.tsv": "6c99c2cb41c5247ea44d44b409d09828dc7aad4d4d25f677d6fa879cbd095aea",
+    "0186_rtdata_isomeric_success.tsv": "c0ca4cd3ef62ef9f5c5daf6093ed1dd3220c67713b4ff647aa378fa0f8661296",
+    "0382_info.tsv": "5a7eb2bdfee2fd13332bce573cc23b1d9a7f24399c8eb3641d65b358086ae92b",
+    "0382_rtdata_isomeric_success.tsv": "c08f895282e608fd80f9779ec661e2a7430c7f7634ffefba4d04ea87a2aeeec7",
+    "0383_info.tsv": "0065939b3c62b93a759856b0ab3b8fd2744ab057ba1ccbc9e15f2c19af0b6a39",
+    "0383_rtdata_isomeric_success.tsv": "f829cca473f2ab0e37b20f34a0ea426c0e31250113d95c4684116bdec9ff85d1",
+    "0390_info.tsv": "9b099ee1d5fc976868fc28693ecb9bdef9a51d3315c4cc614a980361a658b345",
+    "0390_rtdata_isomeric_success.tsv": "a83f4eb39d34f15104785bdd3af29d673401fc6b05427eb1766366536ac85256",
+    "0391_info.tsv": "becdd83b54c642e71fd1da97985e1080857af2b94eef1fdf7ab55a5c08fb7613",
+    "0391_rtdata_isomeric_success.tsv": "f6127a63e8a74810d628b9468c2e7248bbb5ff130d128f308e247edc60ded206"
+  }
+}

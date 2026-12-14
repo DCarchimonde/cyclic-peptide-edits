@@ -1,0 +1,22 @@
+\usepackage[margin=22.5mm,top=23mm,bottom=26mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,graphicx,microtype,fancyhdr,xcolor,titlesec}
+\usepackage[colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{142F47}\definecolor{sea}{HTML}{007873}\definecolor{grey}{HTML}{496271}
+\hypersetup{linkcolor=sea,citecolor=sea,urlcolor=sea,pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0.25pt}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{MOLECULAR DESIGN}\quad /\quad \running}
+\fancyhead[R]{\sffamily\small\color{grey}Partial measurement}
+\fancyfoot[L]{\sffamily\footnotesize\color{grey}Research draft\quad /\quad 14 December 2026}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\titleformat{\section}{\sffamily\color{ink}\bfseries\fontsize{16}{18}\selectfont}{\color{sea}\thesection}{.55em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{sea}}{\thesubsection}{.5em}{}
+\titlespacing*{\section}{0pt}{7pt}{6pt}
+\titlespacing*{\subsection}{0pt}{7pt}{3pt}
+\titlespacing*{\paragraph}{0pt}{6pt}{.6em}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.5pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\fig}[3]{\par\medskip{\centering\includegraphics[width=\linewidth]{figures/#1.pdf}\par}\smallskip{\small\color{grey}\textbf{\color{sea}Figure #2.} #3\par}\smallskip}
+\newcommand{\headtitle}[1]{{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont #1\par}\medskip}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}

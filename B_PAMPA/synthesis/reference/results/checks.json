@@ -1,0 +1,8 @@
+{
+  "quadrature_max_error": 2.220446049250313e-16,
+  "projection_max_contrast_difference": 1.1657341758564144e-15,
+  "masked_paths_replayed": 1920,
+  "match_count_mean": 3.984375,
+  "matched_regret_V": 0.0051736111111110985,
+  "matched_regret_KG": 0.006575520833333324
+}

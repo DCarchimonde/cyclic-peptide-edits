@@ -1,0 +1,247 @@
+\section{Can sequential purchases improve the uniform guarantee?}
+\label{sec:sequential}
+Consider a fixed finite set of products with positive additive costs and
+overlapping choice sets $M$ of size at least two. Each measurement reveals
+a score $x_i$ with a specified finite half-width $e_i\geq 0$. Write
+$z_i=x_i-e_i$. Each product can be bought once. Given the final purchased
+set $S$, the certified gain on $M$ is
+\[
+ G_M(S)=\sum_{i\in S\cap M}p_i
+ \left[\max_{j\in S\cap M} z_j-z_i-2e_i\right]_+ .
+\]
+An empty intersection gives zero. A randomized acquisition policy may
+observe the readings one at a time, choose any remaining product that
+fits, or stop. The budget holds on every path. The policy knows costs,
+widths and the groups. It must use the \emph{same acquisition rule} for
+every initial distribution $p$ on each group. The final update uses $p$.
+
+We seek the largest $r$ for which
+$\mathbb E G_M(S)\geq rG_M(M)$ for every $M$, $p$ and real score table.
+The complete group is the comparison even when it exceeds the budget.
+The adversary fixes the table before the policy's private draw. These
+assumptions distinguish this criterion from expected gain under a
+forecast or robustness on a bounded set of plausible observations.
+
+\subsection{An exact finite reduction to ranks}
+
+A rank policy sees the identities and relative ordering of the purchased
+$z_i$, resolving ties by a fixed ordering of product identifiers. It can
+retain the purchase history. Let $\sigma$ range over strict total orders
+of all products, and let $j_M(\sigma)$ denote the last (highest) element
+in $M$.
+
+\paragraph{Theorem A.}
+The optimal sequential fraction equals
+\[
+ \max_{\pi\ \mathrm{rank\ policy}}\quad
+ \min_{\sigma,M,\,i\in M\setminus\{j_M(\sigma)\}}
+ \Pr_{\pi,\sigma}\{i,j_M(\sigma)\in S\}.
+\]
+It is independent of the specified finite widths. Equivalently one can
+mix deterministic rank trees, assigning one nonnegative variable to
+each tree. The weights sum to one. For each test in the minimum, the
+sum of the weights of trees measuring both specified endpoints must be
+at least $r$. This finite linear program can be very large.
+
+\paragraph{Proof.}
+Each term of full gain is recovered whenever its donor $i$ and the
+maximizing product are both measured. This proves attainability on all
+tables, including ties. For necessity we use an order-invariance
+argument. Related reductions occur in secretary problems, for example
+Correa et al., \emph{Management Science} 71 (2025), 2778--2801,
+DOI 10.1287/mnsc.2021.01580. Here the tests require joint acquisition
+of a donor and a winner.
+
+Let $n$ count products. Express the original policy by conditional
+probabilities for its next purchase or stop at every feasible history,
+choosing any valid actions at histories of probability zero. The
+conditional probabilities are defined by simulating its random seed
+on the prescribed observed history. They require no further knowledge
+of the table. Choose $D>2$ and restrict lower endpoints to
+$D,D^2,D^3,\ldots$. For every $k=1,\ldots,n-1$ color each $k$-element
+subset of these numbers by the following finite vector. For every
+feasible ordered list of $k$ product identities and every assignment of
+those numbers to that list, record the next-action probabilities rounded
+down to a mesh of width $\delta$. In the vector, assignments are indexed
+by their relative orders. Apply the infinite Ramsey theorem successively
+to the finitely many subset sizes, each time retaining an infinite
+homogeneous subset. On the last subset, histories with the same
+identities, acquisition order and relative ranks have next-action
+probabilities within $\delta$ coordinatewise.
+
+Take one representative history per such class and use its unrounded
+probabilities. This gives a rank policy. Coupling successive actions,
+its terminal event probabilities differ from the original probabilities
+by at most $n(n+1)\delta$ on tables from the subset. The first action
+can be copied exactly. Assign $n$ distinct numbers from the subset in
+any order $\sigma$. For any group with maximum $j$ and donor $i\ne j$,
+concentrate the initial probability on $i$. The full gain is at least
+$z_j(1-1/D)-2\max_h e_h$, which is positive for sufficiently large $D$.
+Without $j$, the gain is at most $z_j/D$. Without $i$, it vanishes.
+Hence the original guaranteed fraction cannot exceed the probability
+of measuring the pair plus
+$1/(D-1-2\max_h e_h)$, using $z_j\ge D$.
+One rank policy approximates all tests simultaneously, because the
+purchase rule is independent of $p$. Let $\delta$ tend to zero and $D$
+grow without bound. The finite linear program has a maximum, which proves
+the claim. $\square$
+
+\paragraph{A smaller flow formulation.}
+In \texttt{rank\_lp.py}, $h$ is the tuple of purchased identities sorted
+in increasing rank. Write $f(h,i)$ for the probability of reaching this
+tuple and choosing next action $i$, including a stop symbol. This
+probability is the same under all orders extending $h$, since every
+path reaching it has used only comparisons inside $h$. At the empty
+tuple the outgoing sum is one. Elsewhere the outgoing sum is
+$\sum_{i\in h} f(h\setminus i,i)$, deleting $i$ without rearranging
+the other entries. The budget removes unaffordable actions. Normalizing
+each positive outgoing sum implements the flows as a rank policy.
+For any full order, sum stop flows over its subsequences containing the
+required pair to impose a test. Merging histories this way preserves
+the objective even when the original policy remembers the purchase
+order. The number of states can still grow factorially.
+
+\subsection{Equality at the cost bound for every overlap pattern}
+\paragraph{Proposition.}
+Let $C$ sum the costs of all products appearing in a group and let
+$0<B\le C$ be the cap. The optimal sequential fraction is at most
+$B/C$. It equals $B/C$ exactly when a static law of feasible panels
+can select whole connected components with marginal $B/C$ for each
+component. Components join products linked by membership in a common
+group. The comparison here remains full measurement even for a group
+exceeding the cap.
+
+\paragraph{Proof.}
+Fix one score table with all intervals strictly separated. In each
+group, concentrate the initial distribution in turn on each product
+other than the winner. Every such donor must have inclusion probability
+at least $r$, since its absence gives zero improvement. The second-best
+donor can improve only if the winner is also measured, so the winner
+also has inclusion probability at least $r$. The acquisition law on
+this table is common to every test. Summing the marginal bounds times
+costs gives $rC\le B$. Equality forces every marginal to equal $r$.
+Then each donor test must recover its full improvement whenever the
+donor is present. The winner must be included on that event. Equal
+marginals imply identical inclusion events up to null sets, and
+transitivity joins entire components. The panel distribution induced
+on this one table is the required static witness. Conversely, the
+specified static law achieves the fraction on every table. Existence
+of an optimum follows from Theorem A. $\square$
+
+This characterizes feasibility of equality. It does not require all
+adaptive optimizers to behave identically on tables containing ties.
+
+\subsection{A class in which adaptive purchases cannot help}
+
+Join products that appear together in a group. For static purchases
+the sharp fraction is $r_{\rm pair}$, the maximum over distributions
+on feasible panels of the minimum joint inclusion probability over these
+edges. A static law attaining this value is also a sequential policy.
+
+\paragraph{Theorem B.}
+The sequential optimum equals $r_{\rm pair}$ whenever every group
+larger than two is disjoint from every other group and has equal costs
+within that group. Binary groups may overlap arbitrarily and their
+prices can differ. The same equality holds for \emph{any} group system
+when no affordable purchase has more than two products.
+
+\paragraph{Proof.}
+For the second claim, a single rank reveals no comparisons. By
+Theorem A the entire set is therefore chosen without informative feedback.
+For the first claim, take an optimal rank policy and assign a uniformly
+random permutation independently within each isolated large group.
+Place these groups and the remaining binary vertices in a fixed block
+order, with fixed internal order for the binary vertices. This is a
+distribution over tests in Theorem A. Each binary edge is covered with
+probability at least the policy's fraction $r$ for every order.
+
+For one isolated group of size $m$ write $K$ for the number purchased
+and $J$ for the location of its maximum. Conditional on any terminal
+history of positive probability, the absolute ranks occupied by the
+$K$ observed members form a uniform $K$-subset of the $m$ ranks.
+Indeed, the history fixes only their relative order. Every choice of
+these absolute ranks has $(m-K)!$ completions of the same probability
+and induces the same sequence of conditional action probabilities.
+Cross-block comparisons give no extra information because block order
+is fixed. This counting argument includes observation-dependent stopping.
+Consequently $\Pr(J\in S\mid\mathrm{history})=K/m$. Summing the
+$m-1$ donor tests for each order gives
+\[
+ r\ \leq\ \frac{\mathbb E[(K-1)\mathbf 1\{J\in S\}]}{m-1}
+   =\mathbb E\left[\frac{K(K-1)}{m(m-1)}\right].
+\]
+To construct a static policy, simulate these random orders and the
+rank policy before acquiring data. Keep all selected binary vertices
+and each large group's count. Replace the selected members of each
+large group by a uniform subset of that count. The cost is unchanged
+on every draw. Every pair in the group now has the joint probability
+on the right. Thus a static law attains at least $r$. $\square$
+
+For one equal-cost group with $m$ products and $k\leq m$ affordable reads,
+the answer is $k(k-1)/[m(m-1)]$, attained by uniform sampling. For two
+disjoint binary groups under a three-read cap the optimum is $1/2$,
+since only one pair can be covered in each draw. This sharpens the
+marginal cost bound $3/4$.
+
+\paragraph{Binary groups with fixed priors.}
+For an entirely binary system the equality remains valid even when the
+policy may depend on fixed, possibly deterministic priors. To see this,
+simulate it on independent scores uniform on $\{1,\ldots,N\}$ and
+retain the induced law of panels. For any one edge, choose the orientation
+$i,j$ so $p_i>0$, draw $x_i$ uniformly as before, and put $x_j=x_i+d$
+for a fixed integer $d>e_i+e_j$. Leave all other scores independent.
+The full gain on the edge is positive. Its improvement is either zero
+or the full gain according as the two endpoints are missed or covered.
+The probability of buying both must therefore be at least $r$.
+
+Fix all outside scores and the seed. Which endpoint is purchased first,
+if any, is independent of the two endpoints' scores. Whether the second
+is ever purchased depends only on the first endpoint's reading and the
+fixed information. The shifted law changes that reading's marginal by
+total variation at most $d/N$. Thus the original independent simulation
+covers this edge with probability at least $r-d/N$. Its law is common to
+all edges. Taking $N$ to infinity and using compactness yields the desired
+static law. This argument allows inconsistent orientations around cycles.
+
+\subsection{Exact checks on the corrected peptide inventory}
+Of 64 team and budget combinations, 50 admit the entire inventory. Five
+of the remaining fourteen have cap two. The other nine satisfy the first
+condition of Theorem B. The only overlapping larger group that might
+violate it belongs to Barlow, where the nontrivial cap is two.
+Hence every static optimum for the ranking-independent criterion on
+this inventory is also the exact sequential optimum.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Team / cap & 2 & 4 & 6 & 8 & 10 & 12 & 14 & 16\\
+\midrule
+Lee & $1/10$ & $3/5$ & 1 & 1 & 1 & 1 & 1 & 1\\
+Barlow & $1/5$ & 1 & 1 & 1 & 1 & 1 & 1 & 1\\
+Thorpe & $1/3$ & $2/3$ & 1 & 1 & 1 & 1 & 1 & 1\\
+Sherbrooke & $1/13$ & $1/5$ & $6/17$ & $8/17$ & $11/19$ & $7/10$ & $4/5$ & $15/17$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Marelli attains $1/2$ at two and one thereafter. Chugai, Wang and
+Hickey attain one throughout. A fraction of one means that the full
+certified improvement can be retained, even when that improvement is zero.
+
+The accompanying check matches the 21 groups to the archived incidence
+graphs up to relabeling, verifies the rational purchase laws and prices
+65,642 maximum-size panels against their rational dual weights. Separately
+we check the rank averaging identity on all 5,760 deterministic trees
+for a five-product group with four reads, treating the first two as an
+unordered pair. There are 120 orders per tree. Extending a shorter
+schedule to four purchases cannot lower the certified gain. A second
+check allows stopping or switching to a binary group after two reads
+of a ternary group. These checks concern the proof and static
+certificates. They do not add observed choices to the study.
+
+The rank reduction exploits arbitrarily separated values. A restriction
+to a calibrated range, a specified forecast, a relationship between
+reference and target scores, or a distribution over future readings can
+change the answer. In particular, an adaptive rule may improve mean
+regret under the empirical distribution without improving the uniform
+guarantee derived here.

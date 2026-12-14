@@ -1,0 +1,46 @@
+\section{A fixed budget, two evaluations}
+\label{sec:price}
+\subsection{Accounting for incomplete groups}
+The starting regret in eight teams was 0.037203. Fix the 64 historical panels
+from the previously reported protected allocation, using point readings. Two
+updates agree when a group is fully measured. One keeps the initial choice
+whenever the group is incomplete. The other transfers the measured mass
+to the best measured candidate. The difference counts the incremental benefit
+of incomplete groups. We used uniform weights over teams and caps, averaging
+groups first within backbone, backbones within report and reports within team.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}\toprule
+Cap per team& Products & Complete only & Partial allowed & Reduction\\\midrule
+2&16&.027619&.026911&.000708\\
+4&26&.023661&.021661&.002000\\
+6&31&.008675&.008675&.000000\\
+8&33&.008675&.007078&.001597\\
+10&35&.006591&.004994&.001597\\
+12&37&.006088&.004491&.001597\\
+14&38&.004456&.002859&.001597\\
+16&41&.002986&.001389&.001597\\
+\midrule Mean& &.011094&.009757&.001337\\\bottomrule
+\end{tabular}
+\end{center}
+Product counts sum across teams within one cap. Lee contributed 23.4\% of
+the extra gain, Barlow 1.9\% and Sherbrooke 74.7\%. Removing Sherbrooke
+gave an increment of .000387. Eight positive group--cap observations represented
+only three different choices.
+
+\subsection{How the count target depends on the method}
+For each direct plan from the joint Gaussian comparison at equal prices, fix its
+first measurements and final probabilities $q_M$. Let $y$ be the historical
+responses and allow a second evaluation for every product within $[y_i-r,y_i+r]$.
+At joint response vector $v$ the team loss is
+\[
+ L(v)=\sum_M w_M\big(\max_{i\in M} v_i-q_M^T v_M\big).
+\]
+This convex function has a maximum at a corner of the box. Shared products
+get one sign each within their connected component. Component maxima add.
+We maximize the mean over every possible seven-team subset by dropping the
+smallest of the eight team maxima. Cost counts all eight teams. The retrospective
+criterion is at most 0.02 log units for this worst mean. For each cap, bisection
+locates the radius at which it ceases to hold. The endpoint, price grid and
+acceptance criterion are sensitivity analyses. Neither individual success nor
+an actual cost saving follows.

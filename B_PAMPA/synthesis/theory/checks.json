@@ -1,0 +1,13 @@
+{
+  "five_option_paths": 691200,
+  "five_option_trees": 5760,
+  "games": 64,
+  "maximal_panels_priced": 65642,
+  "modes": {
+    "all_affordable": 50,
+    "at_most_two": 5,
+    "binary_plus_isolated": 9
+  },
+  "scope": "time_screen",
+  "stopping_paths": 162
+}

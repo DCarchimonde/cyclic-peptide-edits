@@ -1,0 +1,20 @@
+{
+  "brad": {
+    "components": 65,
+    "identical": 266,
+    "largest": 199,
+    "matched_records": 1343,
+    "max_abs": 101.0,
+    "median_abs": 1.0,
+    "nonidentical_groups": 278,
+    "p95": 8.459999999999946
+  },
+  "esol": {
+    "components": 30,
+    "largest": 30
+  },
+  "lipo": {
+    "components": 87,
+    "largest": 9
+  }
+}

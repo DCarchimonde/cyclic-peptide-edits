@@ -1,0 +1,105 @@
+{
+  "code": "563f5f6e857b8d1c89ad39ac0d52a474a45656a4ce64e1c73ef7302ba030fe24",
+  "protocol": "6238b4f32a708fbbc08f1728de4b33e5d4c7f5a1972cf2c29efa95ecdf5797be",
+  "sources": {
+    "brad": {
+      "counts": {
+        "conflicting_keys": 408,
+        "eligible_binary_groups": 230,
+        "eligible_unpaired_groups": 986,
+        "flagged": 377,
+        "groups": 279,
+        "keys_before_filter": 19369,
+        "missing_or_multiple_tag_keys": 10887,
+        "multifragment_or_empty": 1,
+        "products": 1343,
+        "raw_rows": 28645,
+        "training": 5285,
+        "unreadable_charged_or_no_carbon": 395
+      },
+      "fit_id_hash": "45c703bdef026196f4cf1b82a2746a28f5c4133709c439f772bf830b335879ea",
+      "plan": "86467c680bfbedd8681c0d8cc598850eafd294315e2d6ac64983d40f8421151c",
+      "raw_sha": "e8a66818609bbad6b9a67844cd98cf5d18098724b9f5fd8e0413aaf97775aa12",
+      "scale": 48.037676232552,
+      "sizes": {
+        "3": 119,
+        "4": 55,
+        "5": 37,
+        "6": 25,
+        "7": 11,
+        "8": 11,
+        "9": 5,
+        "10": 4,
+        "11": 1,
+        "12": 3,
+        "13": 2,
+        "15": 2,
+        "16": 1,
+        "19": 2,
+        "24": 1
+      }
+    },
+    "esol": {
+      "counts": {
+        "duplicate_keys": 13,
+        "eligible_binary_groups": 90,
+        "eligible_unpaired_groups": 568,
+        "groups": 77,
+        "keys_before_filter": 1115,
+        "products": 354,
+        "raw_rows": 1128,
+        "training": 568
+      },
+      "fit_id_hash": "5295aa8f993ba43f7bba327fd0bf3251354b798ce5a1b5e3c09bcf8afa2d7536",
+      "plan": "3080ee16400b58404a7604a5dc3263c7810aebb071bc1e1160059d160cf11a22",
+      "raw_sha": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+      "scale": 0.8230396887765692,
+      "sizes": {
+        "3": 35,
+        "4": 12,
+        "5": 14,
+        "6": 5,
+        "7": 4,
+        "8": 2,
+        "9": 1,
+        "10": 2,
+        "11": 1,
+        "17": 1
+      }
+    },
+    "lipo": {
+      "counts": {
+        "duplicate_keys": 82,
+        "eligible_binary_groups": 390,
+        "eligible_unpaired_groups": 2822,
+        "groups": 119,
+        "keys_before_filter": 4094,
+        "multifragment_or_empty": 1,
+        "products": 410,
+        "raw_rows": 4200,
+        "training": 2822,
+        "unreadable_charged_or_no_carbon": 7
+      },
+      "fit_id_hash": "d271c80223124358afe92f4de2e32f966482c0c3f3a911cc472f402907390d32",
+      "plan": "4b3270d2484dd0af2b7865cfe63b290c208e55a36acec776d293d0ab6c3f003b",
+      "raw_sha": "aed41590cb30609d51d8e08ad3ff06495a76e80e211358801f596b10da69bacd",
+      "scale": 0.8731760937236578,
+      "sizes": {
+        "3": 85,
+        "4": 23,
+        "5": 6,
+        "6": 3,
+        "7": 1,
+        "8": 1
+      }
+    }
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "python": "3.12.16",
+    "rdkit": "2026.09.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  }
+}

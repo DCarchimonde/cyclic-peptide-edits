@@ -1,0 +1,39 @@
+{
+  "between_target_sets": {
+    "brad_esol": 168,
+    "brad_lipo": 1,
+    "esol_lipo": 0
+  },
+  "brad": {
+    "menus_sharing_nonempty_scaffold_with_training": 230,
+    "test_against_prior_archives": {
+      "freesolv": 247,
+      "macro": 0,
+      "pampa": 0
+    },
+    "train_test_connectivity": 0,
+    "train_test_formula": 0
+  },
+  "esol": {
+    "menus_sharing_nonempty_scaffold_with_training": 56,
+    "test_against_prior_archives": {
+      "freesolv": 179,
+      "macro": 0,
+      "pampa": 0
+    },
+    "train_test_connectivity": 0,
+    "train_test_formula": 0
+  },
+  "lipo": {
+    "menus_sharing_nonempty_scaffold_with_training": 92,
+    "test_against_prior_archives": {
+      "freesolv": 1,
+      "macro": 0,
+      "pampa": 0
+    },
+    "train_test_connectivity": 0,
+    "train_test_formula": 0
+  },
+  "max_abs_loss_error": 4.4444448121794267e-10,
+  "n_checked": 16
+}

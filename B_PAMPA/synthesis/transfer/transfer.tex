@@ -1,0 +1,63 @@
+\section{Transfer to measured physical properties}
+
+\paragraph{Test groups.}
+We formed disjoint sets of at least three compounds with identical molecular formula within each archive. The ranking objectives were higher melting point in the \href{https://doi.org/10.6084/m9.figshare.1031637.v2}{Bradley collection}, higher measured aqueous log solubility in \href{https://doi.org/10.1021/ci034243x}{Delaney's set}, and lower experimental log~$D$ in the \href{https://doi.org/10.6019/CHEMBL3301361}{AstraZeneca} \href{https://doi.org/10.1039/C7SC02664A}{MoleculeNet} set. The directions define ranking exercises. The properties have different units.
+
+We required readable, single-component, net-neutral carbon structures. For the two single-readout tasks we removed all rows with repeated non-isomeric canonical SMILES. For Bradley we removed flagged rows and required exactly one Alfa Aesar (A) and one PHYSPROP (P) row per connectivity, agreeing in isomeric SMILES with each other and any further retained records. Of 1,343 matched products, 266 had identical reported values. The median absolute difference was $1\,^{\circ}$C and the maximum was $101\,^{\circ}$C. The two tags may refer to common original measurements. No experimental replication is inferred.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Archive & Raw rows & Fit & Groups & Products & Size & Reads\\
+\midrule
+Bradley & 28,645 & 5,285 & 279 & 1,343 & 3--24 & 558\\
+Delaney & 1,128 & 568 & 77 & 354 & 3--17 & 154\\
+AstraZeneca & 4,200 & 2,822 & 119 & 410 & 3--8 & 238\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{What transferred.}
+We used the same decision rule with a separate 128-tree extremely randomized regression ensemble fitted to singleton formulas in each archive. The fitting rows were available before the test budget. No test formula entered its predictor's fit. Nonempty typed Murcko scaffolds occurred in training for 230, 56 and 92 test groups respectively. The 2,107 test products across endpoints represented 1,938 distinct connectivity keys. Respectively 247, 179 and one also occurred in FreeSolv. We transferred no labels across tasks. No test key matched the 6,941-row peptide or 3,600-row nonpeptide PAMPA archives.
+
+\paragraph{Fixed two-read design.}
+Before scoring, we saved the predicted leader and a challenger maximizing expected positive difference under a working Gaussian model. We used the singleton five-fold out-of-fold RMS error as scale, with correlation $0.75$ times radius-two Morgan Tanimoto similarity off the diagonal. A strict improvement on the first source triggered a switch. In Bradley, selecting on A and evaluating on P reduced mean regret from 27.428 to 14.713 $^{\circ}$C. Of 112 switches, 111 helped and one hurt. Taking the two highest predictions gave 14.720. Spending the same 558 reads on complete groups to maximize the sum of best-pair scores gave 9.790. This result motivated the exploratory comparison below. Internal plan hashes document the plans, without independent preregistration.
+
+\clearpage
+\subsection{Flexible allocation at the same spend}
+
+Each group could receive zero reads or a prefix of length two or more. Starting with the fixed pair, we appended the candidate with largest simulated marginal increase in the measured maximum. Each group used 4,096 scrambled Sobol Gaussian vectors and their negatives. We optimized summed simulated gains by multiple-choice knapsack at exactly twice the number of groups. Restricting the same optimization to empty and full groups gave the whole-group control. The solver is exact over supplied prefixes and rounded scores. The greedy ordering and Gaussian model are approximations. This comparison followed examination of the fixed two-read results.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Selection $\to$ evaluation & No reads & Pair & Whole & Ignore partial & Flexible\\
+\midrule
+A $\to$ P ($^{\circ}$C) & 27.428 & 14.713 & 10.264 & 20.405 & 7.046\\
+P $\to$ A ($^{\circ}$C) & 27.380 & 14.495 & 11.251 & 20.652 & 7.394\\
+Solubility (log molar) & 0.2527 & 0.0844 & 0.0914 & 0.2154 & 0.0552\\
+Lipophilicity (log $D$) & 0.3209 & 0.0903 & 0.1529 & 0.2543 & 0.0861\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Ignore partial} retains the flexible purchases but changes recommendations only in fully observed groups. The flexible campaign completed 60 Bradley groups, partly measured 144 and skipped 75. Relative to the prior, 129 recommendations improved and none deteriorated on P. In reverse, 128 improved and four deteriorated. In the other two archives selection and evaluation use identical values. Their improvement over ignoring incomplete results is therefore guaranteed in sign. Solubility hit probability was 0.727 with flexible allocation and 0.766 for whole groups.
+
+\paragraph{Uncertainty at fixed plans.}
+We used 10,000 paired bootstrap draws over groups or connected components joining groups that shared a nonempty typed Murcko scaffold. The entries are descriptive 95\% percentile ranges for flexible minus whole-group regret. The four rows share analyses or structures.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrll@{}}
+\toprule
+Task & Components & Largest & By group & By component\\
+\midrule
+A $\to$ P & 65 & 199 & $[-5.345,-1.187]$ & $[-5.257,-0.072]$\\
+P $\to$ A & 65 & 199 & $[-6.072,-1.720]$ & $[-5.317,-0.015]$\\
+Solubility & 30 & 30 & $[-0.0882,0.0053]$ & $[-0.0790,-0.0020]$\\
+Lipophilicity & 87 & 9 & $[-0.1226,-0.0173]$ & $[-0.1240,-0.0164]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Sensitivity.}
+Holding purchases fixed, dropping the largest component left 80 Bradley groups with A-to-P losses 4.696 and 7.516 (107 and 110 reads). Separately, dropping any group containing an exact A--P value match left 114 groups with losses 7.009 and 7.386 (217 and 245 reads). Neither deletion preserves equal spend. Across four scrambles the full A-to-P comparison ranged from 6.933 to 7.046 for flexible allocation and 10.231 to 10.264 for whole groups. These checks cannot establish independent laboratory reliability or peptide site-selection performance.

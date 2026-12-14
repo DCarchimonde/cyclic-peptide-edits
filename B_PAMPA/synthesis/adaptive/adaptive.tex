@@ -1,0 +1,177 @@
+\section{Sequential purchases from measured contrasts}
+\label{sec:contrastrollout}
+This exploratory analysis asks whether the first measurements should change the
+remaining purchases. A product shared by multiple choices is measured once.
+We join choices sharing products into components. Each component is independent
+under the working model. The historical replay treats archived labels as exact.
+Only differences between measured products within a component are revealed to
+the decision rule. This removes arbitrary component offsets.
+
+\subsection{Expected value of one action}
+The prior probability $p_i$ of selecting product $i$ in a group is fixed before
+any reads. Let $S$ and $U$ be the group's measured and unread subsets. With
+point observations, transfer all measured probability mass to the best observed
+product $b$ in the group. Define
+$A_{ij}=\mathbb E[(X_j-X_i)_+\mid\mathcal H]$, where $\mathcal H$ is the
+purchase and contrast history. Under a conditional normal contrast with mean
+$m$ and standard deviation $s>0$, this equals
+$s\phi(m/s)+m\Phi(m/s)$. With zero variance use $m_+$.
+
+Opening a group with $i,j$ yields $p_i A_{ij}+p_j A_{ji}$. If $S$ is
+nonempty, reading $j\in U$ adds $p(S)A_{bj}+p_j A_{jb}$ in expectation,
+where $p(S)=\sum_{i\in S}p_i$. The first term improves the current measured
+mass when $j$ wins. The second moves $j$'s original probability when $b$ wins.
+A single product in an otherwise untouched group contributes zero immediate
+gain. Sum the weighted increments over all affected groups. At each step we
+choose the largest expected gain per new product among same-group opening
+pairs in unused components and single additions in opened components.
+A feasibility check reserves sufficient products to reach the exact total
+without an isolated opening read. The comparison is greedy.
+
+\subsection{A sufficient stopping condition}
+For each group the following quantity bounds the expected improvement
+remaining from all feasible continuations under the same protected update:
+\[
+ U_M=p(S)\sum_{j\in U}A_{bj}
+  + \sum_{i\in U}p_i\left(A_{ib}+\sum_{j\in U\setminus\{i\}} A_{ij}\right).
+\]
+When $S$ is empty, omit every term involving $b$. To see the bound, grant
+all unread outcomes. Measured probability can improve only by the largest
+positive difference over $b$. Each remaining probability can move to $b$
+or to another unread option. Replacing each maximum of positive parts by
+their sum proves the inequality for the full readout. On every realization
+the full readout dominates each partial update.
+
+Let $U_c$ be the weighted sum in component $c$, and let $d_c$ be two for an
+untouched component and one for an open component with unread products. For
+per-product penalty $\lambda$, stop if $U_c\leq\lambda d_c$ for every
+unfinished component. Before the next purchase in $c$, decisions to return to
+it depend only on the present history, independent randomization and other
+components. Thus its expected gain is at most $U_c$ times its probability
+of being revisited, and expected cost is at least $\lambda d_c$ times that
+same probability. Summation excludes positive expected net improvement
+even for an adaptive continuation. Correlated components, observation of
+absolute levels or an alternative terminal decision rule may invalidate this
+argument. Continuing whenever the bound fails can overspend.
+
+\subsection{Optimal stopping in small components}
+Without a binding total cap, independent component objectives add. In a
+three-product component consider every opening pair $e$, including pairs
+from different groups. Let $a_e$ be its expected immediate gain and
+$h_e(D_e)$ the conditional expected increment from the remaining product
+given the first contrast $D_e$. The optimal expected net gain is
+\[
+ \max\left\{0,\max_e\left[a_e-2\lambda+
+     \mathbb E\{(h_e(D_e)-\lambda)_+\}\right]\right\}.
+\]
+Indeed the last decision is binary. Read the third product exactly when its
+conditional increment exceeds the penalty. Taking expectations and optimizing
+the first pair proves the result. For a binary component the continuation
+term vanishes. The optimal fixed set uses $(\mathbb E h_e-\lambda)_+$ in
+place of the expectation of the positive part. Convexity guarantees
+nonnegative option value under the model. We computed the one-dimensional
+expectations by adaptive quadrature.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & & &\multicolumn{2}{c}{Fixed set}&\multicolumn{2}{c}{Optional read}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Collection & Groups & Products & Reads & Loss + fee & Reads & Loss + fee\\
+\midrule
+Townsend &636&1195&623&0.14406&648&0.14203\\
+Kelly subset &385&676&165&0.16336&172&0.16655\\
+Macrocycles, historical &189&442&10&0.41297&14&0.41509\\
+Macrocycles, calibrated &189&442&2&0.25028&2&0.25028\\
+\bottomrule
+\end{tabular}
+\end{center}
+Only components with two or three products enter this comparison. Fee means
+$\lambda$ times reads divided by groups, in log-response units, here at
+$\lambda=0.10$. Across the five penalties 0.01, 0.025, 0.05, 0.10 and 0.20,
+the optional rule lowered empirical penalized loss in six of 20 comparisons,
+raised it in nine and tied in five. These settings reuse data. In particular,
+the calibrated and historical forecasts share every macrocycle. No monetary
+conversion applies.
+
+\subsection{Matched expenditure and controls}
+For fixed expenditures we compare against a static twin that replaces every
+new contrast by its predicted mean during planning. A second fixed greedy
+rule maximizes increments in $\sum_{i\in S}p_i\max_{j\in S}A_{ij}$ at the
+original prior. A knowledge-gradient (KG) allocator maximizes the expected
+increase of the best posterior mean, summed over groups per new read.
+Each action reveals one Gaussian contrast, so the new means are affine
+functions of a single standard normal. We integrate their upper envelope.
+All comparisons below use the same protected terminal update.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Data & Reads & Conditional & Static twin & Fixed bound & KG\\
+\midrule
+Townsend &298&0.08918&0.08858&0.09007&0.11233\\
+Kelly &193&0.13772&0.12635&0.12901&0.13071\\
+Eight teams &varied&0.00907&0.00907&0.00958&0.00907\\
+Macrocycles, historical &173&0.29587&0.31421&0.29441&0.29732\\
+Macrocycles, historical &346&0.14427&0.22263&0.15040&0.15791\\
+Macrocycles, calibrated &173&0.14688&0.15722&0.13976&0.14688\\
+\bottomrule
+\end{tabular}
+\end{center}
+The 21 historical choices use equal team and cap weights. Each method reads
+the smaller of the cap and the available team inventory. In the 239-group
+macrocycle task, the historical static twin minus conditional loss at 346
+reads was 0.07836 (95\% descriptive range 0.03535 to 0.13493 across 10,000
+resamples of 106 typed-scaffold blocks). Yet the earlier integrated fixed
+design yielded 0.14394 on the same task. At 173 reads the twin contrast
+was 0.01834 (range $-0.01190$ to 0.04711). Resampling holds purchase paths
+fixed. No multiplicity adjustment was applied.
+
+To fit the peptide priors we retained the archived NH scores and covariance
+scales. With $H$ the blockwise centering matrix and $R$ the slot-to-product
+incidence matrix, we project slot means and covariance by
+$A=(HR)^+$ and $C\mapsto ACA^\top$. For macrocycles we use the earlier
+historical and 506-singleton forecasts. Under the stopping condition above,
+we discard components already certified and rank the remaining actions by
+their immediate expected gain per read. At $\lambda=0.10$ the historical
+macrocycle policy stopped at 287 reads and loss 0.23029. Stopping at the
+first nonpositive immediate net gain used 14 reads and yielded 0.45600.
+At $\lambda=0.20$ the former spent 121 reads and its penalized loss of
+0.47246 exceeded the no-purchase loss of 0.46327. The stopping criterion
+concerns future purchases conditional on the current state, leaving previous
+expenditures unchanged.
+
+\subsection{More reads and alternative static designs}
+To separate the information in the observations from the effect of changing
+the optimization routine, we also retained the earlier designs from Table~1
+of the main article. They use the analytic objective on peptides and integrated
+gain on the nonpeptidic macrocycles. They need not follow the same sequence
+as the static twin. All four comparisons below fix the number of products.
+Lower mean regret is better.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Collection & Reads & Conditional & Static twin & Earlier design\\
+\midrule
+Townsend &597&.05012&.04748&.05206\\
+Kelly &386&.08987&.08847&.07361\\
+Rzepiela &173&.29587&.31421&.28243\\
+Rzepiela &346&.14427&.22263&.14394\\
+\bottomrule
+\end{tabular*}
+\end{center}
+In the first two rows, conditional selection lost to ignoring innovations.
+In the last two rows it recovered much of the difference between the static
+twin and the earlier design. These results do not establish a general
+advantage from collecting the measurements sequentially. They also caution
+against interpreting the static twin as an optimum over all fixed schedules.
+
+The historical macrocycle prior has regret .46327. Fitting instead on the
+506 same-source singletons reduced unmeasured regret to .26233. At 173
+reads the earlier integrated design under this second prior gave .14554.
+The fixed greedy bound gave .13976. Fitting the prior requires access to a
+different data resource, so the two forecast conditions should be compared
+separately when interpreting the value of a purchase.

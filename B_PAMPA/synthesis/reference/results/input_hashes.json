@@ -1,0 +1,9 @@
+{
+  "results/closure/strict_pricing/inputs/slots.csv": "4e780503ee45261d5359675dc45d2048dea29b83e63e43e71825531fef953264",
+  "results/closure/strict_pricing/inputs/outcomes.csv": "3b7e7b64329f5a66e8fc5f1a7aef637beca8bd208809e301c68a23ea4d462357",
+  "results/closure/strict_pricing/inputs/gram.csv": "a1564b574eb34f5d6ed4921a7bd33dbb1915bd9214d72e7dd285e115aee0cc7a",
+  "results/closure/strict_pricing/inputs/calibration.json": "8ad371324ee4d1756071f59ada54010f7ec0f9e7f38cb1cbb8154c843e9a3cb7",
+  "results/closure/source_audit/inputs/slots.csv": "b560d93c9b55d9b22266875fc51371eb556bed9361f55291889b2d39f452bcf9",
+  "scripts/budget_joint.py": "507413274abaa2e8a4c9dc6641b73f236b1633caabfe9141a61ba00bad65a302",
+  "scripts/decision_baselines.py": "986d38631be385b649acd4005425fb549a6a81625eca6ca2cb0b52286b4452c2"
+}
