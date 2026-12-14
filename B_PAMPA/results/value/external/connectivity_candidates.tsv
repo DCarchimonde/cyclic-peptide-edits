@@ -1,0 +1,22 @@
+archive	source	macrocyclic_connectivities	candidate_parents	candidate_parents_observed	candidate_parents_touching_unassigned_centres
+swe.csv	(L'Exact et al., 2023) 10.1016/j.bbamem.2023.184196	44	6	6	0
+swe.csv	(Le Roux et al., 2020) 10.1021/acs.jmedchem.0c00013	33	2	2	0
+swe.csv	(Ly et al., 2024) 10.1021/acs.jmedchem.3c02162	20	3	3	0
+npmmp.csv	(L'Exact et al., 2023) 10.1016/j.bbamem.2023.184196	44	6	6	0
+npmmp.csv	(Le Roux et al., 2020) 10.1021/acs.jmedchem.0c00013	33	2	2	0
+litefold.jsonl	2013_CHUGAI	866	2	0	0
+litefold.jsonl	2015_Bockus_2	17	1	1	0
+litefold.jsonl	2015_Marelli	5	1	0	0
+litefold.jsonl	2015_Wang	44	6	5	0
+litefold.jsonl	2016_Hickey	15	1	1	0
+litefold.jsonl	2018_Kaneda	5	1	0	0
+litefold.jsonl	2018_Lee	6	1	1	0
+litefold.jsonl	2018_Ramalho	10	1	1	0
+litefold.jsonl	2020_Barlow	26	3	1	0
+litefold.jsonl	2020_Hosono	11	1	1	0
+litefold.jsonl	2020_Le Roux	34	2	2	0
+litefold.jsonl	2020_Townsend	254	88	87	0
+litefold.jsonl	2021_Golosov	20	2	2	0
+litefold.jsonl	2021_Kelly	181	45	44	0
+litefold.jsonl	2023_Ghosh	36	1	1	0
+litefold.jsonl	2024_Ly	20	3	3	0

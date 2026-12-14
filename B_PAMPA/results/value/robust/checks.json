@@ -1,0 +1,14 @@
+{
+  "menus": 23,
+  "binary": 19,
+  "teams": 8,
+  "products": 46,
+  "slots": 52,
+  "archive_error": 4.443667656062189e-13,
+  "cholesky_error": 1.3877787807814457e-17,
+  "baseline": {
+    "leading": 0.08062500000000013,
+    "greedy": 0.10794270833333346,
+    "exchange": 0.10809895833333347
+  }
+}

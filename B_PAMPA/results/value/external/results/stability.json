@@ -1,0 +1,527 @@
+{
+  "rdkit": "2026.09.3",
+  "source_urls_and_sha256": {
+    "litefold.jsonl": [
+      "https://huggingface.co/datasets/LiteFold/CycPepMPDB/resolve/0a897997d32c66c1570490d77b15ffbc4abf3410/tables/peptide_cycpeptmpdb_CycPeptMPDB_Peptide_Assay_PAMPA.csv.jsonl",
+      "af478487cffd11d79d0554662fccff40d4bdba9377d70d9ea6087a46db33db20"
+    ],
+    "ghosh.zip": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC10539501.1/41467_2023_41748_MOESM4_ESM.zip",
+      "ae39df49f5787f944707a23f46682aa2953bc531c465477065714804b3eff8f8"
+    ],
+    "ghosh_si.pdf": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC10539501.1/41467_2023_41748_MOESM1_ESM.pdf",
+      "8b4663287a03caa2d2f9c7b65619baf51849b5a4ce93e41c5e8dbe19ddb280a1"
+    ],
+    "hosono_figure.jpg": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC10023679.1/41467_2023_36978_Fig2_HTML.jpg",
+      "c8a427bc57ad700cb94c17d71f180c63d3a611c29f43fdb60644cadbff1cc7ae"
+    ]
+  },
+  "backbones": 1,
+  "interpretation": "descriptive label stability on reused graphs only",
+  "mismatched_Avg": [
+    "10",
+    "10g",
+    "10h",
+    "10k"
+  ],
+  "primary": {
+    "shared_sites": [
+      "MP1",
+      "MP2",
+      "MP3",
+      "MP4",
+      "MP5"
+    ],
+    "leader_a": [
+      "MP4"
+    ],
+    "leader_b": [
+      "MP4"
+    ],
+    "concordant": 7,
+    "discordant": 2,
+    "tied_in_either": 1,
+    "discordant_pairs": [
+      [
+        "MP1",
+        "MP2"
+      ],
+      [
+        "MP2",
+        "MP5"
+      ]
+    ],
+    "tied_pairs": [
+      [
+        "MP1",
+        "MP5"
+      ]
+    ],
+    "parent_relative_sign_equal": 4
+  },
+  "ghosh_sensitivity": {
+    "leader": "MP4",
+    "matched_column_wins": 3,
+    "matched_column_count": 3,
+    "leave_one_column_out_wins": 3,
+    "leave_one_column_out_count": 3,
+    "mixed_wins": 216,
+    "mixed_combinations": 243
+  },
+  "all_comparisons": {
+    "Hosono_2023_Fig2c vs Ghosh_workbook_means": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 7,
+      "discordant": 2,
+      "tied_in_either": 1,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP2"
+        ],
+        [
+          "MP2",
+          "MP5"
+        ]
+      ],
+      "tied_pairs": [
+        [
+          "MP1",
+          "MP5"
+        ]
+      ],
+      "parent_relative_sign_equal": 4
+    },
+    "Hosono_2023_Fig2c vs Ghosh_reported_Avg": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 7,
+      "discordant": 2,
+      "tied_in_either": 1,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP2"
+        ],
+        [
+          "MP2",
+          "MP5"
+        ]
+      ],
+      "tied_pairs": [
+        [
+          "MP1",
+          "MP5"
+        ]
+      ],
+      "parent_relative_sign_equal": 4
+    },
+    "Hosono_2023_Fig2c vs Ghosh_S2": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 7,
+      "discordant": 2,
+      "tied_in_either": 1,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP2"
+        ],
+        [
+          "MP2",
+          "MP5"
+        ]
+      ],
+      "tied_pairs": [
+        [
+          "MP1",
+          "MP5"
+        ]
+      ],
+      "parent_relative_sign_equal": 4
+    },
+    "Hosono_2023_Fig2c vs Wang_archive_log10": {
+      "shared_sites": [
+        "MP1",
+        "MP3",
+        "MP4"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP1"
+      ],
+      "concordant": 1,
+      "discordant": 2,
+      "tied_in_either": 0,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP4"
+        ],
+        [
+          "MP3",
+          "MP4"
+        ]
+      ],
+      "tied_pairs": [],
+      "parent_relative_sign_equal": 2
+    },
+    "Hosono_2023_Fig2c vs Hosono_preprint_archive_log10": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 6,
+      "discordant": 2,
+      "tied_in_either": 2,
+      "discordant_pairs": [
+        [
+          "MP2",
+          "MP5"
+        ],
+        [
+          "MP3",
+          "MP5"
+        ]
+      ],
+      "tied_pairs": [
+        [
+          "MP1",
+          "MP5"
+        ],
+        [
+          "MP2",
+          "MP3"
+        ]
+      ],
+      "parent_relative_sign_equal": 4
+    },
+    "Ghosh_workbook_means vs Ghosh_reported_Avg": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 10,
+      "discordant": 0,
+      "tied_in_either": 0,
+      "discordant_pairs": [],
+      "tied_pairs": [],
+      "parent_relative_sign_equal": 5
+    },
+    "Ghosh_workbook_means vs Ghosh_S2": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 10,
+      "discordant": 0,
+      "tied_in_either": 0,
+      "discordant_pairs": [],
+      "tied_pairs": [],
+      "parent_relative_sign_equal": 5
+    },
+    "Ghosh_workbook_means vs Wang_archive_log10": {
+      "shared_sites": [
+        "MP1",
+        "MP3",
+        "MP4"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP1"
+      ],
+      "concordant": 1,
+      "discordant": 2,
+      "tied_in_either": 0,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP4"
+        ],
+        [
+          "MP3",
+          "MP4"
+        ]
+      ],
+      "tied_pairs": [],
+      "parent_relative_sign_equal": 1
+    },
+    "Ghosh_workbook_means vs Hosono_preprint_archive_log10": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 7,
+      "discordant": 2,
+      "tied_in_either": 1,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP2"
+        ],
+        [
+          "MP3",
+          "MP5"
+        ]
+      ],
+      "tied_pairs": [
+        [
+          "MP2",
+          "MP3"
+        ]
+      ],
+      "parent_relative_sign_equal": 5
+    },
+    "Ghosh_reported_Avg vs Ghosh_S2": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 10,
+      "discordant": 0,
+      "tied_in_either": 0,
+      "discordant_pairs": [],
+      "tied_pairs": [],
+      "parent_relative_sign_equal": 5
+    },
+    "Ghosh_reported_Avg vs Wang_archive_log10": {
+      "shared_sites": [
+        "MP1",
+        "MP3",
+        "MP4"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP1"
+      ],
+      "concordant": 1,
+      "discordant": 2,
+      "tied_in_either": 0,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP4"
+        ],
+        [
+          "MP3",
+          "MP4"
+        ]
+      ],
+      "tied_pairs": [],
+      "parent_relative_sign_equal": 1
+    },
+    "Ghosh_reported_Avg vs Hosono_preprint_archive_log10": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 7,
+      "discordant": 2,
+      "tied_in_either": 1,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP2"
+        ],
+        [
+          "MP3",
+          "MP5"
+        ]
+      ],
+      "tied_pairs": [
+        [
+          "MP2",
+          "MP3"
+        ]
+      ],
+      "parent_relative_sign_equal": 5
+    },
+    "Ghosh_S2 vs Wang_archive_log10": {
+      "shared_sites": [
+        "MP1",
+        "MP3",
+        "MP4"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP1"
+      ],
+      "concordant": 1,
+      "discordant": 2,
+      "tied_in_either": 0,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP4"
+        ],
+        [
+          "MP3",
+          "MP4"
+        ]
+      ],
+      "tied_pairs": [],
+      "parent_relative_sign_equal": 1
+    },
+    "Ghosh_S2 vs Hosono_preprint_archive_log10": {
+      "shared_sites": [
+        "MP1",
+        "MP2",
+        "MP3",
+        "MP4",
+        "MP5"
+      ],
+      "leader_a": [
+        "MP4"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 7,
+      "discordant": 2,
+      "tied_in_either": 1,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP2"
+        ],
+        [
+          "MP3",
+          "MP5"
+        ]
+      ],
+      "tied_pairs": [
+        [
+          "MP2",
+          "MP3"
+        ]
+      ],
+      "parent_relative_sign_equal": 5
+    },
+    "Wang_archive_log10 vs Hosono_preprint_archive_log10": {
+      "shared_sites": [
+        "MP1",
+        "MP3",
+        "MP4"
+      ],
+      "leader_a": [
+        "MP1"
+      ],
+      "leader_b": [
+        "MP4"
+      ],
+      "concordant": 1,
+      "discordant": 2,
+      "tied_in_either": 0,
+      "discordant_pairs": [
+        [
+          "MP1",
+          "MP4"
+        ],
+        [
+          "MP3",
+          "MP4"
+        ]
+      ],
+      "tied_pairs": [],
+      "parent_relative_sign_equal": 1
+    }
+  }
+}

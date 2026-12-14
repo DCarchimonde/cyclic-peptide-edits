@@ -1,0 +1,6 @@
+source	location	result	notes
+https://patents.google.com/patent/EP3350199A1/en	Figure 10	unconfirmed	Reported panel compares oxadiazole-linked and homodetic macrocycles. N-methylation appears elsewhere. A second site choice on the same parent was not established.
+https://patents.google.com/patent/US20260274895A1/en	Figure 16 and priority table	not_established	Priority links to WO2023137326A2. No distinct, previously unused matched-site panel was established from the 2026 publication.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4267368/	Figure 4A	wrong_units_and_pairing	Figure reports percent PAMPA for paired compounds across different parents. It does not supply the required two distinct numerical site alternatives in cm/s.
+https://www.jbc.org/article/S0021925820323346/pdf	Searchable PDF	assay_unconfirmed	The N-methyl scan has no searchable PAMPA mention. No assay data transcribed.
+https://www.academia.edu/108844111/Structure_permeability_relationships_in_natural_product_inspired_cyclic_peptides	Chapter 2 Table 2-2 discussion	unconfirmed	The variable statine and vinylogous positions are not sufficient to identify N-methyl alternatives on one shared parent.

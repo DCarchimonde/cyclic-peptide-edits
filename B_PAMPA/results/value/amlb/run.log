@@ -1,0 +1,38 @@
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+python amlb_transfer.py --cache temp --out results --npz amlb.npz
+Input SHA-256 verified for metadata.csv, amlb_2021Q3.csv, amlb_2023Q2.csv
+Methods × comparisons × directions: 140
+Reference pair positions: {'agreement': [23, 13, 17, 10, 35, 0, 5, 34], 'greedy': [0, 10, 17, 35, 34, 5, 25, 13], 'exchange': [29, 10, 17, 35, 34, 5, 19, 13]}
+          method  regret_pp      hit     hours  group_regret_pp
+       agreement   0.026236 0.796429 46.661608         0.025885
+agreement_global   0.016298 0.828571 46.661608         0.019423
+    always_first   0.016298 0.828571  0.000000         0.019423
+   always_second   1.034774 0.171429  0.000000         0.706050
+        exchange   0.018811 0.832143 45.792882         0.019786
+ exchange_global   0.016298 0.828571 45.792882         0.019423
+          greedy   0.282548 0.650000 46.702382         0.197495
+   greedy_global   0.270917 0.664286 46.702382         0.191080
+   random_direct   0.470129 0.542245 44.706218         0.323458
+         uniform   0.525536 0.500000  0.000000         0.362736
+python check_amlb.py --cache temp --out results
+PASS dataset and uploader separation, metadata scaling, kernel symmetry and spectrum
+PASS forward/reverse acquisition and scoring indices, raw averages and summed durations
+PASS no shared-policy changes on perturbing target acquisition values or scoring folds
+PASS D-opt prefix maximizers and exchange sweep with direct log determinants
+PASS all 24 primary design × budget scores via independent task-space ridge arithmetic
+Agreement lower regret across 14 overlapping scenarios
+vs greedy 10, exchange 6, both 6, better fixed 0
+Agreement minus greedy, one target uploader omitted from scoring, range [-0.29125383, -0.12540609]
+Agreement minus exchange, one target uploader omitted from scoring, range [0.00207664, 0.01254297]
+Agreement minus always_first, one target uploader omitted from scoring, range [0.00542353, 0.01380625]
+Cold-cache replay using python amlb_transfer.py --cache temp/cold --download --out temp/repro
+PASS cold-cache replay matches results byte for byte
+488cb70f2df0681146ce78f67c3ab842204139847af1d804b733406c50747cec  amlb_transfer.py
+358d1296f03faf08f85583dde401e4d6d86df4b66719c928c92439097042ac1c  check_amlb.py
+6975bdcc9224b39d57180bf7f05a36e60ada2c1b916c15455d053e2c8db6ce36  AMLB_PROTOCOL.md
+d6fb28cd6ce3df8ed156578c0391b193b5195b9a889d5bf897e91cf3d70bbe15  AMLB_INPUTS.md
+9b49850248ccf925dfb8151d6ccb8e8db7b5e3af1ae3fb9aeb94fc44e4941233  results/audit.json
+3f4a46db29f98f5f42c65fd74d08e67b7e19cd567426d3af34f6adb315025b07  results/primary_by_budget.csv
+2d4f4d1738861c894700d2f5a9b8e1577a8afdbd3ccc1d77fa5e7a536c239c94  results/primary_by_uploader.csv
+a54bf760a45bd648b0d0984665f120e1dd85176c6aead85b4cf4826b9e1da175  results/summary.csv
+64c4ad3ba882a250a4578d47541b683a0e2647078eaf501ef5c3b40dd8eca6f1  results/supplementary_orders.csv

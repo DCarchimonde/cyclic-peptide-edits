@@ -1,0 +1,202 @@
+{
+  "allocation_sha256": "27eef7daba2fbbbf3347fff078fae89686c7f42c640b2c2f00ccd85568c5a162",
+  "code_sha256": "488cb70f2df0681146ce78f67c3ab842204139847af1d804b733406c50747cec",
+  "counts": {
+    "2021Q3": {
+      "AutoGluon_benchmark": {
+        "included": 710,
+        "missing_accuracy": 0,
+        "versions": [
+          "0.3.1"
+        ]
+      },
+      "RandomForest": {
+        "included": 710,
+        "missing_accuracy": 0,
+        "versions": [
+          "0.24.2"
+        ]
+      },
+      "TunedRandomForest": {
+        "included": 710,
+        "missing_accuracy": 0,
+        "versions": [
+          "0.24.2"
+        ]
+      },
+      "autosklearn2": {
+        "included": 710,
+        "missing_accuracy": 0,
+        "versions": [
+          "0.14.0"
+        ]
+      }
+    },
+    "2023Q2": {
+      "AutoGluon_benchmark": {
+        "included": 710,
+        "missing_accuracy": 1,
+        "versions": [
+          "0.8.0"
+        ]
+      },
+      "RandomForest": {
+        "included": 710,
+        "missing_accuracy": 0,
+        "versions": [
+          "1.2.2"
+        ]
+      }
+    }
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.16"
+  },
+  "forward_acquisition_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "forward_scoring_folds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "group_size": {
+    "1": 8,
+    "11601": 5,
+    "1478": 19,
+    "2": 9,
+    "2506": 1,
+    "3768": 1,
+    "4265": 6,
+    "64": 11,
+    "869": 8,
+    "874": 3
+  },
+  "input_sha256": {
+    "amlb_2021Q3.csv": "3d48f5b8ffa836c34fd9741d970ab64704f945bdbe957b053577a1bd9ff4725c",
+    "amlb_2023Q2.csv": "a2b2f50a9938d42819cadb8666932eea7191de2c22042499f4851c6d278a6622",
+    "metadata.csv": "0ba684ba778794b316f384a286dc41c9ce4c5c5d678f876032249c4de68d8f04"
+  },
+  "orders": {
+    "agreement": [
+      23,
+      13,
+      17,
+      10,
+      35,
+      0,
+      5,
+      34
+    ],
+    "exchange": [
+      29,
+      10,
+      17,
+      35,
+      34,
+      5,
+      19,
+      13
+    ],
+    "greedy": [
+      0,
+      10,
+      17,
+      35,
+      34,
+      5,
+      25,
+      13
+    ]
+  },
+  "reference_mean": [
+    9.180899341984597,
+    3.9461691025581302,
+    1.2023864494079364,
+    0.29999339404384273,
+    0.023427625660540366
+  ],
+  "reference_sd": [
+    2.167301124049694,
+    1.976716960928945,
+    0.7757262934654074,
+    0.350422252995237,
+    0.11444115886666911
+  ],
+  "reference_uploaders": [
+    1,
+    2,
+    64,
+    869
+  ],
+  "reference_zmax": [
+    2.5053620574071838,
+    2.8645529149370303,
+    3.4930317289045747,
+    1.9976088846323121,
+    5.8659328154247765
+  ],
+  "reference_zmin": [
+    -1.3073910684981571,
+    -1.1821273537441084,
+    -0.6564677169482847,
+    -0.8558058213469651,
+    -0.20471328578413794
+  ],
+  "selected_dataset_ids": {
+    "agreement": [
+      1487,
+      1596,
+      1457,
+      1111,
+      43072,
+      3,
+      181,
+      42732
+    ],
+    "exchange": [
+      40670,
+      1111,
+      1457,
+      43072,
+      42732,
+      181,
+      1464,
+      1596
+    ],
+    "greedy": [
+      3,
+      1111,
+      1457,
+      43072,
+      42732,
+      181,
+      1494,
+      1596
+    ]
+  },
+  "target_outside_reference_coordinate_range": 4,
+  "target_zmax": [
+    2.8715558242822437,
+    2.6631386123911627,
+    6.019818303703947,
+    1.9976088846323121,
+    1.120972078172289
+  ],
+  "target_zmin": [
+    -2.111256763179526,
+    -1.0898928252821916,
+    -0.6564677169482847,
+    -0.8558058213469651,
+    -0.20471328578413794
+  ],
+  "task_alignment_sha256": "fbed299993b6d407033ddfa0eaa370dbfda1ce373fc3bb094e821d3b081c25a7"
+}
