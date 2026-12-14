@@ -1,0 +1,57 @@
+\section{Interpolating between two decision objectives}
+\label{sec:bridge}
+We revisited both positional tasks after seeing the outcomes in Section S23.
+We fixed the ridge fit, used the previously estimated binary-group scales,
+and enumerated every subset containing the predicted leader with at least
+one challenger, plus a skip. For a group of size $n$ there are
+$2^{n-1}$ such actions. The total across groups was 2,576 for partitioning
+and 664 for solubility. These are local alternatives. The joint space is a
+product restricted by the hard budget.
+
+\paragraph{Objective.}
+Write $G$ for the working joint Gaussian law, $\mathcal P(b)$ for the
+moment class, $D$ for a fixed feasible schedule, and $R(D)$ for mean regret
+on a common table. Let $J(D)$ be the average of the group forest costs.
+For $0\le t\le1$,
+\[
+ \sup_{P\in\mathcal P(b)}
+ \mathbb E_{(1-t)G+tP}R(D)
+ =(1-t)\mathbb E_G R(D)+tJ(D).
+\]
+Linearity and simultaneous attainment in Section S16 give equality.
+The identity concerns a mixture of laws. The optimizing schedule need
+not be a lottery between the two endpoint schedules. With a free default
+and a compulsory measured leader in each opened group, subtract each
+term from its own skip value. This yields the weighted sum of predicted
+gain and reduction in worst risk used in the integer optimizer.
+
+\paragraph{Computation.}
+We reused the Section S13 covariance model with radius-two similarities.
+Every subset of a group used the same 4,096 scrambled Sobol points
+and their negatives. The seed was 741 plus the zero-based group index.
+We rounded each expected gain to billionths and used the upward-rounded
+ceilings of Section S17. The optimization is exact for these discretized
+values. Only the Gaussian term uses numerical integration. The
+whole-group control uses $t=0$ and the same draws.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+ &\multicolumn{4}{c}{Partitioning, 756 reads}&\multicolumn{4}{c}{Solubility, 158 reads}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+$t$ & Skip & Full & Regret & Share & Skip & Full & Regret & Share\\
+\midrule
+0   &85 &121&.05918&.490&18&15&.05794&.818\\
+.25 &101&144&.05897&.378&22&20&.08580&.794\\
+.50 &114&161&.06164&.286&26&23&.10948&.692\\
+.75 &126&175&.06545&.220&29&25&.11618&.643\\
+1   &131&183&.06365&.218&31&29&.12858&.567\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Share is the fraction of the observed improvement over the initial leader
+lost when only the partial updates are suppressed. For $t=0$ minus
+two ridge predictions per group, the linked ranges were
+$[-.01453,.01877]$ and $[-.06922,.000001]$. The contrast for solubility
+involved 12 wins, five losses and 62 ties. Only 12 linked blocks were
+available. All intervals hold the fitted policies fixed.

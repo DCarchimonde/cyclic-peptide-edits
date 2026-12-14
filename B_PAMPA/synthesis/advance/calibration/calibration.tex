@@ -1,0 +1,52 @@
+\section{Purchase counts, order and forecast scale}
+\label{sec:pairedcal}
+We investigated the adverse forest results after scoring the six comparisons.
+For each group we fixed the number of products selected by the integrated
+design and substituted the order from the cut algorithm. This defines
+the swap column below. We also changed just the scale used to model
+differences between similar products. Let $\epsilon_{g1},\epsilon_{g2}$
+be errors of the singleton-trained predictor on a separate set of $m$
+binary formulas. With fingerprint similarity $K_g$, we set
+\[
+ \widehat\sigma_{\rm pair}^2 =
+ \frac1m\sum_g\frac{(\epsilon_{g1}-\epsilon_{g2})^2}{2(1-.75K_g)}.
+\]
+This is a method of moments estimate under the working model.
+It uses $2m$ historical labels outside the acquisition cap and does
+not enforce the moment inequalities on new samples.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Task & Pairs & Integrated & Swap & Forest & Integrated$^*$ & Forest$^*$\\
+\midrule
+Sites &2073&.06534&.06468&.08653&.06534&.08653\\
+Formula &2073&.11059&.11218&.15233&.11289&.15183\\
+Boiling &269&5.697&5.776&8.191&5.745&7.944\\
+Melting &476&7.836&8.001&12.227&7.836&12.227\\
+Refractive index &207&.00402&.00397&.00544&.00409&.00467\\
+Syrres &326&.09947&.09982&.12807&.10069&.11852\\
+\midrule
+Fusion &37&1456&1456&1484&1334&1345\\
+Vaporization &35&327&185&1151&415&1121\\
+Critical temperature &42&2.147&2.147&5.522&1.970&5.095\\
+Critical pressure &34&102381&101429&112619&97619&112619\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Stars denote calibration on binary groups. Other columns use the original
+scale. The lower four rows were specified for follow-up in the same
+\href{https://pypi.org/project/chemicals/1.5.2/}{compilation}. We ranked
+by higher CRC enthalpy of fusion or vaporization at boiling (J/mol), and
+IUPAC critical temperature (K) or pressure (Pa). The respective counts
+of singleton fits, test groups and products were $(217,37,142)$,
+$(146,47,224)$, $(240,70,344)$ and $(215,42,203)$. Of 495 distinct
+structures across these four tasks, many recur in the earlier panels.
+All 203 pressure products also occurred in the critical-temperature test.
+
+The recalibrated forest reduced regret on three of these four endpoints,
+with a tie in pressure. The paired block ranges for the changes all
+included zero. It still lost to the recalibrated integrated design in
+each case. The order swap, on the other hand, reduced vaporization regret
+to 185. Here holding the number assigned to each group changed the
+conclusion about the ranking within groups.

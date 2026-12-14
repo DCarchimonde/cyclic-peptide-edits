@@ -1,0 +1,116 @@
+{
+  "code": "f556fba31bd9510866ce2991da44f5ed7626a738531c9d16df519cec5f8316bf",
+  "protocol": "7160409b75ef4f2b613697ae1cdb634c255193cc07f8ad69b442993248d13ef7",
+  "tasks": {
+    "fusion": {
+      "menus": 37,
+      "pair_scale": 5441.009788216359,
+      "pairs": 37,
+      "plan": "d21332f469e25a8cd6e0fbeb7c092e4aa41dd31c53712d8cf5d06484aa2a974b",
+      "products": 142,
+      "rows": 855,
+      "scale": 13807.961478542848,
+      "training": 217
+    },
+    "logp": {
+      "menus": 1995,
+      "pair_scale": 0.6500273609974048,
+      "pairs": 2073,
+      "plan": "dddb72b024b7be22223e842492b45cbc8a1198ccf4b9767cc7203ee504cbb0d0",
+      "products": 9801,
+      "rows": 23512,
+      "scale": 0.8519132801560625,
+      "training": 9133
+    },
+    "pc": {
+      "menus": 42,
+      "pair_scale": 241887.75289746348,
+      "pairs": 34,
+      "plan": "c8b4a98a73c42c240803a9e04414f7ce28b05693bb9cdaaef7b67ab2f07f83fa",
+      "products": 203,
+      "rows": 488,
+      "scale": 455289.3501064027,
+      "training": 215
+    },
+    "ri": {
+      "menus": 268,
+      "pair_scale": 0.01814149060840857,
+      "pairs": 207,
+      "plan": "ee17c88e54810608c7e1e19fedb5929e5cf0a7e477a1ad8ae8633243e86c00a6",
+      "products": 1568,
+      "rows": 2924,
+      "scale": 0.03621792684405672,
+      "training": 794
+    },
+    "site": {
+      "edits": {
+        "Br": 31,
+        "C": 96,
+        "Cl": 148,
+        "F": 34,
+        "N": 21,
+        "O": 48
+      },
+      "eligible": 688,
+      "menus": 378,
+      "pair_scale": 0.6500273609974048,
+      "pairs": 2073,
+      "plan": "56bc7ab2c72d690baea1fb7587804322645d7d72c95b378097ca44dad5c432f0",
+      "products": 1270,
+      "rows": 23512,
+      "scale": 0.8519132801560625,
+      "training": 9133,
+      "unique_parents": 256
+    },
+    "syr": {
+      "menus": 393,
+      "pair_scale": 0.5534420163138285,
+      "pairs": 326,
+      "plan": "8e4c5135c8663716bdfe7a9668247f20ae28522dde8690b2352aefdd22bd764d",
+      "products": 1982,
+      "rows": 4619,
+      "scale": 0.7476215560632216,
+      "training": 1822
+    },
+    "tb": {
+      "menus": 294,
+      "pair_scale": 29.449416091204537,
+      "pairs": 269,
+      "plan": "505791060935de1939c40122c3ccaf8d44f3412739485a1b5a15b3806ebff4b9",
+      "products": 1756,
+      "rows": 4537,
+      "scale": 41.205177064465424,
+      "training": 1046
+    },
+    "tc": {
+      "menus": 70,
+      "pair_scale": 33.5565001610982,
+      "pairs": 42,
+      "plan": "38f53480eb9accba657488a6e0151dda2ec000f548b4b024c258a5c792e18e5c",
+      "products": 344,
+      "rows": 670,
+      "scale": 74.49281081586807,
+      "training": 240
+    },
+    "tm": {
+      "menus": 200,
+      "pair_scale": 48.08469751880665,
+      "pairs": 476,
+      "plan": "74a5e3d7fa03fe64cce61255400667742222253e2bbf6976cf064a660b19916a",
+      "products": 1015,
+      "rows": 6692,
+      "scale": 48.371156709285565,
+      "training": 2352
+    },
+    "vap": {
+      "menus": 47,
+      "pair_scale": 3599.1276159657873,
+      "pairs": 35,
+      "plan": "31370dc9c8509447de7ae0e355c2d7ca5da4c32e5bc5b2ddad2b747b3f127987",
+      "products": 224,
+      "rows": 577,
+      "scale": 5984.504748081515,
+      "training": 146
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "instances": 480,
+  "subsets": 60720,
+  "lp": 952,
+  "pooled": 400,
+  "lp_max_error": 0.0
+}

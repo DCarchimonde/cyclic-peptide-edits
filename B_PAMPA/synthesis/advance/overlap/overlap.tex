@@ -1,0 +1,107 @@
+\section{Sequential guarantees for overlapping choices}
+\label{sec:overlap}
+We use Section S8's ranking-independent criterion, unrestricted real scores
+and fixed finite widths. Two products are adjacent if a group contains both.
+For an order $\sigma$, a pair is active if one member is highest in some
+group containing them both. Section S8 reduces the sequential problem to
+covering all active pairs for each order, with only purchased ranks visible.
+The static optimum $r_{\rm pair}$ uses the whole adjacency graph.
+
+\subsection{An arbitrary overlap pattern with at most three reads}
+\textbf{Proposition.} If every feasible panel has at most three products,
+the sequential optimum is $r_{\rm pair}$, regardless of overlap or prices.
+
+\textit{Proof.} Fix a rank policy. Before observing a comparison, the policy
+can buy two products or stop earlier. After a pair is purchased, its relative
+order is the only available comparison. Average the terminal set law over
+any fixed total order and its reverse. Every initial pair receives both
+orientations with equal probability. The resulting panel law is therefore
+independent of the order used in this construction. For any edge, choose
+an order with its endpoints at opposite extremes. That edge is active
+in both orientations. Thus the same static law attains the sequential
+guarantee on every edge. The reverse inequality follows by nonadaptive
+implementation. $\square$
+
+\subsection{A weighted certificate for larger panels}
+Assign positive rates $a_i$ to products and a probability mass $w_{ij}$
+to directed adjacent pairs. Write $a(S)=\sum_{i\in S}a_i$. The sequential
+fraction is at most
+\[
+ \max_{S\ {\rm feasible},\,i\in S}\;
+ \frac{a(S)}{a_i}\sum_{j\in S}w_{ij}.
+\]
+Take zero mass on nonedges and loops. The assertion is trivial when no
+nonempty panel is feasible.
+
+\textit{Proof.} As a reference law for orders, draw independent exponential
+clocks with rates $a_i$, ranking the earliest clock highest. As a test, draw
+$(i,j)$ with mass $w_{ij}$ and condition the order on $i$ winning globally.
+The edge is active. On a terminal history with purchased set $S$ containing
+$i$, the likelihood ratio of this order experiment relative to the reference
+law is zero unless $i$ is highest in $S$. Otherwise it is $a(S)/a_i$.
+Indeed after the first exponential clock rings, the residual clocks have
+the original independent laws. The probabilities of actions at fixed
+observed ranks cancel. Only histories containing both endpoints can earn
+credit. Summing over tests and averaging histories gives the bound. $\square$
+
+In particular, let $k\geq2$ be the maximum number of purchases. If a lottery
+on feasible $k$-cliques covers all edges equally, its value
+$\binom{k}{2}/|E|$ is optimal even with feedback. Use equal rates and
+uniform mass on the $2|E|$ directed edges. Cliques may overlap arbitrarily.
+
+\clearpage
+\subsection{Exact certificates for the peptide components}
+We reconstructed connected components from the 2,336 development slots.
+A component contains products linked by a chain of choices. Here each
+component receives its own hard cap, with one unit per product. All 528
+Townsend components and 302 of 317 Kelly components meet the isolated
+large-group or binary condition of Section S8. The remaining 15 Kelly
+components have three incidence patterns up to relabeling. Digits joined
+together denote products in one group.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Products & Groups & Copies & $B=2$ & $3$ & $4$ & $5$\\
+\midrule
+4 & 012, 13, 23 &11&$1/5$&$1/2$&1&1\\
+5 & 013, 04, 124, 23 &3&$1/8$&$1/3$&$3/5$&1\\
+6 & 012, 035, 134, 245 &1&$1/12$&$1/4$&$5/12$&$2/3$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Entries are exact common static and sequential guarantees. All 35 local
+caps between two and one below the inventory size have matching bounds.
+Fifteen have cap two. The reversal argument and finite certificates cover
+the other twenty. These are mathematical cases reusing the same products.
+
+\paragraph{Why mixing test orders matters.}
+In the six-product case, at cap four, omit the endpoints of one uniformly
+chosen edge. Each edge is covered on five of the twelve draws. If the
+entire order were disclosed, any one of the 720 orders would allow a
+guarantee of $1/2$ on its eight active edges. Two panels together cover
+them, and no panel covers more than four. A fixed-order upper bound thus
+misses the cost of learning the order.
+
+For a sharp adversary, the following triples give an increasing order,
+the tested edge and its integer weight. Apply each of the 24 permutations
+preserving all groups as a collection and divide the total by 432.
+\[
+\begin{array}{lll}
+(012345,45,4)&(012435,13,6)&(012435,25,2)\\
+(013245,02,3)&(013254,45,1)&(013425,35,2)
+\end{array}
+\]
+For a purchased tuple $h$ sorted by rank, the terminal value is the weight
+of all tests consistent with $h$ whose edge lies inside it. Earlier, maximize
+over the next unread product the sum of child values over all possible
+insertion positions. The compatible orders partition by position, so this
+recursion optimizes every deterministic strategy against the test mixture.
+A randomized strategy cannot exceed this maximum. We may spend the full
+cap since additional reads cannot destroy coverage. The root value is
+$180/432=5/12$. The analogous certificates give $12/20$ for five products
+at cap four and $48/72$ for six at cap five.
+
+These results close the local comparison in all 845 components. They leave
+general overlaps with larger budgets open. They do not assert that optimizing
+each component separately optimizes a pooled campaign.

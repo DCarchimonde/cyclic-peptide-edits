@@ -1,0 +1,353 @@
+{
+  "archive": {
+    "2020_Townsend": {
+      "components": 528,
+      "menus": 636,
+      "outside": []
+    },
+    "2021_Kelly": {
+      "components": 317,
+      "menus": 458,
+      "outside": [
+        {
+          "products_in_canonical_order": [
+            "mol_8c385d9d35c230173a",
+            "mol_a3d5fda9dcdce19f7d",
+            "mol_cd1837d6a93992b448",
+            "mol_def4375055cf8472d1"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_10d20c35bf0ff19527",
+            "mol_7f010d41539c273b69",
+            "mol_88ccf485e66ed894bd",
+            "mol_8f376916194710a8c6",
+            "mol_d952d1318839434263"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_1b41eb45290f3183e7",
+            "mol_0e2a6f600e34761ffe",
+            "mol_ac0e5bdefeddd5abec",
+            "mol_f185a36892f1d00bf2",
+            "mol_57d9d408cb97e5d10e"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_83473e46f6aa327d15",
+            "mol_a78de6109074c0bdab",
+            "mol_f745181cbd06d94ff9",
+            "mol_c861604d3fd89e3f05"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_1b4a9b3692b600ef6c",
+            "mol_1d9921dbeb76d0e6d0",
+            "mol_6b3b76ed5e32e12154",
+            "mol_3de79f3275df734333"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_6d3a7f798c0538a30c",
+            "mol_3df91c3c1fb3cd0f41",
+            "mol_b2aab2663cc44da5a7",
+            "mol_0b8b2772ba1c25d88c"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_4a216ecd5690e5c550",
+            "mol_811fdb6d03d6dc1d98",
+            "mol_929c082b7bfa65bddd",
+            "mol_19c100eb16bfeef7ac"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_6512d878187d37f6ca",
+            "mol_0e0ccf5f38df94c36e",
+            "mol_83100cffbe8015f4b6",
+            "mol_412728eb3cd2775a52"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_552268161d958520d6",
+            "mol_8fb399cdb95afe0982",
+            "mol_e98db61eeb0cd07502",
+            "mol_6d7bc8424973a3b33a"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_b6249d7dd51c463dd7",
+            "mol_6913d3c90a544111ba",
+            "mol_b413c2c0ee62b7831e",
+            "mol_86bb1cd31c9835e111"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_1437bbd069de06104f",
+            "mol_1e22da082570114243",
+            "mol_424610e09936060cb0",
+            "mol_53f81b7c00521b1383",
+            "mol_6df35109fa61dbf1e6",
+            "mol_f41b460178b743beeb"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_e2361889c02c440811",
+            "mol_41f5148697a78eb141",
+            "mol_6331f605cd69bdee63",
+            "mol_c88266073bc3518dd5"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_2b85afea4d93c590e8",
+            "mol_1d97aabee2239a6728",
+            "mol_218f8cb87c66418779",
+            "mol_588e410f270fc7c46a"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_8f558c7c94eb8c8979",
+            "mol_f43a8d4beebe18e78a",
+            "mol_f8ff5c6ae3f1d812d6",
+            "mol_a897c693536c5febd0",
+            "mol_979ad3e1ac80dd2e48"
+          ]
+        },
+        {
+          "products_in_canonical_order": [
+            "mol_acec48bcd407f56885",
+            "mol_224a1f4e371bae2635",
+            "mol_74eac587e051444c30",
+            "mol_fdfb7dcb52eba341df"
+          ]
+        }
+      ]
+    }
+  },
+  "certificates": [
+    {
+      "common_fraction": "1/5",
+      "edge_weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "products": 4,
+      "proof": "rank reversal",
+      "reads": 2,
+      "uniform_panels": [
+        "01",
+        "02",
+        "12",
+        "13",
+        "23"
+      ]
+    },
+    {
+      "common_fraction": "1/2",
+      "edge_weights": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "products": 4,
+      "proof": "rank reversal",
+      "reads": 3,
+      "uniform_panels": [
+        "012",
+        "123"
+      ]
+    },
+    {
+      "common_fraction": "1/8",
+      "edge_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "products": 5,
+      "proof": "rank reversal",
+      "reads": 2,
+      "uniform_panels": [
+        "01",
+        "03",
+        "04",
+        "12",
+        "13",
+        "14",
+        "23",
+        "24"
+      ]
+    },
+    {
+      "common_fraction": "1/3",
+      "edge_weights": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "products": 5,
+      "proof": "rank reversal",
+      "reads": 3,
+      "uniform_panels": [
+        "013",
+        "014",
+        "034",
+        "123",
+        "124",
+        "234"
+      ]
+    },
+    {
+      "automorphisms": 4,
+      "common_fraction": "3/5",
+      "distinct_tests": 20,
+      "optimal_weight": 12,
+      "products": 5,
+      "proof": "integer rank recursion",
+      "rank_states": 206,
+      "reads": 4,
+      "total_weight": 20,
+      "uniform_panels": [
+        "0123",
+        "0124",
+        "0134",
+        "0234",
+        "1234"
+      ]
+    },
+    {
+      "common_fraction": "1/12",
+      "edge_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "products": 6,
+      "proof": "rank reversal",
+      "reads": 2,
+      "uniform_panels": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "12",
+        "13",
+        "14",
+        "24",
+        "25",
+        "34",
+        "35",
+        "45"
+      ]
+    },
+    {
+      "common_fraction": "1/4",
+      "edge_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "products": 6,
+      "proof": "rank reversal",
+      "reads": 3,
+      "uniform_panels": [
+        "012",
+        "035",
+        "134",
+        "245"
+      ]
+    },
+    {
+      "automorphisms": 24,
+      "clairvoyant_fraction": "1/2",
+      "clairvoyant_orders": 720,
+      "common_fraction": "5/12",
+      "distinct_tests": 144,
+      "optimal_weight": 180,
+      "products": 6,
+      "proof": "integer rank recursion",
+      "rank_states": 517,
+      "reads": 4,
+      "total_weight": 432,
+      "uniform_panels": [
+        "2345",
+        "1345",
+        "1245",
+        "1234",
+        "0345",
+        "0245",
+        "0235",
+        "0135",
+        "0134",
+        "0125",
+        "0124",
+        "0123"
+      ]
+    },
+    {
+      "automorphisms": 24,
+      "common_fraction": "2/3",
+      "distinct_tests": 72,
+      "optimal_weight": 48,
+      "products": 6,
+      "proof": "integer rank recursion",
+      "rank_states": 1237,
+      "reads": 5,
+      "total_weight": 72,
+      "uniform_panels": [
+        "01234",
+        "01235",
+        "01245",
+        "01345",
+        "02345",
+        "12345"
+      ]
+    }
+  ]
+}

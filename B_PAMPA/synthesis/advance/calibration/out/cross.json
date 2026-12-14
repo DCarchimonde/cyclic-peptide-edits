@@ -1,0 +1,11 @@
+{
+  "distinct": 495,
+  "overlap": {
+    "fusion_pc": 71,
+    "fusion_tc": 71,
+    "fusion_vap": 71,
+    "tc_pc": 203,
+    "vap_pc": 113,
+    "vap_tc": 130
+  }
+}

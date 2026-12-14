@@ -1,0 +1,105 @@
+\section{Residue permutations expose a structural tie}
+\label{sec:residuePermutation}
+
+\paragraph{Cohort.}
+We reconsidered \doi{10.1002/cbic.70329}{Taechalertpaisarn et al. (2026)},
+Supporting Information, Scheme S4 and Table S2, pp.~S42--S43. The original
+literature screen correctly excluded this source from positional N-methyl
+comparisons. Here we ask a different question. Among cyclic heptapeptides
+with the same multiset of seven stereospecific residues, which permutation
+should be prioritized? The 41 entries formed 21 composition classes.
+Five triples and one group of five were eligible. These 20 structures
+were disjoint by connectivity from the historical archives examined, including
+the 6,941 peptide records, LiteFold, SWE, NPMMP and Rzepiela. The authors
+overlap with both development studies.
+
+\paragraph{Forecasts and internal chronology.}
+The historical centered Tanimoto ridge fit used 2,336 Townsend and Kelly
+slots. We used 2,048-bit chiral Morgan fingerprints. Radius two gave
+\emph{identical} fingerprints within every group, even when checked with
+sparse counts before bit folding. After finding these structural ties we
+added radii four and six. Both separated every product within its group.
+All plans were saved before scoring the six groups. The source had already
+been examined for other purposes. This exercise had no external blinding.
+
+We resolved initial forecast ties within $10^{-7}$ by compound identifier.
+A group could be skipped or receive any subset of at least two products
+containing the initial choice. We spent exactly 12 attempts. The forecast
+scale was 0.4 with correlation $0.75$ times Tanimoto similarity. The designs
+optimized integrated expected gain using the historical Gaussian integration
+rule or minimized the directed forest cost, enumerating all eligible sets.
+For the latter we included the leader alone as a root in skipped groups.
+
+\paragraph{Incomplete reporting.}
+Only 15 of 20 products had numerical log permeability. Four entries
+lacked both readings, and morti11 had linear value zero with no log entry.
+We did not impute a value or infer a detection threshold. Only the three
+complete triples supported absolute regret. Initial mean regret there was
+.38333, .00000 and .09667 log units at radii two, four and six. Uniform
+initial mass at radius two gave .59556. The zero at radius four rests on
+just three choices.
+
+After discovering the missing values we added a six-group analysis of
+\emph{gain} under fixed reporting. Count every scheduled purchase, restrict
+transfers to the reported subset and retain all other probabilities. For
+a distribution change $d=q-p$, the difference in regret is
+\[
+ R(p)-R(q)=d^\top y
+   =\sum_{i\colon y_i\ \mathrm{reported}}d_i y_i .
+\]
+The unknown best value cancels and all coefficients of missing outcomes
+are zero. This identity holds for any finite completion. The analysis
+does not presume that absent literature entries are failed assays.
+\clearpage
+\subsection{Allocation comparisons and exact ties}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Radius & Integrated & Forest & Whole & Pair & Lottery & All 20\\
+\midrule
+2 & .25167 & .25167 & .20333 & .19167 & .14381 & .25167\\
+4 & .06000 & .06000 & .06000 & .06000 & .03429 & .06000\\
+6 & .00000 & .04833 & .04833 & .00000 & .02762 & .04833\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Entries are average gains over six groups, with higher values preferred.
+Whole and pair maximize integrated gain subject to the indicated restriction.
+The last column grants every reported value. Compare methods within a row
+because their starting recommendations vary by radius. At radius six,
+the forest changed one choice, replacing 1E7 with 2B8. The gain of .29
+log units in that group accounts for the entire advantage over integrated
+allocation. Re-evaluating the fixed choices at the endpoints of the reported
+plus-or-minus ranges gave a six-group difference of .02833 to .06833.
+This is a sensitivity analysis. The whole-group rule made the same purchases.
+
+\paragraph{Why ties survive exact integration.}
+For three exchangeable scores with finite first moments and central symmetry,
+the expected gain from measuring all three with a fixed leader is one half
+the expected range. The sum of the three absolute pair differences equals
+twice the range. Each expected absolute difference is twice the expected
+gain from a pair containing the leader. Thus the triple has exactly $3/2$
+times the gain of a pair. At a common scale, two complete triples and three
+pairs can tie at six purchases.
+
+We therefore rechecked radius two after scoring. The common Gaussian
+component cancels, leaving independent residuals of standard deviation .2.
+For $m$ purchases including the leader the expected gain is
+$.2\int_0^\infty[1-\Phi(x)^m-\Phi(-x)^m]\,dx$. For the forest all directed
+edge costs tie. Among 141 feasible vectors of counts, 76 optimized integrated
+gain and 75 optimized forest cost at tolerance $10^{-10}$. Averaging uniformly
+over tied leaders and companions within each vector, the respective observed
+gain ranges were .10306--.31778 and .08811--.31778. A specific numerical
+tie resolution can obscure this variation.
+
+\paragraph{A sharp pooled guarantee.}
+With probability $3/7$, complete four uniformly sampled triples. Otherwise
+complete the quintuple and two uniformly sampled triples, spending the last
+read on an unopened triple. Each group is complete with probability $4/7$,
+and an isolated read has zero protected gain. This retains $4/7$ of every
+group's full gain in expectation even with a fixed unknown reporting mask.
+For sharpness take all products reportable and one known leader per group.
+With $m$ purchases from $k$ candidates, the average joint coverage of leader
+and challenger is at most $(m-1)_+/(k-1)$. Weight the five triples by one
+each and the quintuple by two. This sum never exceeds four across the
+4,855 affordable count vectors, giving the matching upper bound of $4/7$.

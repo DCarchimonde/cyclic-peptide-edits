@@ -1,4 +1,6 @@
-# Replaying the nine analyses
+# Replaying the original nine analyses
+
+See [the extension](advance/README.md) for Sections S16–S24, the unified check and the additional numerical replays.
 
 ## Offline check
 
@@ -87,6 +89,7 @@ With a standard TeX Live installation, start in B_PAMPA. Figures require no netw
 
 ~~~sh
 python -B synthesis/paper/figures.py
+python -B synthesis/paper/advance_figures.py
 cd synthesis/paper
 for name in Manuscript Supplement; do
   pdflatex -halt-on-error "$name.tex"

@@ -1,0 +1,21 @@
+{
+  "distinct": 11836,
+  "n_legacy": 3105,
+  "pairs": {
+    "logp_ri": 438,
+    "logp_syr": 1702,
+    "logp_tb": 635,
+    "logp_tm": 504,
+    "ri_syr": 392,
+    "site_logp": 1145,
+    "site_ri": 83,
+    "site_syr": 457,
+    "site_tb": 176,
+    "site_tm": 158,
+    "tb_ri": 1030,
+    "tb_syr": 587,
+    "tb_tm": 673,
+    "tm_ri": 457,
+    "tm_syr": 485
+  }
+}

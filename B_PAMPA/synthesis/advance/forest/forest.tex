@@ -1,0 +1,134 @@
+\section{One adverse distribution for every measured subset}
+\label{sec:forest}
+Let $M$ be a finite set of $n\ge2$ products. Let $X$ range over real score
+vectors whose joint law belongs to
+\[
+ {\cal P}(b)=\{P:\mathbb E_P[(X_j-X_i)_+]\le b_{ij},\ i\ne j\},
+ \qquad 0\le b_{ij}<\infty .
+\]
+No bounds on levels, fixed means or independence assumptions are imposed.
+For a nonempty set $S$ use the highest measured score and let
+$R(S,X)=\max_M X-\max_S X$. A skipped group uses a fixed default with
+$S$ equal to that singleton for scoring. The default's value is not
+revealed on a skip.
+
+\paragraph{Simultaneous representation.}
+There exists a laminar family of nonempty proper subsets $H$ of $M$ and
+weights $w_H>0$ such that, for every nonempty $S$,
+\[
+ \sup_{P\in{\cal P}(b)}\mathbb E_P R(S,X)
+ =\sum_{H:H\cap S=\varnothing}w_H
+ =\min_{T\ {\rm rooted\ in}\ S}\sum_{(i,j)\in T}b_{ij}.
+\]
+Here $T$ is a directed spanning forest with arcs pointing away from roots
+$S$. A single law attains all of these suprema. Laminar means two members
+are either disjoint or one contains the other.
+
+\paragraph{Motivation and antecedents.}
+From a root to any winner, the sum of positive score increments along
+a path bounds its advantage. Thus every forest gives an upper bound.
+For a single $S$, contract the roots and apply
+\doi{10.1007/BF01580218}{Fulkerson's directed cut packing theorem}.
+The ascent below uses the classical tight-component construction
+(see also \href{https://www.keisu.t.u-tokyo.ac.jp/data/2017/METR17-07.pdf}{Hayashi and Iwata, Section 2}).
+We keep all possible roots until the end. This gives a decision
+interpretation and one adverse law shared across candidate sets.
+
+\paragraph{Step 1. Construct the cuts.}
+Start with residual arc lengths $b_{ij}$. Call zero-length arcs tight.
+While their graph is not strongly connected, take a source strongly
+connected component $H$. Every arc entering $H$ has positive residual
+length. Subtract the smallest such length from all of them, recording
+this amount as $w_H$. Each step adds a tight arc and preserves all
+previous tight arcs. The components can only merge, so the recorded
+family is laminar. The process stops after at most $n(n-1)$ steps.
+For every arc the sum of weights of cuts it enters is at most its
+length, with equality on final tight arcs.
+\clearpage
+\subsection{Attainment and measurement decisions}
+\paragraph{Step 2. One law gives every lower bound.}
+Write $W=\sum_Hw_H$. For $W>0$ draw $H$ with probability $w_H/W$
+and put $X_j=W{\bf1}\{j\in H\}$. The expected positive difference
+on an arc is the sum of the weights of the cuts it enters. This law
+therefore satisfies every ceiling. Regret equals $W$ exactly when
+the selected set misses $H$, giving the claimed lower bound. At $W=0$
+take a constant table.
+
+\paragraph{Step 3. Match each lower bound by a forest.}
+Include $M$ and all singleton leaves in the inclusion tree of the cuts.
+Every internal node induces a strongly connected graph of final tight
+arcs. Fix $S$ only now. Recursively process a node hit by $S$ with no
+incoming arc, or a missed node with one entering tight arc inherited
+from its parent. Contract its children. In the hit case, seed all children
+hit by $S$. In the missed case, seed the child containing the head of
+the inherited arc. Reach all other children by a directed search on the
+strongly connected quotient, adding exactly one tight arc to each newly
+reached child. Recurse, passing each entry down to the appropriate child.
+At the leaves this is a forest rooted exactly at $S$. There is one entry
+into each missed cut and none into any hit cut. Summing the tight arc
+lengths gives precisely the sum of the missed weights.
+
+\paragraph{Optimal lists.}
+With a mandatory leader, discard all cuts containing it. A challenger
+covers the remaining cuts containing that leaf. For each node define the
+sequence of best marginal gains for hitting its subtree with successive
+leaves. At a leaf the sequence has one element. At an internal node merge
+the children's nonincreasing sequences in descending order, adding the
+node's own weight to the first entry only. Every prefix is attainable
+because within a child the earlier marginal gains can always precede its
+later ones. No alternative split across children can improve a prefix sum.
+Induction proves that repeatedly taking a leaf with largest uncovered
+weight gives nested optimal sets at every cardinality. Arbitrary choices
+among equal largest gains preserve the values. For $G$ disjoint groups
+at a shared integer budget $B$, a multiple-choice knapsack selects one
+entry per group. A skip costs zero. Opening costs include the leader.
+For sizes $n_g$ the combination step takes $O(B\sum_g n_g)$ operations.
+The certificate calculations use integer ceilings of the proposed
+moments in units of $10^{-9}$.
+
+\clearpage
+\subsection{Why the next purchase need not depend on a reading}
+\paragraph{Theorem.}
+Suppose groups are disjoint, group weights are fixed and nonnegative,
+and each has its own moment ceilings as above. The joint ambiguity set
+imposes only these within-group inequalities. A policy can buy individual
+readings sequentially using private randomness, subject to deterministic
+constraints on its final schedule on every path. Each group recommends
+its best measured product or uses its predetermined default on a skip.
+Under unrestricted levels the minimum worst expected weighted regret
+over adaptive policies equals the minimum weighted sum of the group
+forest costs over feasible deterministic schedules.
+
+\paragraph{Proof.}
+Take all cuts in the separate groups and form a single mixture, now
+using $W$ equal to the sum of weights over all groups. Each draw activates
+one cut in one group and sets every other score to zero. No group weight
+enters the mixing probabilities. The within-group moment constraints
+still hold. Fix the private randomness of a policy and follow the path
+it takes when every observed value is zero. For a draw of $H$, the
+policy cannot leave that path before buying a member of $H$. If its
+effective set on the zero path misses $H$, it suffers the full gap $W$
+in that group. If it buys a member, the high score is retained. A
+skipped group receives its default value. Thus the mixture's expected
+loss for the fixed seed equals the weighted sum of missed cut weights
+on that feasible zero path. Averaging over seeds cannot beat the best
+deterministic schedule. The pathwise forest inequality for a fixed
+schedule supplies the matching upper bound.
+
+\paragraph{Where the argument fails.}
+If all values must lie in $[0,1]$, a leader and two challengers with
+$b_{ij}=1$ illustrate the difference. With one challenger slot, a
+deterministic choice risks one. A uniform challenger risks exactly
+one half, as at most one omitted challenger can beat both measured
+products. The two possible single-winner tables prove optimality.
+A bounded range can rule out the large common amplitude $W$. The
+simultaneous law also need not satisfy fixed means, cross-group
+dependence restrictions or overlapping product identities. Forecasts
+that extrapolate to unread candidates use a different action class.
+
+\paragraph{A sensitivity identity.}
+Replacing every off-diagonal ceiling by $b_{ij}+d$, $d\ge0$, adds
+$(n-|S|)d$ to the exact risk. Every admissible forest has that many
+arcs. A common shift cannot alter a within-group optimum at fixed
+cardinality. It can change allocation between groups when a skipped
+default is free.

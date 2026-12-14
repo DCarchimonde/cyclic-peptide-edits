@@ -1,0 +1,59 @@
+{
+  "author_lists": 25,
+  "author_matches": [
+    "2015_Bockus_2",
+    "2020_Hosono",
+    "2020_Townsend",
+    "2021_Kelly"
+  ],
+  "checks": {
+    "cycpept": {
+      "matched_strings": 0,
+      "rows": 6941,
+      "unique_strings": 6889,
+      "unreadable": 0
+    },
+    "golosov": {
+      "matched_strings": 0,
+      "rows": 27,
+      "unique_strings": 27,
+      "unreadable": 0
+    },
+    "lite": {
+      "matched_strings": 0,
+      "rows": 7298,
+      "unique_strings": 7229,
+      "unreadable": 0
+    },
+    "ly": {
+      "matched_strings": 0,
+      "rows": 20,
+      "unique_strings": 20,
+      "unreadable": 0
+    },
+    "npmmp": {
+      "matched_strings": 0,
+      "rows": 3767,
+      "unique_strings": 3634,
+      "unreadable": 0
+    },
+    "rzepiela": {
+      "matched_strings": 0,
+      "rows": 3600,
+      "unique_strings": 3480,
+      "unreadable": 0
+    },
+    "swe": {
+      "matched_strings": 0,
+      "rows": 3985,
+      "unique_strings": 3816,
+      "unreadable": 0
+    },
+    "thorpe": {
+      "matched_strings": 0,
+      "rows": 6,
+      "unique_strings": 6,
+      "unreadable": 0
+    }
+  }
+}

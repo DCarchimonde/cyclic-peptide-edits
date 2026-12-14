@@ -1,0 +1,103 @@
+\section{Worst repeat regret with hidden first readings}
+\label{sec:advanceprice}
+We retain the purchases of the two equal-price Gaussian policies in
+Section S9. Given only the paid contrasts, can a randomized recommendation
+lower worst repeat regret for \emph{every} completion of the first readings?
+This requires a different optimization from the retrospective perturbation
+of fixed decisions in Section S10.
+
+\subsection{A finite program with an unbounded set of completions}
+In a connected component, enumerate joint choices of one product per group.
+Vector $a_j$ assigns to each product the sum of the weights of groups choosing
+it in assignment $j$. A randomized recommendation has expected weights
+$q\in\operatorname{conv}\{a_j\}$. Let $p$ be the original posterior
+recommendation. Write the first readings as $x+Ez$. Here $x$ contains
+the paid readings relative to a common paid anchor and zeros elsewhere.
+The columns of $E$ select the unread products and $z$ is unrestricted.
+A component shift cancels. Given $z$, the repeat can vary independently
+by $\pm r$ per product. One product has the same value in every group
+that uses it. Define
+\[
+ c_j(q)=(a_j-q)^\top x+r\|a_j-q\|_1,\qquad
+ L(q,z)=\max_j\{c_j(q)+(a_j-q)^\top Ez\}.
+\]
+The expression for $L$ follows by maximizing expected regret over repeat
+values for each joint choice. The adversary knows the distribution of
+recommendations but cannot observe its random draw.
+
+\paragraph{Proposition.}
+The smallest worst excess $\sup_z\{L(q,z)-L(p,z)\}$ over recommendations is
+\[
+ \min_{\substack{q\in\operatorname{conv}\{a_j\}\\E^\top q=E^\top p}}
+       \max_j [c_j(q)-h_j],\quad
+ h_j=\max_{\substack{\lambda\geq0,\ \sum_k\lambda_k=1\\
+            \sum_k\lambda_k E^\top a_k=E^\top a_j}}
+              \sum_k\lambda_k c_k(p).
+\]
+Both stages are linear programs after expanding the absolute values.
+The optimum is nonpositive since $q=p$ is feasible.
+
+\paragraph{Proof.}
+For large $z$ the difference equals $(p-q)^\top Ez$ plus a bounded term.
+Finiteness therefore requires matching total unread exposure product by
+product. Under this equality, fix challenger $j$ and subtract the largest
+baseline term. Taking the supremum in $z$ gives $c_j(q)$ minus
+$\inf_z\max_k\{c_k(p)+(a_k-a_j)^\top Ez\}$. The latter epigraph problem
+is feasible and bounded below by $c_j(p)$. Its linear dual gives $h_j$.
+The finite maximum over $j$ commutes with the supremum. Component
+uncertainties are independent, so the excesses add. A new decision may
+have higher regret for an individual repeat despite a lower worst case.
+
+\clearpage
+\subsection{Allocation, decision and the price of protection}
+With no unread products the program reduces to minimizing the worst
+repeat regret. For two fully observed products separated by $d\ge0$ and
+$r>0$, the higher one receives probability $\min(1,1/2+d/(4r))$.
+An incomplete component can also improve. Take equally weighted groups
+$AB$ and $BC$, buy only $A,B$ and observe a tie. Starting from choices
+$A,C$, randomizing equally between $A,B$ while retaining $C$ lowers
+worst repeat regret by at least $r/2$ for every first value of $C$.
+When $C$ dominates, the two-way tie shows the bound is sharp.
+
+We retained the eight team-specific caps and two policies from Section S10.
+Separately, we pooled the budget across teams, allowing zero reads in a
+team and up to 17 in the largest. We kept their inference models separate.
+For each local cost we enumerated panels minimizing weighted average target
+contrast variance. We then combined the profiles by integer optimization
+under each total cap from zero to 42. An independent calculation verified
+2,057 local panels and all 32,640 combinations of feasible local costs.
+These are exploratory analyses of known data.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Separate caps} & \multicolumn{2}{c}{Pooled, first} &
+ \multicolumn{2}{c}{Pooled, sustained}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+$r$ & Original & Hedge & Original & Hedge & Original & Hedge\\
+\midrule
+.000 &16&16&13&13&13&13\\
+.010 &26&26&17&17&20&20\\
+.040 &26&26&23&23&23&23\\
+.045 &34&31&32&23&36&23\\
+.050 &39&34&39&36&39&36\\
+.055 &--&41&--&41&--&41\\
+.060 &--&--&--&--&--&--\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each entry is the smallest tested count meeting the retrospective 0.02
+worst seven-team mean target. A dash indicates no qualifying plan.
+Sustained requires every higher pooled budget to qualify too. Panels at
+different budgets need not be nested. At zero radius, the 13-product plan
+gave mean 0.01519 and worst seven-team mean 0.01737. It skipped Lee and
+Thorpe. One team's regret reached 0.05722.
+
+At $r=.05$ the 34-product KG plan's worst seven-team mean fell from
+0.02357 to 0.01977. Its nominal eight-team mean rose from 0.00500 to
+0.00702. The 16-product V plan still failed at $r=.01$. Under separate
+caps all changes occurred within fully observed components. The pooled
+replays changed an incomplete component only in Barlow at $r=.075$, the
+same configuration at four budgets. These counts compare fixed policy
+families. Neither an absolute least cost nor the actual repeat radius is
+identified.

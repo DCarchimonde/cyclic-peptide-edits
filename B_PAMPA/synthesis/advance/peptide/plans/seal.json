@@ -1,0 +1,37 @@
+{
+  "2": {
+    "unique_bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "plan": "6f6a3d37dda949cf99dae3f50e88fe2a1df28bf101fe07bb0ec4ccfc882fe9e0"
+  },
+  "4": {
+    "unique_bits": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      5
+    ],
+    "plan": "d3882db199f943711bb35fe2af6f664ce2b58f2bcb041880ba2bdf8bee320cf6"
+  },
+  "6": {
+    "unique_bits": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      5
+    ],
+    "plan": "0bf239976383575163ac78a4f1568eb8e56cc092a3f9854f0963dc32f3a0e72f"
+  },
+  "code": "7f1e769d853aa5e507d7f8ee4025f28bdf81c1410ecfe34b70070e45bf0f5771",
+  "order_rule": "c1fd557ccbba21181f93254f2777dd732a82457b662b4ebea5531d9dc6377f0d"
+}

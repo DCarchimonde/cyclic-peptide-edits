@@ -6,28 +6,31 @@
 \hypersetup{pdftitle={When do incomplete molecular screens improve candidate selection?}}
 \begin{document}
 \pdfbookmark[1]{Abstract and introduction}{pageitem0}
-\headtitle{When do incomplete molecular screens improve candidate selection?}
+\headtitle{When do incomplete molecular screens\\improve candidate selection?}
 {\sffamily\large\color{sea}Cyclic peptide permeability and the allocation of limited measurements\par}
 \medskip
 \section*{Abstract}
-A laboratory can spend a fixed budget on a few complete sets of molecular variants
-or spread its measurements across many sets. To distinguish the value of a purchase
-from the value of using its result, we compare decisions on identical measurement
-lists before comparing alternative lists. We derive an update that protects an
-initial ranking whenever the true values lie in stated intervals. With a single
-leader and $m$ of $k$ products measured, the sharp static guarantee retains
-$(m-1)/(k-1)$ of the full certified gain in expectation. We characterize a
-different guarantee shared across rankings and show when sequential purchases
-cannot improve it.
-In 21 historical cyclic peptide site choices, using incomplete groups reduced mean
-regret from 0.01109 to 0.00976 log units on the same lists. Only three choices
-contributed. In 239 groups of nonpeptidic macrocycles, incomplete groups accounted
-for 63\% of the improvement at 173 measurements. In a separate comparison,
-flexible allocation beat complete-group allocation on three exploratory
-physical-property tasks and on one of three subsequent retention-time datasets.
-These results isolate what incomplete measurements contribute and show how
-the value of collecting it depends on the candidate set, initial ranking and
-measurement reliability.
+A laboratory can measure a few complete groups of molecular variants
+or spread its budget across many groups. We compare recommendations
+on identical measurement lists before comparing the lists themselves.
+An interval rule protects an initial choice whenever the true scores lie
+in the stated intervals. With one leader and $m$ of $k$ products measured,
+the sharp static guarantee retains $(m-1)/(k-1)$ of the full certified
+improvement in expectation. In 21 historical cyclic peptide site choices,
+using incomplete results reduced mean regret from 0.01109 to 0.00976 log
+units. Three choices contributed. In 239 groups of nonpeptidic macrocycles,
+incomplete groups supplied 63\% of the improvement at 173 measurements.
+We also derive the exact worst expected regret under bounds on pairwise
+improvements. One adverse distribution attains the bound for every
+measured subset. On six public tasks the resulting design lowered modeled
+risk but raised observed regret relative to integrated expected gain.
+Holding the number of purchases in each group fixed largely removed the
+difference. Across 457 positional choices, a predictor that distinguished
+sites improved two-product selection over uniform pairs for both partitioning
+and solubility. Using partial results supplied 82\% of the gain on a solubility list.
+A structural diversity rule won on partitioning.
+These comparisons separate the value of changing a recommendation from
+the consequences of leaving a group unmeasured.
 
 \section*{Introduction}
 A chemist deciding where to methylate a cyclic peptide may have material for
@@ -392,6 +395,7 @@ scaffold-based ranges for flexible minus whole included zero. Two files
 came from one publication. We found no uniform ordering of acquisition rules.
 
 \clearpage
+\input{../advance/results}
 \pdfbookmark[1]{Discussion}{pageitem9}
 \section*{Discussion}
 For a chemist with two available measurements the most useful result may be
@@ -422,13 +426,14 @@ contrast variance. It does not implement the fixed-confidence elimination
 algorithm of Fiez et al. [15]. The numerical comparisons cannot establish
 dominance over all sequential experimental designs.
 
-The integrated objective is related to multipoint expected improvement
-[23]. Here the incumbent can itself be unknown until purchased, and
-the same paid product can improve several recommendations. The uniform
-problem also differs from choosing between two policies under partial
-identification [24]. It asks how well a single acquisition rule can serve
-multiple possible initial rankings. These distinctions specify the scope
-of the results. They do not establish priority for all related formulations.
+Integrated design is related to multipoint expected improvement
+[23], with a potentially unmeasured incumbent. The guarantee across
+rankings and the moment result each use a different adversary from a
+two-policy problem with partial identification [24]. The moment result
+also explains a practical failure. A plan can be optimal for the postulated
+uncertainty and still concentrate purchases in the wrong groups. A simple
+check for tied forecasts would have exposed an arbitrary starting choice
+in every positional group.
 
 \subsection*{What would change a laboratory decision?}
 When targets were available at the same price as references, even the
@@ -538,14 +543,14 @@ records document the analysis sequence. The public values were available
 to the investigators. There was no prospective blind trial.
 
 \paragraph{Data and code.}
-The \href{https://github.com/DCarchimonde/cyclic-peptide-edits/tree/b-integrated-20261214/B_PAMPA/synthesis}{analysis directory}
+The \href{https://github.com/DCarchimonde/cyclic-peptide-edits/tree/b-moment-design-20261214/B_PAMPA/synthesis}{analysis directory}
 contains the code, result tables, checks and source manifests. The
 \href{https://github.com/DCarchimonde/cyclic-peptide-edits/tree/4b9458f7fbee015755ee25e45d48003724e9776c/B_PAMPA}{pinned input archive}
 contains the historical panels. Original data remain subject to source terms.
 \clearpage
 \pdfbookmark[1]{References}{pageitem12}
 \section*{References}
-\begingroup\small\setlength{\parskip}{3pt}\linespread{1.01}\selectfont
+\begingroup\setlength{\parskip}{2.3pt}\linespread{1.0}\fontsize{9.3pt}{11.4pt}\selectfont
 \newcommand{\refitem}[3]{\par\hangindent=2.6em\noindent\makebox[2.6em][l]{[#1]}#2\enspace #3\par}
 \refitem{1}{Chen M et al. Site-conditioned edit chemistry for cyclic peptide permeability modeling. \textit{J Cheminform} (2026).}{\doi{10.1186/s13321-026-01315-1}{10.1186/s13321-026-01315-1}}
 \refitem{2}{Townsend CE et al. The passive permeability landscape around geometrically diverse hexa- and heptapeptide macrocycles. \textit{ChemRxiv} (2020).}{\doi{10.26434/chemrxiv.13335941.v1}{10.26434/chemrxiv.13335941.v1}}
@@ -571,5 +576,9 @@ contains the historical panels. Original data remain subject to source terms.
 \refitem{22}{Domingo-Almenara X et al. The METLIN small molecule dataset for machine learning-based retention time prediction. \textit{Nat Commun} (2019).}{\doi{10.1038/s41467-019-13680-7}{10.1038/s41467-019-13680-7}}
 \refitem{23}{Marmin S, Chevalier C and Ginsbourger D. Differentiating the multipoint expected improvement for optimal batch design (2015).}{\href{https://arxiv.org/abs/1503.05509}{arXiv 1503.05509}}
 \refitem{24}{Yata K. Optimal decision rules under partial identification (2025 revision).}{\href{https://arxiv.org/abs/2111.04926}{arXiv 2111.04926}}
+\refitem{25}{Fulkerson DR. Packing rooted directed cuts in a weighted directed graph. \textit{Math Program} 6, 1--13 (1974).}{\doi{10.1007/BF01580218}{10.1007/BF01580218}}
+\refitem{26}{Cirino T et al. SangsterLogP -- the largest publicly available dataset of logP values. \textit{Sci Data} (2026).}{\doi{10.1038/s41597-026-07357-2}{10.1038/s41597-026-07357-2}}
+\refitem{27}{Sorkun MC, Khetan A and Er S. AqSolDB, a curated reference set of aqueous solubility and 2D descriptors for a diverse set of compounds. \textit{Sci Data} 6, 143 (2019).}{\doi{10.1038/s41597-019-0151-1}{10.1038/s41597-019-0151-1}}
+\refitem{28}{Taechalertpaisarn J et al. Exploring passive permeability profiles of cyclic heptapeptide chemical space uncovers bioactivity of mortiamide scaffold driven by colloidal aggregation. \textit{ChemBioChem} 27, e70329 (2026).}{\doi{10.1002/cbic.70329}{Table S2}}
 \endgroup
 \end{document}

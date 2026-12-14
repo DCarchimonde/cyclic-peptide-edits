@@ -1,0 +1,130 @@
+{
+  "normalized_cas_counts": {
+    "Critical Properties/IUPACOrganicCriticalProps.tsv": 810,
+    "Environment/Syrres logP data.csv.gz": 11569,
+    "Misc/CRC Handbook Organic RI.csv": 4490,
+    "Misc/Physical Constants of Organic Compounds.csv": 10867,
+    "Misc/webbook_constants.tsv": 13779,
+    "Phase Change/CRC Handbook Heat of Fusion.tsv": 1112,
+    "Phase Change/CRC Handbook Heat of Vaporization.tsv": 926
+  },
+  "site": {
+    "ambiguous_menu_zero_based": [
+      89,
+      97,
+      104,
+      135,
+      138,
+      155,
+      156,
+      157,
+      207,
+      288,
+      301,
+      304
+    ],
+    "assignment_by_substituent": {
+      "Br": 31,
+      "C": 96,
+      "Cl": 148,
+      "F": 34,
+      "N": 21,
+      "O": 48
+    },
+    "eligible": 688,
+    "exactly_tied_prediction_menus": 378,
+    "first_two_by_hash_equal_pair": 190,
+    "identical_float32_descriptor_menus": 378,
+    "largest_prediction_spread": 0.0,
+    "menus": 378,
+    "menus_regenerated": 378,
+    "origins_per_menu": {
+      "1": 366,
+      "2": 12
+    },
+    "parents_under_recorded_assignment": 256,
+    "products_regenerated": 1270
+  },
+  "tasks": {
+    "fusion": {
+      "calibration_formulas": 37,
+      "menus": 37,
+      "shared_between_splits": 0,
+      "test_formulas": 37,
+      "test_keys": 142,
+      "train_formulas": 217
+    },
+    "logp": {
+      "calibration_formulas": 2073,
+      "menus": 1995,
+      "shared_between_splits": 0,
+      "test_formulas": 1995,
+      "test_keys": 9801,
+      "train_formulas": 9133
+    },
+    "pc": {
+      "calibration_formulas": 34,
+      "menus": 42,
+      "shared_between_splits": 0,
+      "test_formulas": 42,
+      "test_keys": 203,
+      "train_formulas": 215
+    },
+    "ri": {
+      "calibration_formulas": 207,
+      "menus": 268,
+      "shared_between_splits": 0,
+      "test_formulas": 268,
+      "test_keys": 1568,
+      "train_formulas": 794
+    },
+    "site": {
+      "calibration_formulas": 2073,
+      "menus": 378,
+      "shared_between_splits": 0,
+      "test_formulas": 312,
+      "test_keys": 1270,
+      "train_formulas": 9133
+    },
+    "syr": {
+      "calibration_formulas": 326,
+      "menus": 393,
+      "shared_between_splits": 0,
+      "test_formulas": 393,
+      "test_keys": 1982,
+      "train_formulas": 1822
+    },
+    "tb": {
+      "calibration_formulas": 269,
+      "menus": 294,
+      "shared_between_splits": 0,
+      "test_formulas": 294,
+      "test_keys": 1756,
+      "train_formulas": 1046
+    },
+    "tc": {
+      "calibration_formulas": 42,
+      "menus": 70,
+      "shared_between_splits": 0,
+      "test_formulas": 70,
+      "test_keys": 344,
+      "train_formulas": 240
+    },
+    "tm": {
+      "calibration_formulas": 476,
+      "menus": 200,
+      "shared_between_splits": 0,
+      "test_formulas": 200,
+      "test_keys": 1015,
+      "train_formulas": 2352
+    },
+    "vap": {
+      "calibration_formulas": 35,
+      "menus": 47,
+      "shared_between_splits": 0,
+      "test_formulas": 47,
+      "test_keys": 224,
+      "train_formulas": 146
+    }
+  }
+}

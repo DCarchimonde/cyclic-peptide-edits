@@ -1,0 +1,156 @@
+\pdfbookmark[1]{A shared worst-case distribution}{forest}
+\subsection*{Which groups will be left without a measurement?}
+Two observations motivated a further test of the allocation rule. In the
+NIH and MCE data, one partially measured group in each file accounted for
+the entire reversal against complete groups. Holding the lists fixed but
+omitting that group would change the respective differences in mean
+regret from $+.01356$ and $+.02530$ to $-.00969$ and $-.02083$.
+We retained both cases. We asked how an allocation would change if its
+designer trusted only upper limits on expected pairwise improvements.
+
+\paragraph{A single adverse distribution.}
+For a group of products $M$ with scores $X$, suppose
+$\mathbb E[(X_j-X_i)_+]\le b_{ij}$ for each ordered pair. We make no
+further distributional assumptions. A nonempty measured set $S$ supplies
+the highest measured value. For a skipped group let $S$ consist of its
+predetermined starting choice. With identical readings for choice and
+evaluation, the exact worst expected regret is
+\[
+ \sup_P \mathbb E_P [\max_M X-\max_S X]
+  =\min_{T\,\mathrm{rooted\ in}\, S}\sum_{(i,j)\in T} b_{ij}.
+\]
+A directed forest $T$ connects each unmeasured product to a root by a
+path pointing away from that root. Adding the positive score differences
+along the path bounds the advantage of an omitted winner.
+
+The converse is useful for design. Applying the directed cut construction
+of \doi{10.1007/BF01580218}{Fulkerson}~[25] before fixing the roots yields
+weighted sets that are nested or disjoint. The optimal forest costs
+exactly the weight of sets missed by $S$. Draw one set in proportion to
+its weight, give every member a score equal to the total weight and set
+other scores to zero. This one distribution attains the worst risk
+simultaneously for every $S$ (Section S16).
+
+\paragraph{Consequences for a shared budget.}
+The sets give an optimal nested order of challengers. An integer
+optimization then assigns the number of readings to each group. For
+disjoint groups and unrestricted scores, one draw across all groups
+again suffices. A sequential rule sees zeros until it hits the drawn set.
+Its worst expected regret cannot improve on the best feasible fixed list,
+even with private randomization. This result requires a hard budget on
+every path and selection from measured products in each opened group.
+Bounded scores can reverse the conclusion. We checked the formula by
+independent enumeration of 60,720 root sets and 952 linear programs.
+\clearpage
+\pdfbookmark[1]{Testing the allocation rule}{riskreplay}
+\subsection*{Lower modeled risk coincided with higher observed regret}
+We fixed a comparison on 3,528 groups across six tasks, using exactly two
+reads per group on average. The primary task comprised 378 positional
+choices reconstructed from \doi{10.1038/s41597-026-07357-2}{SangsterLogP}~[26].
+Each choice had a common parent, one substituent and several aromatic
+attachment sites. We preferred lower log $P$. The remaining tasks used
+equal formulas. Products recur across tasks (Section S17).
+
+Both designs used the same Gaussian forecasts. Integrated design maximized
+expected gain over its candidate lists. Forest design minimized worst
+expected regret under the pairwise moments implied by those forecasts.
+The implied ceilings have no independent empirical certification.
+
+\fig{forest}{6}{From modeled risk to observed regret. \textbf{a} Percentage
+changes from integrated to forest design. For boiling and melting, decisions
+used CRC values and evaluation used WebBook values. The model risk concerns a
+single table. \textbf{b} The blue points change the order of candidates
+within each group while keeping the integrated purchase counts.}
+
+All six observed differences favored integrated allocation. Four linked
+scaffold ranges excluded zero. For the positional task the forest rule
+left 169 groups unopened. These groups accounted for all its remaining
+regret of .08653. Integrated design skipped 84 groups and achieved .06534.
+Using the forest order with the integrated counts gave .06468. This
+exchange reduced the discrepancy on every task. On the positional task,
+assigning two measurements to every group with the original pair rule
+did better still (.05257).
+
+We also estimated the forecast scale from differences in held-out
+two-product formulas. On four further properties covering 196 groups,
+this reduced forest regret in three and left one unchanged. It still lost
+to the recalibrated integrated rule in all four (Section S18). The
+decision to leave a group unmeasured merits a separate test from the
+choice of a challenger.
+\clearpage
+\pdfbookmark[1]{Positional information}{position}
+\subsection*{Did the predictor distinguish the proposed modifications?}
+The original descriptors gave identical scores within all 378 positional
+groups. A connectivity hash had effectively nominated every leader.
+Relative fingerprint similarity still informed the choice of partners.
+We replaced the predictor with ridge regression on radius-three Morgan
+counts and repeated the comparison for aqueous solubility using
+\doi{10.1038/s41597-019-0151-1}{AqSolDB}~[27]. We excluded 1,196 records
+overlapping the earlier Delaney input. The 79 new groups included 172 of
+291 products shared with the log $P$ comparison. We fitted each property
+separately on singleton formulas. All 457 groups now had a unique
+predicted leader (Section S23).
+
+\fig{positions}{7}{Two tests of positional information.
+\textbf{a} Uniform pairs, the two highest ridge predictions, and a uniform
+first choice followed by a least similar partner. Ties for least similarity
+were averaged. \textbf{b} Three published cyclic heptapeptides whose chiral
+radius-two fingerprints coincide. The three varying residues have the
+L configuration. The last column gives reported log permeability.}
+
+Before any purchase, choosing the ridge leader reduced mean regret relative
+to uniform choice from .20335 to .15183 for log $P$ and from .38193 to
+.32953 for solubility. Buying the two highest predictions lowered regret
+relative to uniform pairs by 21.6\% and 31.3\%. The diversity rule beat
+ridge for log $P$ (.04851 versus .06399) and lost for solubility (.14230
+versus .10963). The latter ridge advantage over uniform pairs depended
+on the resampling unit for exclusion of zero.
+
+A related collision arose among 20 cyclic heptapeptides in six residue
+permutation groups from \doi{10.1002/cbic.70329}{Taechalertpaisarn et al.}~[28]
+Radius two collapsed every group even before folding. Radii four and six
+distinguished the products. Only 15 log values and three complete triples
+were available. At radius six one switch explained the entire forest
+advantage over integrated design. Whole groups gave the same gain
+(Section S22). Permutations test a different chemical change from moving
+an N-methyl group.
+\clearpage
+\input{../advance/positions/main}
+\pdfbookmark[1]{Protecting decisions and groups}{guard}
+\subsection*{Two ways to protect a decision at fixed spending}
+A chemist might want a recommendation resistant to a future reading,
+or a plan that gives every group a chance to benefit. These objectives
+lead to different uses of randomization.
+
+\paragraph{Protecting a recommendation.}
+We held each historical purchase list fixed and allowed a randomized
+choice. For every possible completion of the unread first values, we
+compared the worst repeat regret of the new choice with that of the
+original choice. With unrestricted unread values, a finite upper bound
+on this difference requires preserving the total probability weight on
+each unread product. Two linear programs then minimize the largest
+difference (Section S21).
+
+\fig{guard}{8}{The cost of protection. \textbf{a} KG plans under the
+eight separate team caps, allowing each evaluation reading to move by
+.05 log units. The horizontal line marks .02. \textbf{b} Optimized
+lotteries relative to a simple mixture with the same quarter guarantee.
+Negative changes favor optimization.}
+
+On the 34-product KG list, the worst seven-team mean fell from .02357 to
+.01977. Nominal eight-team regret rose from .00500 to .00702. Among the
+16 V and KG plans the first qualifying count at this radius fell from
+39 to 34. Under the separate caps all changes occurred in fully observed
+components. This comparison uses a hypothetical radius.
+
+\paragraph{Protecting every group.}
+For disjoint groups with known leaders we solved the game of maximizing
+the smallest expected fraction of full certified improvement (Section S19).
+We then required a quarter of that improvement for each group and optimized
+forecast gain. Every realized list respected the budget. Mean regret was
+lower than for a mixture with the same guarantee in five of six archives,
+but lower than for unrestricted flexible allocation in only two.
+The guarantee uses the same readings throughout. For the separate problem
+of protection across rankings, we also resolved the sequential comparison
+in all 845 development components with separate local caps (Section S20).
+\clearpage

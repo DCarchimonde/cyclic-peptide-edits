@@ -1,0 +1,115 @@
+\section{A common budget with one initial choice per group}
+\label{sec:guard}
+Consider $G$ disjoint groups of sizes $k_g\ge2$, each with one nominated
+leader. The assignment may use a fixed tie breaker. Every product costs one
+unit, $N=\sum_g k_g$ and a realized panel can use at most $B\le N$ products.
+Assume unrestricted real readings with finite specified half-widths. What
+fraction of each group's full certified improvement can be guaranteed in
+expectation over private randomization, simultaneously for every group and
+table? The initial probabilities are fixed point masses on the leaders.
+
+\paragraph{An exact allocation game.}
+Let $a_g=k_g-1$ and let $c_g$ be a nonnegative integer at most $a_g$.
+Define $\mathcal C$ by $\sum_g(c_g+\mathbf1_{\{c_g>0\}})\le B$.
+The optimal fraction, even under sequential acquisition, equals
+\[
+ r^*=\max_{\pi\ \mathrm{on}\ \mathcal C}\ \min_g
+ \frac{\mathbb E_\pi c_g}{a_g}.
+\]
+With a sampled count vector, purchase each active leader and $c_g$
+uniformly sampled challengers. A full-group winner different from its leader
+is then jointly purchased with that leader with the displayed probability.
+Unused slots may be filled arbitrarily to reach exactly $B$.
+
+For necessity, apply the rank reduction of Section S8 with the adversary's
+donor fixed to the nominated leader. Only orders placing a challenger above
+the leader require a test. In particular, the same homogeneous-set argument
+applies to the policy with this fixed roster of leaders. Put the groups
+in a fixed block order, leaders lowest in their respective groups, and
+uniformly permute the challengers independently within groups. Conditional
+on any terminal rank history, if $m_g$ challengers were bought, their
+absolute challenger ranks form a uniform $m_g$-subset. Each possible subset
+permits $(a_g-m_g)!$ completions, with the same observed history and action
+probabilities. Thus the required pair is covered with conditional probability
+$m_g/a_g$ if the leader was measured and zero otherwise. Set $c_g$ to $m_g$
+in the former case and zero otherwise. These counts satisfy the hard
+budget on every path, and their distribution proves the upper bound.
+
+For common size $k$ and $B=qk+s$, $0\le s<k$, this gives
+$[q(k-1)+(s-1)_+]/[G(k-1)]$. Indeed $t$ productive purchases in total,
+including their leaders, require at least $\lceil t/k\rceil$ leaders, and
+$t-\lceil t/k\rceil$ is nondecreasing. Randomly permuting the groups and
+filling them in order attains the bound. For unequal sizes, transitions
+indexed by group, cumulative spend and next count give a flow formulation
+of the count lottery. We checked 312 games against direct subset programs.
+The count argument also allows different prices by group, replacing each
+term in the budget with the leader price times the opening indicator
+plus the common within-group challenger price times $c_g$.
+
+\paragraph{When maximum protection forces complete groups.}
+For any static panel law the sharp fraction is the minimum probability of
+measuring a challenger with its leader. A table with that challenger alone
+improving on its leader proves necessity. Hence every product must have
+inclusion probability at least $r$, so $r^*\le B/N$. Equality forces
+identical marginal and pair probabilities $B/N$. Each group must then be
+purchased in full or skipped, almost surely. A law with these properties
+also suffices. For identical choice and evaluation readings at zero width
+its expected regret is exactly $(1-B/N)$ times the initial regret.
+\clearpage
+\subsection{Using a smaller guarantee to optimize predicted gain}
+We revisited the six archives in Sections S13--S14 after their outcomes
+were known. We kept the original leader, challenger order, model, scramble
+zero and budget $B=2G$. The admissible local actions are to skip a group
+or buy one of its prescribed prefixes of length $2,\ldots,k_g$. The last
+challenger appears only in the full prefix. Thus protection by a fraction
+$\gamma$ is equivalent to buying every group in full with probability at
+least $\gamma$. We chose $\gamma=1/4$ for illustration.
+
+Write $u_g(j)$ for the simulated gain of prefix length $j$, rounded to
+billionths, with $u_g(0)=0$. For any price $\lambda\ge0$, the expected
+total score of a feasible lottery is at most
+\[
+ \gamma\sum_g u_g(k_g)+\lambda(B-\gamma N)
+ +(1-\gamma)\sum_g\max_j\{u_g(j)-\lambda j\}.
+\]
+Reserve probability $\gamma$ on the full prefix within each marginal.
+The remainder has at most $B-\gamma N$ expected budget. Subtracting
+the price times expenditure and bounding the remainder separately within
+each group proves the inequality.
+
+We first sought four equiprobable panels. Reserve one full copy per
+group, then maximize summed utility across three further copies by integer
+knapsack with budget $4B-N$. Permute each group's copies among panels to
+balance the costs. If the bound is missed, try twice as many copies with
+the same reserved fraction. Balancing need not work in general.
+Here four panels sufficed except for MCE, which used eight.
+Every panel spent exactly $B$. A rational price made every unreserved
+prefix a maximizer in the display. This certifies optimality among all
+static lotteries on these prefixes for the rounded model scores.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Archive & $B/N=r^*$ & Flexible & Maximal & Mixture & Optimized & Difference\\
+\midrule
+Melting A to P & $558/1343$ &7.046 &16.208&12.559&14.817&$+2.259$\\
+Solubility & $154/354$ &.05519&.14275&.10551&.10366&$-.00185$\\
+Log $D$ & $238/410$ &.08613&.13463&.10702&.07903&$-.02799$\\
+NIH & $80/134$ &.07750&.05515&.06814&.06535&$-.00279$\\
+MCE & $48/84$ &.05576&.08910&.07034&.05861&$-.01173$\\
+METLIN & $486/953$ &.26289&.36360&.31226&.30904&$-.00322$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Entries after the budget are expected regrets or differences in each
+archive's units. Exact rational laws over whole-group counts by size
+attained $B/N$ in all six archives. The mixture draws this maximal law
+with probability $\gamma/r^*$ and the earlier flexible plan otherwise.
+Optimized minus mixture favored optimization in five archives. Only the
+log~$D$ advantage excluded zero under linked-scaffold resampling
+($[-.04594,-.00918]$). Melting point favored the mixture
+($[1.631,5.520]$ for optimized minus mixture). The optimized rule
+beat unrestricted flexible planning on log~$D$ and NIH only.
+The guarantee concerns certified improvement evaluated on the same
+table. It does not cover cross-tag melting-point regret. These exploratory
+replays involve no new samples.

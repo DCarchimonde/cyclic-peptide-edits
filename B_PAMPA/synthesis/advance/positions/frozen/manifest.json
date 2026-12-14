@@ -1,0 +1,48 @@
+{
+  "aq": {
+    "edits": {
+      "Br": 1,
+      "C": 7,
+      "Cl": 52,
+      "F": 3,
+      "N": 9,
+      "O": 7
+    },
+    "eligible": 236,
+    "hash": "39bdcf6f9173de70b08a0b4895f19bd97f7029e155c7800a440e742e23007b9d",
+    "menus": 79,
+    "new_top_ties": 0,
+    "old_ties": 79,
+    "pairs": 620,
+    "products": 291,
+    "removed": 1196,
+    "rows": 8786,
+    "scale": 1.2434714982609933,
+    "training": 3373,
+    "unique_parents": 68
+  },
+  "code": "74d7e9349075afab50d8d090e81e684c016b0e2ebe97e7c2f4cfbb481c43445b",
+  "protocol": "c6f69081dbd4ba7cb89ade42cb43562ab4c83ab745b87316bcdaa9fef703a400",
+  "site": {
+    "edits": {
+      "Br": 31,
+      "C": 96,
+      "Cl": 148,
+      "F": 34,
+      "N": 21,
+      "O": 48
+    },
+    "eligible": 688,
+    "hash": "88409ad1c1a15a7e170114ed12a8d11321b8aa940f292738406c36431aed55fc",
+    "menus": 378,
+    "new_top_ties": 0,
+    "old_ties": 378,
+    "pairs": 2073,
+    "products": 1270,
+    "removed": 0,
+    "rows": 23512,
+    "scale": 0.7895709592792827,
+    "training": 9133,
+    "unique_parents": 256
+  }
+}

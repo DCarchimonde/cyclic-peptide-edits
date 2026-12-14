@@ -1,0 +1,786 @@
+{
+  "code": "6c053ef1b4ccf8d1e242f3e1676cbffc55e17fce04fb7f53759debb6d80751fc",
+  "groups": [
+    {
+      "forest": [
+        0,
+        1,
+        2
+      ],
+      "formula": [
+        "C47H66F3N7O9"
+      ],
+      "gain": [
+        0,
+        1
+      ],
+      "leader": 0,
+      "mu": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "names": [
+        "1A10",
+        "1C5",
+        "2B5"
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "seq": [
+        [
+          "D-Leu",
+          "L-Ala",
+          "L-Phe(4-CF3)",
+          "L-hPhe",
+          "D-Leu",
+          "L-Val",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Phe(4-CF3)",
+          "L-hPhe",
+          "L-Ala",
+          "D-Leu",
+          "L-Val",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-hPhe",
+          "L-Phe(4-CF3)",
+          "L-Ala",
+          "D-Leu",
+          "L-Val",
+          "L-Glu(OEt)"
+        ]
+      ],
+      "smiles": [
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CCc2ccccc2)NC(=O)[C@H](Cc2ccc(C(F)(F)F)cc2)NC(=O)[C@H](C)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CCc2ccccc2)NC(=O)[C@H](Cc2ccc(C(F)(F)F)cc2)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](Cc2ccc(C(F)(F)F)cc2)NC(=O)[C@H](CCc2ccccc2)NC(=O)[C@@H](CC(C)C)NC1=O"
+      ],
+      "ties": [
+        0,
+        1,
+        2
+      ],
+      "top_two": [
+        0,
+        1
+      ],
+      "whole": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "forest": [
+        0,
+        1,
+        2
+      ],
+      "formula": [
+        "C51H69N7O9"
+      ],
+      "gain": [
+        0,
+        1
+      ],
+      "leader": 0,
+      "mu": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "names": [
+        "1E7",
+        "2B8",
+        "2C8"
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "seq": [
+        [
+          "D-Leu",
+          "L-Abu",
+          "L-hPhe",
+          "L-Ala",
+          "D-Leu",
+          "L-Bip",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-hPhe",
+          "L-Abu",
+          "L-Ala",
+          "D-Leu",
+          "L-Bip",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Ala",
+          "L-Abu",
+          "L-hPhe",
+          "D-Leu",
+          "L-Bip",
+          "L-Glu(OEt)"
+        ]
+      ],
+      "smiles": [
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CCc2ccccc2)NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CC)NC(=O)[C@H](CCc2ccccc2)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CCc2ccccc2)NC(=O)[C@H](CC)NC(=O)[C@H](C)NC(=O)[C@@H](CC(C)C)NC1=O"
+      ],
+      "ties": [
+        0,
+        1,
+        2
+      ],
+      "top_two": [
+        0,
+        1
+      ],
+      "whole": []
+    },
+    {
+      "forest": [
+        0,
+        1,
+        2
+      ],
+      "formula": [
+        "C47H68ClN7O9"
+      ],
+      "gain": [
+        0,
+        1
+      ],
+      "leader": 0,
+      "mu": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "names": [
+        "2A8",
+        "2C6",
+        "2D6"
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "seq": [
+        [
+          "D-Leu",
+          "L-Abu",
+          "L-hPhe",
+          "L-Phe(4-Cl)",
+          "D-Leu",
+          "L-Val",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Abu",
+          "L-Phe(4-Cl)",
+          "L-hPhe",
+          "D-Leu",
+          "L-Val",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-hPhe",
+          "L-Phe(4-Cl)",
+          "L-Abu",
+          "D-Leu",
+          "L-Val",
+          "L-Glu(OEt)"
+        ]
+      ],
+      "smiles": [
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](Cc2ccc(Cl)cc2)NC(=O)[C@H](CCc2ccccc2)NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CCc2ccccc2)NC(=O)[C@H](Cc2ccc(Cl)cc2)NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CC)NC(=O)[C@H](Cc2ccc(Cl)cc2)NC(=O)[C@H](CCc2ccccc2)NC(=O)[C@@H](CC(C)C)NC1=O"
+      ],
+      "ties": [
+        0,
+        1,
+        2
+      ],
+      "top_two": [
+        0,
+        1
+      ],
+      "whole": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "forest": [
+        0,
+        1,
+        2
+      ],
+      "formula": [
+        "C45H61F4N7O9"
+      ],
+      "gain": [
+        0,
+        1,
+        2
+      ],
+      "leader": 0,
+      "mu": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "names": [
+        "morti01",
+        "morti08",
+        "morti09"
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "seq": [
+        [
+          "D-Leu",
+          "L-Phe(3,4-diF)",
+          "L-Phe(3,4-diF)",
+          "L-Ala",
+          "D-Leu",
+          "L-Val",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Phe(3,4-diF)",
+          "L-Ala",
+          "L-Phe(3,4-diF)",
+          "D-Leu",
+          "L-Val",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Ala",
+          "L-Phe(3,4-diF)",
+          "L-Phe(3,4-diF)",
+          "D-Leu",
+          "L-Val",
+          "L-Glu(OEt)"
+        ]
+      ],
+      "smiles": [
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](Cc2ccc(F)c(F)c2)NC(=O)[C@H](Cc2ccc(F)c(F)c2)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](Cc2ccc(F)c(F)c2)NC(=O)[C@H](C)NC(=O)[C@H](Cc2ccc(F)c(F)c2)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](C(C)C)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](Cc2ccc(F)c(F)c2)NC(=O)[C@H](Cc2ccc(F)c(F)c2)NC(=O)[C@H](C)NC(=O)[C@@H](CC(C)C)NC1=O"
+      ],
+      "ties": [
+        0,
+        1,
+        2
+      ],
+      "top_two": [
+        0,
+        1
+      ],
+      "whole": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "forest": [],
+      "formula": [
+        "C49H75F2N7O9"
+      ],
+      "gain": [
+        0,
+        1,
+        2
+      ],
+      "leader": 0,
+      "mu": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "names": [
+        "morti02",
+        "morti13",
+        "morti14"
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "seq": [
+        [
+          "D-Leu",
+          "L-Ala",
+          "L-Phe(3,4-diF)",
+          "L-Cha",
+          "D-Leu",
+          "L-Cha",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Cha",
+          "L-Phe(3,4-diF)",
+          "L-Ala",
+          "D-Leu",
+          "L-Cha",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Phe(3,4-diF)",
+          "L-Ala",
+          "L-Cha",
+          "D-Leu",
+          "L-Cha",
+          "L-Glu(OEt)"
+        ]
+      ],
+      "smiles": [
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@H](Cc2ccc(F)c(F)c2)NC(=O)[C@H](C)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](Cc2ccc(F)c(F)c2)NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@H](C)NC(=O)[C@H](Cc2ccc(F)c(F)c2)NC(=O)[C@@H](CC(C)C)NC1=O"
+      ],
+      "ties": [
+        0,
+        1,
+        2
+      ],
+      "top_two": [
+        0,
+        1
+      ],
+      "whole": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "forest": [],
+      "formula": [
+        "C51H75N7O9"
+      ],
+      "gain": [],
+      "leader": 0,
+      "mu": [
+        0.0,
+        0.0,
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "names": [
+        "morti05",
+        "morti07",
+        "morti10",
+        "morti11",
+        "morti12"
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "seq": [
+        [
+          "D-Leu",
+          "L-Cha",
+          "L-Bip",
+          "L-Abu",
+          "D-Leu",
+          "L-Abu",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Abu",
+          "L-Cha",
+          "L-Abu",
+          "D-Leu",
+          "L-Bip",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Abu",
+          "L-Cha",
+          "L-Bip",
+          "D-Leu",
+          "L-Abu",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Abu",
+          "L-Bip",
+          "L-Cha",
+          "D-Leu",
+          "L-Abu",
+          "L-Glu(OEt)"
+        ],
+        [
+          "D-Leu",
+          "L-Bip",
+          "L-Cha",
+          "L-Abu",
+          "D-Leu",
+          "L-Abu",
+          "L-Glu(OEt)"
+        ]
+      ],
+      "smiles": [
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CC)NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CC)NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC1=O",
+        "CCOC(=O)CC[C@@H]1NC(=O)[C@H](CC)NC(=O)[C@@H](CC(C)C)NC(=O)[C@H](CC)NC(=O)[C@H](CC2CCCCC2)NC(=O)[C@H](Cc2ccc(-c3ccccc3)cc2)NC(=O)[C@@H](CC(C)C)NC1=O"
+      ],
+      "ties": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "top_two": [
+        0,
+        3
+      ],
+      "whole": []
+    }
+  ],
+  "options": [
+    [
+      {
+        "gain": 0.0,
+        "order": [],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          1
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          2
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1692556703,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "tree": 0.0
+      }
+    ],
+    [
+      {
+        "gain": 0.0,
+        "order": [],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          1
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          2
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1692122464,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "tree": 0.0
+      }
+    ],
+    [
+      {
+        "gain": 0.0,
+        "order": [],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          1
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          2
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1692524907,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "tree": 0.0
+      }
+    ],
+    [
+      {
+        "gain": 0.0,
+        "order": [],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          1
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          2
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1692710775,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "tree": 0.0
+      }
+    ],
+    [
+      {
+        "gain": 0.0,
+        "order": [],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          1
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          2
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.1692623996,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "tree": 0.0
+      }
+    ],
+    [
+      {
+        "gain": 0.0,
+        "order": [],
+        "tree": 0.4513516668
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          1
+        ],
+        "tree": 0.3385137501
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          2
+        ],
+        "tree": 0.3385137501
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          3
+        ],
+        "tree": 0.3385137501
+      },
+      {
+        "gain": 0.1128379167,
+        "order": [
+          0,
+          4
+        ],
+        "tree": 0.3385137501
+      },
+      {
+        "gain": 0.1691979609,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1692275428,
+        "order": [
+          0,
+          1,
+          3
+        ],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1691515349,
+        "order": [
+          0,
+          1,
+          4
+        ],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1691727581,
+        "order": [
+          0,
+          2,
+          3
+        ],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1691603958,
+        "order": [
+          0,
+          2,
+          4
+        ],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.1691417038,
+        "order": [
+          0,
+          3,
+          4
+        ],
+        "tree": 0.2256758334
+      },
+      {
+        "gain": 0.2058731759,
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.2057846659,
+        "order": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.205822806,
+        "order": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.2058521149,
+        "order": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "tree": 0.1128379167
+      },
+      {
+        "gain": 0.2325956593,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "tree": 0.0
+      }
+    ]
+  ],
+  "planner": "8e79b93ab2339b2660787f3a2c6476c4c12c21565088f6ce44e0a0a829fcb2bb",
+  "protocol": "e20713b95b8cbbda6ce359e04b65187428e2c11b3a3ead33d32b112c5288d956",
+  "rdkit": "2026.09.3",
+  "source": "c73e32b02e1f2baf65b3b373372fec87d1f92464368b6cc76dbca25443220db2"
+}

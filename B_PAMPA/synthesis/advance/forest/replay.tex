@@ -1,0 +1,113 @@
+\section{Locked comparisons across physical properties}
+\label{sec:forestdata}
+\paragraph{Why change objectives?}
+In the earlier NIH and MCE replays, the flexible plan lost to complete
+groups by .01356 and .02530. Each file had just one group in which it
+lost. Both groups were partly measured. Their individual excess losses
+were .9201 and 1.0864. Dropping that one group in each file, without
+replanning, would change the differences to $-.00969$ and $-.02083$.
+These deletions diagnose concentration only. Forest design on the same
+files gave .06394 and .11626, resolving the NIH gap but worsening MCE.
+It beat the integrated design on two of the six earlier tasks. We retained
+all original results and fixed a subsequent comparison on additional data.
+
+\paragraph{Sources and eligibility.}
+The primary source is the first sheet of
+\doi{10.5281/zenodo.19387552}{SangsterLogP}, described by
+\doi{10.1038/s41597-026-07357-2}{Cirino et al.}
+We retained 23,512 numeric entries from the 23,520-row table, including
+the source's adjustments. We applied Section S13's neutral single-fragment
+and unique connectivity filter. Removing one terminal methyl, fluorine,
+chlorine, bromine, hydroxyl or amino group bonded to aromatic carbon
+defined a parent. The removed group had to be the same across a choice.
+We retained 3--24 distinct products per choice. Among 688 eligible
+families, descending size and then a parent--edit hash determined which
+families to keep when products overlapped. The 378 retained choices
+represented 256 parents. Counts in the order above were 96, 34, 148,
+31, 48 and 21. These are structurally reconstructed comparisons.
+
+The second Sangster task used equal formulas. We used the
+\href{https://pypi.org/project/chemicals/1.5.2/}{chemicals 1.5.2}
+compilation for CRC boiling and melting temperatures with a corresponding
+WebBook value by CAS number, CRC refractive index at 293.15 K and
+the Syrres partition table. We used the two PubChem structure tables,
+removing ambiguous joins. A hyphen difference initially prevented all
+temperature joins. We normalized identifiers before scoring, preserved
+the initial manifest and recovered identical plans on the other four
+tasks. Higher temperatures and refractive index and lower log $P$ define
+the rankings. No assumption of experimental independence is made.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Task & Fit & Groups & Products & Legacy keys & Untouched groups & Blocks\\
+\midrule
+Sites &9,133&378&1,270&302&256&88\\
+Formula &9,133&1,995&9,801&1,092&1,692&260\\
+Boiling &1,046&294&1,756&687&132&114\\
+Melting &2,352&200&1,015&581&50&70\\
+Refractive index &794&268&1,568&446&143&117\\
+Syrres &1,822&393&1,982&791&183&74\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Legacy keys appeared in the 782 earlier choices. Untouched groups lack
+such keys. The six tasks share products and contain 11,836 different
+connectivities, including 1,145 common to both Sangster tasks.
+
+\clearpage
+\subsection{Protocol and observed regret}
+The comparison used the same singleton training, initial leader, 128-tree
+model, cross-validated residual scale and fingerprint correlation as
+Section S13. For the forest policy each ceiling was the forecast
+$\mathbb E[(X_j-X_i)_+]$ rounded upward to units of $10^{-9}$.
+These numbers specify a model class. They were not validated as bounds
+on real outcomes. We retained the Gaussian integration policy, its
+whole-group restriction, two highest predictions and the fixed pair.
+A further control minimized forest cost over the original integrated
+prefixes. All purchased sets contained the leader. A skipped group
+retained its original choice. Each purchasing method used exactly twice
+as many readings as groups. We stored plans before computing test
+outcomes. Data were public throughout.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Task & Pair & Whole & Integrated & Forest & Forest minus integrated\\
+\midrule
+Sites &.05257&.07161&.06534&.08653&$[-.02854,.04364]$\\
+Formula &.12979&.13466&.11059&.15233&$[.02724,.06075]$\\
+Boiling (K) &5.901&6.851&5.697&8.191&$[1.622,4.491]$\\
+Melting (K) &15.090&13.006&7.836&12.227&$[1.542,12.242]$\\
+Refractive index &.00491&.00556&.00402&.00544&$[.00070,.00266]$\\
+Syrres &.08066&.10102&.09947&.12807&$[-.01512,.03429]$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The last column gives descriptive 95\% ranges from 10,000 paired
+resamples of connected scaffold blocks, holding plans fixed. The
+largest block had 169 of the 378 site groups. Removing groups touching
+legacy keys left the sign unchanged on all six tasks but altered relative
+spend. On the remaining 256 site groups, the difference was +.02340
+with 394 and 428 reads. This sensitivity cannot replace the matched
+budget comparison. Requiring a .10 log gap for a switch in the original
+site sample raised forest regret to .09177 and integrated regret to .07103.
+
+\paragraph{Temperature cross-check.}
+CRC readings informed selection and WebBook readings served as evaluation.
+Twelve boiling and 61 melting entries agreed exactly. Median absolute
+differences were .75 K and .25 K. Reversing these roles while retaining
+the fitted models and plans gave 6.300 versus 4.088 K for boiling and
+12.900 versus 8.206 K for melting, forest first. Using CRC for both
+steps gave 5.720 versus 3.773 K and 12.376 versus 6.812 K. The
+theoretical forest cost refers to selecting and evaluating on one table
+under the assumed ceilings. It does not bound the transfer error.
+
+\paragraph{Numerical checks.}
+We independently minimized forest costs by a subset recursion over
+60,720 nonempty root sets in 480 directed integer instances. For 952
+small cases we also optimized unrestricted nonnegative binary cut weights
+by linear programming. The maximum absolute discrepancy was zero.
+We compared the shared-budget optimizer against 400 enumerated budget
+cases, including infeasible spends. Stored plans include the laminar
+certificates required to recover each objective.

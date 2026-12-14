@@ -1,0 +1,46 @@
+\pdfbookmark[1]{Positional allocation at fixed spend}{bridge}
+\subsection*{How much gain came from using the partial results?}
+Once the predictor could distinguish the sites, we returned to the
+allocation question. We kept the ridge scores fixed and enumerated all
+admissible subsets in each positional group. The largest group contained
+eight products. We minimized a weighted average of expected regret under
+the Gaussian model and worst expected regret under its pairwise moment
+ceilings. This corresponds to mixing the two families of score distributions
+(Section S24). The analysis followed inspection of both outcomes.
+
+\paragraph{Table 3. Positional choices after resolving the forecast ties.}
+{\small\color{grey}Mean regret in log units. Each purchase rule used
+756 products for log $P$ and 158 for solubility. Both comparisons used the
+same readings to choose and evaluate products.\par}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Rule & Partitioning, 378 groups & Solubility, 79 groups\\
+\midrule
+Predicted leader, no purchase & .15183 & .32953\\
+Uniform pair & .08166 & .15958\\
+Diverse pair & .04851 & .14230\\
+Two highest predictions & .06399 & .10963\\
+Whole groups or skip & .05479 & .17760\\
+Integrated, all subsets & .05918 & .05794\\
+Equal weights on both objectives & .06164 & .10948\\
+Forest, all subsets & .06365 & .12858\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+On solubility, integrated design completed 15 groups, partly measured 46
+and skipped 18. Using only the complete results on that same list gave
+regret .28015. Partial results changed 27 decisions for the better and
+accounted for 81.8\% of the total gain. Reallocating the entire budget
+to complete groups gave .17760. Integrated minus complete-group regret
+was $-.11966$ with a linked resampling range of $[-.29244,-.05535]$.
+The difference from buying two predictions per group had a range that
+included zero.
+
+Partitioning gave a different answer. Incomplete groups accounted for
+49.0\% of the total gain on the integrated list. Yet a new list confined
+to complete groups produced slightly lower regret. The difference of
+$+.00439$ had a linked range of $[-.01391,.01895]$. Useful partial
+readings can coexist with a better allocation that never collects one.
+\clearpage

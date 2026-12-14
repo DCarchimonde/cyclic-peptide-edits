@@ -1,0 +1,78 @@
+{
+  "files": {
+    "Datasets.xlsx": "a5f998a690ff48d820afe11b23d2522e95ff11764f6d13c773749750f3ea8d42",
+    "chemicals-1.5.2-py3-none-any.whl": "f85ef7f36e77fee634686c26562929ee61026cd548d89cebd57b2251ca843d6e"
+  },
+  "hashes": {
+    "PROTOCOL.md": "6b38c555556496fd46c2a1210637dd2b9ffe6646dd404b72af07345a1342d536",
+    "forest.py": "ba5b64a9a1fd08e9b73ea0ca416a859fa93604d12a0211604f011f4a2cce734d",
+    "lock.py": "c541e609aa00a6b3168aa88d7b1db7e9ee54f1d560016451a7fa4607fbb23980",
+    "plan.py": "563f5f6e857b8d1c89ad39ac0d52a474a45656a4ce64e1c73ef7302ba030fe24",
+    "pooled.py": "5e33e1a43f03cf552254cfd5b3e03c18b00d2bc94770faa6ee0465ef145e25a5",
+    "sources.py": "7890db9b5475010fb7e27f3f33e320c7a1cb72f431a6ecf269fff75c6f56a21f"
+  },
+  "tasks": {
+    "logp": {
+      "checked_subsets": 57009,
+      "hash": "283dab68628764e9f245edae1f3f23c41a466bfaa9f3875427caedd8aa036550",
+      "menus": 1995,
+      "products": 9801,
+      "rows": 23512,
+      "scale": 0.8519132801560625,
+      "training": 9133,
+      "whole_possible": true
+    },
+    "ri": {
+      "checked_subsets": 8213,
+      "hash": "bca01b42c80c37884eecc7d943f78efa67a2a42c055819d6aa74e776841adef0",
+      "menus": 268,
+      "products": 1568,
+      "rows": 2924,
+      "scale": 0.03621792684405672,
+      "training": 794,
+      "whole_possible": true
+    },
+    "site": {
+      "checked_subsets": 4774,
+      "edits": {
+        "Br": 31,
+        "C": 96,
+        "Cl": 148,
+        "F": 34,
+        "N": 21,
+        "O": 48
+      },
+      "eligible": 688,
+      "hash": "90197221c445bf276d6b2c545913cc72e8b0ae4b1eb3d7db87f7db9901c5045f",
+      "menus": 378,
+      "products": 1270,
+      "rows": 23512,
+      "scale": 0.8519132801560625,
+      "training": 9133,
+      "unique_parents": 256,
+      "whole_possible": true
+    },
+    "syr": {
+      "checked_subsets": 9882,
+      "hash": "51b244ac2bc08438a467a2a802a62f1530b7d45f58e7b863bd39a89e4de7fd95",
+      "menus": 393,
+      "products": 1982,
+      "rows": 4619,
+      "scale": 0.7476215560632216,
+      "training": 1822,
+      "whole_possible": true
+    },
+    "tb": {
+      "menus": 0,
+      "products": 0,
+      "rows": 4537,
+      "training": 1046
+    },
+    "tm": {
+      "menus": 0,
+      "products": 0,
+      "rows": 6692,
+      "training": 2352
+    }
+  }
+}
