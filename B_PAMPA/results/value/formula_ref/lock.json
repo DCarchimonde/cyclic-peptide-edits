@@ -1,0 +1,123 @@
+{
+  "overlap": {
+    "full": 0,
+    "backbone": 0,
+    "flat_full": 0,
+    "flat_backbone": 0
+  },
+  "reference_pairs": 19,
+  "reference_backbones": 15,
+  "pooled_product_count": 34,
+  "source_plans": [
+    {
+      "source": "2018_Garc\u00eda-Pindado",
+      "radius": 2,
+      "menus": 1,
+      "options": 3,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2018_Garc\u00eda-Pindado",
+      "radius": 3,
+      "menus": 1,
+      "options": 3,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2021_Wang",
+      "radius": 2,
+      "menus": 1,
+      "options": 2,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2021_Wang",
+      "radius": 3,
+      "menus": 1,
+      "options": 2,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2022_Lee",
+      "radius": 2,
+      "menus": 6,
+      "options": 17,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2022_Lee",
+      "radius": 3,
+      "menus": 6,
+      "options": 17,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2024_Hekking",
+      "radius": 2,
+      "menus": 1,
+      "options": 2,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2024_Hekking",
+      "radius": 3,
+      "menus": 1,
+      "options": 2,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2025_Luesch",
+      "radius": 2,
+      "menus": 2,
+      "options": 4,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2025_Luesch",
+      "radius": 3,
+      "menus": 2,
+      "options": 4,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2026_Cooper",
+      "radius": 2,
+      "menus": 5,
+      "options": 12,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    },
+    {
+      "source": "2026_Cooper",
+      "radius": 3,
+      "menus": 5,
+      "options": 12,
+      "same_prefix_leading_greedy": 8,
+      "same_prefix_leading_exchange": 8,
+      "same_prefix_greedy_exchange": 8
+    }
+  ],
+  "manifest_sha256": "3f2ba2f9fac600a8e1507e9a419dd4ccd9dde70c6f1834f3b839b3ac6543cb95",
+  "orders_sha256": "1632f206f016bab9e9071972d58e6d8c160a35b2b44b5b977907b6327267904f"
+}

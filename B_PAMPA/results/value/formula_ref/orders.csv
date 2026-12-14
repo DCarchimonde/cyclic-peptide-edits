@@ -1,0 +1,289 @@
+source,radius,policy,pairs,cost,distinct_products,donor,backbone,left,right
+2018_García-Pindado,2,greedy,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2018_García-Pindado,2,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2018_García-Pindado,2,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2018_García-Pindado,2,greedy,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2018_García-Pindado,2,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2018_García-Pindado,2,greedy,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2018_García-Pindado,2,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2018_García-Pindado,2,greedy,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2018_García-Pindado,2,exchange,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2018_García-Pindado,2,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2018_García-Pindado,2,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2018_García-Pindado,2,exchange,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2018_García-Pindado,2,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2018_García-Pindado,2,exchange,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2018_García-Pindado,2,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2018_García-Pindado,2,exchange,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2018_García-Pindado,2,leading,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2018_García-Pindado,2,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2018_García-Pindado,2,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2018_García-Pindado,2,leading,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2018_García-Pindado,2,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2018_García-Pindado,2,leading,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2018_García-Pindado,2,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2018_García-Pindado,2,leading,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2018_García-Pindado,3,greedy,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2018_García-Pindado,3,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2018_García-Pindado,3,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2018_García-Pindado,3,greedy,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2018_García-Pindado,3,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2018_García-Pindado,3,greedy,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2018_García-Pindado,3,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2018_García-Pindado,3,greedy,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2018_García-Pindado,3,exchange,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2018_García-Pindado,3,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2018_García-Pindado,3,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2018_García-Pindado,3,exchange,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2018_García-Pindado,3,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2018_García-Pindado,3,exchange,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2018_García-Pindado,3,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2018_García-Pindado,3,exchange,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2018_García-Pindado,3,leading,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2018_García-Pindado,3,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2018_García-Pindado,3,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2018_García-Pindado,3,leading,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2018_García-Pindado,3,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2018_García-Pindado,3,leading,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2018_García-Pindado,3,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2018_García-Pindado,3,leading,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2021_Wang,2,greedy,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2021_Wang,2,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2021_Wang,2,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2021_Wang,2,greedy,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2021_Wang,2,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2021_Wang,2,greedy,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2021_Wang,2,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2021_Wang,2,greedy,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2021_Wang,2,exchange,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2021_Wang,2,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2021_Wang,2,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2021_Wang,2,exchange,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2021_Wang,2,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2021_Wang,2,exchange,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2021_Wang,2,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2021_Wang,2,exchange,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2021_Wang,2,leading,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2021_Wang,2,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2021_Wang,2,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2021_Wang,2,leading,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2021_Wang,2,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2021_Wang,2,leading,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2021_Wang,2,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2021_Wang,2,leading,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2021_Wang,3,greedy,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2021_Wang,3,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2021_Wang,3,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2021_Wang,3,greedy,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2021_Wang,3,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2021_Wang,3,greedy,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2021_Wang,3,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2021_Wang,3,greedy,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2021_Wang,3,exchange,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2021_Wang,3,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2021_Wang,3,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2021_Wang,3,exchange,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2021_Wang,3,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2021_Wang,3,exchange,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2021_Wang,3,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2021_Wang,3,exchange,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2021_Wang,3,leading,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2021_Wang,3,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2021_Wang,3,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2021_Wang,3,leading,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2021_Wang,3,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2021_Wang,3,leading,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2021_Wang,3,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2021_Wang,3,leading,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2022_Lee,2,greedy,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2022_Lee,2,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2022_Lee,2,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2022_Lee,2,greedy,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2022_Lee,2,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2022_Lee,2,greedy,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2022_Lee,2,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2022_Lee,2,greedy,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2022_Lee,2,exchange,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2022_Lee,2,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2022_Lee,2,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2022_Lee,2,exchange,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2022_Lee,2,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2022_Lee,2,exchange,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2022_Lee,2,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2022_Lee,2,exchange,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2022_Lee,2,leading,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2022_Lee,2,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2022_Lee,2,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2022_Lee,2,leading,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2022_Lee,2,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2022_Lee,2,leading,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2022_Lee,2,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2022_Lee,2,leading,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2022_Lee,3,greedy,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2022_Lee,3,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2022_Lee,3,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2022_Lee,3,greedy,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2022_Lee,3,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2022_Lee,3,greedy,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2022_Lee,3,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2022_Lee,3,greedy,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2022_Lee,3,exchange,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2022_Lee,3,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2022_Lee,3,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2022_Lee,3,exchange,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2022_Lee,3,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2022_Lee,3,exchange,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2022_Lee,3,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2022_Lee,3,exchange,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2022_Lee,3,leading,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2022_Lee,3,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2022_Lee,3,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2022_Lee,3,leading,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2022_Lee,3,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2022_Lee,3,leading,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2022_Lee,3,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2022_Lee,3,leading,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2024_Hekking,2,greedy,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2024_Hekking,2,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2024_Hekking,2,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2024_Hekking,2,greedy,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2024_Hekking,2,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2024_Hekking,2,greedy,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2024_Hekking,2,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2024_Hekking,2,greedy,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2024_Hekking,2,exchange,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2024_Hekking,2,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2024_Hekking,2,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2024_Hekking,2,exchange,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2024_Hekking,2,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2024_Hekking,2,exchange,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2024_Hekking,2,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2024_Hekking,2,exchange,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2024_Hekking,2,leading,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2024_Hekking,2,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2024_Hekking,2,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2024_Hekking,2,leading,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2024_Hekking,2,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2024_Hekking,2,leading,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2024_Hekking,2,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2024_Hekking,2,leading,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2024_Hekking,3,greedy,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2024_Hekking,3,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2024_Hekking,3,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2024_Hekking,3,greedy,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2024_Hekking,3,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2024_Hekking,3,greedy,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2024_Hekking,3,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2024_Hekking,3,greedy,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2024_Hekking,3,exchange,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2024_Hekking,3,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2024_Hekking,3,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2024_Hekking,3,exchange,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2024_Hekking,3,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2024_Hekking,3,exchange,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2024_Hekking,3,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2024_Hekking,3,exchange,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2024_Hekking,3,leading,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2024_Hekking,3,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2024_Hekking,3,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2024_Hekking,3,leading,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2024_Hekking,3,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2024_Hekking,3,leading,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2024_Hekking,3,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2024_Hekking,3,leading,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2025_Luesch,2,greedy,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2025_Luesch,2,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2025_Luesch,2,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2025_Luesch,2,greedy,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2025_Luesch,2,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2025_Luesch,2,greedy,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2025_Luesch,2,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2025_Luesch,2,greedy,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2025_Luesch,2,exchange,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2025_Luesch,2,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2025_Luesch,2,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2025_Luesch,2,exchange,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2025_Luesch,2,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2025_Luesch,2,exchange,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2025_Luesch,2,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2025_Luesch,2,exchange,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2025_Luesch,2,leading,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2025_Luesch,2,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2025_Luesch,2,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2025_Luesch,2,leading,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2025_Luesch,2,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2025_Luesch,2,leading,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2025_Luesch,2,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2025_Luesch,2,leading,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2025_Luesch,3,greedy,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2025_Luesch,3,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2025_Luesch,3,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2025_Luesch,3,greedy,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2025_Luesch,3,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2025_Luesch,3,greedy,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2025_Luesch,3,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2025_Luesch,3,greedy,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2025_Luesch,3,exchange,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2025_Luesch,3,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2025_Luesch,3,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2025_Luesch,3,exchange,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2025_Luesch,3,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2025_Luesch,3,exchange,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2025_Luesch,3,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2025_Luesch,3,exchange,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2025_Luesch,3,leading,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2025_Luesch,3,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2025_Luesch,3,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2025_Luesch,3,leading,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2025_Luesch,3,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2025_Luesch,3,leading,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2025_Luesch,3,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2025_Luesch,3,leading,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2026_Cooper,2,greedy,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2026_Cooper,2,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2026_Cooper,2,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2026_Cooper,2,greedy,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2026_Cooper,2,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2026_Cooper,2,greedy,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2026_Cooper,2,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2026_Cooper,2,greedy,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2026_Cooper,2,exchange,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2026_Cooper,2,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2026_Cooper,2,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2026_Cooper,2,exchange,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2026_Cooper,2,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2026_Cooper,2,exchange,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2026_Cooper,2,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2026_Cooper,2,exchange,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2026_Cooper,2,leading,1,2,2,2020_Le Roux,b_a6eb75fc9215c1da27,o_4e915d8a698c167e87,o_a71665cdb6c0585f03
+2026_Cooper,2,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2026_Cooper,2,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2026_Cooper,2,leading,4,8,8,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2026_Cooper,2,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2026_Cooper,2,leading,6,12,12,2023_LExact,b_7ad680f4fe6f53c888,o_dab0ad0bcde1939fa3,o_ecbbf34326801d0160
+2026_Cooper,2,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2026_Cooper,2,leading,8,16,16,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2026_Cooper,3,greedy,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2026_Cooper,3,greedy,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2026_Cooper,3,greedy,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2026_Cooper,3,greedy,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2026_Cooper,3,greedy,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2026_Cooper,3,greedy,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2026_Cooper,3,greedy,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2026_Cooper,3,greedy,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2026_Cooper,3,exchange,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2026_Cooper,3,exchange,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2026_Cooper,3,exchange,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2026_Cooper,3,exchange,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2026_Cooper,3,exchange,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2026_Cooper,3,exchange,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2026_Cooper,3,exchange,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2026_Cooper,3,exchange,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48
+2026_Cooper,3,leading,1,2,2,2024_Ly,b_0144ff710283cb321d,o_665d57d77b661bf4a2,o_beadec089a590aad82
+2026_Cooper,3,leading,2,4,4,2020_Le Roux,b_9ec596feb681f6968c,o_3f1b5a7a3a36ba9f4c,o_a65fc13e945653d2eb
+2026_Cooper,3,leading,3,6,6,2015_Wang,b_971d531668a10db5ac,o_95be44dd84eab53bd6,o_ddcd2f8e7c093723fa
+2026_Cooper,3,leading,4,8,8,2023_LExact,b_7ad680f4fe6f53c888,o_b85f47eb1af88bbf00,o_e73919b52e6c20e776
+2026_Cooper,3,leading,5,10,10,2024_Ly,b_8e18548083d5378460,o_4b2dacd9c2377f5c9f,o_d51481a0077a7e549a
+2026_Cooper,3,leading,6,12,12,2020_Barlow,b_9d56f6634bf1474178,o_78fb1854deb41612b2,o_7d629b3523cfa123ab
+2026_Cooper,3,leading,7,14,14,2023_LExact,b_760b27a9272c945a79,o_44116dc452c10f27cf,o_d4423dbabb9a75aa6e
+2026_Cooper,3,leading,8,16,16,2016_Hickey,b_b766668cd71db6cc69,o_43b828ac8804ce6208,o_d5a1e1c3d88b169b48

@@ -1,0 +1,3 @@
+# Pre-score sensitivity for reference transfer
+
+The six-source structural manifest contains 16 menus and 40 target products. The three reference policies selected identical prefix sets for each of the 96 source, radius and budget combinations. This equality was apparent from the plans alone. Preserve the primary analysis. After scoring, also summarize the three LiteFold sources (García-Pindado, Wang, Lee), the three SWE sources (Hekking, Luesch, Cooper) and all sources excluding Cooper, whose raw unit annotation was flagged in the companion study. These descriptive checks keep both the source weighting and original plans unchanged. The direct-purchase comparator charges individual target products and uses its own resource convention.
