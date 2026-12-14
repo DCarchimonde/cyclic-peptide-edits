@@ -1,0 +1,314 @@
+{
+  "archives": {
+    "PAMPA_data.csv": [
+      "https://raw.githubusercontent.com/YUZhang-utu/Macro_permeability/e3ed43c624b95924f6b49d791aabeebfd8d323fb/data/PAMPA_data.csv",
+      "1bf8c86497458189fdf08707110dde1994d7afa6ad6d71579eff4ff85bf2c335"
+    ],
+    "external_dataset.csv": [
+      "https://raw.githubusercontent.com/YUZhang-utu/Macro_permeability/e3ed43c624b95924f6b49d791aabeebfd8d323fb/data/external_dataset.csv",
+      "732668dcdbbaba04020c415a3b8abe7fb8c400b24c1bc9d66b0244553c578268"
+    ],
+    "swe.csv": [
+      "https://swemacrocycledb.com/download_file_pampa/",
+      "349f1bccff2b00f0534d54ddbdcaa4239c54b2224192366c62cf708258be69dc"
+    ]
+  },
+  "chembl_release": "ChEMBL_37",
+  "counts": {
+    "broader_title": {
+      "assays": 209,
+      "flat_assays": 1,
+      "flat_panels": 1,
+      "guanidine_assays": 1,
+      "guanidine_panels": 1,
+      "missing": 0,
+      "records": 2055,
+      "strict_assays": 1,
+      "strict_panels": 1
+    },
+    "ebi_extra": {
+      "assays": 21,
+      "flat_assays": 0,
+      "flat_panels": 0,
+      "guanidine_assays": 0,
+      "guanidine_panels": 0,
+      "missing": 0,
+      "records": 89,
+      "strict_assays": 0,
+      "strict_panels": 0
+    },
+    "prior_terms": {
+      "assays": 1831,
+      "flat_assays": 7,
+      "flat_panels": 18,
+      "guanidine_assays": 7,
+      "guanidine_panels": 18,
+      "missing": 5,
+      "records": 16265,
+      "strict_assays": 6,
+      "strict_panels": 14
+    },
+    "pubchem_non_chembl": {
+      "assays": 8,
+      "flat_assays": 0,
+      "flat_panels": 0,
+      "guanidine_assays": 0,
+      "guanidine_panels": 0,
+      "missing": 0,
+      "records": 3545,
+      "strict_assays": 0,
+      "strict_panels": 0
+    },
+    "pubchem_related": {
+      "assays": 95,
+      "flat_assays": 4,
+      "flat_panels": 11,
+      "guanidine_assays": 4,
+      "guanidine_panels": 11,
+      "missing": 0,
+      "records": 832,
+      "strict_assays": 4,
+      "strict_panels": 11
+    }
+  },
+  "discovery": {
+    "additional_esearch_ids": 2262,
+    "additional_non_chembl_skipped": {
+      "BindingDB": 1,
+      "Broad Institute": 1
+    },
+    "chembl_groups": {
+      "broader_title": 209,
+      "ebi_extra": 21,
+      "prior_terms": 1831,
+      "pubchem_related": 95
+    },
+    "chembl_terms": [
+      "PAMPA",
+      "artificial membrane",
+      "artificial-membrane",
+      "passive permeability",
+      "parallel artificial",
+      "passive diffusion",
+      "artificial lipid",
+      "artificial bilayer",
+      "artificial phospholipid"
+    ],
+    "esearch_ids": 4016,
+    "esearch_ids_sha256": "f89a2263c4dd4a9e9886ae10daa7ae463fdb7bdf93ee53366bf2ab433f4d0216",
+    "esearch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pcassay&term=PAMPA&retmax=9999&retmode=json",
+    "ftp_sha256": "8709c9fccede10426d7cafeb9898735a00ba167bb1196d194e067287edbc29bd",
+    "ftp_url": "https://ftp.ncbi.nlm.nih.gov/pubchem/Bioassay/Extras/bioassays.tsv.gz",
+    "title_hits": 2046
+  },
+  "guanidine_quality": {
+    "activity_rows": 14,
+    "assay": "CHEMBL902035",
+    "macrocycle_rows": 8,
+    "projection_sha256": "1174c305019f04f9314f790e972e6c76e3b62a976cbb84e1ddb75f4088b9d596",
+    "with_standard_units": 0
+  },
+  "pubchem_pooled_diagnostic": {
+    "flat": {
+      "backbones": 0,
+      "editable": 6,
+      "eligible_graphs": 24,
+      "observed_parents": 0,
+      "panels": 0
+    },
+    "strict": {
+      "backbones": 0,
+      "editable": 4,
+      "eligible_graphs": 17,
+      "observed_parents": 0,
+      "panels": 0
+    }
+  },
+  "rdkit": "2026.09.3",
+  "reference_order": [
+    "full",
+    "backbone",
+    "no_stereo_full",
+    "no_stereo_backbone"
+  ],
+  "zhang": {
+    "PAMPA_data.csv": {
+      "overlap": {
+        "mirror": [
+          6761,
+          6761,
+          6769,
+          6769
+        ],
+        "snapshot": [
+          6453,
+          6454,
+          6461,
+          6462
+        ],
+        "swe": [
+          3560,
+          3562,
+          3566,
+          3568
+        ],
+        "union": [
+          10249,
+          10249,
+          10251,
+          10251
+        ]
+      },
+      "rows": 10806,
+      "unique_graphs": 10523,
+      "unmatched_backbones": {
+        "flat": {
+          "backbones": 0,
+          "editable": 24,
+          "eligible_graphs": 261,
+          "observed_parents": 0,
+          "panels": 0
+        },
+        "graphs": 274,
+        "strict": {
+          "backbones": 0,
+          "editable": 19,
+          "eligible_graphs": 111,
+          "observed_parents": 0,
+          "panels": 0
+        }
+      },
+      "unmatched_flat_backbones": {
+        "flat": {
+          "backbones": 0,
+          "editable": 23,
+          "eligible_graphs": 259,
+          "observed_parents": 0,
+          "panels": 0
+        },
+        "graphs": 272,
+        "strict": {
+          "backbones": 0,
+          "editable": 18,
+          "eligible_graphs": 109,
+          "observed_parents": 0,
+          "panels": 0
+        }
+      },
+      "unmatched_graphs": {
+        "flat": {
+          "backbones": 0,
+          "editable": 24,
+          "eligible_graphs": 261,
+          "observed_parents": 0,
+          "panels": 0
+        },
+        "graphs": 274,
+        "strict": {
+          "backbones": 0,
+          "editable": 19,
+          "eligible_graphs": 111,
+          "observed_parents": 0,
+          "panels": 0
+        }
+      }
+    },
+    "external_dataset.csv": {
+      "all": {
+        "flat": {
+          "backbones": 0,
+          "editable": 12,
+          "eligible_graphs": 39,
+          "observed_parents": 0,
+          "panels": 0
+        },
+        "strict": {
+          "backbones": 0,
+          "editable": 12,
+          "eligible_graphs": 37,
+          "observed_parents": 0,
+          "panels": 0
+        }
+      },
+      "overlap": {
+        "mirror": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "swe": [
+          5,
+          8,
+          6,
+          8
+        ],
+        "union": [
+          5,
+          8,
+          6,
+          8
+        ]
+      },
+      "rows": 40,
+      "unique_graphs": 40,
+      "unmatched_backbones": {
+        "flat": {
+          "backbones": 0,
+          "editable": 5,
+          "eligible_graphs": 31,
+          "observed_parents": 0,
+          "panels": 0
+        },
+        "graphs": 32,
+        "strict": {
+          "backbones": 0,
+          "editable": 5,
+          "eligible_graphs": 29,
+          "observed_parents": 0,
+          "panels": 0
+        }
+      },
+      "unmatched_flat_backbones": {
+        "flat": {
+          "backbones": 0,
+          "editable": 5,
+          "eligible_graphs": 31,
+          "observed_parents": 0,
+          "panels": 0
+        },
+        "graphs": 32,
+        "strict": {
+          "backbones": 0,
+          "editable": 5,
+          "eligible_graphs": 29,
+          "observed_parents": 0,
+          "panels": 0
+        }
+      },
+      "unmatched_graphs": {
+        "flat": {
+          "backbones": 0,
+          "editable": 7,
+          "eligible_graphs": 34,
+          "observed_parents": 0,
+          "panels": 0
+        },
+        "graphs": 35,
+        "strict": {
+          "backbones": 0,
+          "editable": 7,
+          "eligible_graphs": 32,
+          "observed_parents": 0,
+          "panels": 0
+        }
+      }
+    }
+  }
+}

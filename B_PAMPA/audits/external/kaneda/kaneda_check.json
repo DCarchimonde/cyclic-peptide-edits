@@ -1,0 +1,21 @@
+{
+  "rows": [
+    {
+      "id": "2287",
+      "database_name": "15",
+      "database_log": -4.91,
+      "ring": 26,
+      "structure_matches": "16",
+      "author_table_for_structure": 3.8
+    },
+    {
+      "id": "2288",
+      "database_name": "16",
+      "database_log": -5.42,
+      "ring": 26,
+      "structure_matches": "17",
+      "author_table_for_structure": null
+    }
+  ],
+  "offered_pair_eligible": false
+}

@@ -1,0 +1,22 @@
+archive,assay,source,citation,endpoint,standardized_endpoint,unit,parent,backbone,observed,options,parent_ids,option_ids,option_graphs,current_graph,current_backbone,current_flat_graph,current_flat_backbone,development_graph,development_backbone,development_flat_graph,development_flat_backbone,prior_graph,prior_backbone,prior_flat_graph,prior_flat_backbone
+CycPeptMPDB,Caco2,2015_Bockus_2,,,,,mol_8589998a9f5574c483,bb_8589998a9f5574c483,1,3,982,990|991|989,mol_276e8796298f93c00b|mol_86ecea83a3f9eba226|mol_9f343a25e2229ed014,3,3,3,3,0,0,0,0,3,3,3,3
+CycPeptMPDB,Caco2,2015_Hewitt,,,,,mol_9ba5b81e8b3fb483ad,bb_9945880d00c19cf3e5,0,2,,1012|1016,mol_7965203907cd220443|mol_794e2a25c331992199,0,0,0,2,0,0,0,0,0,0,0,2
+CycPeptMPDB,Caco2,2015_Hewitt,,,,,mol_aba7f6c82765e14e34,bb_10b9f3d5db2c0b105a,0,2,,1014|1010,mol_3db5dfa936385cf99c|mol_9464500553e1ae080e,0,0,0,2,0,0,0,0,0,0,0,2
+CycPeptMPDB,Caco2,2015_Hewitt,,,,,mol_239e3678989a5b49ff,bb_7aab7140ba6c74e0a4,0,2,,1011|1015,mol_349d3e56d38c1c80d2|mol_b71d0baaf4eb3c3085,0,0,0,2,0,0,0,0,0,0,0,2
+CycPeptMPDB,Caco2,2015_Hewitt,,,,,mol_d8baec260401376cfa,bb_0b705c21bedc1c7bb2,0,2,,1009|1013,mol_00e0f015dfb50ec216|mol_d8c1d3151edd3cbb2d,0,0,0,2,0,0,0,0,0,0,0,2
+CycPeptMPDB,Caco2,2015_Marelli,,,,,mol_06fd29c01f37da5208,bb_6644c5294333833b78,0,2,,1019|1021,mol_82513a05857d899b2d|mol_2b96a4a2c21d355faf,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2015_Marelli,,,,,mol_a29c47123c36edbbb4,bb_d8804c7e094dd93f34,0,2,,1020|1022,mol_a9afb5df6de56430bd|mol_7f96ac3a1b2b7b0bed,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2015_Wang,,,,,mol_a702aabf9ee4fc2d95,bb_e6654d40417bcc53bf,1,2,1050,1054|1053,mol_3fa616efd6ae310670|mol_2492dc69320c44fcb8,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2015_Wang,,,,,mol_ce182470a743d21551,bb_e6654d40417bcc53bf,1,2,1052,1054|1055,mol_3fa616efd6ae310670|mol_2c330b1ffdc3d2ea56,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2015_Wang,,,,,mol_f5d8cee1a82e41f020,bb_f5d8cee1a82e41f020,1,2,1095,1104|1103,mol_011c5bb9ecd605bb38|mol_07ce6b77e63b2bff1b,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2015_Wang,,,,,mol_9789b4b169a48b2c76,bb_e6654d40417bcc53bf,1,2,1051,1055|1053,mol_2c330b1ffdc3d2ea56|mol_2492dc69320c44fcb8,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2015_Wang,,,,,mol_e6654d40417bcc53bf,bb_e6654d40417bcc53bf,1,3,1049,1050|1052|1051,mol_a702aabf9ee4fc2d95|mol_ce182470a743d21551|mol_9789b4b169a48b2c76,3,3,3,3,0,0,0,0,3,3,3,3
+CycPeptMPDB,Caco2,2015_Wang,,,,,mol_94cb60b214d248dbe3,bb_971d531668a10db5ac,0,2,,1084|1085,mol_f5f1269e3dd3bcc1be|mol_662462f874f7255a85,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2018_Ramalho,,,,,mol_2859bef220f6a14d73,bb_2859bef220f6a14d73,1,2,2376,2379|2378,mol_a1c49e46ea58bcdb5b|mol_f301330c2db029d3fb,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2020_Le Roux,,,,,mol_9ec596feb681f6968c,bb_9ec596feb681f6968c,1,2,2499,2504|2502,mol_d058722226e6674c96|mol_ff1a339868f61201b6,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2020_Le Roux,,,,,mol_a6eb75fc9215c1da27,bb_a6eb75fc9215c1da27,1,2,2471,2490|2488,mol_b0198534ec831d25c2|mol_f5522e629e8185a363,2,2,2,2,0,0,0,0,2,2,2,2
+CycPeptMPDB,Caco2,2024_Ly,,,,,mol_8e18548083d5378460,bb_8e18548083d5378460,1,2,8452,8455|8454,mol_38e070f19c3e628b0e|mol_a3874dcfa2b0ed7b23,2,2,2,2,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2024_Ly,,,,,mol_cddd25fae508c2f0bd,bb_cddd25fae508c2f0bd,1,2,8447,8450|8449,mol_56548eff463d69239e|mol_734520a702c3a6b45f,2,2,2,2,0,0,0,0,0,0,0,0
+CycPeptMPDB,MDCK,2021_Kelly,,,,,mol_5d1647de2e04ee7dc5,bb_a6684a6869247f1705,0,2,,6505|6496,mol_d625386cdfd147680b|mol_f28b871483b806de24,2,2,2,2,2,2,2,2,2,2,2,2
+NPMMPD,Caco2,10.1021/acs.jmedchem.0c00013,"(Le Roux et al., 2020)",Papp,Log Papp,nm/s,mol_9ec596feb681f6968c,bb_9ec596feb681f6968c,1,2,MC-3732,MC-3737|MC-3735,mol_d058722226e6674c96|mol_ff1a339868f61201b6,2,2,2,2,0,0,0,0,2,2,2,2
+NPMMPD,Caco2,10.1021/acs.jmedchem.0c00013,"(Le Roux et al., 2020)",Papp,Log Papp,nm/s,mol_a6eb75fc9215c1da27,bb_a6eb75fc9215c1da27,1,2,MC-3704,MC-3723|MC-3721,mol_b0198534ec831d25c2|mol_f5522e629e8185a363,2,2,2,2,0,0,0,0,2,2,2,2

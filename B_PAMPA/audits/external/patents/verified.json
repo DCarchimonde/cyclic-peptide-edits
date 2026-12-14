@@ -1,0 +1,33 @@
+{
+  "total_entries": 76,
+  "same_backbone_code_cyclic_pairs": 247,
+  "same_backbone_code_and_mass_pairs": [
+    [
+      "aabi-MPRO-1k",
+      "aabi-MPRO-1jd"
+    ],
+    [
+      "aabi-MPRO-1ga",
+      "aabi-MPRO-1gd"
+    ]
+  ],
+  "US11001609B2_Table3_to_reference": [
+    "CycPeptMPDB_record:3123",
+    "CycPeptMPDB_record:2548",
+    "CycPeptMPDB_record:2562",
+    "CycPeptMPDB_record:3494",
+    "CycPeptMPDB_record:2856",
+    "CycPeptMPDB_record:3129",
+    "CycPeptMPDB_record:3548",
+    "CycPeptMPDB_record:2921",
+    "CycPeptMPDB_record:2599",
+    "CycPeptMPDB_record:2517",
+    "CycPeptMPDB_record:2516",
+    "CycPeptMPDB_record:2597"
+  ],
+  "reference_counts": {
+    "2020_Townsend": 3086,
+    "2020_Hosono": 11,
+    "2013_CHUGAI": 878
+  }
+}

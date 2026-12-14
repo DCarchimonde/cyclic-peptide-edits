@@ -1,0 +1,29 @@
+{
+  "doi": "10.1021/jm701044r",
+  "source": "https://ndownloader.figshare.com/files/4670890",
+  "sha256": "000d347a2fc21a49d2ec28b3cc60633833b4b46bfcc8662915bf735fdb07aab4",
+  "structures": "S5 Table 1",
+  "assay": "S19 Table 9 PAMPA",
+  "parent_to_variants": {
+    "1": [
+      2,
+      3,
+      4
+    ],
+    "2": [
+      5,
+      6
+    ],
+    "3": [
+      5,
+      7
+    ],
+    "4": [
+      6,
+      7
+    ]
+  },
+  "peptides": 8,
+  "peptides_not_detected": 8,
+  "quantitatively_comparable_groups": 0
+}

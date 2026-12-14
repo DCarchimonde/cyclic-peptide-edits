@@ -1,0 +1,79 @@
+{
+  "rows": [
+    {
+      "compound": 2,
+      "record": 2395,
+      "methyl_positions": [
+        4
+      ],
+      "formula": "C29H53N5O5",
+      "papp_micro_cm_s": 1.0,
+      "sem": 0.2,
+      "log_cm_s": -6.0,
+      "database": -6.0,
+      "beta_in_mirror": "S"
+    },
+    {
+      "compound": 3,
+      "record": 2396,
+      "methyl_positions": [
+        2,
+        4
+      ],
+      "formula": "C30H55N5O5",
+      "papp_micro_cm_s": 5.5,
+      "sem": 0.2,
+      "log_cm_s": -5.2596373,
+      "database": -5.26,
+      "beta_in_mirror": "S"
+    },
+    {
+      "compound": 7,
+      "record": 2400,
+      "methyl_positions": [
+        2,
+        3
+      ],
+      "formula": "C30H55N5O5",
+      "papp_micro_cm_s": 3.6,
+      "sem": 0.2,
+      "log_cm_s": -5.4436975,
+      "database": -5.44,
+      "beta_in_mirror": "S"
+    },
+    {
+      "compound": 8,
+      "record": 2401,
+      "methyl_positions": [
+        3,
+        4
+      ],
+      "formula": "C30H55N5O5",
+      "papp_micro_cm_s": 4.9,
+      "sem": 0.6,
+      "log_cm_s": -5.3098039,
+      "database": -5.31,
+      "beta_in_mirror": "S"
+    },
+    {
+      "compound": 9,
+      "record": 2402,
+      "methyl_positions": [
+        1,
+        4
+      ],
+      "formula": "C30H55N5O5",
+      "papp_micro_cm_s": 5.4,
+      "sem": 0.2,
+      "log_cm_s": -5.2676062,
+      "database": -5.27,
+      "beta_in_mirror": "S"
+    }
+  ],
+  "figure_3_beta_assignments": [
+    "S",
+    "R"
+  ],
+  "same_pampa": true,
+  "exact_beta_stereo_resolved": false
+}

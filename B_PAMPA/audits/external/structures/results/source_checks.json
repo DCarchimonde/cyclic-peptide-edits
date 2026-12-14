@@ -1,0 +1,97 @@
+{
+  "source_pins": {
+    "thorpe": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC11348715.1/PMC11348715.1.xml",
+      "4c238c2059e8735fc5ecdb0b0e37b9da589ebdea6be7b2731d2183e5c6d2d350"
+    ],
+    "ghsource.zip": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC10539501.1/41467_2023_41748_MOESM4_ESM.zip",
+      "ae39df49f5787f944707a23f46682aa2953bc531c465477065714804b3eff8f8"
+    ],
+    "patUS4": [
+      "https://patents.justia.com/patent/9409952",
+      "acb3a6d74e4f85f42e35881d7e57f6fcb73b62dfcbe33e2420c6a9021be0026c"
+    ]
+  },
+  "thorpe": {
+    "doi": "10.1039/d4sc02758b",
+    "table": 1,
+    "records": {
+      "1.4": "MC-4668",
+      "1.2": "MC-4666",
+      "1.3": "MC-4667"
+    },
+    "canonical_parent": "mol_8f80a5c1bc0fc5c53c",
+    "backbone": "core_9a7559318fd051862f",
+    "parent_n_indices_zero_based": {
+      "1.2": [
+        26,
+        54
+      ],
+      "1.3": [
+        40
+      ]
+    },
+    "ester_count": 4,
+    "amide_count": 4,
+    "reported_log_papp_means_with_sd": true,
+    "censor_markers": false,
+    "raw_endpoint_label": "Minus_Log Papp",
+    "all_three_value_fields_equal_printed_log_papp": true
+  },
+  "ghosh": {
+    "doi": "10.1038/s41467-023-41748-y",
+    "workbook": "Source Data/Main text_source data/Fig4 Source Data.xlsx",
+    "sheet": "Fig4 b",
+    "endpoint": "Pe (x10^-6 cm/s)",
+    "rows": {
+      "10": 4,
+      "10g": 12,
+      "10h": 13,
+      "10i": 14,
+      "10j": 15,
+      "10k": 16
+    },
+    "replicates": "B:D",
+    "reported_average": "E",
+    "reported_sem": "F",
+    "all_numeric_and_positive": true,
+    "explicit_censor_markers": false,
+    "reported_average_differs_from_arithmetic_mean_rtol_1e_6": [
+      "10",
+      "10g",
+      "10h",
+      "10k"
+    ]
+  },
+  "chugai": {
+    "patent_family": "WO2013100132A1",
+    "english_version": "US9409952B2",
+    "sequence_table": "11-1",
+    "pampa_table": "11-5",
+    "endpoint": "iPAMPA Pe",
+    "positions_in_concatenated_sequence_one_based": {
+      "DP-701": 7,
+      "DP-702": 5
+    },
+    "explicit_censor_markers": false,
+    "common_parent_in_pampa_table": false,
+    "same_protocol_reported": true,
+    "plate_assignment_confirmed": false,
+    "patent_ids": 883,
+    "mirror_ids": 878,
+    "names_not_in_mirror": [
+      "DP-932",
+      "DP-933",
+      "DP-934",
+      "DP-960",
+      "DP-962"
+    ],
+    "literal_sequence_diagnostic_groups": [
+      [
+        "DP-701",
+        "DP-702"
+      ]
+    ]
+  }
+}

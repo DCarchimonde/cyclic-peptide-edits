@@ -1,0 +1,294 @@
+[
+  {
+    "key": "US11001609",
+    "url": "https://patentimages.storage.googleapis.com/22/2d/b5/533a29b060379d/US11001609.pdf",
+    "sha256": "d86a17df31929c8713acffede9486130bdc0ccb9ecdad19447c89ff348cfeac5",
+    "pages": 35,
+    "pages_with_text": 35,
+    "pampa_pages": [
+      20,
+      21,
+      30
+    ]
+  },
+  {
+    "key": "US20150050211A1",
+    "url": "https://patentimages.storage.googleapis.com/b1/8e/b2/49d7603ac43020/US20150050211A1.pdf",
+    "sha256": "69fd273c108f0e8fc54e74897cfa440c8f4cf3eff9aa1a552192b38ecad9dbbd",
+    "pages": 82,
+    "pages_with_text": 82,
+    "pampa_pages": [
+      30,
+      50,
+      51,
+      52,
+      53
+    ]
+  },
+  {
+    "key": "EP3974563A1",
+    "url": "https://patentimages.storage.googleapis.com/56/91/10/6bd88e89d6acb8/EP3974563A1.pdf",
+    "sha256": "dd43c692c0119113b84415e1a6d24c5355deb24bd3ea4e1be8c5e42b54915842",
+    "pages": 1278,
+    "pages_with_text": 1278,
+    "pampa_pages": [
+      4,
+      23,
+      24,
+      766
+    ]
+  },
+  {
+    "key": "CN115297883A",
+    "url": "https://patentimages.storage.googleapis.com/de/46/bd/56cf54cddc98f5/CN115297883A.pdf",
+    "sha256": "1962aa3945b2cd2fe3f69fd8b5ac2ea8568e01f8405f0a7d827787f23f99f2e2",
+    "pages": 82,
+    "pages_with_text": 82,
+    "pampa_pages": [
+      65
+    ]
+  },
+  {
+    "key": "US20200283483A1",
+    "url": "https://patentimages.storage.googleapis.com/92/51/8e/7fc221eeba759e/US20200283483A1.pdf",
+    "sha256": "8629853de8f1d8fa8a352596641fbf6205b25b0bb74fd7849dddbfe7e7681e49",
+    "pages": 51,
+    "pages_with_text": 51,
+    "pampa_pages": [
+      39,
+      40,
+      41
+    ]
+  },
+  {
+    "key": "US20200323962A1",
+    "url": "https://patentimages.storage.googleapis.com/79/30/1f/f6e5afe1f67470/US20200323962A1.pdf",
+    "sha256": "1a4ffec4ce6450e4815e8c8575f919c481678b01ed78b912d607847903b1afb8",
+    "pages": 84,
+    "pages_with_text": 84,
+    "pampa_pages": [
+      66,
+      67,
+      68
+    ]
+  },
+  {
+    "key": "JP2023078216A",
+    "url": "https://patentimages.storage.googleapis.com/dc/f0/94/a8cc78bec828da/JP2023078216A.pdf",
+    "sha256": "1aa06cccfd999a51bc3104c85cf9973ee3de7541c64cbfd9000bb32c1579cbd4",
+    "pages": 51,
+    "pages_with_text": 51,
+    "pampa_pages": [
+      10,
+      21
+    ]
+  },
+  {
+    "key": "US20220119440A1",
+    "url": "https://patentimages.storage.googleapis.com/c4/d3/c8/8b793629d1edcf/US20220119440A1.pdf",
+    "sha256": "b68cd70c6e6fee73c697d0472d03eeb03dc9f47eb8dd0ca9d32632b1fc91d783",
+    "pages": 36,
+    "pages_with_text": 36,
+    "pampa_pages": [
+      33,
+      34
+    ]
+  },
+  {
+    "key": "US11939403",
+    "url": "https://patentimages.storage.googleapis.com/94/a5/d5/2e14760a76b7bb/US11939403.pdf",
+    "sha256": "e110a41e231d2a027196bfe048c062862a2b7236744ea7546e6ee9dddd4afbcb",
+    "pages": 35,
+    "pages_with_text": 0,
+    "pampa_pages": []
+  },
+  {
+    "key": "JP6831903B2",
+    "url": "https://patentimages.storage.googleapis.com/51/f0/0a/bdf8e4e86576e0/JP6831903B2.pdf",
+    "sha256": "95acc35073161ac65af26fe32ec03052b654596fe7e870abb33f06ce8afecff6",
+    "pages": 261,
+    "pages_with_text": 261,
+    "pampa_pages": [
+      240,
+      241,
+      244
+    ]
+  },
+  {
+    "key": "TUM650536",
+    "url": "https://mediatum.ub.tum.de/doc/650536/650536.pdf",
+    "sha256": "805c7bd1b4d6f8fe19da3cd7fa4b7c0f92753d431026518e1b6bf5feae20e742",
+    "pages": 154,
+    "pages_with_text": 149,
+    "pampa_pages": [
+      67,
+      101
+    ]
+  },
+  {
+    "key": "TUM1531204",
+    "url": "https://mediatum.ub.tum.de/doc/1531204/file.pdf",
+    "sha256": "85f8301ac000d3e700c720feb6d4830113264522b6d0d9bb1180264dd2dab7c7",
+    "pages": 8,
+    "pages_with_text": 8,
+    "pampa_pages": [
+      4,
+      5,
+      7
+    ]
+  },
+  {
+    "key": "TUM1097376",
+    "url": "https://mediatum.ub.tum.de/doc/1097376/1097376.pdf",
+    "sha256": "d955c3fbfa88ef9cd9298967285709e53be8ca144378a68d94209204aa0a252f",
+    "pages": 181,
+    "pages_with_text": 181,
+    "pampa_pages": [
+      14,
+      84
+    ]
+  },
+  {
+    "key": "TUM1325606",
+    "url": "https://mediatum.ub.tum.de/doc/1325606/1325606.pdf",
+    "sha256": "7b20cfd3cfa905b762b34a7941cd0def2ed767ab16a20c4e8814ad86115fda9e",
+    "pages": 276,
+    "pages_with_text": 272,
+    "pampa_pages": [
+      11,
+      48,
+      84,
+      85,
+      86,
+      87,
+      88,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      213,
+      216,
+      217,
+      225,
+      227,
+      233,
+      235,
+      237,
+      262,
+      263,
+      264,
+      273
+    ]
+  },
+  {
+    "key": "UT39169",
+    "url": "https://repository.dl.itc.u-tokyo.ac.jp/record/2009145/files/A39169.pdf",
+    "sha256": "2e084c6e5299e8fa5ad056280449cec0f61d08862bea4f02eea7a39bf52c0706",
+    "pages": 7,
+    "pages_with_text": 7,
+    "pampa_pages": [
+      3,
+      5
+    ]
+  },
+  {
+    "key": "UT2024MERIT",
+    "url": "https://www.merit.t.u-tokyo.ac.jp/merit/training/pdf/report/jihatsu_ohno.pdf",
+    "sha256": "494bf0eca184de0e9d51b53f790dcb20a7f8553d00a491d72f4d10e4fbbbf772",
+    "pages": 3,
+    "pages_with_text": 3,
+    "pampa_pages": []
+  },
+  {
+    "key": "US20190185516A1",
+    "url": "https://patentimages.storage.googleapis.com/a3/70/29/ebed39dddb1750/US20190185516A1.pdf",
+    "sha256": "813533558533329ddec64dac95ec181ee58fa12948f29a755bfb2e3cd0e93389",
+    "pages": 35,
+    "pages_with_text": 35,
+    "pampa_pages": [
+      22,
+      31
+    ]
+  },
+  {
+    "key": "JP2025503658A",
+    "url": "https://patentimages.storage.googleapis.com/c4/27/04/56d4dbe1ba3599/JP2025503658A.pdf",
+    "sha256": "84335012ae33fb773f835a6cb8c7e0b2e025e38901f2ba25602509683774e96e",
+    "pages": 193,
+    "pages_with_text": 193,
+    "pampa_pages": [
+      12,
+      88,
+      149,
+      152,
+      167
+    ]
+  },
+  {
+    "key": "US20250111889A1",
+    "url": "https://patentimages.storage.googleapis.com/02/ed/1a/be0c8d0d1fad67/US20250111889A1.pdf",
+    "sha256": "6f65920744c3cd550520894a735a22c6f6959a6cd01c9ed8c44e056ad2daf1da",
+    "pages": 196,
+    "pages_with_text": 0,
+    "pampa_pages": []
+  },
+  {
+    "key": "US20220127585A1",
+    "url": "https://patentimages.storage.googleapis.com/03/97/6b/56ac42f7f12a92/US20220127585A1.pdf",
+    "sha256": "9ed66f7f702df6941ba55fc058c180b64eca4cb727c8b6123b3ac0ad879aa539",
+    "pages": 46,
+    "pages_with_text": 46,
+    "pampa_pages": [
+      29
+    ]
+  },
+  {
+    "key": "US20220411471A1",
+    "url": "https://patentimages.storage.googleapis.com/54/9a/44/679bc2a4e4f58d/US20220411471A1.pdf",
+    "sha256": "efbe875f75dd2ec18cceca105e5119a2dc539e88e87e96f51a39340bbdb6070d",
+    "pages": 53,
+    "pages_with_text": 53,
+    "pampa_pages": [
+      48
+    ]
+  },
+  {
+    "key": "Salveson2024",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13763402.1/PMC13763402.1.pdf",
+    "sha256": "dbc05624a7904a996d0cb10b89f3c46d488111816ab0e5436ef92d8a701ccfcc",
+    "pages": 21,
+    "pages_with_text": 21,
+    "pampa_pages": [
+      1,
+      6,
+      8,
+      9
+    ]
+  },
+  {
+    "key": "WO2013030208A1",
+    "url": "https://patentimages.storage.googleapis.com/a5/2f/bc/ad12a5fbfb0650/WO2013030208A1.pdf",
+    "sha256": "c69f84f692a632549d8e85b0f0ad684f2d880be306f850dca8e67ba75b14155a",
+    "pages": 164,
+    "pages_with_text": 0,
+    "pampa_pages": []
+  },
+  {
+    "key": "Salveson2024SI",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13763402.1/NIHMS2211220-supplement-Supplementary_Material.docx",
+    "sha256": "f3cd1758af5bad82a1340ff9e96f0d277bed6c94cf285985644fdc29f287de5d"
+  }
+]

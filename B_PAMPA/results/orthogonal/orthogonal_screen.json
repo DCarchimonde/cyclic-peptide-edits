@@ -1,0 +1,236 @@
+{
+  "assays": [
+    {
+      "assay": "Caco2",
+      "groups": 150,
+      "groups_with_panels": 8,
+      "max_backbones_in_group": 4,
+      "max_binary_backbones_in_group": 4,
+      "novel_vs_current": 4,
+      "novel_vs_current_flat": 0,
+      "novel_vs_prior": 6,
+      "unique_backbones": 15,
+      "unique_panel_signatures": 18
+    },
+    {
+      "assay": "MDCK",
+      "groups": 42,
+      "groups_with_panels": 1,
+      "max_backbones_in_group": 1,
+      "max_binary_backbones_in_group": 1,
+      "novel_vs_current": 0,
+      "novel_vs_current_flat": 0,
+      "novel_vs_prior": 0,
+      "unique_backbones": 1,
+      "unique_panel_signatures": 1
+    },
+    {
+      "assay": "RRCK",
+      "groups": 12,
+      "groups_with_panels": 0,
+      "max_backbones_in_group": 0,
+      "max_binary_backbones_in_group": 0,
+      "novel_vs_current": 0,
+      "novel_vs_current_flat": 0,
+      "novel_vs_prior": 0,
+      "unique_backbones": 0,
+      "unique_panel_signatures": 0
+    }
+  ],
+  "excluded_non_papp_npmmpd": {
+    "Caco2": 563,
+    "MDCK": 274,
+    "RRCK": 3
+  },
+  "npmmpd": {
+    "caco_2.csv": {
+      "panels_by_source": {
+        "flat_standardized": {
+          "10.1021/acs.jmedchem.0c00013": 2
+        },
+        "original": {
+          "10.1021/acs.jmedchem.0c00013": 2
+        },
+        "standardized": {
+          "10.1021/acs.jmedchem.0c00013": 2
+        }
+      },
+      "prior_coverage": {
+        "old_Caco-2.csv": {
+          "absent_from_current": 0,
+          "source_endpoint_graph_signatures": 1001
+        },
+        "old_Caco-2_cp.csv": {
+          "absent_from_current": 0,
+          "source_endpoint_graph_signatures": 1001
+        }
+      }
+    },
+    "mdck.csv": {
+      "panels_by_source": {
+        "flat_standardized": {},
+        "original": {},
+        "standardized": {}
+      },
+      "prior_coverage": {
+        "old_MDCK.csv": {
+          "absent_from_current": 0,
+          "source_endpoint_graph_signatures": 135
+        }
+      }
+    },
+    "rrck.csv": {
+      "panels_by_source": {
+        "flat_standardized": {},
+        "original": {},
+        "standardized": {}
+      },
+      "prior_coverage": {
+        "old_RRCK.csv": {
+          "absent_from_current": 0,
+          "source_endpoint_graph_signatures": 4
+        }
+      }
+    }
+  },
+  "pampa_reference_rows": {
+    "current": 7298,
+    "development": 4605,
+    "prior": 6941
+  },
+  "pepadmet": {
+    "pepland_not_in_cycpeptmpdb": {
+      "Caco2": 0,
+      "MDCK": 0,
+      "PAMPA": 0,
+      "RRCK": 0
+    },
+    "pepland_source_smiles": {
+      "Caco2": 606,
+      "MDCK": 38,
+      "PAMPA": 6869,
+      "RRCK": 161
+    },
+    "unified_caco2_smiles_not_in_cycpeptmpdb": 0,
+    "unified_caco2_smiles_rows": 1311
+  },
+  "primary": {
+    "all_rows_per_source": [
+      {
+        "all_rows": 24,
+        "assay_columns": [
+          "PAMPA LogPe",
+          "MDCK LogPe"
+        ],
+        "doi": "10.1021/acs.jmedchem.4c01956.s003",
+        "eligible_unique": 24,
+        "panels_upper_bound": 0
+      },
+      {
+        "all_rows": 34,
+        "assay_columns": [
+          "MDCK Papp A-B (x10-6 cm/s)",
+          "CACO-2 A-B (x10-6 cm/s)",
+          "CACO-2 B-A (x10-6 cm/s)"
+        ],
+        "doi": "10.1021/acs.jmedchem.5c00253.s002",
+        "eligible_unique": 34,
+        "panels_upper_bound": 0
+      },
+      {
+        "all_rows": 40,
+        "assay_columns": [
+          "Caco-2 A to B Papp (e^-6 cm/s)"
+        ],
+        "doi": "10.1021/acs.jmedchem.5c01901.s002",
+        "eligible_unique": 12,
+        "panels_upper_bound": 0
+      },
+      {
+        "all_rows": 30,
+        "assay_columns": [
+          "Caco2, A to B Papp mean (1E-6 cm/s)"
+        ],
+        "doi": "10.1021/acs.jmedchem.6c00830.s001",
+        "eligible_unique": 18,
+        "panels_upper_bound": 0
+      }
+    ],
+    "hewitt": {
+      "assay": "Caco2",
+      "doi": "10.1021/ja508766b.s001",
+      "matched_compound_ids": 18,
+      "table": "S8"
+    }
+  },
+  "prior_source_smiles_sha256": "d258c9db6efea6215f88205db6a2c242b72a7274617a2e4f2d86a9b23b9e2ee4",
+  "raw_member": "data/permeability_data/dataset/CycPeptMPDB_Peptide_All.csv",
+  "raw_sha256": "54e2be28199c0c3a8d6d0923192161d418eca8efd5c9b804e9bceae2faa52e51",
+  "rdkit": "2026.09.3",
+  "sources": {
+    "aioperm.zip": [
+      "https://zenodo.org/api/records/23486930/files/data.zip/content",
+      "3c844fe22e303900e1991325d04498b7ff253ed0a083edf46b20be22495773d1"
+    ],
+    "caco_2.csv": [
+      "https://swemacrocycledb.com/download_file_caco_2/",
+      "42ede53e989ba3714d7311331a30bfd6da4288cfcfe4fc542914cd2610e916f2"
+    ],
+    "hewSI.pdf": [
+      "https://ndownloader.figshare.com/files/3849409",
+      "da0b0ca7a4395e29b551ec63c8041df52cde5de2af6170bde4cbfe4d17a50235"
+    ],
+    "jm4c01956_si_003.csv": [
+      "https://ndownloader.figshare.com/files/50002066",
+      "0509750b1eda05e277aaf341f9619a17b6cedcc04ecdd29d1ac698808d543322"
+    ],
+    "jm5c00253_si_002.csv": [
+      "https://ndownloader.figshare.com/files/57192224",
+      "c6ec9e1e8dee67cc7172e0fed5b8cf7df42094f0de910b906795ab58850adcc9"
+    ],
+    "jm5c01901_si_002.csv": [
+      "https://ndownloader.figshare.com/files/59378691",
+      "69f5f8d18a41b8cf16ad5179306b76f123feef2ab15e7e3d36977aae194028bf"
+    ],
+    "jm6c00830_si_001.csv": [
+      "https://ndownloader.figshare.com/files/65764396",
+      "c17631839118eaf715cee059d39d13ad499948cdd0d3f5393bea3a23d22da938"
+    ],
+    "mdck.csv": [
+      "https://swemacrocycledb.com/download_file_mdck/",
+      "2b13985137e63461ff26bee04205925f0cff482772f478de22dcc4247d0694e4"
+    ],
+    "old_Caco-2.csv": [
+      "https://raw.githubusercontent.com/Macrocycle-Cell-Permeability/NPMMP-DB/d6ef4dcaea859b33353048885dab4599de34e541/Data/csv/Caco-2.csv",
+      "8a69ac4b68434439c8c44bc8d3f2e639285e1198a3144a449dbadc927e87b434"
+    ],
+    "old_Caco-2_cp.csv": [
+      "https://raw.githubusercontent.com/Macrocycle-Cell-Permeability/NPMMP-DB/d6ef4dcaea859b33353048885dab4599de34e541/Data/csv/Caco-2_cp.csv",
+      "300948cc2073d32e2f8543334b55f436cb7022edbb9a7b7348061e1ca4d5e65d"
+    ],
+    "old_MDCK.csv": [
+      "https://raw.githubusercontent.com/Macrocycle-Cell-Permeability/NPMMP-DB/d6ef4dcaea859b33353048885dab4599de34e541/Data/csv/MDCK.csv",
+      "607207d9e60233184ce44377d86d472c68df3a349304570c0f5b59527b49e3f1"
+    ],
+    "old_RRCK.csv": [
+      "https://raw.githubusercontent.com/Macrocycle-Cell-Permeability/NPMMP-DB/d6ef4dcaea859b33353048885dab4599de34e541/Data/csv/RRCK.csv",
+      "c47748cb85fa26508186194dccedc6d8c57ed6bb46a02a4cefdf1d7b8e59d6ed"
+    ],
+    "pep_CycPeptMPDB_Peptide_All.csv": [
+      "https://raw.githubusercontent.com/Chemit797/PepADMET-Dataset/b353216c2896f079321483ca5da09fe599c7bb6a/cycpeptmpdb/CycPeptMPDB_Peptide_All.csv",
+      "54e2be28199c0c3a8d6d0923192161d418eca8efd5c9b804e9bceae2faa52e51"
+    ],
+    "pep_caco2_unified_new.csv": [
+      "https://raw.githubusercontent.com/Chemit797/PepADMET-Dataset/b353216c2896f079321483ca5da09fe599c7bb6a/caco2_out/caco2_unified_new.csv",
+      "f1e62ab9ea07b5da2ffcf4b3cdafbbfe75b8836983e803eee798b7356b5b634f"
+    ],
+    "pep_nc-CPP.csv": [
+      "https://raw.githubusercontent.com/Chemit797/PepADMET-Dataset/b353216c2896f079321483ca5da09fe599c7bb6a/pepland/nc-CPP.csv",
+      "f8da9e9cc0debff854a0ee23a2184310abc4cce86516893099bb9f938b52c16c"
+    ],
+    "rrck.csv": [
+      "https://swemacrocycledb.com/download_file_rrck/",
+      "c4e37b7538edc13e6fd23cc659c608791810b7ce3c922ec5b1bac96aa4b314a4"
+    ]
+  }
+}

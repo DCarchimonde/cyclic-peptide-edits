@@ -1,0 +1,65 @@
+{
+  "publication_doi": "10.1021/acs.jmedchem.6b00222",
+  "SI_doi": "10.1021/acs.jmedchem.6b00222.s001",
+  "sources": {
+    "SI": "https://ndownloader.figshare.com/files/5286466",
+    "database_paper": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10091415.1/PMC10091415.1.xml",
+    "mirror": "https://huggingface.co/datasets/LiteFold/CycPepMPDB/resolve/0a897997d32c66c1570490d77b15ffbc4abf3410/tables/peptide_cycpeptmpdb_CycPeptMPDB_Peptide_Assay_PAMPA.csv.jsonl"
+  },
+  "sha256": {
+    "SI": "c0e944975ab8ac6c64b03b8de4dd3429ef18c1a37cf7ce52e5251813346cc7cc",
+    "database_paper": "40c66d758d87034d1524e4c4a028ff96fe0c2e7b0b985071fa329d2ebbb1b7ff",
+    "mirror": "af478487cffd11d79d0554662fccff40d4bdba9377d70d9ea6087a46db33db20",
+    "snapshot": "7993ebce90c21d5542e65ac3a6a62aab5b83b712d3d6ebed1bdeec21f3307f9f"
+  },
+  "method_page": "S19",
+  "table": "Supplementary Table 14, S19-S20",
+  "rdkit": "2026.09.3",
+  "drawing_check": "Manual transcription of S45-S47 matches canonical isomeric graphs in both archives.",
+  "conditions": "One protocol in S19 covers Table 14. Plate and batch IDs are not supplied.",
+  "unit_basis": "SI reports minus log Pe. CycPeptMPDB defines the decimal log relative to cm/s.",
+  "higher_permeability": 13,
+  "log10_gap_13_minus_14": "0.5",
+  "Pe_ratio_from_rounded_points": 3.16228,
+  "records": [
+    {
+      "compound": 12,
+      "sequence": "c*[PLLGF]",
+      "CycPeptMPDB_id": "1832",
+      "SI_drawing_page": "S45",
+      "formula": "C42H61N7O6S",
+      "graph": "mol_b766668cd71db6cc69",
+      "parent_n_zero_based": null,
+      "SI_minus_log_Pe": "5.8",
+      "SI_recovery_percent": "24.8",
+      "database_log10_Pe_cm_per_s": "-5.8",
+      "relation": "eq"
+    },
+    {
+      "compound": 13,
+      "sequence": "c*[PLL-Sar-F]",
+      "CycPeptMPDB_id": "1833",
+      "SI_drawing_page": "S46",
+      "formula": "C43H63N7O6S",
+      "graph": "mol_b70824d23f5ff7a699",
+      "parent_n_zero_based": 53,
+      "SI_minus_log_Pe": "5.6",
+      "SI_recovery_percent": "26.9",
+      "database_log10_Pe_cm_per_s": "-5.6",
+      "relation": "eq"
+    },
+    {
+      "compound": 14,
+      "sequence": "c*[PLLG-MePhe]",
+      "CycPeptMPDB_id": "1834",
+      "SI_drawing_page": "S47",
+      "formula": "C43H63N7O6S",
+      "graph": "mol_abface081d0a2e814d",
+      "parent_n_zero_based": 49,
+      "SI_minus_log_Pe": "6.1",
+      "SI_recovery_percent": "12.4",
+      "database_log10_Pe_cm_per_s": "-6.1",
+      "relation": "eq"
+    }
+  ]
+}

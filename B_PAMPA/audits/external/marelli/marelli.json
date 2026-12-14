@@ -1,0 +1,138 @@
+{
+  "axis_order": [
+    "graph",
+    "stripped",
+    "nonisomeric_graph",
+    "nonisomeric_stripped"
+  ],
+  "cross_assay_entries": 8466,
+  "cross_assay_hits": {
+    "0": [
+      "1019",
+      "1020",
+      "1021",
+      "1022"
+    ],
+    "1": [
+      "1019",
+      "1020",
+      "1021",
+      "1022",
+      "1023",
+      "1024",
+      "1094"
+    ],
+    "2": [
+      "1019",
+      "1020",
+      "1021",
+      "1022",
+      "1094"
+    ],
+    "3": [
+      "1019",
+      "1020",
+      "1021",
+      "1022",
+      "1023",
+      "1024",
+      "1094"
+    ]
+  },
+  "cross_assay_sha256": "54e2be28199c0c3a8d6d0923192161d418eca8efd5c9b804e9bceae2faa52e51",
+  "distinct_counts": [
+    4,
+    2,
+    2,
+    1
+  ],
+  "doi": "10.1002/chem.201501270",
+  "endpoint": "PAMPA log10 Pe in cm/s",
+  "inventory_sha256": "e5ec264dbb78ddf0795bd9059357a2bab0470b79bc4af3dbf773671d2c9d169c",
+  "mean_of_contrasts": 0.0,
+  "mirror_entries": 7298,
+  "mirror_hits": {
+    "0": [
+      "1019",
+      "1020",
+      "1021",
+      "1022"
+    ],
+    "1": [
+      "1019",
+      "1020",
+      "1021",
+      "1022",
+      "1023",
+      "1024",
+      "1094"
+    ],
+    "2": [
+      "1019",
+      "1020",
+      "1021",
+      "1022",
+      "1094"
+    ],
+    "3": [
+      "1019",
+      "1020",
+      "1021",
+      "1022",
+      "1023",
+      "1024",
+      "1094"
+    ]
+  },
+  "mirror_sha256": "af478487cffd11d79d0554662fccff40d4bdba9377d70d9ea6087a46db33db20",
+  "n_reported_per_compound": 4,
+  "pH": 7.4,
+  "page": 8025,
+  "rdkit": "2026.09.3",
+  "records": [
+    {
+      "compound": "1",
+      "id": "1019",
+      "mean": "-8.3",
+      "sd": "0.1",
+      "second_position": 6
+    },
+    {
+      "compound": "1*",
+      "id": "1020",
+      "mean": "-8.2",
+      "sd": "0.0",
+      "second_position": 6
+    },
+    {
+      "compound": "2",
+      "id": "1021",
+      "mean": "-8.2",
+      "sd": "0.2",
+      "second_position": 5
+    },
+    {
+      "compound": "2*",
+      "id": "1022",
+      "mean": "-8.3",
+      "sd": "0.1",
+      "second_position": 5
+    }
+  ],
+  "site5_minus_site6": {
+    "1021 minus 1019": 0.1,
+    "1022 minus 1020": -0.1
+  },
+  "table": 1,
+  "wang_1094": {
+    "in_lock": false,
+    "log10_upper_bound": "-8",
+    "observation": "upper_bound",
+    "same_axis": [
+      false,
+      true,
+      true,
+      true
+    ]
+  }
+}

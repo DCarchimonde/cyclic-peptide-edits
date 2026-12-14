@@ -1,0 +1,30 @@
+{
+  "DP-701": {
+    "id": "666",
+    "patent_column": "2",
+    "sites_one_based": [
+      4,
+      6,
+      7
+    ],
+    "inchi_key": "URJVKXLAUNPFPH-QZOFBSCVSA-N",
+    "Pe": 3.1e-05,
+    "log10_Pe": -4.508638306,
+    "archive_log10_Pe": -4.51
+  },
+  "DP-702": {
+    "id": "667",
+    "patent_column": "4",
+    "sites_one_based": [
+      4,
+      5,
+      6
+    ],
+    "inchi_key": "XWTQFEKIYHEORE-QZOFBSCVSA-N",
+    "Pe": 2.5e-05,
+    "log10_Pe": -4.602059991,
+    "archive_log10_Pe": -4.6
+  },
+  "ratio_701_to_702": 1.24,
+  "log10_gap": 0.093421685
+}

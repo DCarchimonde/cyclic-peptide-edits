@@ -1,0 +1,171 @@
+{
+  "inputs": {
+    "lite": "af478487cffd11d79d0554662fccff40d4bdba9377d70d9ea6087a46db33db20",
+    "npmmp": "5f23a50103e6d43c9a5cea35b9c96df85207dbccbb0ea115d2664e9eb8af5732",
+    "june": "349f1bccff2b00f0534d54ddbdcaa4239c54b2224192366c62cf708258be69dc",
+    "snapshot": "7993ebce90c21d5542e65ac3a6a62aab5b83b712d3d6ebed1bdeec21f3307f9f",
+    "edits": "c35bc14c0ae71ac2f73a2f4cc51a39d776e87b53546e19bea706647fdcd6f735",
+    "review": "a96546f49759b6d988a315f065419203f9d6790a4fc58ed1dca34fbabf7e748e"
+  },
+  "rdkit": "2026.09.3",
+  "archives": {
+    "lite": {
+      "rows": 7298,
+      "sources": 42,
+      "excluded_development_rows": 4605,
+      "max_per_source": {
+        "strict_cores": 3,
+        "strict_observed_cores": 3,
+        "strict_binary_cores": 3,
+        "observed_single_option_cores": 144,
+        "alpha_cores": 3,
+        "alpha_observed_cores": 3,
+        "alpha_binary_cores": 3,
+        "amide_cores": 3,
+        "amide_observed_cores": 3,
+        "amide_binary_cores": 3,
+        "any_N_cores": 3,
+        "any_N_observed_cores": 3,
+        "any_N_binary_cores": 3,
+        "unassigned_cores": 3,
+        "unassigned_observed_cores": 3,
+        "unassigned_binary_cores": 3,
+        "flat_cores": 3,
+        "flat_observed_cores": 2,
+        "flat_binary_cores": 3
+      },
+      "strict_menus": 25,
+      "strict_sources": 14
+    },
+    "npmmp": {
+      "rows": 3767,
+      "sources": 29,
+      "excluded_development_rows": 0,
+      "max_per_source": {
+        "strict_cores": 3,
+        "strict_observed_cores": 3,
+        "strict_binary_cores": 2,
+        "observed_single_option_cores": 4,
+        "alpha_cores": 3,
+        "alpha_observed_cores": 3,
+        "alpha_binary_cores": 2,
+        "amide_cores": 3,
+        "amide_observed_cores": 3,
+        "amide_binary_cores": 2,
+        "any_N_cores": 3,
+        "any_N_observed_cores": 3,
+        "any_N_binary_cores": 2,
+        "unassigned_cores": 3,
+        "unassigned_observed_cores": 3,
+        "unassigned_binary_cores": 2,
+        "flat_cores": 2,
+        "flat_observed_cores": 2,
+        "flat_binary_cores": 1
+      },
+      "strict_menus": 8,
+      "strict_sources": 2
+    },
+    "npmmp_std": {
+      "rows": 3767,
+      "sources": 29,
+      "excluded_development_rows": 0,
+      "max_per_source": {
+        "strict_cores": 3,
+        "strict_observed_cores": 3,
+        "strict_binary_cores": 2,
+        "observed_single_option_cores": 4,
+        "alpha_cores": 3,
+        "alpha_observed_cores": 3,
+        "alpha_binary_cores": 2,
+        "amide_cores": 3,
+        "amide_observed_cores": 3,
+        "amide_binary_cores": 2,
+        "any_N_cores": 3,
+        "any_N_observed_cores": 3,
+        "any_N_binary_cores": 2,
+        "unassigned_cores": 3,
+        "unassigned_observed_cores": 3,
+        "unassigned_binary_cores": 2,
+        "flat_cores": 2,
+        "flat_observed_cores": 2,
+        "flat_binary_cores": 1
+      },
+      "strict_menus": 8,
+      "strict_sources": 2
+    },
+    "june": {
+      "rows": 3985,
+      "sources": 46,
+      "excluded_development_rows": 0,
+      "max_per_source": {
+        "strict_cores": 3,
+        "strict_observed_cores": 3,
+        "strict_binary_cores": 3,
+        "observed_single_option_cores": 4,
+        "alpha_cores": 3,
+        "alpha_observed_cores": 3,
+        "alpha_binary_cores": 3,
+        "amide_cores": 3,
+        "amide_observed_cores": 3,
+        "amide_binary_cores": 2,
+        "any_N_cores": 3,
+        "any_N_observed_cores": 3,
+        "any_N_binary_cores": 2,
+        "unassigned_cores": 3,
+        "unassigned_observed_cores": 3,
+        "unassigned_binary_cores": 2,
+        "flat_cores": 2,
+        "flat_observed_cores": 2,
+        "flat_binary_cores": 1
+      },
+      "strict_menus": 12,
+      "strict_sources": 4
+    },
+    "june_std": {
+      "rows": 3985,
+      "sources": 46,
+      "excluded_development_rows": 0,
+      "max_per_source": {
+        "strict_cores": 3,
+        "strict_observed_cores": 3,
+        "strict_binary_cores": 3,
+        "observed_single_option_cores": 4,
+        "alpha_cores": 3,
+        "alpha_observed_cores": 3,
+        "alpha_binary_cores": 3,
+        "amide_cores": 3,
+        "amide_observed_cores": 3,
+        "amide_binary_cores": 2,
+        "any_N_cores": 3,
+        "any_N_observed_cores": 3,
+        "any_N_binary_cores": 2,
+        "unassigned_cores": 3,
+        "unassigned_observed_cores": 3,
+        "unassigned_binary_cores": 2,
+        "flat_cores": 2,
+        "flat_observed_cores": 2,
+        "flat_binary_cores": 1
+      },
+      "strict_menus": 12,
+      "strict_sources": 4
+    }
+  },
+  "files": {
+    "source_bounds.csv": "9b9af371c1886c5ba18d3e482273ae74d7addab8c07eb363bf113a00cf687c10",
+    "strict_menus.csv": "dcd717413a042512f644c27c93af3ed432daa4d9520d9e3a13867342b63ef6ee"
+  },
+  "exclusions": [
+    "2020_Townsend",
+    "2021_Kelly"
+  ],
+  "known_secondary_sources": [
+    "10.1016/j.bbamem.2023.184196",
+    "10.1021/acs.jmedchem.3c02162",
+    "10.1039/d4sc02758b",
+    "2020_Hosono",
+    "2023_Ghosh",
+    "2024_Ly"
+  ],
+  "response_fields_used": [],
+  "inference": "Structure-only counts by publication. No source is pooled with any other. Screens are not independent assay replicates."
+}

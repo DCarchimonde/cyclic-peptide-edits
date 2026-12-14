@@ -1,0 +1,24 @@
+id	disposition	basis
+10.1021/mp1003306	no_quantitative_PAMPA_comparison	Full text pp. 483 and 485. Selected peptides had no detectable transport. Table 1 lists controls. See ovadia.json.
+10.1021/acs.jmedchem.5c02803	no_eligible_supplied_graphs	GluA2 SI. The two CSVs describe BRAG2 binding and cytotoxicity. Of 25 supplied SMILES, 24 have unspecified stereochemistry and one lacks a macrocycle. No PAMPA keyword in the SI PDF. Direct Figshare retrieval succeeded with the default Python URL opener.
+10.1002/anie.202400350	exclude_from_blind_validation	Nielsen et al. Figure 7a identifies T1–T5 as PAMPA-tested. The article excerpt exposed an outcome threshold for two identifiers. The excerpt does not establish a positional N-methylation panel.
+10.1007/s10989-017-9590-8	different_edits	Vorherr et al. Figure 1 and results identify substitution of N-methyl Tyr in 2 with Phe, Abu or Ala in 3–5. Changing the side chain precludes treating this as an isolated methyl movement.
+10.1021/acs.jmedchem.2c01837	fixed_positions	Linker et al. Table 1 lists eight decapeptides with methylated positions 2 and 7 fixed to methylated alanine and positions 5 and 10 occupied by methylated alanine or phenylalanine. The methylated positions are constant.
+10.1021/jacs.4c01920	site_panel_unconfirmed	Figure 8 lists imidazopyridinium-linked macrocycles. The discussion presents incorporation of N-methylated amino acids as a future modification. No qualifying measured positional series established.
+10.1038/s41589-023-01496-y	site_panel_unconfirmed	Merz et al. Figures 4–6 and Extended Data 3 include screens and linker optimization. The available descriptions do not identify two single-site backbone N-methyl alternatives from a common parent.
+10.1039/d3cb00201b	site_panel_unconfirmed	Huh et al. Table 1 has both cellular and artificial-membrane endpoints for oxadiazole macrocycles. No positional backbone methyl panel confirmed.
+10.1021/acs.jmedchem.5c00544	one_position_identified	Almaliti et al. The Val substitution series includes compound 19 with N-methyl-L-valine. No second confirmed site for the same parent in the text. Of 39 supplied structures, 28 pass graph eligibility and none share a parent after removal of one eligible N-methyl group.
+10.1021/acs.jmedchem.6c01558	no_site_panel	The griselimycin manuscript describes solvent ensembles of a multiply methylated compound. No positional isomer panel identified.
+10.1038/s41467-026-71345-8	site_panel_unconfirmed	Hanna et al. MC1–MC4 are separately designed macrocycles. The reported sequence differences include residue identities. No pair differing solely by movement of a backbone N-methyl group confirmed.
+10.1021/acs.jmedchem.5c00253	other_assay	Cyclin RxL series. The article text identifies MDCK measurements and contains no searchable PAMPA term.
+10.1021/acs.jmedchem.5c02445	other_assay	The oral Cyclin RxL optimization study also describes MDCK. No searchable PAMPA term in article text.
+10.17952/37eps.2024.p1297	site_panel_unconfirmed	Yamazaki et al. The poster describes cyclopropane-restricted cyclic peptides measured with PAMPA. No N-methyl site series identified.
+10.17952/38eps.2026.p327	no_linked_rows	Huang et al. PCSK9 poster. PAMPA appears as a plot label and a criterion. No compound-by-compound mapping to the N-methylation series recovered.
+10.17952/38eps.2026.p333	exclude_from_blind_validation	Siendt et al. The poster gives a qualitative PAMPA and MDCK statement for first-library hits and describes N-methyl variation elsewhere. No matched individual assay records recovered. The aggregate description was visible during triage.
+Tokyo/A39169	no_linked_rows	Searchable mentions of PAMPA occur on PDF pages 3 and 5. The dissertation discusses amide-to-ester substitution.
+Tokyo/A39173	no_linked_rows	PAMPA mentions in the summary are on PDF pages 18 and 22, with prior work discussed. No new matched identities established.
+Tokyo/A40302	other_assay	The primary dissertation assay uses horizontal lipid bilayers. PAMPA search hits are confined to PDF pages 2–7.
+10.1021/acsmedchemlett.3c00102	other_assay	MDMX series. The SI PDF identifies MDCK, without a PAMPA keyword.
+10.1021/acsmedchemlett.3c00117	site_panel_unconfirmed	MDM2 series. The SI PDF identifies PAMPA on pp. 1 and 7. No N-methyl positional panel confirmed.
+10.1021/jacs.3c03886	other_assay	The SI PDF identifies Caco but no PAMPA keyword.
+10.26434/chemrxiv.15002828/v1	no_variable_backbone_N_methyl_sites	Table S3, p. 12. The ether in Tyr(OMe) is on the side chain.

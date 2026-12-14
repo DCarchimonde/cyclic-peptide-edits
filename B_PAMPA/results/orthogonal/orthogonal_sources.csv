@@ -1,0 +1,205 @@
+archive,assay,source,citation,endpoint,standardized_endpoint,unit,rows,rejected_rows,reasons,eligible_unique,panels,parent_observed,binary,backbones,binary_backbones,explicit_backbones,novel_vs_prior,novel_vs_current
+CycPeptMPDB,Caco2,2012_Rand,,,,,4,0,{},4,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2013_Zaretsky,,,,,2,0,{},2,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2015_Bockus_2,,,,,17,0,{},17,1,1,0,1,0,1,0,0
+CycPeptMPDB,Caco2,2015_Hewitt,,,,,18,0,{},18,4,0,4,4,4,0,4,4
+CycPeptMPDB,Caco2,2015_Marelli,,,,,10,0,{},10,2,0,2,2,2,0,0,0
+CycPeptMPDB,Caco2,2015_Wang,,,,,62,1,"{""unspecified_stereochemistry"": 1}",61,6,5,5,3,3,2,0,0
+CycPeptMPDB,Caco2,2016_Furukawa,,,,,8,0,{},8,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2018_Buckton,,,,,19,0,{},19,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2018_CHUGAI,,,,,374,11,"{""unspecified_stereochemistry"": 11}",347,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2018_Ramalho,,,,,10,0,{},10,1,1,1,1,1,1,0,0
+CycPeptMPDB,Caco2,2020_Le Roux,,,,,39,0,{},39,2,2,2,2,2,2,0,0
+CycPeptMPDB,Caco2,2021_Comeau,,,,,36,0,{},36,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2021_Lee,,,,,5,0,{},5,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2022_Bhardwaj,,,,,40,0,{},40,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2022_Taechalertpaisarn,,,,,5,0,{},5,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2023_Ghosh,,,,,12,0,{},12,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2023_Ohta,,,,,584,0,{},584,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2023_Tanada,,,,,38,0,{},38,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2024_Bergeron,,,,,3,1,"{""unspecified_stereochemistry"": 1}",2,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2024_Kage,,,,,36,0,{},36,0,0,0,0,0,0,0,0
+CycPeptMPDB,Caco2,2024_Ly,,,,,10,0,{},10,2,2,2,2,2,2,2,0
+CycPeptMPDB,MDCK,2015_Lewis,,,,,2,0,{},2,0,0,0,0,0,0,0,0
+CycPeptMPDB,MDCK,2016_Fouché,,,,,15,0,{},15,0,0,0,0,0,0,0,0
+CycPeptMPDB,MDCK,2016_Schwochert,,,,,8,0,{},8,0,0,0,0,0,0,0,0
+CycPeptMPDB,MDCK,2020_Furukawa,,,,,6,0,{},6,0,0,0,0,0,0,0,0
+CycPeptMPDB,MDCK,2021_Kelly,,,,,9,0,{},9,1,0,1,1,1,0,0,0
+CycPeptMPDB,MDCK,2024_Faris,,,,,24,0,{},24,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2011_White,,,,,10,0,{},10,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2012_Rand,,,,,16,0,{},16,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2014_Nielsen,,,,,4,0,{},4,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2015_Bockus_1,,,,,11,0,{},11,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2015_Schwochert,,,,,13,0,{},13,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2017_Boehm,,,,,14,0,{},14,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2017_Price,,,,,2,0,{},2,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2017_Pye,,,,,21,0,{},21,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2018_Naylor,,,,,80,0,{},80,0,0,0,0,0,0,0,0
+CycPeptMPDB,RRCK,2021_Golosov,,,,,15,0,{},15,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1002/chem.202202798,"(Wieske et al., 2023)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1002/chem.202202798,"(Wieske et al., 2023)",Papp AB+Inh.,Log Papp AB+,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmc.2013.11.037,"(Jing et al., 2014)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmc.2013.11.037,"(Jing et al., 2014)",Papp BA,Log Papp BA,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmc.2014.10.010,"(Lampa et al., 2014)",Papp AB,Log Papp AB,10^-6 cm/s,2,2,"{""unspecified_stereochemistry"": 2}",0,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmc.2024.117846,"(Tang et al., 2024)",Papp AB,Log Papp AB,10^-6 cm/s,14,1,"{""unspecified_stereochemistry"": 1}",13,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmc.2024.117846,"(Tang et al., 2024)",Papp AB+Inh.,Log Papp AB+,10^-6 cm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2008.07.088,"(Raboisson et al., 2008)",Papp AB,Log Papp AB,10^-6 cm/s,8,0,{},8,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2008.07.124,"(Raboisson, Lin, et al., 2008)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2008.10.004,"(Vendeville et al., 2008)",Papp AB,Log Papp AB,10^-6 cm/s,7,0,{},7,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2010.05.029,"(Nilsson et al., 2010)",Papp,Log Papp,10^-6 cm/s,14,0,{},14,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2010.10.140,"(Sund et al., 2011)",Papp,Log Papp,10^-6 cm/s,1,1,"{""unspecified_stereochemistry"": 1}",0,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2012.03.097,"(McGowan et al., 2012)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2015.09.009,"(Parsy et al., 2015)",Papp,Log Papp,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2015.10.031,"(Boy et al., 2015)",Papp AB,Log Papp AB,nm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2015.10.031,"(Boy et al., 2015)",Papp BA,Log Papp BA,nm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2016.08.088,"(Ladziata et al., 2016)",Papp AB,Log Papp AB,nm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2016.08.088,"(Ladziata et al., 2016)",Papp BA,Log Papp BA,nm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2016.09.039,"(Granger & Brown, 2016)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2016.09.039,"(Granger & Brown, 2016)",Papp BA,Log Papp BA,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2016.10.092,"(Farand et al., 2016)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2016.10.092,"(Farand et al., 2016)",Papp BA,Log Papp BA,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2017.06.058,"(Corte et al., 2017)",Papp AB,Log Papp AB,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2017.06.058,"(Corte et al., 2017)",Papp BA,Log Papp BA,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2019.08.008,"(Clark et al., 2019)",Papp AB,Log Papp AB,nm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2019.08.008,"(Clark et al., 2019)",Papp BA,Log Papp BA,nm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2020.126949,"(Fang et al., 2020)",Papp AB,Log Papp AB,nm/s,8,0,{},8,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.bmcl.2020.126949,"(Fang et al., 2020)",Papp BA,Log Papp BA,nm/s,8,0,{},8,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.ejmech.2020.112465,"(Xue et al., 2020)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1016/j.toxicon.2025.108517,"(Pierzgalski et al., 2025)",Papp,Log Papp,10^-6 cm/s,14,8,"{""unspecified_stereochemistry"": 8}",3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.0c00013,"(Le Roux et al., 2020)",Papp,Log Papp,nm/s,38,0,{},38,2,2,2,2,2,2,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.0c00464,"(Yang et al., 2020)",Papp AB,Log Papp AB,nm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.0c00464,"(Yang et al., 2020)",Papp BA,Log Papp BA,nm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.0c01569,"(Begnini et al., 2020)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.0c01569,"(Begnini et al., 2020)",Papp AB+Inh.,Log Papp AB+,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.1c00613,"(Dilger et al., 2021)",Papp AB,Log Papp AB,nm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.1c00712,"(Liu et al., 2021)",Papp AB,Log Papp AB,10^-6 cm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.1c01975,"(Begnini et al., 2022)",Papp AB,Log Papp AB,10^-6 cm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.1c01975,"(Begnini et al., 2022)",Papp+Inh.,Log Papp+,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.2c00981,"(Wang et al., 2022)",Papp AB,Log Papp AB,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.3c01832,"(Niu et al., 2024)",Papp AB,Log Papp AB,10^-6 cm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.3c01832,"(Niu et al., 2024)",Papp BA,Log Papp BA,10^-6 cm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.3c01971,"(Martino et al., 2024)",Papp,Log Papp,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.3c02488,"(Park et al., 2024)",Papp AB,Log Papp AB,10^-6 cm/s,9,0,{},9,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.3c02488,"(Park et al., 2024)",Papp AB+Inh.,Log Papp AB+,10^-6 cm/s,18,0,{},9,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.3c02488,"(Park et al., 2024)",Papp BA,Log Papp BA,10^-6 cm/s,9,0,{},9,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.3c02488,"(Park et al., 2024)",Papp BA+Inh.,Log Papp BA+,10^-6 cm/s,18,0,{},9,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.4c02098,"(Lu et al., 2024)",Papp,Log Papp,10^-6 cm/s,8,0,{},8,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.4c02313,"(Cregg et al., 2025)",Papp AB,Log Papp AB,nm/s,6,0,{},6,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.4c02314,"(Cregg et al., 2025)",Papp AB,Log Papp AB,nm/s,17,1,"{""unspecified_stereochemistry"": 1}",16,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.4c02929,"(Parry et al.,2025)",Papp AB,Log Papp AB,10^-6 cm/s,3,2,"{""unspecified_stereochemistry"": 2}",1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.5b01760,"(Kettle et al., 2016)",Papp AB,Log Papp AB,10^-6 cm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.5b01871,"(Andersson et al., 2016)",Papp AB,Log Papp AB,10^-6 cm/s,4,2,"{""unspecified_stereochemistry"": 2}",1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.5c00396,"(Kryštůfek et al., 2025)",Papp AB,Log Papp AB,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.5c00396,"(Kryštůfek et al., 2025)",Papp BA,Log Papp BA,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.5c00544,"(Almaliti et al., 2025)",Papp AB,Log Papp AB,10^-6 cm/s,8,0,{},8,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.5c00544,"(Almaliti et al., 2025)",Papp BA,Log Papp BA,10^-6 cm/s,8,0,{},8,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.5c00958,"(Brudy et al., 2025)",Papp AB,Log Papp AB,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.5c00958,"(Brudy et al., 2025)",Papp BA,Log Papp BA,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.6b01460,"(Corte et al., 2017)",Papp AB,Log Papp AB,nm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.6c00830,"(Tyagi et al., 2026)",Papp AB,Log Papp AB,10^-6 cm/s,19,0,{},18,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.7b00359,"(McCoull et al., 2017)",Papp,Log Papp,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.7b00717,"(DeGoey et al., 2017)",Papp,Log Papp,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b00347,"(Rossi Sebastiano et al., 2018)",Papp AB,Log Papp AB,10^-6 cm/s,6,4,"{""unspecified_stereochemistry"": 4}",2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b00347,"(Rossi Sebastiano et al., 2018)",Papp AB+Inh.,Log Papp AB+,10^-6 cm/s,6,4,"{""unspecified_stereochemistry"": 4}",2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b00347,"(Rossi Sebastiano et al., 2018)",Papp BA,Log Papp BA,10^-6 cm/s,6,4,"{""unspecified_stereochemistry"": 4}",2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b00347,"(Rossi Sebastiano et al., 2018)",Papp BA+Inh.,Log Papp BA+,10^-6 cm/s,6,4,"{""unspecified_stereochemistry"": 4}",2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b00802,"(Mackman et al., 2018)",Papp AB,Log Papp AB,10^-6 cm/s,18,2,"{""unspecified_stereochemistry"": 2}",16,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b00802,"(Mackman et al., 2018)",Papp BA,Log Papp BA,10^-6 cm/s,18,2,"{""unspecified_stereochemistry"": 2}",16,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b00819,"(Li et al., 2018)",Papp AB,Log Papp AB,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b00819,"(Li et al., 2018)",Papp BA,Log Papp BA,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b01259,"(Naylor et al., 2018)",Papp,Log Papp,10^-6 cm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b02032,"(Do et al., 2019)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.8b02032,"(Do et al., 2019)",Papp BA,Log Papp BA,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.9b00952,"(Adebesin et al., 2019)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.9b00952,"(Adebesin et al., 2019)",Papp BA,Log Papp BA,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.9b01351,"(Houštecká et al., 2020)",Papp,Log Papp,10^-7 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.9b01768,"(Corte et al., 2019)",Papp AB,Log Papp AB,nm/s,12,0,{},12,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acs.jmedchem.9b01768,"(Corte et al., 2019)",Papp BA,Log Papp BA,nm/s,12,0,{},12,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acschemneuro.4c00530,"(Pota et al., 2024)",Papp AB,Log Papp AB,10^-6 cm/s,6,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acschemneuro.4c00530,"(Pota et al., 2024)",Papp BA,Log Papp BA,10^-6 cm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acsmedchemlett.1c00126,"(Begnini et al., 2021)",Papp AB,Log Papp AB,10^-6 cm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acsmedchemlett.1c00126,"(Begnini et al., 2021)",Papp AB+Inh.,Log Papp AB+,10^-6 cm/s,7,0,{},7,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acsmedchemlett.4c00611,"(Carzaniga et al, 2025)",Papp AB,Log Papp AB,nm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acsmedchemlett.4c00611,"(Carzaniga et al, 2025)",Papp AB+Inh.,Log Papp AB+,nm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acsmedchemlett.4c00611,"(Carzaniga et al, 2025)",Papp BA,Log Papp BA,nm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/acsmedchemlett.4c00611,"(Carzaniga et al, 2025)",Papp BA+Inh.,Log Papp BA+,nm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm050277f,"(Liederer et al., 2006)",Papp AB,Log Papp AB,10^7cm/s,16,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm050277f,"(Liederer et al., 2006)",Papp BA,Log Papp BA,10^7cm/s,16,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm200326p,"(William et al., 2011)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm2007062,"(Hoveyda et al., 2011)",Papp AB,Log Papp AB,nm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm2007062,"(Hoveyda et al., 2011)",Papp BA,Log Papp BA,nm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm201112g,"(William et al., 2012)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm201112g,"(William et al., 2012)",Papp BA,Log Papp BA,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm201454n,"(William et al., 2012)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm400121t,"(Moreau et al., 2014)",Papp AB,Log Papp AB,10^-6 cm/s,16,0,{},16,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm400811d,"(Joshi et al., 2013)",Papp,Log Papp,10^-6 cm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm400887j,"(Giordanetto & Kihlberg, 2014)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/jm401507s,"(Rosenquist et al., 2014)",Papp AB,Log Papp AB,10^-6 cm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1021/ml4004556,"(Halland et al., 2014)",Papp,Log Papp,10^-7 cm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1038/nchembio.2203,"(Over et al., 2016)",Papp AB,Log Papp AB,10^-6 cm/s,205,0,{},205,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1038/nchembio.2203,"(Over et al., 2016)",Papp AB+Inh.,Log Papp AB+,10^-6 cm/s,81,0,{},81,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1038/nchembio.2203,"(Over et al., 2016)",Papp BA,Log Papp BA,10^-6 cm/s,201,0,{},201,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1038/nchembio.2203,"(Over et al., 2016)",Papp BA+Inh.,Log Papp BA+,10^-6 cm/s,81,0,{},81,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1038/s41589-026-02237-7,"(Ji et al., 2026)",Papp AB,Log Papp AB,,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1038/s41589-026-02237-7,"(Ji et al., 2026)",Papp BA,Log Papp BA,,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1039/d4sc02758b,"(Thorpe et al., 2024)",Papp AB,Log Papp AB,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1039/d4sc02758b,"(Thorpe et al., 2024)",Papp BA,Log Papp BA,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1124/dmd.110.034629,"(Lin et al., 2011)",Papp AB,Log Papp AB,10^-6 cm/s,10,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.1124/dmd.110.034629,"(Lin et al., 2011)",Papp BA,Log Papp BA,10^-6 cm/s,10,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,10.3390/molecules30092033,"(Sultan et al., 2025)",Papp,Log Papp,10^-6 cm/s,4,2,"{""unspecified_stereochemistry"": 2}",2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,EP2054429B1,"(Marsault et al., 2008)",Papp AB,Log Papp AB,10^-6 cm/s,9,1,"{""unspecified_stereochemistry"": 1}",8,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,EP2054429B1,"(Marsault et al., 2008)",Papp BA,Log Papp BA,10^-6 cm/s,9,1,"{""unspecified_stereochemistry"": 1}",8,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2007014918A1,"(De Kock et al., 2007)",Papp,Log Papp,10^-6 cm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2008130464A1,"(Hoveyda et al., 2008)",Papp AB,Log Papp AB,10^-6 cm/s,4,2,"{""unspecified_stereochemistry"": 2}",2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2008130464A1,"(Hoveyda et al., 2008)",Papp BA,Log Papp BA,10^-6 cm/s,4,2,"{""unspecified_stereochemistry"": 2}",2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2010118078A1,"(Parsy et al., 2010)",Papp,Log Papp,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2011053821A1,"(Hoveyda et al., 2011)",Papp AB,Log Papp AB,10^6 cm/s,12,12,"{""unspecified_stereochemistry"": 12}",0,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2011053821A1,"(Hoveyda et al., 2011)",Papp AB+Inh.,Log Papp AB+,10^6 cm/s,12,12,"{""unspecified_stereochemistry"": 12}",0,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2011053821A1,"(Hoveyda et al., 2011)",Papp BA,Log Papp BA,10^6 cm/s,12,12,"{""unspecified_stereochemistry"": 12}",0,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2011053821A1,"(Hoveyda et al., 2011)",Papp BA+Inh.,Log Papp BA+,10^6 cm/s,12,12,"{""unspecified_stereochemistry"": 12}",0,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2015155197A1,"(Lücking et al., 2015)",Papp AB,Log Papp AB,nm/s,8,6,"{""unspecified_stereochemistry"": 6}",2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2015155197A1,"(Lücking et al., 2015)",Papp BA,Log Papp BA,nm/s,8,6,"{""unspecified_stereochemistry"": 6}",2,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2017055196A1,"(Lücking et al., 2017)",Papp AB,Log Papp AB,nm/s,4,1,"{""unspecified_stereochemistry"": 1}",3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,WO2017055196A1,"(Lücking et al., 2017)",Papp BA,Log Papp BA,nm/s,4,1,"{""unspecified_stereochemistry"": 1}",3,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,https://hrcak.srce.hr/62210,"(Nožinić et al., 2010)",Papp AB,Log Papp AB,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,https://hrcak.srce.hr/62210,"(Nožinić et al., 2010)",Papp AB+Inh.,Log Papp AB+,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,https://hrcak.srce.hr/62210,"(Nožinić et al., 2010)",Papp BA,Log Papp BA,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,Caco2,https://hrcak.srce.hr/62210,"(Nožinić et al., 2010)",Papp BA+Inh.,Log Papp BA+,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1016/j.bmcl.2009.11.092,"(Lerchner et al., 2010)",Papp AB,Log Papp AB,10^-6 cm/s,18,4,"{""unspecified_stereochemistry"": 4}",14,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1016/j.bmcl.2010.10.140,"(Sund et al., 2011)",Papp,Log Papp,10^-6 cm/s,4,4,"{""unspecified_stereochemistry"": 4}",0,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jcim.6b00237,"(Wang et al., 2016)",Papp AB,Log Papp AB,10^-6 cm/s,21,0,{},14,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.0c00956,"(Randolph et al., 2020)",Papp,Log Papp,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.0c01033,"(Tess et al., 2020)",Papp,Log Papp,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.1c00327,"(Kostrun et al., 2021)",Papp AB,Log Papp AB,10^-6 cm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.4c00572,"(Ma et al., 2024)",Papp,Log Papp,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.4c01370,"(Riu et al., 2024)",Papp AB,Log Papp AB,10^-6 cm/s,11,0,{},11,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.4c01370,"(Riu et al., 2024)",Papp BA,Log Papp BA,10^-6 cm/s,11,0,{},11,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.4c01822,"(Walz et al., 2025)",Papp,Log Papp,10^-6 cm/s,15,5,"{""unspecified_stereochemistry"": 5}",10,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.4c01822,"(Walz et al., 2025)",Papp AB,Log Papp AB,10^-6 cm/s,15,5,"{""unspecified_stereochemistry"": 5}",10,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.4c01822,"(Walz et al., 2025)",Papp BA,Log Papp BA,10^-6 cm/s,15,5,"{""unspecified_stereochemistry"": 5}",10,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.4c03166,"(Velter et al., 2025)",Papp,Log Papp,10^-6 cm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.5c02445,"(Shapiro et al., 2026)",Papp,Log Papp,,9,1,"{""unspecified_stereochemistry"": 1}",8,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.6c00127,"(Phillips et al., 2026)",Papp,Log Papp,,16,0,{},16,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acs.jmedchem.9b01206,"(Himmelbauer et al., 2019)",Papp AB,Log Papp AB,10^-6 cm/s,20,0,{},20,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acsmedchemlett.4c00611,"(Carzaniga et al, 2025)",Papp AB,Log Papp AB,nm/s,4,0,{},4,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acsmedchemlett.6b00384,"(Li et al., 2017)",Papp,Log Papp,10^-6 cm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acsmedchemlett.9b00036,"(Hopkins et al., 2019)",Papp,Log Papp,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/acsmedchemlett.9b00611,"(Xin et al., 2020)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1021/jm900672t,"(Peng et al., 2010)",Papp,Log Papp,10^-6 cm/s,2,2,"{""unspecified_stereochemistry"": 2}",0,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1038/s41586-025-09435-w,"(Singh et al., 2025)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,10.1038/s41586-025-09437-w,"(Singh et al., 2025)",Papp AB,Log Papp AB,10^-6 cm/s,1,1,"{""unspecified_stereochemistry"": 1}",0,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,ChEMBL,ChEMBL,Papp,Log Papp,nm/s,4,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,EP4074715A1,"(Yang et al., 2023)",Papp AB,Log Papp AB,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,EP4074715A1,"(Yang et al., 2023)",Papp BA,Log Papp BA,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,US20240368182A1,"(Pennington et al., 2024)",Papp AB,Log Papp AB,10^-6 cm/s,105,105,"{""unspecified_stereochemistry"": 105}",0,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,US20250092063A,"(Pennington et al., 2025)",Papp AB,Log Papp AB,10^-6 cm/s,44,44,"{""unspecified_stereochemistry"": 44}",0,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,WO2021108628A1,"(Pennington et al., 2021)",Papp AB,Log Papp AB,10^-6 cm/s,43,43,"{""unspecified_stereochemistry"": 43}",0,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,WO2025085756A1,"(Lueschet al., 2025)",Papp AB,Log Papp AB,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,WO2025085756A1,"(Lueschet al., 2025)",Papp BA,Log Papp BA,10^-6 cm/s,1,0,{},1,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,WO2026114910,"(Karsten et al., 2026)",Papp AB,Log Papp AB,10^-6 cm/s,3,0,{},3,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,https://hrcak.srce.hr/62210,"(Nožinić et al., 2010)",Papp AB,Log Papp AB,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,https://hrcak.srce.hr/62210,"(Nožinić et al., 2010)",Papp AB+Inh.,Log Papp AB+,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,https://hrcak.srce.hr/62210,"(Nožinić et al., 2010)",Papp BA,Log Papp BA,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,MDCK,https://hrcak.srce.hr/62210,"(Nožinić et al., 2010)",Papp BA+Inh.,Log Papp BA+,nm/s,5,0,{},5,0,0,0,0,0,0,0,0
+NPMMPD,RRCK,10.1016/j.ejmech.2017.04.032,"(Basit et al., 2017)",Papp AB,Log Papp AB,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0
+NPMMPD,RRCK,10.1016/j.ejmech.2017.04.032,"(Basit et al., 2017)",Papp BA,Log Papp BA,10^-6 cm/s,2,0,{},2,0,0,0,0,0,0,0,0

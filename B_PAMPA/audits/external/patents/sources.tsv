@@ -1,0 +1,25 @@
+key	scope	location	decision	evidence	family_or_provenance
+US11001609	US11001609B2	pp.22–30 Tables 2–3	overlap	Table 3 的 12 条复测序列逐项命中 2020_Townsend。表 2 是同一实验团队的混合库，未将其全部行当作已逐一验明的重复。	https://patents.google.com/patent/US11001609B2/en
+US20150050211A1	peptidomimetics	pp.50–53	no_menu	按生物素偶联和其他修饰比较被动渗透。未发现同环骨架下不同单酰胺 NMe 的定量比较。	https://patents.google.com/patent/US20150050211A1/en
+EP3974563A1	Chugai	p.1 and pp.766–771	known_family	扉页 (62) 上溯 EP12861199.3 和 EP2813512，PCT/JP2012/084103 为 WO2013100132A1。既有 2013_CHUGAI 来源有 878 行，不按分案重新计数。	https://patents.google.com/patent/EP2813512A1/en
+CN115297883A	WO2021102322	p.65	assay_only	正文交代 PAMPA 方法。对照英文公开本，表 3 是 MDM2 活性分级。	https://patents.google.com/patent/CN115297883A/zh
+US20200283483A1	Yissum prodrugs	p.40 Table 5 and Fig.22	no_menu	表注对应的 29 系列涉及保护状态及对映体。Cilengitide 的环长也不同。未找到仅酰胺单甲基化位置不同的一组。	https://patents.google.com/patent/US20200283483A1/en
+US20200323962A1	Yissum prodrugs	pp.67–68 Table 5	repeated_panel	与 US20200283483A1 共用 29、29P、29P-Hoc、29P*、AR372、AR373 等编号和比较，未将两表视作两批测量。	https://patents.google.com/patent/US20200323962A1/en
+JP2023078216A	self-emulsifying formulations	pp.10,21	assay_only	PAMPA 为列举的评价方式。未核实可逐结构读取的定量位点表。	https://patents.google.com/patent/JP2023078216A/ja
+US20220119440A1	Okazoe et al.	pp.33–34 Tables 3–4	linear	表内为带端基的直链二肽。表 3 的 PAMPA 与表 4 的 MDCK 分开。	https://patents.google.com/patent/US20220119440A1/en
+US11939403	US11939403B2	Fig.2–3 and Libraries A/B	no_menu	同侧链配对改变的是 peptoid 残基的位置。与 2020_Furukawa 团队和研究主题对应，未假设所有图完全重复。	https://patents.google.com/patent/US11939403B2/en
+JP6831903B2	Fujifilm	pp.240–244	known_family	对应已查 WO2018174078A1 与 US11319347B2，比较不同环化方式。同族仅作归并。	https://patents.google.com/patent/JP6831903B2/en
+TUM650536	Chatterjee thesis	pp.67,101	no_quantitative_menu	第 101 页的 N-甲基化类似物只给出未穿透的总体叙述，数值范围对应 Caco-2。	https://mediatum.ub.tum.de/doc/650536/650536.pdf
+TUM1531204	Räder et al. review	pp.4–5,7	review	综述追引不同实验，含模型差异以及 NMe 对照。未作为新测量来源。	https://mediatum.ub.tum.de/doc/1531204/file.pdf
+TUM1097376	TUM cyclopeptide thesis	p.84	no_quantitative_menu	被动膜试验叙述同报告的细胞通透性实验不同。未核实可按单一位点排序的定量 PAMPA。	https://mediatum.ub.tum.de/doc/1097376/1097376.pdf
+TUM1325606	TUM polymersome thesis	pp.185–205,262–263	wrong_population	关键词命中聚合物膜研究，未找到目标环肽系列。	https://mediatum.ub.tum.de/doc/1325606/1325606.pdf
+UT39169	Hosono Tokyo dissertation summary	pp.3,5 Fig.4	overlap	CP1、DP1–5 和 MP1–5 的研究已在 2020_Hosono 中，参考表有该来源 11 条。	https://repository.dl.itc.u-tokyo.ac.jp/record/2009145/files/A39169.pdf
+UT2024MERIT	Ohno and Zaitsu	pp.1–3 Fig.1–3	unreleased	序列不公开，图 1 列主链 N-甲基化变化，图 2 是结合读数。第 3 页将通透性列为后续测量。	https://www.merit.t.u-tokyo.ac.jp/merit/training/pdf/report/jihatsu_ohno.pdf
+US20190185516A1	Yissum MyD88	pp.22,31 Fig.12	no_menu	所指 PAMPA 图比较单一 4×4MyDI 和对照，没有第二个位置选择。	https://patents.google.com/patent/US20190185516A1/en
+JP2025503658A	Salveson and Baker	pp.12,88,149,152,167	related_source	与 US20250111889A1 为同族。图 15 与 Salveson 论文图 S12 的说明对应，未重复计数。	https://patents.google.com/patent/JP2025503658A/en
+US20250111889A1	Salveson and Baker	Fig.15 and Table 5	related_source	表 5 是单体 SMILES，不能将其行数当实测大环数。按关联论文所附分析谱另行核查。	https://patents.google.com/patent/US20250111889A1/en
+US20220127585A1	BRAF	p.29	no_quantitative_menu	SEQ ID 1、38、48、64、65 的 PAMPA 只报告均未检出。不能用其替代物性表或构造排序。	https://patents.google.com/patent/US12559733B2/en
+US20220411471A1	WO2021102322	p.48 and Table 3	assay_only	表 3 印出的 SMILES 对应 MDM2 IC50 档位。没有核实到相应数值 PAMPA 表，和 CN115297883A 归并。	https://patents.google.com/patent/US20220411471A1/en
+Salveson2024	Science 10.1126/science.adk1687	pp.6,8,9	linked_to_si	正文对 29 个初始样本描述 PAMPA 结果。扩大检查范围至补充材料全部分析谱，避免遗漏其他系列。	https://pmc.ncbi.nlm.nih.gov/articles/PMC13763402/
+WO2013030208A1	cyclosporin derivatives	pp.129–130 Example 74 Table 2	different_endpoint	扫描版表 2 中 PAMPA 为百分比 flux。相邻两列 cm/s 属于双向 Caco-2，不能并入项目的 PAMPA cm/s。	https://patents.google.com/patent/WO2013030208A1/de
+Salveson2024SI	Science 10.1126/science.adk1687	Fig.S12 and analytical LCMS appendix	no_menu	76 个分析谱条目。按作者骨架编码和标注计算质量筛得两对，两对原结构图均无主链 NMe。未读取图 S12 数据点。	https://doi.org/10.1126/science.adk1687

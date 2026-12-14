@@ -1,0 +1,5 @@
+table	rows	invalid	distinct_graphs	in_snapshot	in_mirror	outside_union	rdkit
+PCPpred/CycPeptMPDB_Peptide_Assay_PAMPA (5).csv	7298	0	7227	6889	7227	0	2026.09.3
+PCPpred/Train.csv	5568	0	5567	5323	5567	0	2026.09.3
+PCPpred/Test.csv	1392	0	1392	1327	1392	0	2026.09.3
+CycPerm/data/pampa/dataset.csv	6507	0	6507	6275	6507	0	2026.09.3
