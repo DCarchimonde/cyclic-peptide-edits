@@ -1,0 +1,9 @@
+target,omit,parents,active_layouts,min_backbones,infeasible_layouts,missing_exposures,complete
+2020_Townsend,none,636,100,209,0,0,True
+2020_Townsend,hexa,405,100,124,0,0,True
+2020_Townsend,hepta,231,98,32,0,0,True
+2021_Kelly,none,458,100,126,0,0,True
+2021_Kelly,L1,123,54,1,5,374,False
+2021_Kelly,L2,419,100,125,0,0,True
+2021_Kelly,L3,396,100,125,0,0,True
+2021_Kelly,L4,436,100,116,0,0,True

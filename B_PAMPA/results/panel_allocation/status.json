@@ -1,0 +1,49 @@
+{
+  "status": "OK",
+  "example": {
+    "order": [
+      0,
+      2
+    ],
+    "coefficient": 0.8759463607245425,
+    "indexed_scores": [
+      -0.026228617867658944,
+      -0.2556370712419691,
+      -0.05787827400824855
+    ],
+    "new_scores": [
+      0.00578375694060521,
+      -0.015433332161861614
+    ],
+    "invalid_inputs_rejected": 7
+  },
+  "studies": [
+    {
+      "target": "2020_Townsend",
+      "orders": 100,
+      "digest": "8f25952f44ab16880f9179527fc84d5bcff9a3b429f533a9c1df185d26111319",
+      "option_scores": 217120,
+      "max_score_error": 6.661338147750939e-16
+    },
+    {
+      "target": "2021_Kelly",
+      "orders": 100,
+      "digest": "43547f5fe7c69b53c6680e955d65efb3f02c008bb919ea5734478a5652b726de",
+      "option_scores": 156640,
+      "max_score_error": 3.3306690738754696e-16
+    }
+  ],
+  "schedules": 200,
+  "scores": 373760,
+  "max_score_error": 6.661338147750939e-16,
+  "summary_checks": 54,
+  "max_summary_error": 0.0,
+  "tolerance": 1e-10,
+  "sha256_lf": {
+    "panel_allocation.py": "27eef7daba2fbbbf3347fff078fae89686c7f42c640b2c2f00ccd85568c5a162",
+    "check_panel_allocation.py": "f4d56e275a12f6e73073bfab630c06a2beca31b5c09c29ff17dedb8097867892",
+    "reliability_design.py": "a82bad57b45d8435960a6bc708f3ca1f663acc22de2affca805de730a0ce7138",
+    "metrics.csv": "f3e2c0ec515ef9abc55ca2a51bed7b186f99510e109a7e40fe6b6595040798c4",
+    "orders.csv": "0a274c30be67a4d66c67fb53492b88dd20b295640a60ab22bc652661584c31d0"
+  }
+}

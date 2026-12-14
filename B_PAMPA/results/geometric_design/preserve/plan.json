@@ -1,0 +1,46 @@
+{
+  "primary": "prefix",
+  "description": {
+    "use_donor": false,
+    "models": [
+      "prefix",
+      "reverse",
+      "sum",
+      "worst",
+      "lock_first",
+      "from_greedy"
+    ],
+    "passes": [
+      "exchange"
+    ],
+    "motivation": "Exploratory extension after the shrinkage experiment on both development studies.",
+    "operator": "Start from the exchange order, retain replacements that do not harm the residual-penalized geometric objective at any affected prefix and maximize the sum of improvements. Controls test reverse sweep, sum only, worst case, lock at first position, or starting with greedy.",
+    "score": "logdet(R_J)+tr(R_J^-1 M_J)",
+    "constraints": "One binary menu per backbone. B55 layouts, no labels, scores or assay sources used to rank candidates.",
+    "estimand": "Average paired first-choice loss across the eight even sample sizes under the original quantitative KRR readout."
+  },
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "rule": "At the original quantitative decoder, require regret change < -1e-7, upper protocol limit, equal protocol mean and equal backbone mean all negative, in both studies against both controls.",
+  "costs": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "repeats": 20,
+  "draws": 5000,
+  "seed": 2026121357,
+  "code_lf": {
+    "geometric_design.py": "3011368dd3781d192964b722d3ea0c6c626505d9581a374cafb34ace15dc4180",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308"
+  }
+}

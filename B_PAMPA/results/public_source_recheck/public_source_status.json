@@ -1,0 +1,147 @@
+{
+  "rdkit": "2026.09.3",
+  "reference": {
+    "cyc_rows": 7298,
+    "cyc_unique": 7227,
+    "npmmp_rows": 3767,
+    "npmmp_unique": 3631
+  },
+  "aio_processed": {
+    "rows": 10108,
+    "cycpeptmpdb_overlap": 6716,
+    "npmmp_overlap": 3341,
+    "npmmp_unmatched": 51,
+    "npmmp_candidate_menus_touching_unmatched": 0
+  },
+  "aio_raw_npmmp": {
+    "rows": 3878,
+    "unmatched_rows": 91,
+    "unmatched_protocol_groups": 10,
+    "exclusions": {
+      "unspecified_stereochemistry": 2318
+    },
+    "pooled_connectivity_touching_unmatched": {
+      "explicit": 1,
+      "inferred_only": 0
+    },
+    "explicit": 12,
+    "inferred_only": 0,
+    "touches_unmatched_explicit": 1,
+    "touches_unmatched_inferred_only": 0
+  },
+  "june_npmmp": {
+    "rows": 3985,
+    "unmatched_rows": 198,
+    "unmatched_protocol_groups": 16,
+    "exclusions": {
+      "unspecified_stereochemistry": 2334
+    },
+    "pooled_connectivity_touching_unmatched": {
+      "explicit": 1,
+      "inferred_only": 0
+    },
+    "explicit": 12,
+    "inferred_only": 0,
+    "touches_unmatched_explicit": 1,
+    "touches_unmatched_inferred_only": 0
+  },
+  "williams_noonan": {
+    "subsets": [
+      {
+        "subset": "1",
+        "rows": 75,
+        "populated": 48,
+        "overlap": 3,
+        "explicit": 1,
+        "inferred_only": 5
+      },
+      {
+        "subset": "2",
+        "rows": 236,
+        "populated": 0,
+        "overlap": 0,
+        "explicit": 0,
+        "inferred_only": 0
+      },
+      {
+        "subset": "3_1",
+        "rows": 399,
+        "populated": 252,
+        "overlap": 252,
+        "explicit": 0,
+        "inferred_only": 0
+      },
+      {
+        "subset": "3_2",
+        "rows": 285,
+        "populated": 284,
+        "overlap": 284,
+        "explicit": 0,
+        "inferred_only": 0
+      },
+      {
+        "subset": "4",
+        "rows": 62,
+        "populated": 54,
+        "overlap": 41,
+        "explicit": 5,
+        "inferred_only": 1
+      }
+    ],
+    "explicit_no_exact_overlap": [
+      {
+        "subset": "1",
+        "parent": "2",
+        "variants": [
+          "3",
+          "8",
+          "9"
+        ]
+      }
+    ],
+    "set1_first_nine_connectivity_matches_Barlow": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "matching_indices_with_stereo_mismatch": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  "sources": {
+    "litefold.jsonl": {
+      "url": "https://huggingface.co/datasets/LiteFold/CycPepMPDB/resolve/0a897997d32c66c1570490d77b15ffbc4abf3410/tables/peptide_cycpeptmpdb_CycPeptMPDB_Peptide_Assay_PAMPA.csv.jsonl",
+      "sha256": "af478487cffd11d79d0554662fccff40d4bdba9377d70d9ea6087a46db33db20"
+    },
+    "npmmp.csv": {
+      "url": "https://raw.githubusercontent.com/Macrocycle-Cell-Permeability/NPMMP-DB/d6ef4dcaea859b33353048885dab4599de34e541/Data/csv/PAMPA.csv",
+      "sha256": "5f23a50103e6d43c9a5cea35b9c96df85207dbccbb0ea115d2664e9eb8af5732"
+    },
+    "swe.csv": {
+      "url": "https://swemacrocycledb.com/download_file_pampa/",
+      "sha256": "349f1bccff2b00f0534d54ddbdcaa4239c54b2224192366c62cf708258be69dc"
+    },
+    "aio.zip": {
+      "url": "https://zenodo.org/api/records/23486930/files/data.zip/content",
+      "sha256": "3c844fe22e303900e1991325d04498b7ff253ed0a083edf46b20be22495773d1"
+    },
+    "wn.csv": {
+      "url": "https://raw.githubusercontent.com/masterwhook/membrane-permeability-predictions/cd5726cee48297fd785629ecfd2cc4a0968152fc/data/Combined_Data_Set_1-4.csv",
+      "sha256": "08c8862cce6556715de946efc9a9bed61859fc7f6e142089bbfe19ce3f6bfbaa"
+    }
+  }
+}

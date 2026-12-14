@@ -1,0 +1,20 @@
+{
+  "status": "OK",
+  "cases": 62,
+  "single": 15,
+  "joint": 47,
+  "observations": 262,
+  "nonzero": 200,
+  "maximum_squared_duality_gap": 1.5543122344752192e-15,
+  "maximum_center_discrepancy": 8.622563399194282e-15,
+  "maximum_gram_discrepancy": 6.38378239159465e-16,
+  "maximum_package_discrepancy": 4.7954038406849975e-08,
+  "maximum_adversary_discrepancy": 5.820418326880534e-16,
+  "maximum_bound_excess": 2.648742903820478e-16,
+  "maximum_rule_kkt_gap": 1.7036015271098237e-16,
+  "hashes": {
+    "cases.csv": "0a142968a693f0e6339113b8fc98472618ddf408901ade3edf1f7c1f7065dcff",
+    "observations.csv": "afbf82d1c7fb9366edca172b718feac3e174a73da29791c03b0c338e1d9724f6",
+    "plan.json": "d6359a19513a1bbf0bf4471e39071785dcb6bcec96eaa63b1462ffe28acfd3ec"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "seed": 20261214114,
+  "details": "One random candidate permutation and pair sign reassignment per fold. Direct logdet and trace for every greedy candidate at each prefix.",
+  "records": [
+    {
+      "target": "2020_Townsend",
+      "schedule_hash": "8f25952f44ab16880f9179527fc84d5bcff9a3b429f533a9c1df185d26111319",
+      "top": 0.47006801079552774,
+      "second": 0.24296771357554936,
+      "gap_fraction": 0.48312221211488365,
+      "direct_checks": 305788,
+      "largest_error": 1.6653345369377348e-15,
+      "changed_after_order_and_sign_permutation": 0
+    },
+    {
+      "target": "2021_Kelly",
+      "schedule_hash": "43547f5fe7c69b53c6680e955d65efb3f02c008bb919ea5734478a5652b726de",
+      "top": 0.2951737644522929,
+      "second": 0.19768312857086642,
+      "gap_fraction": 0.33028218501168066,
+      "direct_checks": 234579,
+      "largest_error": 8.881784197001252e-16,
+      "changed_after_order_and_sign_permutation": 0
+    }
+  ]
+}

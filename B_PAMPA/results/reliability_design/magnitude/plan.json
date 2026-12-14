@@ -1,0 +1,44 @@
+{
+  "primary": "magnitude",
+  "description": {
+    "question": "Does unsigned gap size transfer across studies?",
+    "history": "After B114a. Opposite-study data only, all disjoint parents, uniform mass over unordered pairs within each donor parent.",
+    "magnitude": "Local mean of absolute historical gap divided by global mean. Square the mixed-kernel contrast cosine for local weights. Add one global mean pseudo-observation.",
+    "objective": "Original regularized log volume plus the sum of twice the log magnitude per prefix. Greedy and one forward coordinate exchange.",
+    "controls": [
+      "greedy only",
+      "original kernel only",
+      "direction-averaged state kernel only",
+      "single log bonus",
+      "permuted donor gaps",
+      "magnitude alone"
+    ],
+    "ridge": 0.25,
+    "seed": 20261214114,
+    "zero_variance": 1e-10
+  },
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "rule": "At the original quantitative decoder, require regret change < -1e-7, upper protocol limit, equal protocol mean and equal backbone mean all negative, in both studies against both controls.",
+  "costs": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "repeats": 20,
+  "draws": 5000,
+  "seed": 2026121357,
+  "code_lf": {
+    "reliability_design.py": "0f3488fa371351555ab8c80fd868d4ec4b9011fb63207c06d1a41094a45327d6",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308"
+  }
+}

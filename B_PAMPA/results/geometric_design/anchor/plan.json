@@ -1,0 +1,46 @@
+{
+  "primary": "variance_first",
+  "description": {
+    "use_donor": false,
+    "models": [
+      "variance_first",
+      "greedy_first",
+      "exchange_first",
+      "exchange_two",
+      "interaction",
+      "interaction_anchor"
+    ],
+    "passes": [
+      "exchange"
+    ],
+    "motivation": "Exploratory extension after the residual experiment on both development studies.",
+    "operator": "Follow the outside penalty after a first maximum-variance pair, resolving ties within 1e-12 by singleton transfer. Alternatives preserve the first greedy, first exchange or first two exchange measurements. Interaction variants remove all singleton transfer terms, with or without an initial variance pair.",
+    "score": "logdet(R_J)+tr(R_J^-1 M_J)",
+    "constraints": "One binary menu per backbone. B55 layouts, no labels, scores or assay sources used to rank candidates.",
+    "estimand": "Average paired first-choice loss across the eight even sample sizes under the original quantitative KRR readout."
+  },
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "rule": "At the original quantitative decoder, require regret change < -1e-7, upper protocol limit, equal protocol mean and equal backbone mean all negative, in both studies against both controls.",
+  "costs": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "repeats": 20,
+  "draws": 5000,
+  "seed": 2026121357,
+  "code_lf": {
+    "geometric_design.py": "336707d3499bbe9a866a6aff63427cabba20788f804e87c3da4cefcdaf84543d",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308"
+  }
+}

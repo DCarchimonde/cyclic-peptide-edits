@@ -1,0 +1,14 @@
+{
+  "status": "OK",
+  "replays": 168,
+  "primary_passed": 2,
+  "required": 4,
+  "sha256_lf": {
+    "comparisons.csv": "801a9d937e43890b23fbe3b66ced2f852de6bc594b90dd639aa6969f23898f6b",
+    "means.csv": "04c75f7972550638bf64f5237880520e8644ffa6b2f907f897967792089fff47",
+    "plan.json": "03239a092b2718137f496a3ff0a33b9a6fbd7481294d3389307f61a75a6487e8",
+    "protocols.csv": "9e63292960a12789968adb388614a88d9318c46dee06146a016c97bdc8250cd6",
+    "replay.csv": "f2f5eb195ece1192ac6b5da7ef942fe3fc3111c2a37dd89b1fa323c5c98593e7",
+    "schedules.json": "8743fccff2b94da9e55172c4caba0eb435698d73df068377ba1ad538a8ed8f60"
+  }
+}

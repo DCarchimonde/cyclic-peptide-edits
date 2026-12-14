@@ -1,0 +1,12 @@
+{
+  "phase": "B123, exploratory after external scoring",
+  "script": "67b8c084d0c5efcf3dd63ab5443319a35234acee083c021dc8ac14434be40e64",
+  "full_layouts": 200,
+  "comparison": "Noiseless projection under unit-norm scores. All legal contrast observations are revealed in the full-span relaxation.",
+  "hashes": {
+    "external.csv": "53e48627ddd4d8ac985076bbb544613e967f352c9f5688512aa4e588024f9110",
+    "joint.csv": "05255ed3201ade7ed725a6e51ac26e03ade03e18e421fa6679f51dc972882511",
+    "layouts.csv": "103ac690b62e5dcaa7b8c6e1d7ec806324451cce6660b5c7446c608116f35061",
+    "parents.csv": "6262f7872d21aa3aefc11625accf562d2dceca08e375cc3a7b0fb349ffa4a832"
+  }
+}

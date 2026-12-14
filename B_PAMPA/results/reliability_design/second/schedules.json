@@ -1,0 +1,30 @@
+{
+  "2020_Townsend": {
+    "greedy": "cefae62494259fadd4387db9a749fdca11cf56c8baf89b0d74a25b8421df5e0f",
+    "exchange": "8f81aa7d7ea3bb29ea252a9e6b52e2b4b373c1488493dbd40c6c00b24ad4de9c",
+    "second_greedy": "c164a459af36afc0dfdcc809d5fe28c48708e620b2ac75a4560d7244d86c62ee",
+    "second_exchange": "e8c2755fefbcf309277939a742d484f009473148fa9d587e5ba0564cfeb3de44",
+    "centered_greedy": "563c301eff03f759667b2bb3fe6aeeec539afd7f2388cf5c2b95da63b81587de",
+    "centered_exchange": "5c7b46114defe1cc86c36bf47d63053d9d1e805cb1e683abf71e9511df7f26a1",
+    "original_greedy": "f4466879ccf3afbf5f1fa44f70737348210f4fa736444f7249a31619c6743136",
+    "original_exchange": "82691e80906165f3a2593628b1b55b35529f42d96b7a4d3628ebbf489f1466f9",
+    "state_greedy": "9995d5ea78584e7f61f8281591e80498edf7c3746633569b0cf368577b72096d",
+    "state_exchange": "96cf725d7613d471391e7bc31b834a634734dc3528d311d9770f9d15c6b380e0",
+    "flipped_greedy": "7f43947ff8d549e2df1f40dd7b0c7e7c2b5bdeb59312b875e6281b34fbdafe66",
+    "flipped_exchange": "ebefbdfc705981cde688fdc8a1fa8fae18c86e512c64a9540643b17bdb3cc341"
+  },
+  "2021_Kelly": {
+    "greedy": "9f1ff82c9455770b7538a5632f8d74a494fbd71af0d54d08adecb2c64cbb8cf8",
+    "exchange": "d1f616d915be2b39f2ecc8dc1ae1624ed383322fea3182f97e3ab226529c2b0e",
+    "second_greedy": "cd727e1103f513bbcf86a91bc5e6f2a1af179f24c820f79305e37ba9d32ea341",
+    "second_exchange": "c3bcdd03df415484f2e54ea7225c4c1387229b076f7768791dd5aac384bdda8e",
+    "centered_greedy": "41fd632d1fb62caa46ca3e5ee7b23b6a88ba30e568f015d40d79e714505a5650",
+    "centered_exchange": "d4c4c3d47f141e11581debbee7c03ddd33dc49ea34b05954dc0a92c45858a8b2",
+    "original_greedy": "6be701375b2af5d3c06e4aa7765dc764667774b1f424df82fc325c451bbd4e0c",
+    "original_exchange": "7502693cc876ab8e8b5059e0749ef1c33ed90cc37e5bea66831d0e7ae78b7edd",
+    "state_greedy": "45e410198ef490cefacc8dfc45948847b81413398031f839770d74d3e955ac62",
+    "state_exchange": "b2bee27eaf682a2c97dfb89380cc46a4db1456cbe01fe59079ee487fbe478724",
+    "flipped_greedy": "ea647313f65b7a6ebedac0262ccd941b4b07f8fabdd453c5b715533b40f2ef90",
+    "flipped_exchange": "c6a891ab16539f75227309d6e691d5e3d3363fb118de3bb677fd186d073d0c62"
+  }
+}

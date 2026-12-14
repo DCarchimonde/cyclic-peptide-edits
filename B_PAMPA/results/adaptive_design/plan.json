@@ -1,0 +1,595 @@
+{
+  "phase_leads": {
+    "a": "robust_step",
+    "b": "repair",
+    "c": "residual_mean",
+    "d": "anchor_scale",
+    "e": "confidence",
+    "f": "coherent",
+    "g": "preserve"
+  },
+  "history": "B116 exploratory development on the same two historical studies, in order a through g. Phase g follows B118.",
+  "settings": {
+    "a": {
+      "robust_step": [
+        "mixed",
+        "sign",
+        1.0,
+        "none"
+      ],
+      "robust_free": [
+        "mixed",
+        "sign",
+        0.0,
+        "none"
+      ],
+      "robust_weak": [
+        "mixed",
+        "sign",
+        0.25,
+        "none"
+      ],
+      "robust_orig": [
+        "original",
+        "sign",
+        1.0,
+        "none"
+      ],
+      "robust_state": [
+        "state",
+        "sign",
+        1.0,
+        "none"
+      ],
+      "gaussian": [
+        "original",
+        "raw",
+        1.0,
+        "none"
+      ],
+      "robust_guard": [
+        "mixed",
+        "sign",
+        1.0,
+        "exchange"
+      ],
+      "robust_greedy": [
+        "mixed",
+        "sign",
+        1.0,
+        "greedy"
+      ]
+    },
+    "b": {
+      "repair": [
+        "mixed",
+        "project",
+        "exchange",
+        "all"
+      ],
+      "anchor": [
+        "mixed",
+        "project",
+        "exchange",
+        "first"
+      ],
+      "guard": [
+        "mixed",
+        "guard",
+        "exchange",
+        "all"
+      ],
+      "uncertain": [
+        "mixed",
+        "expected",
+        "exchange",
+        "all"
+      ],
+      "prior": [
+        "mixed",
+        "project",
+        "bonus",
+        "all"
+      ],
+      "residual": [
+        "mixed",
+        "project",
+        "free",
+        "all"
+      ],
+      "correct": [
+        "mixed",
+        "guard",
+        "bonus",
+        "all"
+      ],
+      "move": [
+        "mixed",
+        "expected",
+        "bonus",
+        "all"
+      ],
+      "volume": [
+        "mixed",
+        "var",
+        "exchange",
+        "all"
+      ],
+      "reverse": [
+        "mixed",
+        "reverse",
+        "exchange",
+        "all"
+      ],
+      "state": [
+        "state",
+        "project",
+        "exchange",
+        "all"
+      ],
+      "kernel": [
+        "original",
+        "project",
+        "exchange",
+        "all"
+      ]
+    },
+    "c": {
+      "residual_mean": [
+        "mixed",
+        "mean",
+        0.0,
+        "all"
+      ],
+      "direction": [
+        "mixed",
+        "project",
+        0.0,
+        "first"
+      ],
+      "anchor_raw": [
+        "mixed",
+        "mean",
+        0.0,
+        "first"
+      ],
+      "evidence": [
+        "mixed",
+        "confidence",
+        0.0,
+        "all"
+      ],
+      "amplitude": [
+        "mixed",
+        "absolute",
+        0.0,
+        "all"
+      ],
+      "state_only": [
+        "state",
+        "project",
+        0.0,
+        "all"
+      ],
+      "residual_scale": [
+        "mixed",
+        "project",
+        0.1,
+        "all"
+      ],
+      "adaptive_scale": [
+        "mixed",
+        "dynamic",
+        0.0,
+        "all"
+      ],
+      "correct_var": [
+        "mixed",
+        "var",
+        0.0,
+        "all"
+      ],
+      "adaptive_bias": [
+        "mixed",
+        "dynamic",
+        0.1,
+        "all"
+      ],
+      "state_first": [
+        "state",
+        "project",
+        0.0,
+        "first"
+      ],
+      "directional": [
+        "mixed",
+        "direction",
+        0.0,
+        "all"
+      ],
+      "gradient": [
+        "mixed",
+        "gradient",
+        0.0,
+        "all"
+      ]
+    },
+    "d": {
+      "anchor_scale": [
+        "state",
+        "state",
+        "anchor",
+        1.0
+      ],
+      "mix_scale": [
+        "mixed",
+        "mixed",
+        "anchor",
+        1.0
+      ],
+      "mixed_state": [
+        "mixed",
+        "state",
+        "common",
+        1.0
+      ],
+      "state_mixed": [
+        "state",
+        "mixed",
+        "common",
+        1.0
+      ],
+      "state_original": [
+        "state",
+        "original",
+        "common",
+        1.0
+      ],
+      "soft_state": [
+        "state",
+        "state",
+        "range",
+        1.0
+      ],
+      "soft_mix": [
+        "mixed",
+        "mixed",
+        "range",
+        1.0
+      ],
+      "agnostic": [
+        "state",
+        "state",
+        "signed",
+        1.0
+      ],
+      "square_state": [
+        "state",
+        "state",
+        "common",
+        2.0
+      ],
+      "root_state": [
+        "state",
+        "state",
+        "common",
+        0.5
+      ],
+      "all_state": [
+        "state",
+        "state",
+        "common",
+        0.0
+      ],
+      "state_clip": [
+        "state",
+        "state",
+        "clip",
+        1.0
+      ],
+      "diff": [
+        "diff",
+        "state",
+        "common",
+        1.0
+      ],
+      "spread_state": [
+        "state",
+        "state",
+        "anchor_range",
+        1.0
+      ]
+    },
+    "e": {
+      "confidence": [
+        1.0,
+        "consensus",
+        "symmetric",
+        "range"
+      ],
+      "stiff": [
+        1.0,
+        "state",
+        "plain",
+        "range"
+      ],
+      "blend": [
+        0.75,
+        "state",
+        "plain",
+        "range"
+      ],
+      "equal": [
+        0.5,
+        "state",
+        "plain",
+        "range"
+      ],
+      "blend_conf": [
+        0.75,
+        "consensus",
+        "symmetric",
+        "range"
+      ],
+      "equal_conf": [
+        0.5,
+        "consensus",
+        "symmetric",
+        "range"
+      ],
+      "sign_safe": [
+        1.0,
+        "state",
+        "symmetric",
+        "range"
+      ],
+      "fidelity": [
+        1.0,
+        "query",
+        "plain",
+        "range"
+      ],
+      "fidelity_mix": [
+        0.5,
+        "query",
+        "plain",
+        "range"
+      ],
+      "redundant": [
+        1.0,
+        "state",
+        "preserve",
+        "range"
+      ],
+      "stiff_anchor": [
+        1.0,
+        "state",
+        "plain",
+        "anchor"
+      ],
+      "blend_anchor": [
+        0.75,
+        "state",
+        "plain",
+        "anchor"
+      ],
+      "equal_anchor": [
+        0.5,
+        "state",
+        "plain",
+        "anchor"
+      ],
+      "weak": [
+        1.0,
+        "state",
+        "plain",
+        "weak"
+      ],
+      "strong": [
+        1.0,
+        "state",
+        "plain",
+        "strong"
+      ],
+      "weak_mix": [
+        0.5,
+        "state",
+        "plain",
+        "weak"
+      ],
+      "strong_mix": [
+        0.5,
+        "state",
+        "plain",
+        "strong"
+      ]
+    },
+    "f": {
+      "coherent": [
+        "coherent",
+        "near",
+        0.75,
+        "anchor"
+      ],
+      "opportunity": [
+        "opportunity",
+        "near",
+        0.75,
+        "anchor"
+      ],
+      "coverage": [
+        "coverage",
+        "near",
+        0.75,
+        "anchor"
+      ],
+      "coherent_tie": [
+        "coherent",
+        "tie",
+        0.75,
+        "anchor"
+      ],
+      "opportunity_tie": [
+        "opportunity",
+        "tie",
+        0.75,
+        "anchor"
+      ],
+      "coverage_tie": [
+        "coverage",
+        "tie",
+        0.75,
+        "anchor"
+      ],
+      "replicate": [
+        "agreement",
+        "tie",
+        0.75,
+        "anchor"
+      ],
+      "agreement": [
+        "agreement",
+        "near",
+        0.75,
+        "anchor"
+      ],
+      "raw": [
+        "raw",
+        "full",
+        0.75,
+        "anchor"
+      ],
+      "balanced": [
+        "coherent",
+        "soft",
+        0.75,
+        "anchor"
+      ],
+      "coherent_first": [
+        "coherent",
+        "pair",
+        0.75,
+        "anchor"
+      ],
+      "balanced_first": [
+        "agreement",
+        "pair",
+        0.75,
+        "anchor"
+      ],
+      "coverage_first": [
+        "coverage",
+        "pair",
+        0.75,
+        "anchor"
+      ],
+      "weak_state": [
+        "coherent",
+        "near",
+        1.0,
+        "anchor"
+      ],
+      "weak_mixed": [
+        "coherent",
+        "near",
+        0.5,
+        "anchor"
+      ]
+    },
+    "g": {
+      "preserve": [
+        "restricted",
+        2,
+        0.75,
+        "anchor"
+      ],
+      "anchor_only": [
+        "restricted",
+        1,
+        0.75,
+        "anchor"
+      ],
+      "four": [
+        "restricted",
+        4,
+        0.75,
+        "anchor"
+      ],
+      "state": [
+        "restricted",
+        2,
+        1.0,
+        "anchor"
+      ],
+      "free": [
+        "free",
+        2,
+        0.75,
+        "anchor"
+      ],
+      "single": [
+        "free",
+        1,
+        0.75,
+        "anchor"
+      ],
+      "multi": [
+        "free",
+        4,
+        0.75,
+        "anchor"
+      ],
+      "indifferent": [
+        "restricted",
+        2,
+        0.75,
+        "absolute"
+      ],
+      "indifferent_free": [
+        "free",
+        2,
+        0.75,
+        "absolute"
+      ],
+      "mixed": [
+        "restricted",
+        2,
+        0.5,
+        "anchor"
+      ],
+      "b118": [
+        "restricted",
+        8,
+        0.75,
+        "anchor"
+      ]
+    }
+  },
+  "scale": 0.5,
+  "costs": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "draws": 5000,
+  "seed": 2026121357,
+  "code_lf": {
+    "adaptive_design.py": "fe289e93a233408ee987ff7ef1e231ea8a84f8c511451e36c3854efb3ed821fa",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308",
+    "repeated_context.py": "885af23053e48926ac190f4d993ffac4e0b9b40b0e418173f00ceaa359f5873f",
+    "matched_context.py": "4ed39867a25837a40c793febe3e9931dc947bc087b18a9678d61222671754dc4",
+    "geometric_design.py": "3011368dd3781d192964b722d3ea0c6c626505d9581a374cafb34ace15dc4180"
+  },
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "rule": "Require all four original-kernel comparisons to pass the B113 rule."
+}

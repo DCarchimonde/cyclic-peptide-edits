@@ -1,0 +1,46 @@
+{
+  "primary": "angular_exchange",
+  "description": {
+    "question": "Can a continuous measure of NH alignment combine two complementary development selectors?",
+    "history": "B114d. Exploratory after B114a-c, B115 positive spectral exchange and B117 binary. See RELIABILITY_DESIGN.md for protocol.",
+    "weight": "Positive part of cosine of sum of angles of misalignment. Squared cosines measure alignment of target NH and state contrast Gram matrices and retention of projected historical gaps in the NH space.",
+    "objective": "Interpolate between the positive spectral criterion of B115 and additive matched NH contrast of B117. Greedy and forward exchange.",
+    "controls": [
+      "greedy only",
+      "target fraction alone",
+      "historical fraction alone",
+      "geometric mean",
+      "linear excess",
+      "historical backbone shuffle",
+      "spectral endpoint",
+      "NH endpoint"
+    ],
+    "ridge": 0.25,
+    "seed": 20261214114,
+    "relative_eigenvalue_tol": 1e-08
+  },
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "rule": "At the original quantitative decoder, require regret change < -1e-7, upper protocol limit, equal protocol mean and equal backbone mean all negative, in both studies against both controls.",
+  "costs": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "repeats": 20,
+  "draws": 5000,
+  "seed": 2026121357,
+  "code_lf": {
+    "reliability_design.py": "2c71fa2a9e5ae03fc8352823ebfedb8f224d72bff6b68f537cf59052d597a9e1",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308"
+  }
+}

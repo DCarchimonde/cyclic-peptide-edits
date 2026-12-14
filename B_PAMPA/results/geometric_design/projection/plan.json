@@ -1,0 +1,68 @@
+{
+  "primary": "ring_projection",
+  "description": {
+    "use_donor": false,
+    "primary": "ring_projection",
+    "settings": {
+      "ring_projection": [
+        "state",
+        "cosine",
+        0.0
+      ],
+      "query_unscaled": [
+        "state",
+        "projection",
+        0.0
+      ],
+      "inner_product": [
+        "state",
+        "inner",
+        0.0
+      ],
+      "mixed_projection": [
+        "mix",
+        "cosine",
+        0.0
+      ],
+      "volume_projection": [
+        "state",
+        "cosine",
+        1.0
+      ],
+      "volume_inner": [
+        "state",
+        "inner",
+        1.0
+      ]
+    },
+    "absolute_tol": 1e-12,
+    "estimand": "Average paired first-choice loss across the eight even sample sizes under the original quantitative KRR readout.",
+    "acquisition": "Greedy transfer of query contrasts in auxiliary geometry under fixed original-kernel decoder coefficients, averaging pairs within each query parent.",
+    "constraints": "One binary menu per backbone. B55 layouts, no labels, scores or assay sources used to rank candidates.",
+    "secondary": "Alternative normalizations, alternative geometry, volume regularization and a mixed readout."
+  },
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "rule": "At the original quantitative decoder, require regret change < -1e-7, upper protocol limit, equal protocol mean and equal backbone mean all negative, in both studies against both controls.",
+  "costs": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "repeats": 20,
+  "draws": 5000,
+  "seed": 2026121357,
+  "code_lf": {
+    "geometric_design.py": "100ec993ddbb668f8540be4631cf0c19b4d0b4f71dadc4baaedbbb24e8412283",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308"
+  }
+}

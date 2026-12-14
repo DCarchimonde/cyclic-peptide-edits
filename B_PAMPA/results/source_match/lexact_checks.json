@@ -1,0 +1,51 @@
+{
+  "locked_commit": "3a931e69d76bae15d8ff113fbf87c55ab5a3eaee",
+  "sha256": {
+    "pdf": "ad34b6b8c237450d1a3b842e51d514e7b81e92ba2e4f8978c3392ed7f7b05bac",
+    "options": "ef06e555a77382efb7d69c3415c24055169c1e679045a0f4e71508d786bb01d1",
+    "pampa": "5f23a50103e6d43c9a5cea35b9c96df85207dbccbb0ea115d2664e9eb8af5732"
+  },
+  "source_pdf": "https://usherbrooke.scholaris.ca/server/api/core/bitstreams/90ef1b64-e206-4fda-a0b3-f77c3f4206ae/content",
+  "thesis": "https://hdl.handle.net/11143/20348",
+  "pdf_page": 94,
+  "printed_page": 83,
+  "article_doi": "10.1016/j.bbamem.2023.184196",
+  "dataset_doi": "10.6084/m9.figshare.26964259.v1",
+  "source_ID_set_matches": true,
+  "source_ID_count": 58,
+  "selected_distinct_records": 14,
+  "graph_identified_and_value_matched": 14,
+  "database_sign_errors": 0,
+  "censor_marks": 0,
+  "numerical_detection_limit": null,
+  "detection_limit_note": "No numerical PAMPA LOD identified in thesis methods or Table S1.",
+  "plusminus_note": "Source notation retained. No SD or SE interpretation imposed.",
+  "figure_checks": {
+    "fig3_est": {
+      "count": 2,
+      "max_abs_error": 0.004
+    },
+    "fig5_est": {
+      "count": 11,
+      "max_abs_error": 0.006
+    },
+    "supp_fig1A_est": {
+      "count": 11,
+      "max_abs_error": 0.019
+    }
+  },
+  "exact_figure6_labels": [
+    "ML03",
+    "ML42",
+    "ML43"
+  ],
+  "figure6_mean_disagreements": [
+    "ML03",
+    "ML43"
+  ],
+  "versions": {
+    "rdkit": "2026.09.3",
+    "numpy": "2.3.5",
+    "pymupdf": "1.26.6"
+  }
+}

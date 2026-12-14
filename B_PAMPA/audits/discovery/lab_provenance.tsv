@@ -1,0 +1,4 @@
+year	doi	author_metadata	relationship_to_Ly_2024
+2021	10.1021/acs.jmedchem.0c02036	https://pubmed.ncbi.nlm.nih.gov/33750117/	Reference 23. Shares Christian Comeau, Pierre-Luc Boudreault, Éric Marsault and Ulrike Fröhlich (Froehlich). The 6941-record reference has a 2021_Comeau source.
+2023	10.1016/j.bbamem.2023.184196	https://pubmed.ncbi.nlm.nih.gov/37400050/	Reference 22. Shares Christian Comeau, Pierre-Luc Boudreault, Éric Marsault and Ulrike Fröhlich (Froehlich). No 2023 assay results used.
+2024	10.1021/acs.jmedchem.3c02162	https://pubmed.ncbi.nlm.nih.gov/38417040/	Université de Sherbrooke. The same DOI and compound IDs occur in B_PAMPA/scripts/external_ly.py.

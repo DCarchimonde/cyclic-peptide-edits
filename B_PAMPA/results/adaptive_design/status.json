@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "phase_lead_passes": {
+    "a": 1,
+    "b": 0,
+    "c": 2,
+    "d": 2,
+    "e": 1,
+    "f": 2,
+    "g": 4
+  },
+  "required_per_method": 4,
+  "replays": 1176,
+  "methods": 90,
+  "sha256_lf": {
+    "comparisons.csv": "761eba70db03040314b91f833d751f035fa02a30ee4bb223236cf4b4f8b78730",
+    "means.csv": "d2a8921ca64725c659dadd2342008f2dff60e3f15f8e381fb4738022c69d58da",
+    "plan.json": "8f61b83d0ad628e2ece9e2406f39feee5eb97e42d3264bd4dd9c65f177d9d992",
+    "protocols.csv": "c6eac0ec65b8f5b80bf73860ca8f43018d6417a95d1f9aa5191704dd4f85d191",
+    "replay.csv": "11e9822b64188a83d5d39d137ef21513325f7f729a88a4c48f1bd0aa4bbd7c8b",
+    "schedules.json": "17ec12399f6365648badfcdd01a960ab94d48bcc822e662e2146e01aa5477d53",
+    "within_panel.csv": "0281b60a8754ace7f59588bc00ec57c909bf63f56a9816220088332458b7f46e"
+  }
+}

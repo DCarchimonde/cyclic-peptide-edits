@@ -1,0 +1,28 @@
+{
+  "2020_Townsend": {
+    "greedy": "cefae62494259fadd4387db9a749fdca11cf56c8baf89b0d74a25b8421df5e0f",
+    "exchange": "8f81aa7d7ea3bb29ea252a9e6b52e2b4b373c1488493dbd40c6c00b24ad4de9c",
+    "angular_exchange": "8f25952f44ab16880f9179527fc84d5bcff9a3b429f533a9c1df185d26111319",
+    "angular_greedy": "b4e1c3b4aa640ab6dcba7a85999d06b7542803a2557096ec6fd7d1bb75a2df67",
+    "target_exchange": "697b408513e49cc7aa6c267d6f5e3fabbbb41f45687d67f13d985573d04c284c",
+    "history_exchange": "e3d05d4fa4fa63ca4be6dfdb700c0832457e227f2550b5940149995bea76cd70",
+    "geometric_exchange": "2b7e2e23f70da6099a054362826f36aa23d5c27568369116d48935aba30f294a",
+    "excess_exchange": "8f25952f44ab16880f9179527fc84d5bcff9a3b429f533a9c1df185d26111319",
+    "flipped_exchange": "8f25952f44ab16880f9179527fc84d5bcff9a3b429f533a9c1df185d26111319",
+    "spectral_exchange": "8f25952f44ab16880f9179527fc84d5bcff9a3b429f533a9c1df185d26111319",
+    "nh_exchange": "734fc7a170d0245589b637cbd3a1c32be7d4ffc3b0ff306c6dcb40dcedfc783a"
+  },
+  "2021_Kelly": {
+    "greedy": "9f1ff82c9455770b7538a5632f8d74a494fbd71af0d54d08adecb2c64cbb8cf8",
+    "exchange": "d1f616d915be2b39f2ecc8dc1ae1624ed383322fea3182f97e3ab226529c2b0e",
+    "angular_exchange": "02efeb07aa662b322c0e14e395b01b8d2ef8f9370bbc9e0e16e5360bcc606880",
+    "angular_greedy": "2b92419065d922124589419331bf482a44c5fc558001f2d0b5b3bae713480e7e",
+    "target_exchange": "c56a7e130fdb7e43d746ca0a0d14c55d048061e724d073deb7a014eb8772c4af",
+    "history_exchange": "1c810ed4e75a9713388a2f5c01543e4ad3919d1bf67df3959d06a386842d8f0c",
+    "geometric_exchange": "b55401eb1e387179f3e645383f6c9816b3a586cac9ffdf0da1e961e2212227c7",
+    "excess_exchange": "03a50bdf23bcb6593306925a49c02586287fdf42b8e672af42bfaf12b403b2be",
+    "flipped_exchange": "a1a1537478db448aba32fd1ff2cf08ecef2ce1c8b3a183ed3f10fc0150e54608",
+    "spectral_exchange": "a1a1537478db448aba32fd1ff2cf08ecef2ce1c8b3a183ed3f10fc0150e54608",
+    "nh_exchange": "1e1489ef86305f1c51d482e2294dfec9adf1b5094ca5a493d96534b95eebac4b"
+  }
+}

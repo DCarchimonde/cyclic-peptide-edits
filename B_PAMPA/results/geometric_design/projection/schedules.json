@@ -1,0 +1,22 @@
+{
+  "2020_Townsend": {
+    "greedy": "cefae62494259fadd4387db9a749fdca11cf56c8baf89b0d74a25b8421df5e0f",
+    "exchange": "8f81aa7d7ea3bb29ea252a9e6b52e2b4b373c1488493dbd40c6c00b24ad4de9c",
+    "ring_projection": "646a6676f54aaa13af9940cc3ac6b63115bec789d36b4b1031ec48c169c985be",
+    "query_unscaled": "d3b5a2a74aee1ce444d7930cbb7df3b9bd9d270a970c4ccbf33bbc32c4f1ca5a",
+    "inner_product": "18cba7085755f5cda4cd186663d7e8317f076add3090d497744357d1ccebdc4c",
+    "mixed_projection": "0557b5ed5d8f709cafad4d03d56998b54e1ad39b98499f8ad7d2ca285235b5a2",
+    "volume_projection": "b17fc67b0af4642148da95c5eae498da669137cb972c40ac04f00156d246983b",
+    "volume_inner": "2eddfe57e0f40722021e7cf019322f1a07a17e962d96e0bb1982cbeb1d8e0f5c"
+  },
+  "2021_Kelly": {
+    "greedy": "9f1ff82c9455770b7538a5632f8d74a494fbd71af0d54d08adecb2c64cbb8cf8",
+    "exchange": "d1f616d915be2b39f2ecc8dc1ae1624ed383322fea3182f97e3ab226529c2b0e",
+    "ring_projection": "a6221d79eac0c6aca506bef4ad08e4bc83b62dab5537a0bcb4815eae3a134f91",
+    "query_unscaled": "25292bb78297a9d93e794cd33f683f2d610bd66143ceaf072026ca1200dc219c",
+    "inner_product": "cfe3eb48145cc6e8209a5f14e1bae58deb6238b96e83fb70775b3f3593c35514",
+    "mixed_projection": "9fb65f19578533385dd949433050ca214c642c29c6fe7e8a3cc5a56914c85f6e",
+    "volume_projection": "83ee8d0e40e25471a255114f569168826fc2c6c85689192792cef0a191de31da",
+    "volume_inner": "967aa34d8a34dac42cc5fa5128da496dcf364c09fa7a381da180143fd50938cd"
+  }
+}

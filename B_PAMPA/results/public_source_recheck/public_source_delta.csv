@@ -1,0 +1,27 @@
+archive,paper,citation,endpoint,unit,unmatched_rows,explicit_with_unmatched,inferred_with_unmatched,disposition
+AIO_NPMMP,WO2024191821A1,"(Bernardino et al., 2024)",Peff,10^-6 cm/s,41,0,0,no_new_menu
+AIO_NPMMP,10.1021/acs.jmedchem.3c02206,"(Hekking et al., 2024)",Peff,10^-6 cm/s,8,0,0,no_new_menu
+AIO_NPMMP,https://pubs.rsc.org/en/content/articlelanding/2024/cb/d3cb00201b,"(Huh et al., 2024)",Minus_Log Peff,,7,0,0,no_new_menu
+AIO_NPMMP,WO2025085756A1,"(Lueschet al., 2025)",Papp,10^-6 cm/s,7,0,0,no_new_menu
+AIO_NPMMP,10.1002/anie.202400350,"(Nielsen et al., 2024)",Minus_Log Peff,,4,0,0,no_new_menu
+AIO_NPMMP,10.1021/acschemneuro.4c00530,"(Pota et al., 2024)",Minus_Log Peff,,4,0,0,no_new_menu
+AIO_NPMMP,10.1126/science.adk1687,"(Salveson et al., 2024)",Log Papp,,2,0,0,no_new_menu
+AIO_NPMMP,10.1021/acsmedchemlett.5c00078,"(Stokes et al., 2025)",Log Peff,10^-6 cm/s,6,0,0,no_new_menu
+AIO_NPMMP,https://pubs.rsc.org/en/content/articlepdf/2024/sc/d4sc02758b,"(Thorpe et al., 2024)",Minus_Log Papp,,7,1,0,prior_Thorpe
+AIO_NPMMP,10.1021/acsmedchemlett.5c00037,"(Thorpe et al., 2025)",Log Papp,,5,0,0,no_new_menu
+NPMMP_June_2026,10.1021/acs.jmedchem.5c00544,"(Almaliti et al., 2025)",Papp,10^-6 cm/s,13,0,0,no_new_menu
+NPMMP_June_2026,https://pubs.rsc.org/en/content/articlelanding/2025/ob/d5ob01736j,"(Arteaga-Vinza et al., 2025)",Peff,10^-6 cm/s,20,0,0,no_new_menu
+NPMMP_June_2026,WO2024191821A1,"(Bernardino et al., 2024)",Peff,10^-6 cm/s,41,0,0,no_new_menu
+NPMMP_June_2026,10.1021/jacs.6c01490,"(Cooper et al., 2026)",Peff,,56,0,0,no_new_menu
+NPMMP_June_2026,10.1021/acs.jmedchem.3c02206,"(Hekking et al., 2024)",Peff,10^-6 cm/s,8,0,0,no_new_menu
+NPMMP_June_2026,https://pubs.rsc.org/en/content/articlelanding/2024/cb/d3cb00201b,"(Huh et al., 2024)",Minus_Log Peff,,7,0,0,no_new_menu
+NPMMP_June_2026,https://www.nature.com/articles/s41589-026-02237-7,"(Ji et al., 2026)",Papp,,1,0,0,no_new_menu
+NPMMP_June_2026,WO2025085756A1,"(Lueschet al., 2025)",Papp,10^-6 cm/s,7,0,0,no_new_menu
+NPMMP_June_2026,https://www.nature.com/articles/s41467-026-71641-3,"(Mata et al., 2026)",Papp,cm/s,15,0,0,no_new_menu
+NPMMP_June_2026,10.1002/anie.202400350,"(Nielsen et al., 2024)",Minus_Log Peff,,4,0,0,no_new_menu
+NPMMP_June_2026,10.1021/acschemneuro.4c00530,"(Pota et al., 2024)",Minus_Log Peff,,4,0,0,no_new_menu
+NPMMP_June_2026,10.1126/science.adk1687,"(Salveson et al., 2024)",Log Papp,,2,0,0,no_new_menu
+NPMMP_June_2026,10.1021/acsmedchemlett.5c00078,"(Stokes et al., 2025)",Log Peff,10^-6 cm/s,6,0,0,no_new_menu
+NPMMP_June_2026,https://pubs.rsc.org/en/content/articlepdf/2024/sc/d4sc02758b,"(Thorpe et al., 2024)",Minus_Log Papp,,7,1,0,prior_Thorpe
+NPMMP_June_2026,10.1021/acsmedchemlett.5c00037,"(Thorpe et al., 2025)",Log Papp,,5,0,0,no_new_menu
+NPMMP_June_2026,https://www.sciencedirect.com/science/article/pii/S0960894X25003336,"(Wu et al., 2026)",Peff,10^-6 cm/s,2,0,0,no_new_menu

@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "folds": 55,
+  "primary_passed": 2,
+  "sensitivity_passed": 2,
+  "required": 4,
+  "direct_checks": 1760,
+  "max_error": 5.551115123125783e-16,
+  "sha256_lf": {
+    "comparisons.csv": "9e7b4439bf82ed786cbeb58015a1485392380d2c42dbea97348fe8453ef19320",
+    "means.csv": "2d0f2a0ca78364d34688185916a004de0f37596a48d2309726653d4a7a08cb91",
+    "plan.json": "fd4cdea10a9e270088682e89a83ac9ead97bd9d646f8c0785deb0a0fe63e2ae1",
+    "protocols.csv": "b1c622f8a199763224503efd761566a9cfe558645bca78e2d45c5fdf8b550ad0",
+    "schedules.csv": "9577c01acbda59cec3861353486752e4dbb5276e02384af1b52376fd20cfcdd2"
+  }
+}

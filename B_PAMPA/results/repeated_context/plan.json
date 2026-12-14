@@ -1,0 +1,34 @@
+{
+  "primary": "supported",
+  "description": {
+    "use_donor": false,
+    "history": "Development on the two historical studies after B115 and B117. No target outcomes or predictors in the acquisition function.",
+    "definition": "Use three shells of neighboring NH counts, suppressing duplicate visits on short cycles. Among zero-sum changes, the largest squared norm is 6. Test if a common maximal direction has K distinct reference backbones.",
+    "policy": "If a full panel of maximal redistributions is available in one direction, take the closest matches in the original kernel in that direction. Otherwise use the signed cross-geometry exchange criterion.",
+    "sensitivity": "Ties, availability, matching versus volume, and the spectral exchange fallback."
+  },
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "rule": "At the original quantitative decoder, require regret change < -1e-7, upper protocol limit, equal protocol mean and equal backbone mean all negative, in both studies against both controls.",
+  "costs": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "repeats": 20,
+  "draws": 5000,
+  "seed": 2026121357,
+  "code_lf": {
+    "repeated_context.py": "885af23053e48926ac190f4d993ffac4e0b9b40b0e418173f00ceaa359f5873f",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308"
+  }
+}

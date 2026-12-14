@@ -1,0 +1,28 @@
+{
+  "2020_Townsend": {
+    "greedy": "cefae62494259fadd4387db9a749fdca11cf56c8baf89b0d74a25b8421df5e0f",
+    "exchange": "8f81aa7d7ea3bb29ea252a9e6b52e2b4b373c1488493dbd40c6c00b24ad4de9c",
+    "no_exchange": "a32722418ecccc56e68ef290c21081bd234d03cbbbe8d4ed9d9f9415d9ab55d1",
+    "direction_bonus": "9b188f8770f708227ac18e237beac61d123dcac5895f2415af35c27bb25c5df2",
+    "sign_alignment_alone": "9175ee46545cc56e621128888c95812b68bdaa5608580b10c41a215ad6f1e612",
+    "amplitude_bonus": "a69a70b7d9bde5aff94a39754d74086ab704c878de89e8fb23dec28c63454726",
+    "concordance_bonus": "3cf7e4c37b892523784c54fec2c31992072fade297fe9dd236b5487c2601b0e5",
+    "sign_bonus_half": "b895f8b9a3c1412bddb3249958b90c361cef968f905ea86b2dbf53deb0688995",
+    "teacher_0": "9801d66a1630f0abd334b92b75e37f327171269cd275f678ae8cc07e7c6e451a",
+    "teacher_1": "49156412767a3586babbd479716e16d67a0167c19e4837b728063939fd829076",
+    "teacher_2": "f7b691dcba133b15d8e7e2d26a9a6d5d88463c75d944e9c8141111e357620eb4"
+  },
+  "2021_Kelly": {
+    "greedy": "9f1ff82c9455770b7538a5632f8d74a494fbd71af0d54d08adecb2c64cbb8cf8",
+    "exchange": "d1f616d915be2b39f2ecc8dc1ae1624ed383322fea3182f97e3ab226529c2b0e",
+    "no_exchange": "27d8b0f8a437924f11100016024b68f9c7092697f9058d41503206462644c289",
+    "direction_bonus": "f631522df644bcf3286881cd0cd78ead20d0705c81b7f100ac9fcc72e635a2d5",
+    "sign_alignment_alone": "f9d423e01bab96c8da27b19cbcdf6029a7831619bd00ba0f61ec22f3fa8a5b38",
+    "amplitude_bonus": "45dd25e2ddefa699feef7e3f3c1996ff88204e5db9ec3d2a98ea8bec7a25f6c8",
+    "concordance_bonus": "480df26c2dc90295f1689b17ca7aaf36d6d5e34024b605954115075421582d62",
+    "sign_bonus_half": "3c887ecfdc6dccf52c2e8c2025976f687ff2d50d9a8aabc43f95d12b5ebb7127",
+    "teacher_0": "b02faa77b57d54bad43b68c993f1f3fb1e02036b6d891ff3fd07b69f59c5b327",
+    "teacher_1": "f3171f1ed5f03d8ed478d6a079ff51ea147cb365fea47dd9233125408d827c38",
+    "teacher_2": "f343794e3ed5462c5ec21e045b6930699a62103c25e3af24936a0c65c5675a68"
+  }
+}

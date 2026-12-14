@@ -1,0 +1,26 @@
+{
+  "archive": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "identity": "Parent or variant at either end. Canonical isomeric SMILES with atom maps removed.",
+  "unique": {
+    "2020_Townsend": {
+      "molecule_id": 1643,
+      "isomeric_graph": 1643,
+      "backbone": 305
+    },
+    "2021_Kelly": {
+      "molecule_id": 1102,
+      "isomeric_graph": 1102,
+      "backbone": 185
+    }
+  },
+  "shared": {
+    "molecule_id": 0,
+    "isomeric_graph": 0,
+    "backbone": 0
+  }
+}

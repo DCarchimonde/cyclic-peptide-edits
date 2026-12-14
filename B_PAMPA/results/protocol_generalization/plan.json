@@ -1,0 +1,40 @@
+{
+  "primary": "leading_exchange",
+  "controls": [
+    "greedy",
+    "exchange"
+  ],
+  "sensitivity": "pool_only",
+  "decoder": "original",
+  "layout": "Hold out each protocol once. Remove shared backbones, endpoint IDs and endpoint graphs.",
+  "coefficient": "Unlabeled full study in primary. Eligible binary reference pool only in sensitivity.",
+  "rule": "Require delta below -1e-7 and upper protocol limit, equal protocol and equal backbone means all below zero for both studies and controls.",
+  "costs": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "draws": 5000,
+  "seed": 2026121357,
+  "ridge": 0.25,
+  "inputs": {
+    "pairs/edits.csv": "16443a88613e4e9fdc0338b0badfc89e9e88b350",
+    "model/series_sensitivity/out_of_series_predictions.csv": "3c193f574272079a7362136753af359273c58b07",
+    "references_series/cycdelta/matched_outer_predictions.csv": "2c97b48ce1314214fa408d421d34e05c3c099bf8",
+    "references_series/comparison_per_parent.csv": "72a8a8c3fd4441aa06aeb740aa25fa37c6c3a4fc"
+  },
+  "code": {
+    "protocol_generalization.py": "cdccca1262d2a98f234f1dcef42a0b199f3586641a3583cc05c0bed11d5a6641",
+    "reliability_design.py": "a82bad57b45d8435960a6bc708f3ca1f663acc22de2affca805de730a0ce7138",
+    "geometric_design.py": "3011368dd3781d192964b722d3ea0c6c626505d9581a374cafb34ace15dc4180",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308",
+    "heldout_design.py": "60c5b9e7bcebe795f2d73d17ff210dec42fa832c03fc5badc3d875f361e93490",
+    "reference_stability.py": "43b21da3285066dd1c0c09b87eb446dbf26da05dcc1a221af0d0fd91fdb70d23",
+    "pool_size.py": "740b3c5349d7abb12d468f51347c08ae0eff2ef7e5f575442c3e2a32cbc204b4"
+  }
+}

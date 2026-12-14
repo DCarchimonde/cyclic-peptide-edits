@@ -1,0 +1,20 @@
+{
+  "phase": "B122",
+  "lock_sha256": "9c184cd82baaeb61da45ff11b5252fcbf89ac3faee7478e317c061d60eac8597",
+  "commit": "3a931e69d76bae15d8ff113fbf87c55ab5a3eaee",
+  "units": 3,
+  "broader_families": 2,
+  "parents": 6,
+  "options": 14,
+  "unique_records": 14,
+  "primary_wins": 1,
+  "comparisons": 4,
+  "external_superiority": false,
+  "script": "cbe0cd297a14cafcba36d23625059bcfb95451d1125338b162a7ee23ff8cc659",
+  "sha256": {
+    "curves.csv": "7859f0b6315309cb08e04583174e670901358afa20c52369ec014cb26c946632",
+    "figure_sensitivity.csv": "54adc58426dce690850dcaddd28572cd4bf31d4f536bccfef64439b4f86623b1",
+    "means.csv": "f7deeded1e340b4fffd356b394d3719f1f901d29bc4989ca9b3f33cad8ddd7d0",
+    "panels.csv": "dc19a9df9da2dac884196ab7a1280013ef9a6da277a9304e6e72e4442942eb9f"
+  }
+}

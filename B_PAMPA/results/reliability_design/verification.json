@@ -1,0 +1,62 @@
+{
+  "status": "OK",
+  "verification": "Checked all schedule hashes with prediction columns removed. Reproduced every CSV exactly. Verified saved status hashes.",
+  "files": {
+    "reliability_design.py": "a82bad57b45d8435960a6bc708f3ca1f663acc22de2affca805de730a0ce7138",
+    "geometric_design.py": "3011368dd3781d192964b722d3ea0c6c626505d9581a374cafb34ace15dc4180",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308",
+    "reliability_verify.py": "0cb75a65fedb4010ef37aae54f3858c406822e6df0cb4bc63f700050526f343f"
+  },
+  "phases": {
+    "reliability": {
+      "method_study_schedules": 18,
+      "readouts": {
+        "means": 324,
+        "comparisons": 56,
+        "protocols": 110,
+        "replay": 168
+      },
+      "protocol_rule_passed": 0
+    },
+    "magnitude": {
+      "method_study_schedules": 18,
+      "readouts": {
+        "means": 324,
+        "comparisons": 56,
+        "protocols": 110,
+        "replay": 168
+      },
+      "protocol_rule_passed": 0
+    },
+    "second_exchange": {
+      "method_study_schedules": 24,
+      "readouts": {
+        "means": 432,
+        "comparisons": 80,
+        "protocols": 110,
+        "replay": 168
+      },
+      "protocol_rule_passed": 0
+    },
+    "angular_exchange": {
+      "method_study_schedules": 22,
+      "readouts": {
+        "means": 396,
+        "comparisons": 72,
+        "protocols": 110,
+        "replay": 168
+      },
+      "protocol_rule_passed": 4
+    },
+    "leading_exchange": {
+      "method_study_schedules": 78,
+      "readouts": {
+        "means": 1404,
+        "comparisons": 296,
+        "protocols": 110,
+        "replay": 168
+      },
+      "protocol_rule_passed": 4
+    }
+  }
+}

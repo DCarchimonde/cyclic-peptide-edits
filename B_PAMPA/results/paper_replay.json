@@ -1,0 +1,12 @@
+{
+  "reliability_design/leading": 5,
+  "panel_allocation": 2,
+  "radius_theorem": 2,
+  "structure_strata": 7,
+  "protocol_generalization": 4,
+  "weight_ablation": 5,
+  "transfer_freeze": 6,
+  "source_match": 1,
+  "reference_radius": 4,
+  "locked_transfer": 4
+}

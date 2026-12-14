@@ -1,0 +1,21 @@
+target,source,method,reason,cells,max_abs_error
+2020_Townsend,repeated_context,exchange,Archived budget means and integrated mean,27,0.0
+2020_Townsend,geometric_design/spectral,signed_exchange,Archived budget means and integrated mean,27,0.0
+2020_Townsend,matched_context,binary,Archived budget means and integrated mean,27,0.0
+2020_Townsend,repeated_context,supported,Archived budget means and integrated mean,27,0.0
+2020_Townsend,reliability_design/leading,leading_exchange,Archived budget means and integrated mean,27,0.0
+2020_Townsend,repeated_context,greedy,Archived budget means and integrated mean,27,0.0
+2020_Townsend,geometric_design/spectral,positive_exchange,Archived budget means and integrated mean,27,0.0
+2020_Townsend,family,all,Additive decomposition,108,1.1102230246251565e-16
+2020_Townsend,protocol,all,Additive decomposition,108,6.938893903907228e-17
+2020_Townsend,reliability_design/leading,leading_exchange,Archived primary effects and protocol estimates,6,9.367506770274758e-17
+2021_Kelly,repeated_context,exchange,Archived budget means and integrated mean,27,0.0
+2021_Kelly,geometric_design/spectral,signed_exchange,Archived budget means and integrated mean,27,0.0
+2021_Kelly,matched_context,binary,Archived budget means and integrated mean,27,0.0
+2021_Kelly,repeated_context,supported,Archived budget means and integrated mean,27,0.0
+2021_Kelly,reliability_design/leading,leading_exchange,Archived budget means and integrated mean,27,0.0
+2021_Kelly,repeated_context,greedy,Archived budget means and integrated mean,27,0.0
+2021_Kelly,geometric_design/spectral,positive_exchange,Archived budget means and integrated mean,27,0.0
+2021_Kelly,family,all,Additive decomposition,108,6.938893903907228e-17
+2021_Kelly,protocol,all,Additive decomposition,108,6.245004513516506e-17
+2021_Kelly,reliability_design/leading,leading_exchange,Archived primary effects and protocol estimates,6,1.0061396160665481e-16

@@ -1,0 +1,38 @@
+{
+  "seed": 20261214123,
+  "norms": [
+    0.0,
+    0.2,
+    0.65,
+    0.98,
+    1.0
+  ],
+  "scenarios": [
+    "empty",
+    "partial",
+    "dependent",
+    "covered",
+    "shared_residual"
+  ],
+  "dimensions": 5,
+  "deterministic_examples": [
+    "orthogonal",
+    "parallel"
+  ],
+  "sizes": [
+    2,
+    3,
+    4
+  ],
+  "pair_weights": [
+    0.37,
+    0.63
+  ],
+  "tolerance": 2e-09,
+  "package_tolerance": 1.1e-06,
+  "code_lf": {
+    "check_radius_theorem.py": "8ea0966c7c565fc1c4bb0361bfe6da49f59317fc82963839c6cd876922a1189e",
+    "reference_radius.py": "67b8c084d0c5efcf3dd63ab5443319a35234acee083c021dc8ac14434be40e64"
+  },
+  "scope": "Synthetic unit-ball verification only. Circumcenter primal, variance dual, certificate for the quadratic rule and explicit feasible worst-case perturbations."
+}
