@@ -1,0 +1,26 @@
+{
+  "stage": "B120 after B114e. Lock before reading panel measurements.",
+  "candidate": "leading_exchange",
+  "controls": [
+    "greedy",
+    "exchange"
+  ],
+  "data": "L’Exact et al., DOI 10.1016/j.bbamem.2023.184196",
+  "units": "Use negative of the reported minus-log Pe, unrounded if available. Higher is preferred.",
+  "evaluation": "Equal weight per distinct de-N-methylated backbone, then per parent within backbone. For each parent average its loss over the eight prefixes of every one of the 100 frozen orders per policy and donor. Keep donors separate.",
+  "secondary": "Equal weight across the six parents, top-choice hit with fractional tie credit, and uniform random choice. Report every panel and budget.",
+  "independence": "Check all whole and stripped structures with and without stereochemistry against both source collections. Inspect nearest chiral similarities to the two donor studies separately. Audit table IDs against author supplement.",
+  "scope": "External query transfer conditional on old purchases. No measurement in the external study trains an order or predictor. Replay orders in full without choosing the best donor, layout, arm or budget.",
+  "decision": "Descriptive external superiority would require negative changes versus both controls separately in both donors. No population interval from three backbones. No direction of result can trigger a refit.",
+  "irregular": "Stop if structure matching, signs or source transcription cannot be resolved. Keep any censored rows as such and present bounds if a decision depends on them.",
+  "npmmp_sha256": "5f23a50103e6d43c9a5cea35b9c96df85207dbccbb0ea115d2664e9eb8af5732",
+  "rdkit": "2026.09.3",
+  "schedule_file": "428bb2ef8783713f933c7a3654f10b6f13c2d127849808004518ff580998e1d8",
+  "code": {
+    "transfer_freeze.py": "32cf4407624693177b12eedd4271deafc06a9cc9c4774804998a5fc310ac5ddc",
+    "design_benchmark.py": "1620455975e9a40e4ab84427b8bb83a0af7338c6e1da5358e7b0633837bcd308",
+    "reliability_design.py": "a82bad57b45d8435960a6bc708f3ca1f663acc22de2affca805de730a0ce7138",
+    "geometric_design.py": "3011368dd3781d192964b722d3ea0c6c626505d9581a374cafb34ace15dc4180",
+    "secondary_seal.py": "071b4c2c51c85e539156ac549615b38ac453c625e4428beabf01db8765c122ee"
+  }
+}

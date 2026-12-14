@@ -1,0 +1,7 @@
+panel,parent_record,parent_id,backbone_id,options,max_whole,max_stripped,linked_similarity,macrocycle_sizes,ring_amide_links,ring_ester_links,ring_alpha_amide_units,other_panels_same_backbone,other_panels_sharing_graph
+secondary_291a395e69ab971024,3409,mol_76b1733dc844dc005b,backbone_7ad680f4fe6f53c888,2,0.75,0.8679245283018868,True,17,4,0,3,3,3
+secondary_43b08c8eba4e2062a6,3410,mol_d40cfbed186b697253,backbone_7ad680f4fe6f53c888,2,0.7868852459016393,0.8679245283018868,True,17,4,0,3,3,3
+secondary_a5f70e099045f9c01d,3412,mol_0bcd9fa1421bf2ab76,backbone_0bcd9fa1421bf2ab76,3,0.746031746031746,0.746031746031746,False,17,4,0,3,0,0
+secondary_a869d918483bc9a98b,3376,mol_760b27a9272c945a79,backbone_760b27a9272c945a79,2,0.8679245283018868,0.8679245283018868,True,17,4,0,3,0,0
+secondary_ac3721b65e136072ac,3411,mol_3cf6faeb9fbcc5f424,backbone_7ad680f4fe6f53c888,2,0.75,0.8679245283018868,True,17,4,0,3,3,3
+secondary_f811fb05f6bd9b440a,3379,mol_7ad680f4fe6f53c888,backbone_7ad680f4fe6f53c888,3,0.8679245283018868,0.8679245283018868,True,17,4,0,3,3,3
