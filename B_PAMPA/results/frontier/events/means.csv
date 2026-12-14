@@ -1,0 +1,5 @@
+policy,regret,hit
+exchange,0.385,0.203125
+greedy,0.385,0.203125
+leading,0.2175,0.5625
+uniform,0.223125,0.5

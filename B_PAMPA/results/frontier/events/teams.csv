@@ -1,0 +1,9 @@
+policy,cluster,regret,hit
+exchange,2021_Golosov,0.5,0
+exchange,2024_Thorpe,0.27,0.40625
+greedy,2021_Golosov,0.5,0
+greedy,2024_Thorpe,0.27,0.40625
+leading,2021_Golosov,0.21875,0.5625
+leading,2024_Thorpe,0.21625,0.5625
+uniform,2021_Golosov,0.25,0.5
+uniform,2024_Thorpe,0.19625,0.5

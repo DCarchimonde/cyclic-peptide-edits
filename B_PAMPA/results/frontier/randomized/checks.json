@@ -1,0 +1,75 @@
+{
+  "rescaling_checks": 3,
+  "analytic": [
+    {
+      "kind": "single",
+      "d": 0.1,
+      "expected": 0.09090909090909091,
+      "measured": 0.090909090909091
+    },
+    {
+      "kind": "mirror",
+      "d": 0.1,
+      "expected": 0.05,
+      "measured": 0.050000000000000044
+    },
+    {
+      "kind": "single",
+      "d": 0.3,
+      "expected": 0.23076923076923075,
+      "measured": 0.23076923076923073
+    },
+    {
+      "kind": "mirror",
+      "d": 0.3,
+      "expected": 0.15,
+      "measured": 0.14999999999999997
+    },
+    {
+      "kind": "single",
+      "d": 0.5,
+      "expected": 0.3333333333333333,
+      "measured": 0.33333333333333337
+    },
+    {
+      "kind": "mirror",
+      "d": 0.5,
+      "expected": 0.25,
+      "measured": 0.25
+    },
+    {
+      "kind": "single",
+      "d": 0.8,
+      "expected": 0.4444444444444445,
+      "measured": 0.4444444444444445
+    },
+    {
+      "kind": "mirror",
+      "d": 0.8,
+      "expected": 0.4,
+      "measured": 0.4
+    },
+    {
+      "kind": "single",
+      "d": 0.99,
+      "expected": 0.49748743718592964,
+      "measured": 0.49748743718592964
+    },
+    {
+      "kind": "mirror",
+      "d": 0.99,
+      "expected": 0.495,
+      "measured": 0.495
+    }
+  ],
+  "degenerate": 2,
+  "random_orthant_checks": 36,
+  "max_error": 2.7755575615628914e-16,
+  "problems": 10,
+  "total_faces": 54272,
+  "max_gap": 7.649558764200037e-11,
+  "ridge": 0.25,
+  "kernels": "original",
+  "rdkit": "2026.09.3",
+  "query_labels_used": false
+}

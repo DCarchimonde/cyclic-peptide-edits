@@ -1,0 +1,7 @@
+{
+  "problems": 10,
+  "orthants": 54272,
+  "max_upper_discrepancy": 5.551115123125783e-17,
+  "max_lower_discrepancy": 1.1102230246251565e-16,
+  "max_full_lp_difference": 7.649547661969791e-11
+}

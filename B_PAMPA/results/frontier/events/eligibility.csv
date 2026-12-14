@@ -1,0 +1,12 @@
+date,target,team,first_appearance,prior_sources,binary,backbones,connectivity,test_menus,eligible
+2013-07-04,2013_CHUGAI,2013_CHUGAI,True,0,0,0,0,1,False
+2015-04-25,2015_Wang,2015_Wang,True,1,1,1,1,1,False
+2015-04-27,2015_Marelli,2015_Marelli,True,2,2,2,2,2,False
+2016-05-19,2016_Hickey,2016_Hickey,True,3,4,4,3,1,False
+2018-03-23,2018_Lee,2018_Lee,True,4,5,5,4,1,False
+2020-05-26,2020_Le Roux,Sherbrooke,True,5,5,5,4,2,False
+2020-07-20,2020_Barlow,2020_Barlow,True,6,7,7,6,3,False
+2021-02-25,2021_Golosov,2021_Golosov,True,7,9,8,7,1,True
+2023-07-01,2023_LExact,Sherbrooke,False,8,10,9,8,6,False
+2024-02-28,2024_Ly,Sherbrooke,False,9,14,11,10,3,False
+2024-08-15,2024_Thorpe,2024_Thorpe,True,10,17,14,13,3,True

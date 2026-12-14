@@ -1,0 +1,76 @@
+{
+  "bounds": [
+    {
+      "arm": "calendar",
+      "ridge": 0.0,
+      "menus": 10,
+      "binary": 10,
+      "joint": 3,
+      "binary_max": 0.006171284005269347,
+      "menu_max": 0.006171284005269347,
+      "joint_max": 0.0061744249684590555,
+      "joint_tie_max": 0.0059417226544269935
+    },
+    {
+      "arm": "calendar",
+      "ridge": 0.25,
+      "menus": 10,
+      "binary": 10,
+      "joint": 3,
+      "binary_max": 0.005344528375716323,
+      "menu_max": 0.005344528375716323,
+      "joint_max": 0.005347417402516624,
+      "joint_tie_max": 0.005140538283755811
+    },
+    {
+      "arm": "external",
+      "ridge": 0.0,
+      "menus": 23,
+      "binary": 19,
+      "joint": 8,
+      "binary_max": 0.077307968798467,
+      "menu_max": 0.077307968798467,
+      "joint_max": 0.077307968798467,
+      "joint_tie_max": 0.08378523514264698
+    },
+    {
+      "arm": "external",
+      "ridge": 0.25,
+      "menus": 23,
+      "binary": 19,
+      "joint": 8,
+      "binary_max": 0.06710111979672978,
+      "menu_max": 0.06710111979672978,
+      "joint_max": 0.06710111979672978,
+      "joint_tie_max": 0.07192753815087552
+    },
+    {
+      "arm": "recovered",
+      "ridge": 0.0,
+      "menus": 1,
+      "binary": 1,
+      "joint": 1,
+      "binary_max": 0.014198666151671719,
+      "menu_max": 0.014198666151671719,
+      "joint_max": 0.014198666151671719,
+      "joint_tie_max": 0.014403171982171687
+    },
+    {
+      "arm": "recovered",
+      "ridge": 0.25,
+      "menus": 1,
+      "binary": 1,
+      "joint": 1,
+      "binary_max": 0.012658069063909544,
+      "menu_max": 0.012658069063909544,
+      "joint_max": 0.012658069063909544,
+      "joint_tie_max": 0.01282034993885911
+    }
+  ],
+  "binary_cap_check": {
+    "cases": 567,
+    "max_error": 9.99422766767566e-13
+  },
+  "checked_vertices": 170,
+  "vertex_max_discrepancy": 1.3877787807814457e-16
+}

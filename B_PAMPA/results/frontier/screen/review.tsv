@@ -1,0 +1,12 @@
+id	location	disposition	reason
+10.1021/acsmedchemlett.8b00543	Table 2, supporting information pp. S7–S15	no_sibling_comparison	Seven numerical PAMPA values (2–7 and 10). Within the common scaffold, 2–4 form a nested sequence of methyl counts 1, 2, 3. Compounds 5–7 change residues or ring length. Compounds 8 and 9 are undetected, leaving 10 alone on the second scaffold.
+10.3390/biomedicines9020164	Table 1 and Fig. 5	no_sibling_comparison	Of compounds 2, 6, 8, 12 and 13, only 8, 12 and 13 are cyclic. Compound 8 has zero edits and 12 has two. Compound 13 also changes a residue. The plot reports percent permeability.
+https://hdl.handle.net/10119/17779	Tamura 2022, Table 3-1, p. 50	no_sibling_comparison	12 peptides. The repeated reported exact masses correspond to different bridge types or different cyclization substructures (see section 3.3.2). No methyl-site comparison established.
+10.1021/jacs.6c07205	Dong 2026, supporting information Fig. S7	no_sibling_comparison	The four plotted macrocycles 4, 7, 27 and 28 vary in linkage and substituents. No backbone amide methyl-position pair.
+10.1021/acs.orglett.6c02040	Oh 2026, supporting information Table S6	no_sibling_comparison	The peptoids compared differ in oligomer length.
+10.1021/acs.jcim.8b00485	Witek 2019, abstract	side_chain_variation	The authors describe six decapeptides with a common backbone methylation pattern and side-chain changes.
+10.1021/acs.jmedchem.4c00923	Thorpe 2024, supporting CSV 002	other_endpoint	Seven possible parent groups but the supplied endpoint is normalized calcium leak. This CSV does not provide an independent PAMPA source.
+10.1021/acs.jmedchem.5c01836	PEGASUS 2026, supporting CSVs 001–004	other_endpoint	The in-house design CSV 002 contains MDCK measurements. CSV 004 lists literature structures. No PAMPA column in the four CSVs.
+10.5281/zenodo.24112627	Zhang et al. 2026, PDF p. 21	reused_archive	The PAMPA benchmark uses the 7298 CycPeptMPDB values.
+10.5281/zenodo.24114055	Zhang et al. 2026, PDF pp. 5 and 20	reused_archive	Arm P is a multi-assay subset of CycPeptMPDB.
+10.5281/zenodo.24164289	ProtonUnfold 2026, PDF p. 3	reused_archive	The source is CycPeptMPDB v1.2.
