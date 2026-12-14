@@ -1,0 +1,752 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=23mm,top=22mm,bottom=23mm,headheight=25pt,headsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,fancyhdr}
+\usepackage[breaklinks=true,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{193858}
+\definecolor{sea}{HTML}{00788C}
+\definecolor{rulegray}{HTML}{A9C7CE}
+\hypersetup{linkcolor=sea,citecolor=sea,urlcolor=sea,pdftitle={Choosing which molecular measurements to buy},pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}MOLECULAR DESIGN}
+\fancyhead[R]{\small\sffamily\color{ink}Budgeted decisions}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Research manuscript \quad / \quad 14 December 2026}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height .6pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\linespread{1.12}
+\setlength{\emergencystretch}{1em}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\renewcommand\arraystretch{1.14}
+\newcommand{\sect}[1]{\par{\Large\bfseries\color{ink}#1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\bfseries\color{sea}#1\par}\nopagebreak}
+\newcommand{\legendtext}[2]{{\small\textbf{\color{ink}#1}\enspace #2\par}}
+\newcommand{\fig}[2]{\par{\centering\includegraphics[width=#1\linewidth]{figures/#2.pdf}\par}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\given}{\,\vert\,}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\raggedbottom
+\begin{document}
+\newcommand{\proofend}{\hfill\(\square\)}
+\newcommand{\pos}[1]{\left[#1\right]_+}
+\newcommand{\tabstart}{\begingroup\small\centering}
+\newcommand{\tabend}{\par\endgroup}
+{\fontsize{24.88}{28}\raggedright\selectfont\bfseries\color{ink}
+Choosing which molecular measurements to buy\par}
+\vspace{6pt}
+{\large\sffamily\color{sea}Protecting a prior decision with partial experimental data\par}
+\vspace{6pt}
+\sub{Abstract}
+A team choosing between molecular variants may have enough budget to measure
+only some of them. How should those measurements change an existing ranking?
+We characterize the update that maximizes the guaranteed improvement over
+a prior choice distribution when measured values lie in intervals and
+unmeasured values remain unrestricted. The update preserves the probability
+of unmeasured options and moves mass only across a certified separation.
+We use a lower bound on its expected gain to select products shared by
+overlapping choices. A component algorithm optimizes this criterion exactly.
+A second model prices competing purchases of shared reference comparisons
+and local measurements.
+
+In two cyclic peptide collections, using partial results from the same
+half-budget purchases reduced mean decision loss from 0.06665 to 0.05206
+and from 0.08100 to 0.07361 log units. In eight historical publication
+groups, an existing three-feature predictor outperformed adding reference
+measurements on average. We then evaluated transfer to equal-formula
+macrocycles from six further sources and to 125 isomer sets in FreeSolv.
+Local purchasing lowered macrocycle loss from 0.24214 to 0.09994, with
+all improvements concentrated in the three smallest sources. A simple
+coverage rule reached 0.09633.
+With 96 of 385 experimental energies revealed, FreeSolv regret fell from
+0.14876 to 0.07376 kcal/mol. A simple margin rule reached 0.07672.
+The protection holds for each decision conditional on the stated intervals.
+The choice of what to buy remains sensitive to model and budget.
+
+\sub{The decision in one example}
+Suppose a ranking assigns probabilities $(0.6,0.3,0.1)$ to three candidates.
+The first two are measured. Their score intervals are $[0.4,0.5]$ and
+$[0.7,0.8]$. Moving the first probability to the second guarantees at
+least $0.6(0.7-0.5)=0.12$ units of improvement. The third candidate keeps
+its 0.1 probability. Its unknown score then cancels from the comparison.
+For a deterministic ranking, this argument requires measuring the incumbent
+before replacing it. This simple constraint changes the value of a purchase.
+
+\newpage
+\sect{1\quad Which decision can a measurement change?}
+Selecting one N-methylation site on a cyclic peptide depends on local
+structure as well as the rest of the ring \cite{white2011,chen2026}.
+Permeability databases supply measurements for many variants, often with
+several choices attached to the same molecular scaffold \cite{li2023}.
+In one use case, a laboratory can measure other molecules before a target
+becomes available. In another, a subset of target products is already
+available. A reference measurement may inform a whole batch. A direct
+measurement can settle a local comparison. Both have to earn their cost
+against a forecast that already exists.
+
+Optimal design distinguishes the objects that can be measured from the
+contrasts of interest \cite{huan2024,fiez2019}. Knowledge gradients value
+the change in the final decision under a distribution of possible results
+\cite{frazier2009,wu2016}. Robust baseline regret and safe policy
+improvement relate new actions to a fixed rule \cite{gh16,laroche2019}.
+We study a finite, single-decision version with shared measurement costs.
+A pointwise comparison yields a closed-form update and a tractable objective
+for buying the information needed to use it.
+
+\sub{Loss and information}
+A menu $M$ contains alternatives for one decision. Utilities $y_i$ increase
+with desirability. Our primary loss is simple regret, the shortfall from
+the best option in that menu. For a distribution $q$ and baseline $p$,
+\[
+ R(q,y)=\max_{i\in M}y_i-q^\top y,\qquad
+ R(p,y)-R(q,y)=(q-p)^\top y .
+\]
+The distribution describes randomized choice, including uniform resolution
+of tied forecasts. The guarantee concerns expected utility under that
+choice. A single random draw need not realize the expectation.
+
+Products can recur across menus. A direct purchase reveals a recorded
+value once for the corresponding source and product. Reference pairs
+supply signed differences. A policy chooses purchases from structures,
+costs and historical forecasts before it sees the purchased values, except
+in the sequential reference control. A separate evaluator uses all values
+to compute regret and the probability assigned to a recorded maximum.
+Throughout the empirical analysis scores and outcomes within $10^{-7}$
+of a maximum receive tie credit. The interval update uses strict separation.
+
+\newpage
+\sect{2\quad The best protected update}
+Let $S\subseteq M$ index purchased options. Their scores are known to
+lie in $[l_i,u_i]$, and every unpurchased score can take any real value.
+The uncertainty set $\mathcal U$ is the Cartesian product of these sets.
+The improvement we seek to guarantee is
+\[
+ G(S)=\max_{q\in\Delta_M}\inf_{y\in\mathcal U}(q-p)^\top y.
+\]
+\sub{Theorem 1. Interval protection}
+For nonempty $S$, let $L=\max_{j\in S} l_j$. Then
+\begin{equation}
+ G(S)=\sum_{i\in S}p_i\pos{L-u_i}.
+\end{equation}
+Choose a maximizer $j$ of the lower endpoints. Move the entire mass of
+each $i\in S$ with $u_i<L$ to $j$, leaving every other mass in place.
+This update attains (1). If $S$ is empty, $G=0$ and only $q=p$ guarantees
+finite loss relative to the baseline.
+
+\textit{Proof.} Any change to an unobserved coordinate lets the adversary
+send its contribution to negative infinity. On observed coordinates
+write $q-p=a-b$ with disjoint nonnegative parts. Then
+$\sum a_i=\sum b_i$ and $0\le b_i\le p_i$. The worst gain equals
+\[
+ \sum_i a_i l_i-\sum_i b_i u_i
+ \le \sum_i b_i(L-u_i)\le \sum_i p_i\pos{L-u_i}.
+\]
+The stated transfers attain both inequalities, since the recipient has
+$u_j\ge L$ and cannot be a donor.\proofend
+
+\sub{What protection buys}
+With exact readings, $G(S)=\sum_{i\in S}p_i(\max_{j\in S}y_j-y_i)$.
+A full menu resolves the choice. A partial menu can improve it. A single
+read is insufficient under this uncertainty set. With $p$ concentrated
+on one incumbent, even a large panel of competitors is powerless if the
+incumbent is absent. Shared products can protect several choices at once.
+Applying (1) per menu guarantees every menu's gain simultaneously whenever
+the intervals contain the shared truths. It need not optimize a weaker
+requirement on pooled performance alone.
+
+A reference-only policy needs assumptions linking reference scores to the
+target. If every target remains unconstrained after those observations,
+the same proof forces it to retain the prior to guarantee no loss.
+
+\newpage
+\sect{3\quad Planning purchases before the results arrive}
+Let $X_i$ be a future reading with interval $X_i\pm e_i$, where $e_i$
+is fixed for planning. Define the directed gain
+$h_{ij}=\E\pos{X_j-X_i-e_i-e_j}$, with $h_{ii}=0$.
+For the purchased subset $S$ of a menu use
+\[
+ F(S)=\sum_{i\in S}p_i\max_{j\in S}h_{ij},\qquad F(\varnothing)=0 .
+\]
+\sub{Theorem 2. A bound for selecting measurements}
+Under any joint law with finite first moments, if $s=|S|\ge2$,
+\begin{equation}
+ F(S)\ \le\ \E G(S)\ \le\ (s-1)F(S).
+\end{equation}
+Both inequalities are sharp. In particular the criterion is exact for a
+binary comparison. For menus of size at most $m$, maximizing weighted
+$F$ guarantees at least $1/(m-1)$ of the optimal expected certified gain
+under the planning law and the same feasible purchases.
+
+\textit{Proof.} For each $i$ the expected maximum of nonnegative gains
+dominates their largest expectation and is at most their sum. There are
+at most $s-1$ nonzero terms. Sum with weights $p_i$ and apply the bounds
+to the optimizing sets. Equality on the left holds for fixed readings.
+For equality on the right, put all prior mass on an incumbent of value
+zero, with exact readings. Choose one of its $s-1$ competitors uniformly
+to have value one and set the others to zero.\proofend
+
+For a Gaussian difference with adjusted mean $d=\mu_j-\mu_i-e_i-e_j$
+and standard deviation $t$, $h_{ij}=t\phi(d/t)+d\Phi(d/t)$ for $t>0$
+and $[d]_+$ otherwise. Here $\phi$ and $\Phi$ are the standard normal
+density and distribution function. The law is a planning assumption.
+Equation (1) continues to hold when that assumption fails. Equation (2)
+is an approximation result under the assumed law, with no implied bound on
+a realized improvement. For overlapping menus we may specify local working
+laws and sum their expected objectives. A common joint interpretation then
+requires compatible marginals.
+
+The criterion can saturate. For a unique incumbent only its most promising
+purchased competitor increases $F$. More observations can still help in
+practice. We include full-coverage and all-read checks for this reason.
+
+\newpage
+\sect{4\quad Paying once for a product used many times}
+Create a graph with one vertex per distinct product in a source and edges
+between products sharing a menu. Each menu belongs to a single connected
+component. For a component $C_a$ enumerate every subset $D\subseteq C_a$
+of feasible cost and evaluate
+\[
+ f_a(D)=\sum_{M\subseteq C_a}w_M F(D\cap M).
+\]
+Keep only the highest value at each exact cost, denoted $v_a(c)$.
+With integral costs and an upper budget $B$, the recurrence
+\[
+ V_0(b)=0,\qquad V_a(b)=\max_{0\le c\le b}
+ \{V_{a-1}(b-c)+v_a(c)\}
+\]
+uses $-\infty$ for infeasible costs. Every purchase set decomposes uniquely
+across components, proving optimality by induction. The enumeration cost
+is exponential in the largest component. Combining $A$ components takes
+$O(AB^2)$ time or less with sparse feasible costs. Within an isolated
+component, sets of size one can be dropped at nonnegative prices.
+
+\sub{A limit on polynomial-time generalization}
+Even binary menus with unit prices can encode the clique problem. Assign
+a product to every vertex of an arbitrary graph and a binary menu to every
+edge. Give all products independent standard normal utilities, exact readings
+and a uniform prior for every menu. Each edge contributes the same positive
+constant if both vertices are purchased and zero otherwise. The maximum
+for $k$ purchases reaches that constant times $k(k-1)/2$ precisely when
+the graph contains a $k$-clique. This establishes NP-hardness for the
+unrestricted overlap graph. Small components make exact allocation practical
+in the present archives.
+
+\sub{Separating the effects of purchase and update}
+Two controls use the identical protected update. Coverage maximizes the
+weight of fully observed menus. Exposure maximizes the prior mass on
+purchased options in menus with a purchased competitor. Neither assigns a
+distribution to the outcomes. A second comparison holds purchases fixed
+and changes only the decision rule. The full-only rule updates complete
+menus and leaves all others at the prior. Its comparison with (1) isolates
+the effect of letting partial measurements influence decisions.
+\newpage
+\sect{5\quad A common budget for references and direct reads}
+We also study the value of using purchased contrasts to update forecasts,
+without a pointwise guarantee. The admissible reference purchases are
+prefixes $J$ of a fixed order, including the empty prefix. A direct purchase
+costs $r$ units and a reference pair costs two. The joint rule chooses $J$
+and a set $D$ of unique direct products subject to $2|J|+r|D|\le B$.
+
+\sub{Model and interpretation}
+Let the latent vector of option scores have working mean $\mu$ and
+covariance $\sigma^2 C$, where $C=K+0.125I$ and $K$ is the option kernel.
+A difference between two distinct slots therefore carries an additional
+diagonal contribution of 0.25. Slots may refer to the same product across
+several target menus. Within a connected component let $A$ be the incidence
+matrix mapping product scores to slots and let $H$ subtract each menu mean.
+Map slots to product scores by $T=(HA)^\dagger$. This least-squares map
+recovers any consistent product vector up to its common additive constant.
+
+For each component, observe reference differences and differences of
+purchased products relative to the first direct product in that component.
+A single direct read supplies no contrast. For an observation map $M$ and
+a target difference $a$ in slot coordinates, the posterior mean is
+\[
+ a^\top\mu + a^\top C M^\top(M C M^\top)^{-1}(z-M\mu),\quad z=My .
+\]
+Write $d=a^\top\mu$ and let $t^2=\sigma^2a^\top C M^\top(M C M^\top)^{-1}M C a$.
+Before reading $z$, this posterior mean is normal with mean $d$ and
+variance $t^2$. The gain from choosing between two options by posterior
+mean is the increase in the expected positive part, namely
+\[
+ t\phi(|d|/t)-|d|\Phi(-|d|/t),
+\]
+with value zero for $t=0$. For a menu of size $m$ we sum over pairs and
+divide by $m-1$. This is a ranking surrogate for $m>2$. We evaluate the
+actual highest-score choice. For each prefix we solve the component
+recurrence with the remaining budget, then maximize across prefixes.
+
+This restricted design shares references across components and keeps
+direct inference local. The reference-only benchmark uses its original
+slot decoder. The free forecast also retains its original scores.
+Consequently the joint model's optimized expected criterion and the
+observed ordering of methods answer different questions.
+
+\newpage
+\sect{6\quad Cyclic peptide choices and historical forecasts}
+We used parallel artificial membrane permeability assay (PAMPA) records.
+Utilities are $\log_{10}$ permeability with permeability expressed in
+cm/s. The first task compares products consistent with adding a single
+amide N-methyl group at different sites on the same cyclic parent.
+We reconstructed each parent and checked the reverse edit, stereochemical
+assignment and ring membership. A parent need not have a measured value.
+Censored readings and clipped boundary values were excluded from the
+development pool. The archived source reconciliation distinguishes source
+units, experimental protocols and repeated products.
+
+\sub{Development and transfer populations}
+The Townsend and Kelly studies \cite{townsend2020,kelly2021} share
+investigators. Their 1,094 choices contain 2,336 option slots across
+55 sublibraries. Our larger batch experiments fit the baseline on one
+report and apply it to the other. These are development analyses.
+For a separate analysis we grouped nine further papers and a patent
+family by shared authors or assignee \cite{chugai13,marelli15,wang15,hickey16,lee18,leroux20,barlow20,lexact2023,ly24,thorpe2024}.
+Those eight groups contain 23 menus, 52 slots and 46 distinct
+source-specific products. There were no exact matches of development
+parents, products or demethylated backbones in the external structures,
+including after stripping stereochemistry. One further decision was
+recovered from a primary structure file \cite{golosov21} and scored separately.
+
+Each group in turn supplies targets, with the others eligible as references.
+Average menus within backbone, backbones within publication, publications
+within group and then the eight groups equally. We give each of eight
+caps equal weight when summarizing the whole curve. Reference pools
+overlap across folds. The eight prefixes are repeated decisions on the
+same data. Several test papers predate the development reports.
+
+\sub{A baseline without new measurements}
+We evaluated seven regressions by training between the two development
+reports. The selection criterion minimized the larger of the two ratios of
+mean regret to uniform regret, weighting sublibraries equally. The winner
+used only three counts of other NH positions at ring distances one, two
+and three. We centered counts and measured scores within each menu and
+fitted ridge regression with penalty 1.5 on unscaled counts. Its two ratios
+were 0.713 and 0.718. The pooled fit supplied fixed forecasts for all
+external products. The original external results were known before this
+comparison. Model selection used only development losses.
+
+\newpage
+\sect{7\quad Information available to each policy}
+\sub{A shared reference order}
+Each binary reference has contrast vector $v_j$ and we permit at most one
+pair per backbone. For the original site task, $K$ is the mean of cosine
+similarities of signed changes in chiral whole-molecule and site-centered
+Morgan counts, multiplied by $(1+k_{\rm parent})/2$ \cite{rogers2010}.
+The second kernel encodes ring tokens at offsets $-3$ to $3$ with reversal
+symmetry. Let $A$ be the Gram matrix of the $v_j$ under $K$ plus $0.25I$.
+Matrices $C_1,C_2$ contain the respective similarities between target
+and reference differences. Diagonal weights $W$ give menus equal mass and
+split it across pairs. Let $P$ be the positive semidefinite part of
+$(C_1^\top W C_2+C_2^\top W C_1)/2$. For a panel $J$ the agreement score is
+\[
+ (1-\alpha)\{\log\det A_J+\tr(A_J^{-1}P_J)\}
+ +\alpha\sum_{j\in J}\norm{\Delta x_j}^2/A_{jj}.
+\]
+The vector $\Delta x_j$ contrasts the three NH counts. The archived
+structural coefficient $\alpha$ ranges from 0.651 to 0.864 in the
+eight held groups. It is fixed from reference geometry. A greedy order
+followed by one exchange sweep maximizes the score locally across prefixes.
+Greedy and exchange D-optimality use only the log determinant.
+All three use the same ridge decoder on the measured differences.
+
+\sub{Controls and direct-purchase assumptions}
+We added greedy and globally optimized nested designs for worst and mean
+residual contrast variance (G and V), an optimized nested pair-gain rule
+and a sequential one-step knowledge gradient. The nested controls maximize
+the total of eight prefix utilities over admissible orders via subset
+recursion. Each design sees structures. The adaptive design also sees the
+observations acquired so far. We evaluate all six on the same held groups.
+
+We estimated $\sigma=0.42359$ by taking the root mean of squared development
+gaps divided individually by their contrast variance, including 0.25,
+across 950 binary menus. In opposite-study experiments we estimated this
+scale on the donor only. The protected direct rule uses the original
+within-menu scores and pair variances before projection. The purchasing
+model treats the historical reading as recoverable upon payment. We
+report the effect of explicit interval radii separately.
+
+\newpage
+\sect{8\quad When a good prior changes the answer}
+The agreement order had the lowest eight-group mean regret among the
+reference-only strategies starting from a flat forecast. It beat both
+D-opt designs in four groups, tied in one and lost in three. The two
+D-opt orders agreed in seven folds. Omitting Sherbrooke and Thorpe
+together from scoring reversed all six comparisons with the additional
+designs. On the separate recovered pair the agreement loss was 0.2500,
+versus 0.0625 for each of the six. Uniform choice beat agreement at
+all three calendar cutoffs. The later two reuse Thorpe as the only target.
+
+\legendtext{Table 1. Shared reference comparisons and their opportunity cost.}
+{Mean over eight groups and eight caps. The first row uses historical
+training data, and all remaining rows start from a flat forecast.}
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Policy & Mean paid reads & Regret & Hit probability \\
+\midrule
+Historical NH prediction & 0 & .03936 & .674 \\
+Uniform & 0 & .12298 & .453 \\
+Agreement & 9 & .08063 & .564 \\
+G, nested optimum & 9 & .09355 & .510 \\
+G, greedy & 9 & .09433 & .503 \\
+Sequential knowledge gradient & 9 & .09615 & .488 \\
+V, nested optimum & 9 & .09659 & .466 \\
+Pair gain, nested optimum & 9 & .09725 & .469 \\
+V, greedy & 9 & .09868 & .451 \\
+D-opt, greedy & 9 & .10794 & .447 \\
+D-opt, exchange & 9 & .10810 & .452 \\
+\bottomrule
+\end{tabular*}\tabend
+\sub{What the baseline already knows}
+The development-trained NH model selected a unique winner for 13 of
+23 menus. It improved over uniform choice in five groups, tied in two
+and lost in Sherbrooke. Omitting any one group left a gain of 0.05985
+to 0.09946. Equal menu weighting changed its loss to 0.11193, above
+0.10130 for an extremely randomized tree ensemble. The weighting choice
+determines how strongly a large publication influences the result.
+
+Using the NH model as the prior in both arms, the reference panel
+increased average regret from 0.03936 to 0.04731. Much of that penalty
+came from Sherbrooke, where regret rose from 0.18051 to 0.25684.
+A decision design that assumes no prior knowledge can therefore
+overstate the incremental value of the panel.
+
+\newpage
+\sect{9\quad How stable is the apparent reference advantage?}
+A difference of 0.02 log units between Thorpe compounds 5.4 and 5.3
+\cite{thorpe2024} supplies the first reference in six held groups.
+At the two-read cap, swapping these readings changes agreement regret from
+0.02115 to 0.14635. Both D-opt controls move from 0.09597 to 0.09660.
+The eight-cap mean after this swap still favors agreement at 0.09885
+against 0.10857 and 0.10872. The smallest budget and the overall mean
+have different sensitivities.
+
+\fig{1}{value_shifts}
+\legendtext{Figure 1. Intervention on one reference comparison at a time.}
+{Each point describes the full archive after the two readings in one
+binary menu are exchanged everywhere. Overlapping markers denote similar
+losses. The original order is held fixed. Agreement retained both
+eight-cap advantages for 17 of 19 swaps and 19 of 19 midpoint replacements.
+These interventions quantify sensitivity without assigning probabilities
+to actual measurement errors.}
+
+\sub{How small can a joint reversal be?}
+A mixed-integer program perturbed a single vector of 46 product values,
+shared across roles and repeated slots. It minimized the largest absolute
+shift permitting both D-opt controls to match or improve on agreement.
+Relaxing the tie boundaries gave a numerical lower bound. Replaying a
+strict witness gave an upper bound. The eight-cap reversal threshold was
+between 0.0100209 and 0.0100213 log units. When only six Thorpe readings
+could move, the corresponding threshold was 1.18407 to 1.18409 times
+their respective reported standard deviations, compared with 0.22237 to
+0.22238 for the first pair. Neither radius is a confidence interval.
+
+One five-site panel had the same leading product in two reports
+\cite{hosono23,ghosh23}. Seven of ten pair directions agreed, two disagreed,
+and one tied at displayed precision. A third report \cite{wang15}
+favored a different product in the shared three-option subset. The
+measurements concern one common backbone.
+\newpage
+\sect{10\quad The price of a direct answer}
+At equal unit prices, 50 of 64 combinations of group and cap could pay
+for the entire target batch. Joint allocation bought only target readings
+in all 64 cells with either prior. At the lowest cap the first reference
+pair with no historical fit did especially well. At higher caps the
+larger panels sometimes lost that advantage.
+
+\fig{1}{value_budget}
+\legendtext{Figure 2. The same caps buy different information.}
+{Every point averages eight groups at one cap. The two panels have
+different vertical scales. Full-menu coverage uses the prior when a
+menu is unresolved. Targeted direct uses the local Gaussian predictor.
+Joint and targeted direct coincide at equal price. These are separate
+budget choices, so successive direct subsets need not be nested.}
+
+\sub{When targets cost more}
+For a flat forecast and target prices two, three and four times the
+reference price, joint allocation achieved losses 0.01877, 0.02728
+and 0.03694. Direct-only allocation gave 0.03409, 0.05079 and 0.06591.
+With the historical NH prior the comparison reversed at all three prices.
+At price four, joint allocation gave 0.04084, direct-only 0.03263, and
+leaving the prior unchanged 0.03936. A positive modeled value for an
+observation can coexist with a negative realized gain.
+
+\sub{Matching quality instead of caps}
+A public schedule lists CNY 800 per external compound for a one-direction
+PAMPA measurement, including the listed replicates \cite{fee}. Assuming
+material is available, the agreement panel achieved mean loss below
+0.03 at two readings (CNY 1,600). With the NH prior, full-menu coverage
+first met it at 2.75 average readings (CNY 2,200). At 0.02 the panel never
+met the threshold. Model-based direct and protected direct first met it
+at 3.25 and 3.875 average readings (CNY 2,600 and 3,100). These descriptive
+thresholds use the tested caps. Synthesis, delays, failures and prior
+training costs are outside the fee calculation.
+
+\newpage
+\sect{11\quad The value of using incomplete results}
+At equal prices the protected rule with an NH prior and exact readings
+gave 0.01320 mean regret across the eight groups and eight caps, down
+from 0.03936. It used 4.03 readings on average, improving five groups
+and leaving three unchanged. Coverage gave 0.01323 and exposure gave
+0.01304 with the same protected update. Using symmetric allowances of
+0.01 or 0.05 log units in both planning and readout raised the proposed
+rule's observed regret to 0.01391 and 0.02487. These radii specify
+sensitivity analyses.
+
+\sub{Larger batches with shared products}
+Townsend supplied 636 menus on 1,195 distinct products. Kelly supplied
+458 on 773. The largest connected components had three and six products,
+respectively. We evaluated 2,668 and 1,992 local subsets across the two
+reports. At half budget we purchased 597 and 386 products. The same
+measurements could be used in two ways.
+
+\fig{1}{value_scale}
+\legendtext{Figure 3. Using incomplete results with the purchases held fixed.}
+{Orange retains the prior in every incomplete menu. Teal uses (1) on the
+same purchases. Blue changes the purchases to maximize complete menus
+and then applies (1). Loss weights menus equally within each report.
+The x axis is the fraction of the price of buying all distinct products.}
+
+Partial use reduced regret from 0.06665 to 0.05206 at half cost in
+Townsend and from 0.08100 to 0.07361 in Kelly. The extra improvements
+came from 15 and 11 incomplete menus. At three quarters of full cost,
+corresponding losses fell from 0.04838 to 0.02808 and from 0.05885 to
+0.04507. The purchase rule itself exhibited a tradeoff. Coverage with
+partial use yielded 0.08029 and 0.06940 at half budget, winning in Kelly
+and losing in Townsend.
+
+\newpage
+\sect{12\quad Transfer to a new set of macrocycles}
+A search for a fresh source of single-site alternatives found no additional
+eligible author group and scaffold together. We therefore evaluated a
+second PAMPA decision task. Within a report we grouped macrocycles of
+identical molecular formula, allowing stereochemical and connectivity
+differences. No common single-edit parent is required. Molecular eligibility
+and observation availability were screened before allocation. The original
+papers and archive files are public. The analysis is retrospective.
+
+\sub{Structural and source separation}
+We screened 7,298 records in a CycPeptMPDB mirror and two overlapping
+macrocycle releases with 3,767 and 3,985 records \cite{li2023,feng2025}.
+We removed the 18 historical source keys and matches on normalized
+author or inventor names. We blocked 7,771 historical connectivity keys,
+including graphs after one or all eligible demethylations, ignoring
+stereochemistry. After removal of repeated graphs, retained groups
+had two to twelve options by design. No normalized name keys were
+shared among the six new reports, but affiliations can overlap. Wang
+and the previously recovered Golosov source both involve Novartis.
+
+\legendtext{Table 2. The six-source formula task.}{All decisions compare
+same-source products. The last column links to the primary source.}
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrl@{}}
+\toprule
+Publication or patent & Groups & Products & Identifier \\
+\midrule
+Garc\'{i}a-Pindado (2018) & 1 & 3 & \href{https://doi.org/10.1002/bip.23112}{10.1002/bip.23112} \\
+Wang (2021) & 1 & 2 & \href{https://doi.org/10.1021/acs.jmedchem.1c00775}{10.1021/acs.jmedchem.1c00775} \\
+Lee (2022) & 6 & 17 & \href{https://doi.org/10.1016/j.bmc.2022.116862}{10.1016/j.bmc.2022.116862} \\
+Hekking (2024) & 1 & 2 & \href{https://doi.org/10.1021/acs.jmedchem.3c02206}{10.1021/acs.jmedchem.3c02206} \\
+Luesch (2025) & 2 & 4 & \href{https://patents.google.com/patent/WO2025085756A1/en}{WO2025085756A1} \\
+Cooper (2026) & 5 & 12 & \href{https://doi.org/10.1021/jacs.6c01490}{10.1021/jacs.6c01490} \\
+\bottomrule
+\end{tabular*}\tabend
+\sub{Before scoring}
+We fixed the six-source comparison, development forecasts, direct plans
+and reference orders before scoring the selected extension. We used a
+2,048-bit chiral Morgan Tanimoto kernel $K_2$ at radius two. A ridge fit
+with penalty 0.125 on the within-menu centered kernel used 2,336 historical
+development slots. Direct planning used $0.4^2(0.75K_2+0.25I)$, exact
+readings and equal source weight divided among menus. We checked 40
+structures and verified all 18 standardized log entries in the last three
+reports against $\log_{10}(\mathrm{value})-6$ to within $5\times10^{-10}$.
+The archive leaves the Cooper unit blank. We matched all twelve means
+to Table S2 and confirmed $10^{-6}$ cm/s in Figure S12 of the
+\href{https://doi.org/10.1021/jacs.6c01490.s001}{primary supplement}.
+
+We also reconstructed 12 means and sample standard deviations from
+34 filtered wells in Table S3. The median within-product coefficient
+of variation was 18.2\%. Five of six rankings restricted to common
+experiments retained the overall winner. Only one of the five groups
+had two such experiments. Its prior had already selected the winner.
+The wells contribute to the original means and cannot independently
+test the predictive gain.
+
+\newpage
+\sect{13\quad Where the gains come from}
+The primary cap for each source was one quarter of its products rounded
+up, with a minimum of two. Across 40 candidates the combined cap was 16.
+At 14 reads the protected plan reduced regret from 0.24214 to 0.09994
+and raised the hit probability from 0.411 to 0.744. Coverage and exposure
+gave 0.09633 and 0.09856. The three improvements came from the three smallest sources. Excluding Cooper left
+0.27633 before and 0.10570 after the update. Excluding Wang as well in
+a subsequent analysis left 0.27042 and 0.13212.
+
+\sub{An allocation failure and a budget effect}
+A post hoc enumeration found 30 minimum-cost optimal coverage plans
+and 700 exposure plans under these per-source caps. Their mean losses
+were 0.06424 and 0.06046. Every optimal coverage plan outperformed the
+unique Gaussian-bound allocation. After excluding the two fully affordable
+binary sources, Wang and Hekking, local loss fell only from 0.15117 to
+0.14992. Under one pooled budget of nine readings for those remaining
+36 products it fell to 0.05530. The opportunity to move a measurement
+between sources materially changed the achievable outcome.
+
+\fig{1}{value_isomers}
+\legendtext{Figure 4. All six sources share a single measurement budget.}
+{The prespecified pooled cap is ten. The matched curve is an additional
+analysis. The same bank of 19 eligible binary pairs on 15 historical
+backbones supplied all reference choices. Each of the three reference
+methods selected the same order across all six sources at radius two,
+so each pair is charged only once. The right panel supplies the same
+development fit to every method.}
+
+For all 40 products together, the planned ten-read analysis gave 0.03686
+for both the Gaussian bound and exposure, versus 0.09994 for coverage.
+The two optimal coverage plans spanned 0.03686 to 0.09994. At the same
+cap the common reference order gave 0.19692 from a flat forecast and
+0.24131 after prior updating. A reference order relies on generalization
+across molecules. Across all eight pooled caps with historical scores,
+the mean was 0.09084 for the Gaussian bound and 0.08802 for coverage.
+
+\newpage
+\sect{14\quad An experimental energy benchmark}
+For a distinct chemical endpoint, we used FreeSolv v0.52
+\cite{mobley2014,matos2017}. The candidate sets are constructed choices
+among isomers. We grouped 642 distinct structures by molecular formula,
+removing 257 singletons. This left 385 products in 125 decisions, of
+which 70 were binary. More favorable hydration has larger utility,
+defined as negative hydration free energy. Previously calculated GAFF
+energies supplied the prior. We fixed the protocol before comparing
+experimental energies, with a planning covariance of $0.75K+0.25I$
+in squared kcal/mol using radius-two Morgan similarities.
+
+\fig{1}{value_hydration}
+\legendtext{Figure 5. Transfer to measured hydration free energies.}
+{The vertical line marks the 96-read primary cap. Panel b applies
+the archive's uncertainty fields only after allocation. At least 334
+of the 385 records explicitly flag a default uncertainty. These intervals
+are an illustrative stress test. Exposure and the Gaussian bound
+saturate at 250 reads. Coverage can eventually buy all 385.}
+
+At the primary cap the proposed allocation changed 24 decisions,
+reducing loss from 0.14876 to 0.07376 kcal/mol and raising hit probability
+from 0.636 to 0.808. Exposure and coverage reached 0.10624 and 0.10656.
+A post hoc rule that purchased the two leading candidates in the 48
+closest contests reached 0.07672 and a hit probability of 0.824.
+In 20,000 paired resamples of menus at fixed plans the central 95\%
+range of the loss difference against this last control was
+$[-0.02864,0.01760]$ kcal/mol. This describes variation in menu weights
+with purchases fixed.
+
+With the reported radii only three decisions changed at 96 reads,
+leaving a loss of 0.11916. The observed improvement of 0.02960 exceeded
+the conditional interval guarantee of 0.00880. Coverage delivered a
+larger guarantee of 0.01640. It also beat the proposed rule in realized
+loss at the 10\%, 75\% and 100\% caps under exact readings.
+\newpage
+\sect{15\quad Can a shared reference order generalize?}
+\sub{How much the allocator can change}
+For the equal-formula task we used the same chiral product kernel for
+both projections and removed the site-specific bonus. Agreement and
+both D-opt controls chose identical reference pairs in the same sequence
+for all 96 source, radius and cap combinations. At radius two their flat
+mean loss was 0.22621 across caps, compared with 0.21860 for uniform
+choice. At radius three it was 0.20048. A variance-only diagnostic,
+added after observing the structural ties but before scoring, changed
+46 of 48 radius-two prefixes and increased loss to 0.33576. Disagreement
+between acquisition rules alone has no intrinsic value.
+
+\sub{A conditional result for many menus}
+In the accompanying mathematical supplement we consider a known bound
+on the norm of a latent score vector chosen before a random reference
+draw. The loss is expected regret summed over weighted menus. A
+finite certificate checks when a single random reference pair implements
+the minimax value attainable from the entire reference bank. It couples
+the draw across menus and clips the update to preserve feasible choice
+probabilities. All eight historical held groups and four overlapping
+secondary geometries passed the numerical test. The mean model-risk
+reduction over the fixed eight-pair lower bound was only 0.100\%.
+Minimum norms fitting the historical records ranged from 1.681 to
+2.544. At bound four, where all eight fit, mean empirical loss was
+0.12293 against 0.09597 for either D-opt design at the one-pair cap.
+The minimax certificate concerns a different comparison from (1).
+
+\sub{Two independent computational domains}
+For algorithm selection we used task-feature kernels replicated over
+algorithm identities. On AMLB \cite{gij24}, a 36-dataset reference bank
+served 35 other datasets with disjoint uploader IDs. Purchases used
+five folds, scoring used the other five, and training rows overlapped.
+Agreement lost 0.02624 accuracy points, versus 0.28255 and 0.01881 for
+greedy and exchange D-opt. Always choosing the first algorithm lost
+0.01630. Mean recorded acquisition times were 46.66 and 45.79 hours
+for agreement and exchange. On a four-solver benchmark \cite{tierney15},
+527 training and 547 test instances gave log-time losses of 0.65585,
+0.65581 and 0.68996. Removing a training record identical in the 16 used
+features to one test record reversed the first two methods' ordering.
+
+\newpage
+\sect{16\quad Discussion and reproducibility}
+The reproducible decision benefit is clearest when the purchases are
+held fixed. An incomplete menu can contain enough information to improve
+the incumbent. A laboratory with measurements already in hand can
+make that update without buying anything else. Choosing the purchases
+requires a second judgment. A panel optimized for one prior, cap or
+batch composition may lose to a simple coverage rule under another.
+
+The interval result gives a way to separate these judgments. A team
+can publish the initial distribution and identify the products that
+can receive a direct reading. It can then compare the expected value
+of a purchase against its opportunity cost. After purchase, (1) shows
+exactly how much baseline improvement the stated intervals support.
+When uncertainty limits overlap, the optimal guaranteed improvement may
+be zero. Calibrating simultaneous error limits requires data on measurement
+variation in the intended setting. The archived studies alone cannot supply
+that calibration.
+
+\sub{Limits of transfer}
+Archived measurement availability determines which choices we can
+reconstruct. We assume any purchased historical result becomes observable
+without failure or delay. The estimated prices cover an assay service
+with material already available. Source grouping controls known overlap
+in authorship and structures. It cannot identify every shared laboratory
+or instrument. The additional six-source data change the choice set from
+site edits to isomers. A prospective assessment of the original site task
+still requires new measurements on previously unseen series, a common
+prior and prices determined before scoring. The archived evidence favors
+testing pooled and source-restricted purchasing separately.
+
+For illustration, suppose ten paired decision differences per team have
+standard deviation 0.10 and correlation 0.10 within teams. A mean
+advantage of 0.03 against each of two required controls would take
+25 independent teams for at least 80\% joint power by the union bound
+under Gaussian team means and two one-sided tests at 0.025. At a
+correlation of 0.30 the count rises to 46. These are planning scenarios.
+The available source counts do not estimate those correlations.
+
+\sub{Code and data availability}
+The \href{https://github.com/DCarchimonde/cyclic-peptide-edits/tree/main/B_PAMPA}{public code repository}
+includes the protocols, case-level results, derivations, source hashes,
+plotting code and a two-stage tool for withholding outcomes. The
+\href{https://github.com/DCarchimonde/cyclic-peptide-edits/commit/8c63befe4ceed19d6ee0e401fb8f9e6effb9c95d}{FreeSolv specification}
+and \href{https://github.com/DCarchimonde/cyclic-peptide-edits/commit/a7f030ffe62b9cc0352f1dd1ddb2d9c3b84bc309}{formula-task plans}
+record the internal analysis sequence. The public source papers and
+database releases remain the sources of record. Numerical checks covered
+510 small-instance optima, 188 interval linear programs, 1,020 block
+conditioning comparisons, 5,688 direct allocation rows and 1,088
+reference menu predictions in the six-source transfer.
+
+\newpage
+\begingroup
+\footnotesize
+\linespread{1.03}\selectfont
+\setlength{\parskip}{1pt}
+\bibliographystyle{unsrt}
+\bibliography{refs,extra,theory,externalrefs,frontierrefs,valuerefs}
+\endgroup
+\end{document}

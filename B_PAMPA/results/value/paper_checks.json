@@ -1,0 +1,67 @@
+{
+  "figures": [
+    "value_shifts",
+    "value_budget",
+    "value_scale",
+    "value_isomers",
+    "value_hydration"
+  ],
+  "pages": {
+    "Measurement_Value.pdf": 19,
+    "shared_minimax.pdf": 6
+  },
+  "sources": {
+    "2018_García-Pindado": [
+      1,
+      3
+    ],
+    "2021_Wang": [
+      1,
+      2
+    ],
+    "2022_Lee": [
+      6,
+      17
+    ],
+    "2024_Hekking": [
+      1,
+      2
+    ],
+    "2025_Luesch": [
+      2,
+      4
+    ],
+    "2026_Cooper": [
+      5,
+      12
+    ]
+  },
+  "tables_rows": [
+    11,
+    6
+  ],
+  "text_numeric_spot_checks": {
+    "2020_Townsend_complete_only": "0.06665",
+    "2020_Townsend_partial": "0.05206",
+    "2021_Kelly_complete_only": "0.08100",
+    "2021_Kelly_partial": "0.07361",
+    "FreeSolv_coverage": "0.10656",
+    "FreeSolv_exposure": "0.10624",
+    "FreeSolv_gaussian": "0.07376",
+    "FreeSolv_hit": "0.808",
+    "FreeSolv_prior": "0.14876",
+    "eight_groups_complete": "0.01323",
+    "eight_groups_exposure": "0.01304",
+    "eight_groups_safe": "0.01320",
+    "isomer_reference": "0.22621",
+    "local_baseline": "0.24214",
+    "local_complete": "0.09633",
+    "local_exposure": "0.09856",
+    "local_hit": "0.744",
+    "local_prior_hit": "0.411",
+    "local_safe": "0.09994",
+    "pooled_complete": "0.09994",
+    "pooled_exposure": "0.03686",
+    "pooled_safe": "0.03686"
+  }
+}
