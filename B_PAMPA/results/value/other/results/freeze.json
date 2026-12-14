@@ -1,0 +1,85 @@
+{
+  "rdkit": "2026.09.3",
+  "input_pins": {
+    "pep_CycPeptMPDB_Peptide_All.csv": {
+      "url": "https://raw.githubusercontent.com/Chemit797/PepADMET-Dataset/b353216c2896f079321483ca5da09fe599c7bb6a/cycpeptmpdb/CycPeptMPDB_Peptide_All.csv",
+      "sha256": "54e2be28199c0c3a8d6d0923192161d418eca8efd5c9b804e9bceae2faa52e51"
+    },
+    "swe.csv": {
+      "url": "https://swemacrocycledb.com/download_file_pampa/",
+      "sha256": "349f1bccff2b00f0534d54ddbdcaa4239c54b2224192366c62cf708258be69dc"
+    },
+    "npmmp.csv": {
+      "url": "https://raw.githubusercontent.com/Macrocycle-Cell-Permeability/NPMMP-DB/d6ef4dcaea859b33353048885dab4599de34e541/Data/csv/PAMPA.csv",
+      "sha256": "5f23a50103e6d43c9a5cea35b9c96df85207dbccbb0ea115d2664e9eb8af5732"
+    },
+    "caco_2.csv": {
+      "url": "https://swemacrocycledb.com/download_file_caco_2/",
+      "sha256": "42ede53e989ba3714d7311331a30bfd6da4288cfcfe4fc542914cd2610e916f2"
+    },
+    "mdck.csv": {
+      "url": "https://swemacrocycledb.com/download_file_mdck/",
+      "sha256": "2b13985137e63461ff26bee04205925f0cff482772f478de22dcc4247d0694e4"
+    },
+    "rrck.csv": {
+      "url": "https://swemacrocycledb.com/download_file_rrck/",
+      "sha256": "c4e37b7538edc13e6fd23cc659c608791810b7ce3c922ec5b1bac96aa4b314a4"
+    },
+    "old_Others.csv": {
+      "url": "https://raw.githubusercontent.com/Macrocycle-Cell-Permeability/NPMMP-DB/d6ef4dcaea859b33353048885dab4599de34e541/Data/csv/Others.csv",
+      "sha256": "832fced904bb47eacf60c8ee3afafff76aba6adf5cde78541467c43ee7292cf8"
+    },
+    "jm5c01836_si_002.csv": {
+      "url": "https://ndownloader.figshare.com/files/60569373",
+      "sha256": "e72073e9cdb75da260a0f4f567efb9f4c9c4c0621d844c9a16a56c2a217efd5e"
+    },
+    "jm4c01956_si_003.csv": {
+      "url": "https://ndownloader.figshare.com/files/50002066",
+      "sha256": "0509750b1eda05e277aaf341f9619a17b6cedcc04ecdd29d1ac698808d543322"
+    },
+    "jm2c00877_si_002.csv": {
+      "url": "https://ndownloader.figshare.com/files/37644987",
+      "sha256": "144e3fcc42addc13db400d1e34ffdd45b2eec86a203ded3dca5e622a5887e4db"
+    },
+    "jm0c02036_si_001.csv": {
+      "url": "https://ndownloader.figshare.com/files/26997312",
+      "sha256": "9c3386ed855ce65deaee778bfa3a01018440f662377e393881a258dfc1b51bf9"
+    },
+    "jm5c02791_si_002.csv": {
+      "url": "https://ndownloader.figshare.com/files/61162001",
+      "sha256": "21121e431c8f8b737acd51a411fa615d934b07a34f5eb2161c915d7f0ff1e986"
+    }
+  },
+  "rows_per_archive": {
+    "pep_CycPeptMPDB_Peptide_All.csv": 1582,
+    "caco_2.csv": 1255,
+    "mdck.csv": 405,
+    "rrck.csv": 4,
+    "old_Others.csv": 52,
+    "jm5c01836_si_002.csv": 40,
+    "jm4c01956_si_003.csv": 24,
+    "jm2c00877_si_002.csv": 4,
+    "jm0c02036_si_001.csv": 84,
+    "jm5c02791_si_002.csv": 4,
+    "Ovadia_Fig2": 54
+  },
+  "panels_by_archive": {
+    "Ovadia_Fig2": 51,
+    "caco_2.csv": 2,
+    "pep_CycPeptMPDB_Peptide_All.csv": 19
+  },
+  "links": {
+    "Kessler (Marelli), Chatterjee (Ghosh)": 51,
+    "existing source, see author_clusters.tsv": 17,
+    "Lokey, Pye (Townsend and Kelly)": 4
+  },
+  "candidates_for_review": 0,
+  "ovadia_backbones": 1,
+  "ovadia_overlapping_flat_pampa": 51,
+  "ovadia_distinct_records": 54,
+  "table_sha256": {
+    "candidate_inventory.csv": "29df3142f28f6a2c0c9eeaa8890f960efeacf35ccdf738deecf708dec21fd4d7",
+    "ovadia_structure_queries.csv": "838a648dda5ce95d0e50eeac7c943fcb7ec7336590fa5321dc6689c106ecd7eb",
+    "needs_review.csv": "7a1a94908ed0a40b5496d9afbeb9603fd71fb881d137d434465fb20711586b5f"
+  }
+}

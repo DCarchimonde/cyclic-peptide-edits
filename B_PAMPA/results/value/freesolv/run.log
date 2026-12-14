@@ -1,0 +1,35 @@
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+python freesolv_transfer.py --cache temp --out temp/plan --plan-only
+PASS input and complete plan SHA-256 2d13f095713bc39b85f85dd7b4e5483fbb12fc694bf253bb1d92a4c4d484f260 f48facaa377f6123e6c4cb81d1c384cbb0fb0a102e2fab89e78af52ce8559ef2
+Menus, candidates and prior ties 125 385 1
+python freesolv_transfer.py --cache temp --out results
+PASS input and complete plan SHA-256 2d13f095713bc39b85f85dd7b4e5483fbb12fc694bf253bb1d92a4c4d484f260 f48facaa377f6123e6c4cb81d1c384cbb0fb0a102e2fab89e78af52ce8559ef2
+Menus, candidates and prior ties 125 385 1
+PASS menu and aggregate bound identities and exact full-read endpoint 5000
+radius policy cap reads regret hit improvement lower changed
+zero gaussian 96 96 0.0737600 0.8080000 0.0750000 0.0750000 24
+zero exposure 96 96 0.1062400 0.7600000 0.0425200 0.0425200 19
+zero coverage 96 96 0.1065600 0.7280000 0.0422000 0.0422000 12
+zero prior 0 0 0.1487600 0.6360000 0.0000000 0.0000000 0
+zero full_read 385 385 0.0000000 1.0000000 0.1487600 0.1487600 46
+reported gaussian 96 96 0.1191600 0.6600000 0.0296000 0.0088000 3
+reported exposure 96 96 0.1380400 0.6440000 0.0107200 0.0081600 1
+reported coverage 96 96 0.1282000 0.6520000 0.0205600 0.0164000 2
+reported prior 0 0 0.1487600 0.6360000 0.0000000 0.0000000 0
+reported full_read 385 385 0.0804400 0.6840000 0.0683200 0.0313600 6
+PASS allocation digests before and after experimental score parsing are identical
+python check_freesolv.py --cache temp --out results --destination results/supplement.csv
+Eligible records with sole default note 334
+PASS independent checks of regret and hit for rows 40
+Cold-cache primary replay using python freesolv_transfer.py --download --cache temp/cold --out temp/repro
+python check_freesolv.py --cache temp/cold --out temp/repro --destination temp/repro/supplement.csv
+Eligible records with sole default note 334
+PASS independent checks of regret and hit for rows 40
+PASS cold-cache replay matches all four output files byte for byte
+d2548552e3ca9f88287d8c87248f49d00338867262391054aa3917c97fbd0995  FREESOLV_PROTOCOL.md
+0aa068190c86ed912883e493c68ed00a199b31d9f7c72ef17fa5748049b1b6e2  freesolv_transfer.py
+efbc29271e30fc1d1e9f1c444b380c270dbdc33decf81ea3ec9f9c2183edcbc2  check_freesolv.py
+2ba0797291d8b36da073c52045d99df25bae7d3cea782172e810cb4fe6b6a13e  results/audit.json
+f48facaa377f6123e6c4cb81d1c384cbb0fb0a102e2fab89e78af52ce8559ef2  results/plans.csv
+dc4b990cd2cdb3b80377c07483fed306769a1cba3e54a9ea815044dd04986c6f  results/summary.csv
+838cdab93ee439a57c224682adfe5554d7397486c922721a9b440abb33a2d880  results/supplement.csv

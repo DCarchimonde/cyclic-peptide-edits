@@ -1,0 +1,32 @@
+{
+  "budget_joint_sha256": "507413274abaa2e8a4c9dc6641b73f236b1633caabfe9141a61ba00bad65a302",
+  "direct_guarantee_sha256": "74c7bf8fc52610f245257964733dfc3a7515bdd66ebf3cef0ef72edb64e900d3",
+  "excluded_singletons": 257,
+  "menu_checks": 5000,
+  "menu_size_counts": {
+    "2": 70,
+    "3": 26,
+    "4": 10,
+    "5": 7,
+    "6": 2,
+    "7": 7,
+    "8": 1,
+    "11": 1,
+    "12": 1
+  },
+  "menus": 125,
+  "numpy": "2.3.5",
+  "plans_sha256": "f48facaa377f6123e6c4cb81d1c384cbb0fb0a102e2fab89e78af52ce8559ef2",
+  "prior_ties": 1,
+  "python": "3.12.16",
+  "rdkit": "2026.09.3",
+  "readout_rows": 40,
+  "reported_radius_equal_0p6": 314,
+  "reported_radius_max": 1.93,
+  "reported_radius_min": 0.1,
+  "scipy": "1.17.0",
+  "script_sha256": "0aa068190c86ed912883e493c68ed00a199b31d9f7c72ef17fa5748049b1b6e2",
+  "sha256": "2d13f095713bc39b85f85dd7b4e5483fbb12fc694bf253bb1d92a4c4d484f260",
+  "structures": 385,
+  "url": "https://raw.githubusercontent.com/MobleyLab/FreeSolv/9d8a8097d587a6c084befbb2abde6dd2a0f31ba3/database.txt"
+}
