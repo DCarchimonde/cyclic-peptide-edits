@@ -1,0 +1,17 @@
+arm,model,regret,hit,selected
+external,kernel_counts,0.0393553240740742,0.673726851851852,True
+external,kernel_edit,0.168298611111111,0.381944444444444,False
+external,kernel_mix,0.1678125,0.395833333333333,False
+external,kernel_product,0.0661979166666668,0.663194444444444,False
+external,kernel_ring,0.0477928240740742,0.673726851851852,False
+external,mean_three,0.0458333333333335,0.690972222222222,False
+external,trees,0.0754166666666667,0.583333333333333,False
+external,uniform,0.122978009259259,0.452662037037037,False
+recovered,kernel_counts,0,1,True
+recovered,kernel_edit,0,1,False
+recovered,kernel_mix,0,1,False
+recovered,kernel_product,0,1,False
+recovered,kernel_ring,0,1,False
+recovered,mean_three,0,1,False
+recovered,trees,0.5,0,False
+recovered,uniform,0.25,0.5,False

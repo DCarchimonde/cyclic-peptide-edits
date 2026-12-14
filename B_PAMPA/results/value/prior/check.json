@@ -1,0 +1,47 @@
+{
+  "primal_fit": "kernel_counts",
+  "penalty_on_raw_counts": 1.5,
+  "external_sensitivity": {
+    "regret_equal_menu": {
+      "kernel_counts": 0.11192753623188409,
+      "kernel_edit": 0.19652173913043489,
+      "kernel_mix": 0.1869565217391305,
+      "kernel_product": 0.13391304347826097,
+      "kernel_ring": 0.12366666666666672,
+      "mean_three": 0.10260869565217401,
+      "trees": 0.10130434782608697,
+      "uniform": 0.13924637681159427
+    },
+    "wins_ties_losses_vs_uniform": [
+      5,
+      2,
+      1
+    ],
+    "uniform_minus_selected_omit_one_team_range": [
+      0.059854497354497375,
+      0.09946428571428574
+    ]
+  },
+  "weights_distance_1_2_3": [
+    0.1629315234326808,
+    -0.0833938682860958,
+    -0.13468921719901172
+  ],
+  "max_absolute_discrepancies": {
+    "selected_protocols": 4.996003610813204e-16,
+    "criteria": 7.771561172376096e-16,
+    "prior": 7.962380754733545e-15,
+    "shared_prior": 7.962380754733545e-15,
+    "menus": 4.718447854656915e-16,
+    "teams": 4.440892098500626e-16,
+    "estimates": 4.440892098500626e-16
+  },
+  "unique_tops": {
+    "external": 13,
+    "recovered": 1
+  },
+  "protocols_rebuilt": 55,
+  "options_rebuilt": 54,
+  "menu_scores_rebuilt": 192,
+  "team_scores_rebuilt": 72
+}

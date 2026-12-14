@@ -1,0 +1,19 @@
+{
+  "quadrature_checks": 60,
+  "quadrature_max_abs": 4.440892098500626e-16,
+  "exhaustive_objectives": 18,
+  "exhaustive_max_abs": 1.4210854715202004e-14,
+  "original_external_budgets": 24,
+  "original_external_max_abs": 4.4442227675745016e-13,
+  "all_baseline_budgets": 144,
+  "all_baseline_max_abs": 4.440892098500626e-14,
+  "objective_max_abs": 1.7763568394002505e-15,
+  "ridge_direct_max_abs": 0.0,
+  "kg_rank1_max_abs": 4.85722573273506e-17,
+  "instances": 14,
+  "external_feasible_subsets": 323299,
+  "jobs_feasible_subsets": 452114,
+  "purchases_per_policy": 112,
+  "menu_prefixes": 2736,
+  "ridge": 0.25
+}

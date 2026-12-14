@@ -1,0 +1,28 @@
+{
+  "selected": "kernel_counts",
+  "development_options": 2336,
+  "development_menus": 1094,
+  "external_options": 54,
+  "external_menus": 24,
+  "overlap": {
+    "development_vs_outside": {
+      "full": 0,
+      "backbone": 0,
+      "flat_full": 0,
+      "flat_backbone": 0
+    },
+    "townsend_vs_kelly": {
+      "full": 0,
+      "backbone": 0,
+      "flat_full": 0,
+      "flat_backbone": 0
+    }
+  },
+  "files": {
+    "protocols.csv": "592c81b10899bae398b32ef58a5f741fd20098ebfa26398bfa3799155b790b6f",
+    "development.csv": "f54061041ed6f04c9252d5c578cc4054fa6007e453ff5883d5b83fbb99bcabc5",
+    "criterion.csv": "d41fef645ddb5032ca413b0c0d10a4be773952de578c97e7ce2f6589171fc356",
+    "all_predictions.csv": "6111c97e6b5221979614ca7b88814003b30160d21221bbc1fa6d0c811aacad7c",
+    "predictions.csv": "c777a6b2fdbcd2279213e0dddb60cfcf5eacaf770213779ebdc40db151212401"
+  }
+}
