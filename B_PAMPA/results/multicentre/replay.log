@@ -1,0 +1,29 @@
+Input matches litefold_pampa.jsonl
+Input matches swePAMPA.csv
+Input matches PAMPA.csv
+Input matches ly2024_smiles.csv
+Input matches PMC11348715.1.xml
+Input matches jm0c01505_si_002.csv
+Running reviewed
+Running independent_reviewed.json
+Running recovered
+independent_reviewed.json 1 files. Differences []
+Running minimax
+recovered 3 files. Differences []
+Running scenarios
+minimax 2 files. Differences []
+Running calendar
+reviewed 10 files. Differences []
+Running lock
+scenarios 2 files. Differences []
+Running exact
+calendar 6 files. Differences []
+Running readout
+exact 3 files. Differences []
+Running influence
+lock 6 files. Differences []
+Running independent.json
+readout 5 files. Differences []
+independent.json 1 files. Differences []
+influence 2 files. Differences []
+EXTERNAL_REPLAY_OK 11 jobs

@@ -1,0 +1,57 @@
+\newpage
+\sect{Appendix\quad What changes the allocation result?}
+\sub{A common weight across studies}
+We held the two structural representations and solver fixed, including
+the rule counting the opposite neighbour once in six-unit rings. We
+then varied only $a$ and rebuilt each order. This diagnostic followed
+the external lock. It used development data alone and left the scoring
+rule unchanged.
+
+\legendtext{Table 6. Regret across a fixed weight grid.}{At $a=0$ the
+objective includes both log volume and projected agreement. At $a=1$
+the additive matching score determines the order. The final column
+counts the study-by-control comparisons satisfying the development
+check. The grid is discrete and the selected orders can change abruptly.}
+{\small\centering
+\begin{tabular*}{.89\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Weight & Townsend & Kelly & Passing comparisons\\
+\midrule
+0.0 & .12848 & .20502 & 2/4\\
+0.1 & .14867 & .20607 & 0/4\\
+0.2 & .16378 & .19283 & 0/4\\
+0.3 & .17175 & .18338 & 0/4\\
+0.4 & .17132 & .17245 & 2/4\\
+0.5 & .18226 & .19051 & 0/4\\
+0.6 & .17900 & .18683 & 0/4\\
+0.7 & .18125 & .18233 & 1/4\\
+0.8 & .18219 & .17098 & 2/4\\
+0.9 & .18144 & .17455 & 2/4\\
+1.0 & .18550 & .17347 & 2/4\\
+\midrule
+From structures & .12848 & .17109 & 4/4\\
+\bottomrule
+\end{tabular*}\par}
+No common value in this grid met the four criteria. In Kelly, $a=0.8$
+gave slightly smaller loss than the structural weight. The two
+historical studies informed the choice of the structural rule, so this
+contrast motivates testing the weight on another complete library.
+
+\sub{Changing the predictor while retaining the orders}
+We also replayed the original purchases with the average of the
+fingerprint and ring-token kernels and the same measured log differences.
+In Townsend the resulting changes were $-0.0081$ [$-0.0141,-0.0025$]
+versus greedy and $-0.0111$ [$-0.0189,-0.0038$] versus exchange. In
+Kelly they were $-0.0110$ [$-0.0270,0.0059$] and $-0.0064$
+[$-0.0181,0.0064$], respectively. The ordering benefit in Kelly was
+smaller when the predictor itself used ring context.
+
+\sub{How the sublibraries were formed}
+Townsend sublibraries use the size family and residue tokens at
+positions 1 and 4 in six-unit records or 1, 2 and 5 in seven-unit
+records, in the archived ordering. Kelly L1 is divided by the leading
+well identifier. L2, L3 and L4 each form one group. These structural
+groups need not represent independent assay runs. Distinct variant
+counts were 1,195 and 773. Five Townsend menus and one Kelly menu
+had tied measured values throughout and contribute zero regret to
+every rule.

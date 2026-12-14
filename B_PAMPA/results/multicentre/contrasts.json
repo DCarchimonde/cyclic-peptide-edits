@@ -1,0 +1,194 @@
+{
+  "D_fixed": {
+    "budgets_won": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      14,
+      16
+    ],
+    "mean_gain": 0.025598958333375,
+    "relative_reduction": 0.2409904388306655,
+    "single_scoring_deletion_range": [
+      0.008943452381,
+      0.03782738095242857
+    ],
+    "win_tie_loss": [
+      4,
+      1,
+      3
+    ]
+  },
+  "D_nested": {
+    "budgets_won": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      14,
+      16
+    ],
+    "mean_gain": 0.026848958333375,
+    "relative_reduction": 0.2498182699274043,
+    "single_scoring_deletion_range": [
+      0.010550595238142859,
+      0.03693452380957143
+    ],
+    "win_tie_loss": [
+      4,
+      1,
+      3
+    ]
+  },
+  "calendar_uniform_best": {
+    "2020": "uniform",
+    "2021": "uniform",
+    "2023": "uniform"
+  },
+  "exchange": {
+    "budgets_won": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      14,
+      16
+    ],
+    "mean_gain": 0.027473958333375,
+    "relative_reduction": 0.2541556251482662,
+    "single_scoring_deletion_range": [
+      0.011264880952428573,
+      0.037648809523857144
+    ],
+    "win_tie_loss": [
+      4,
+      1,
+      3
+    ]
+  },
+  "geometry": {
+    "max_radius_gap": 6.477449998598672e-08,
+    "max_relative_radius_excess": {
+      "exchange": 0.0056745370643558335,
+      "greedy": 0.0056745370643558335,
+      "leading": 0.0311348710492636
+    },
+    "min_median_max": [
+      0.9670121147019,
+      0.9901456849462,
+      0.9998288390391
+    ],
+    "problems": 64,
+    "sets": 323299
+  },
+  "greedy": {
+    "budgets_won": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      14,
+      16
+    ],
+    "mean_gain": 0.027317708333375004,
+    "relative_reduction": 0.25307599517260293,
+    "single_scoring_deletion_range": [
+      0.011086309523857144,
+      0.03747023809528571
+    ],
+    "win_tie_loss": [
+      4,
+      1,
+      3
+    ]
+  },
+  "influence_rule": "Drop the two largest improvements over greedy from scoring only, after observing the results.",
+  "radius": {
+    "budgets_won": [
+      2,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "mean_gain": 0.01605468750004125,
+    "relative_reduction": 0.16606060606060602,
+    "single_scoring_deletion_range": [
+      0.0018601190476185722,
+      0.026443452380999998
+    ],
+    "win_tie_loss": [
+      5,
+      1,
+      2
+    ]
+  },
+  "random": {
+    "budgets_won": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "mean_gain": 0.052767768012125,
+    "relative_reduction": 0.3955819254553067,
+    "single_scoring_deletion_range": [
+      0.03251758587542857,
+      0.06283002774674287
+    ],
+    "win_tie_loss": [
+      6,
+      0,
+      2
+    ]
+  },
+  "teams_beating_volume_and_uniform": [
+    "2015_Marelli",
+    "Sherbrooke"
+  ],
+  "uniform": {
+    "budgets_won": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "mean_gain": 0.0423530092592875,
+    "relative_reduction": 0.3443949817873674,
+    "single_scoring_deletion_range": [
+      0.012689153439185712,
+      0.05559093915347142
+    ],
+    "win_tie_loss": [
+      4,
+      1,
+      3
+    ]
+  },
+  "without_two_largest_gains": {
+    "D_fixed": 0.033541666666666664,
+    "D_nested": 0.035416666666666666,
+    "exchange": 0.03625,
+    "greedy": 0.036041666666666666,
+    "leading": 0.04229166666666667,
+    "leading_exact": 0.04229166666666667,
+    "radius": 0.036805555555555,
+    "random": 0.0935495469835,
+    "uniform": 0.10572222222221668
+  }
+}

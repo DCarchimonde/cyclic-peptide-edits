@@ -1,0 +1,571 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=22mm,bottom=23mm,headheight=22pt,headsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,fancyhdr}
+\usepackage[breaklinks=true,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{193858}
+\definecolor{sea}{HTML}{00788C}
+\definecolor{rulegray}{HTML}{A9C7CE}
+\hypersetup{linkcolor=sea,citecolor=sea,urlcolor=sea,pdftitle={What reference measurements can resolve in cyclic peptide ranking},pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}EXPERIMENTAL DESIGN}
+\fancyhead[R]{\small\sffamily\color{ink}Cyclic peptide ranking}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Research manuscript \quad / \quad 14 December 2026}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height .6pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\linespread{1.06}
+\setlength{\emergencystretch}{1em}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\renewcommand\arraystretch{1.14}
+\newcommand{\sect}[1]{\par{\Large\bfseries\color{ink}#1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\bfseries\color{sea}#1\par}\nopagebreak}
+\newcommand{\legendtext}[2]{{\small\textbf{\color{ink}#1}\enspace #2\par}}
+\newcommand{\fig}[2]{\par{\centering\includegraphics[width=#1\linewidth]{figures/#2.pdf}\par}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\given}{\,\vert\,}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\raggedbottom
+\begin{document}
+{\fontsize{24.88}{28}\raggedright\selectfont\bfseries\color{ink}
+What reference measurements\\can resolve in cyclic peptide ranking\par}
+\vspace{3pt}
+{\large\sffamily\color{sea}Paired experimental design and the limits of transfer\par}
+\vspace{5pt}
+\sub{Abstract}
+A laboratory can measure a small reference panel before choosing
+among many analogues. Which differences should it measure? We derive
+the minimum worst-case regret of randomized choice under linear scores with a unit norm bound and exact reference observations.
+It equals the radius of the smallest ball enclosing the residual
+option vectors. With a joint bound on score and error energy, even
+deterministic sequential sampling cannot improve on the best fixed
+panel at a given budget. For empirical ranking we develop a separate
+allocation criterion combining information volume, projection onto
+query contrasts and differences in local ring environments.
+
+We replayed archived parallel artificial membrane permeability assays (PAMPA).
+Across two development libraries covering 1,094 parents, the proposed
+order reduced first-choice regret against greedy and exchange D-optimal
+selection in both libraries. Outside development, we held out each of
+eight research teams and selected references from the others. Across
+23 decisions and budgets of two to sixteen molecules, team-weighted
+regret was 0.0806 log units versus 0.1079 and 0.1081. Four teams gained,
+three lost and one tied. Exact optimization of the competing volume
+criteria yielded 0.1075 for a nested order and 0.1062 for separate
+budgets. Reusing previously selected panels in a different series
+improved only one of four comparisons. In three retrospective calendar
+splits sharing one team, uniform choice beat all three primary strategies.
+The value of reference measurements depends on the collection available
+when a new decision arises.
+
+\sub{Why the first choice matters}
+Macrocycles with equal numbers of backbone N-methyl groups can differ
+in permeability across positions and stereochemistries \cite{white2011}.
+Reversing the order of near ties costs little. Misranking two widely
+separated options can lose most of the attainable gain. We therefore
+measure the log permeability forgone by acting on the top prediction.
+
+Recent models estimate local changes and within-family rankings
+\cite{qian2026,yu2026,chen2026,liu26}. Other work studies which
+products to measure within a parent pool or how to predict a fourth
+analogue given three measurements \cite{chen26,square26}. Here the
+measurements come from other parents. A single ordered panel must
+serve the whole query batch. We hold the predictor fixed so that
+differences in regret isolate the effect of changing the measurements.
+
+\sub{When the query becomes available}
+In allocation, the laboratory sees the query structures before it
+selects its references. In reuse, the references have already been
+measured. We evaluate both settings and calculate how much ambiguity
+remains even when a laboratory can choose its best possible panel.
+
+\newpage
+\sect{1\quad The measurement decision}
+\sub{One order serves many parents}
+For parent $p$, the finite set $A_p$ contains the measured variants
+obtained by adding one methyl group to an eligible amide nitrogen at
+different sites. We call this set a menu. The score $y_{pi}$ of option $i$ is a
+recorded log$_{10}$ permeability. If the ranking rule recommends
+alternative $i$ with probability $\pi_{pi}$, the loss is
+\[
+ L_p=\max_{i\in A_p} y_{pi}-\sum_{i\in A_p}\pi_{pi}y_{pi}.
+\]
+A reference consists of a different parent with exactly two recorded
+options. Measuring both supplies their signed score difference. The
+parent's own score cancels. One reference costs two variant
+measurements. The same ordered panel serves every query in a held-out
+block, and its first $k$ pairs define the order at cost $2k$.
+
+\sub{Data and dependence}
+We reconstructed the benchmark from the frozen PAMPA extract of
+CycPeptMPDB \cite{li2023}. The common forecast archive covers 4,272 edits. Among the parents, 1,103 had multiple eligible options. We retained its two
+large series for development. Townsend and colleagues examined six- and
+seven-unit macrocycles \cite{townsend2020}. Kelly and colleagues studied
+lariat libraries \cite{kelly2021}. These studies share investigators.
+Their analysis sets have disjoint molecular identifiers, canonical
+stereochemical graphs and amide-demethylated backbone identifiers.
+The other nine parents in the common archive did not enter the two
+development series.
+
+To recover candidate sets, we removed one eligible amide N-methyl
+group computationally and checked that adding it back recovered the
+original stereochemical graph. The development collections required
+a connected structure, a ring of at least nine atoms and assigned
+stereochemistry. We excluded readings flagged at a detection limit,
+values at the database boundaries ($-10$ and $-4$) or beyond, and
+nonpositive transmission where recorded. We took the median for
+a repeated structure in the same sublibrary. Measured alternatives
+sharing a reconstructed parent define a menu even when the parent
+itself lacks a quantitative reading.
+
+\legendtext{Table 1. Development populations.}{Each menu has one parent.
+The number of two-option menus is an upper limit on the available
+references before removing a held-out block.}
+{\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Study & Parents & Options & Two-option & Backbones & Sublibraries & Graphs\\
+\midrule
+Townsend & 636 & 1,357 & 551 & 305 & 36 & 1,643\\
+Kelly & 458 & 979 & 399 & 185 & 19 & 1,102\\
+\bottomrule
+\end{tabular*}\par}
+
+\sub{Why information volume can miss a choice}
+D-optimality rewards information volume \cite{huan2024}. Work on selecting
+pairwise comparisons and measurement networks asks how to acquire
+differences efficiently \cite{guo2019,xu2019}. Transductive design
+distinguishes the possible measurement points from the vectors to be
+estimated \cite{fiez2019,camilleri2021}. Knowledge-gradient methods value
+future choices under correlated beliefs, joint batches and covariates
+\cite{frazier2009,wu2016,ding2022}. Decision-based Bayesian design also
+incorporates downstream utility \cite{huang2024}.
+
+Consider a binary choice with features $\pm e_1/2$ in two dimensions.
+One can observe either contrast $e_1$ or $2e_2$. Under isotropic
+regularization the larger contrast wins by volume. Its value tells us
+nothing about the sign of the first coordinate. Measuring $e_1$ resolves
+the choice exactly. The next result quantifies this gap for any fixed
+collection of noiseless references.
+\newpage
+\sect{2\quad What a fixed reference span can resolve}
+Let $\phi_i$ be features of finitely many alternatives in a real Hilbert
+space. Scores are $\ip{\theta}{\phi_i}$ with $\norm{\theta}\le 1$.
+The observations $y$ are exact inner products with a fixed list of
+reference differences spanning $V$. They determine $u=P_V\theta$.
+A rule $\delta(y)$ assigns a distribution to the alternatives. The
+adversary chooses $\theta$ before the final draw. This formulation
+connects randomized regret \cite{mastin2015}, partial identification
+\cite{yata2021} and recovery from linear information \cite{foucart2024}.
+
+\sub{Theorem 1. Exact decision radius}
+Let $z_i=(I-P_V)\phi_i$. Write $c,R$ for the centre and radius of the
+smallest enclosing ball of the $z_i$. Then
+\begin{equation}
+ \inf_{\delta}\sup_{\norm{\theta}\le1}
+ \left[\max_i\ip{\theta}{\phi_i}-
+       \sum_i\delta_i(y)\ip{\theta}{\phi_i}\right]=R .
+\end{equation}
+For $m_i=\ip{u}{\phi_i}$, $\rho=(1-\norm{u}^2)^{1/2}$ and
+$z_\pi=\sum_i\pi_i z_i$, a rule attaining the bound when $R>0$ is
+\begin{equation}
+ \delta(y)\in\argmax_{\pi\in\Delta}
+       \left\{\pi^\top m-\frac{\rho}{2R}\norm{z_\pi-c}^2\right\}.
+\end{equation}
+Here $\Delta$ is the probability simplex. When $R=0$ choose a maximizer
+of $m_i$.
+
+\textbf{Proof.} At $y=0$, any recommendation $\pi$ has worst-case loss
+$\max_i\norm{z_i-z_\pi}$. This is at least $R$. A smallest centre lies
+in the convex hull of the residuals since projection onto that hull
+cannot increase distances. Thus $R$ is attainable at zero observations.
+
+At an arbitrary feasible observation the residual parameter lies in
+$V^\perp$ with norm at most $\rho$. The worst loss against option $i$
+is $m_i-\pi^\top m+\rho d_i$, where $d_i=\norm{z_i-z_\pi}$. At a
+maximizer of (2), the directional derivative toward the point mass at
+$i$ gives
+\[
+ m_i-\pi^\top m\le(\rho/R)\ip{z_\pi-c}{z_i-z_\pi}.
+\]
+Expand the inner product and use $\norm{z_i-c}\le R$ to obtain
+\[
+ m_i-\pi^\top m+\rho d_i\le
+ \rho R-\frac{\rho}{2R}\left(\norm{z_\pi-c}^2+(d_i-R)^2\right)
+ \le R .
+\]
+If $R=0$ all residuals coincide and cancel from the choice. \hfill$\square$
+
+\sub{Simultaneous choices}
+For weights $w_p\ge0$ summing to one, use joint alternatives
+$\sum_p w_p\phi_{p,i_p}$ over all option tuples. Weighted loss is the
+regret of this single joint decision. The exact radius is that of the
+weighted Minkowski sum of the residual sets. The sum of weighted marginal radii
+gives an upper bound. For two equally weighted binary menus with residual
+points $\pm e_1$ and $\pm e_2$, the joint radius is $1/\sqrt{2}$.
+If both menus have residual points $\pm e_1$, the joint radius is one.
+
+\newpage
+\sect{3\quad How we allocate a limited panel}
+The radius gives a limit for a specified score class. For empirical
+ranking, we use a computationally cheaper criterion that rewards
+references whose structural differences project onto the queries.
+Every order uses structures alone. The same recorded differences then
+enter one predictor.
+
+\sub{Two descriptions of a site}
+Our baseline option kernel $K$ takes the mean of two cosine similarities
+and multiplies it by $(1+k_{\rm parent})/2$. The two terms compare
+signed changes in whole-molecule Morgan counts at radius three and
+site-centred counts through radius six. The parent term compares counts
+at radius two. All three include chirality \cite{rogers2010}.
+A second kernel $S$ compares ring context. At offsets $-3,\ldots,3$
+about the site, a token identifies NH, a five-membered ring nitrogen,
+another substituted nitrogen, or an ester oxygen. We count position-specific
+singletons and adjacent token pairs, add the counts for the reversed
+window, and normalize before taking inner products.
+A three-component vector $x_i$ counts distinct ring NH neighbours
+at cyclic unit distances one, two and three. In a six-unit ring the
+opposite unit contributes once.
+
+\sub{Projected agreement and matching}
+For each eligible two-option reference $j$, let $v_j$ be its difference
+in $K$ features, and $G$ the Gram matrix of these differences. Define
+$A=G+0.25I$. Let $C,H$ contain inner products of every query option
+difference with every reference difference in $K,S$, respectively.
+The diagonal weights $W$ give equal mass to parents, divided equally
+over their unordered option pairs. Set
+\[
+ B=\tfrac12(C^\top WH+H^\top WC),\qquad
+ B_+=U\diag(\max(\lambda_i,0))U^\top
+\]
+for the eigendecomposition of $B$. Before clipping, the trace term
+below sums the weighted inner products of the ridge transfer coefficients
+with the ring-context contrasts. The positive part retains directions
+of agreement. A separate term $b_j=\norm{x_{j1}-x_{j2}}^2/A_{jj}$
+favours different NH surroundings at similar fingerprint positions.
+For a prefix $J$ of purchased pairs we use
+\begin{equation}
+ F(J)=(1-a)\left[\log\det A_J+\tr(A_J^{-1}(B_+)_J)\right]
+       +a\sum_{j\in J}b_j .
+\end{equation}
+The subscript denotes a principal submatrix. We compute $B_+$ once for
+the eligible pool. The trace is the derivative of
+$\log\det(A_J+\epsilon(B_+)_J)$ at $\epsilon=0$. Swapping the two
+options negates the corresponding contrast in both views. Simultaneous
+sign conjugation leaves (3) invariant. The algorithm scores a candidate
+by its increment in (3), excludes further pairs on that backbone, and
+repeats until it has eight pairs. One forward exchange sweep considers
+replacing each position by the eligible pair giving the largest
+increase in the sum of all affected prefix scores.
+
+\sub{An inexpensive update}
+For a candidate $j$ outside $J$, set $p=A_J^{-1}A_{Jj}$ and
+$s=A_{jj}-A_{jJ}p$. With $M=B_+$, the increment in the bracket
+in (3) is
+\[
+ \log s+\{M_{jj}-2p^\top M_{Jj}+p^\top M_Jp\}/s .
+\]
+This follows from block inversion. Each prefix solve can be shared
+across candidates. An independent evaluation from complete determinants
+and traces agreed to within $1.7\times10^{-15}$ on 540,367 increments.
+\newpage
+\sect{4\quad Estimation and evaluation}
+\sub{Choosing the weight from unlabelled structures}
+To determine when the compact NH representation is informative, we
+compute two diagnostics on the full unlabelled collection in each study.
+Stack the differences of $x_i$ over all within-parent option pairs,
+multiplying rows by the square root of their parent-balanced weights,
+to obtain $X$. Write $D=XX^\top$. Let $T$ be the corresponding
+weighted Gram matrix of ring-token differences, with square-root
+weights on both axes. Let $U_1$ span its top eigenspace with
+orthonormal columns. We use
+\[
+ t=\frac{\ip{D}{T}_F^2}{\norm{D}_F^2\norm{T}_F^2},\qquad
+ d=\frac{\norm{XX^\dagger U_1}_F^2}{\operatorname{rank}(U_1)},\qquad
+ a=\left[\sqrt{td}-\sqrt{(1-t)(1-d)}\right]_+ .
+\]
+We use a relative eigenvalue tolerance of $10^{-8}$ and set undefined
+fractions to zero. The first diagnostic measures agreement over the
+whole space. The second asks how much of the leading context direction
+the three counts retain. The positive cosine of the sum of their
+misalignment angles gives the matching term weight only when $t+d>1$.
+This heuristic was developed on both studies. It gave $(t,d,a)$ of
+$(0.213,0.106,0)$ for Townsend and $(0.544,0.821,0.383)$ for Kelly.
+
+\sub{Holding prediction fixed}
+Greedy D-optimal selection maximizes the next regularized determinant
+increment. Exchange D-optimal selection adds the same forward
+prefix-sum sweep used for (3). The reference budget and eligible
+pool match across policies. For measured differences $y_J$ and
+option-to-reference inner products $K_{i,J}^{\Delta}$, the predictor is
+\[
+ \widehat y_i=K_{i,J}^{\Delta}A_J^{-1}y_J .
+\]
+A zero prior and the same ridge constant apply to every method. We
+divide credit equally among predicted maxima within $10^{-7}$.
+This score ranks options within a parent. A constant shift in the
+parent's recorded values has no effect on regret.
+
+\sub{Resampling and development history}
+Twenty repeated five-fold partitions kept each structural sublibrary
+intact. A reference could share no sublibrary, backbone, molecule ID
+or canonical stereochemical graph with the query block. Donor graphs
+assigned to multiple backbones were ineligible. Each study used its
+entire eligible pool, spanning 209--237 distinct backbones in Townsend
+and 126--153 in Kelly. We averaged over eight budgets and 20 out-of-fold
+predictions per parent, then equally over parents.
+
+We resampled query sublibraries together with replacement 5,000 times,
+retaining paired differences and weighting by the number of parents in
+each draw. We report percentile intervals conditional on the observed
+schedules. The development check required lower mean regret, an upper
+limit below zero, and negative changes under equal weighting of either
+sublibraries or backbones. We examined prediction-based, adaptive and
+structural rules on these same studies. The intervals describe
+heterogeneity conditional on this search. Section 7 used a separate prediction lock.
+\newpage
+\sect{5\quad Allocation within a mixed library}
+Across the eight budgets, geometry-weighted orders reduced mean
+regret against both D-optimal orders in both development libraries
+(Table 2). Relative to exchange D-optimal selection, mean regret fell
+by 11.0\% in Townsend and 15.9\% in Kelly. Top-choice hit rates rose
+from 55.2\% to 57.8\% and from 52.3\% to 57.5\%, respectively.
+
+\legendtext{Table 2. Paired mean regret in log$_{10}$ units.}{Changes
+subtract the named control. Brackets give 95\% query-sublibrary
+intervals. All four comparisons also favoured the proposed order under
+equal-sublibrary and equal-backbone weighting.}
+{\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Study & Control & Control loss & Proposed & Change [95\% interval]\\
+\midrule
+Townsend & Greedy   & .1411 & .1285 & $-.0127\;[-.0201,-.0058]$\\
+         & Exchange & .1444 & .1285 & $-.0159\;[-.0249,-.0069]$\\
+Kelly    & Greedy   & .2096 & .1711 & $-.0385\;[-.0676,-.0124]$\\
+         & Exchange & .2033 & .1711 & $-.0323\;[-.0564,-.0081]$\\
+\bottomrule
+\end{tabular*}\par}
+\vspace{4pt}
+\fig{.925}{budgets}
+\legendtext{Figure 1. Value of a measurement order at each budget.}{
+The upper panels show absolute regret on study-specific scales.
+The lower panels subtract each D-optimal control from the proposed
+method. Symbols identify the control. The whiskers are pointwise
+95\% intervals. All 32 point estimates favour geometry-weighted
+allocation. One interval crosses zero, for Kelly at ten measurements
+against exchange. Nested budgets share both purchases and queries.}
+
+\sub{What the components contributed}
+With $a=0$, volume plus projected agreement gave 0.1285 in Townsend and 0.2050
+in Kelly. At $a=1$, matching alone gave 0.1855 and 0.1735 (Table 6). Exchange improved the combined greedy order
+from 0.1321 to 0.1285 and from 0.1744 to 0.1711. Across 32 random
+tie priorities per fold, all 6,400 final combined orders were unchanged.
+\newpage
+\sect{6\quad Where the gain changes sign}
+Against exchange D-optimal selection, 24 of 36 Townsend sublibraries
+and 16 of 19 Kelly sublibraries benefited. For Townsend, six- and
+seven-unit menus improved by 0.0113 and 0.0185 log units, respectively.
+In Kelly, L3 contributed 46.2\% of the reduction from 13.5\% of
+the parents. Excluding its queries while retaining the same orders left
+a difference of $-0.0201$ [$-0.0341,-0.0032$].
+
+\fig{.96}{strata}
+\legendtext{Figure 2. Dependence on query composition and available references.}{
+In panel a, each sublibrary contributes one point regardless of size.
+Panel b compares the original design with leave-one-sublibrary-out
+evaluation and a smaller library. For the last row of each study,
+we removed a whole family from queries and references, then purchased
+again. The structural weight stayed fixed. Whiskers are paired
+query-sublibrary intervals.}
+
+\sub{Removing an entire reference family}
+Removing seven-unit structures from both sides of the Townsend
+experiment increased regret for the six-unit parents by 0.0112
+[$0.0040,0.0190$] versus greedy D-optimal selection. The increase
+versus exchange was 0.0085 [$0.0010,0.0163$]. Removing only the seven-unit
+queries had left a gain. Removing L1 in Kelly left fewer than eight
+eligible backbones in five of 54 nonempty blocks.
+
+\sub{Changing the size of a query batch}
+Holding out one sublibrary at a time gave 55 new orders per policy
+across the two studies. Kelly retained differences of $-0.0433$
+[$-0.0787,-0.0069$] versus greedy and $-0.0373$ [$-0.0665,-0.0055$]
+versus exchange. Townsend gave $+0.0001$ [$-0.0133,0.0159$] and
+$-0.0250$ [$-0.0510,0.0019$]. Re-estimating the structural weight
+from eligible references alone yielded the same two passing comparisons.
+The reference pool and the query batch change together in this test.
+\newpage
+\sect{7\quad A locked external query test}
+L'Exact and colleagues reported PAMPA measurements of semipeptidic
+macrocycles \cite{lexact2023}. We identified six eligible menus in
+NPMMP-DB \cite{feng2025,fengdata2025}. The 14 distinct structures shared
+no whole or amide-demethylated graph with either development collection,
+with or without stereochemistry. The investigators differ from those
+of the two donor studies. Other publications from this laboratory appear
+in the wider archive. Only Townsend and Kelly supplied references. We matched all 14 records
+to Supplementary Table 1 of L'Exact's dissertation \cite{lexactthesis2023}
+and reversed the sign of $-\log_{10}P_e$.
+
+We reused all 100 orders per policy per donor. External structures
+entered the predictor as queries. We recorded the 600 orders, 672
+option-by-budget choice probabilities and scoring protocol in Git
+commit \href{https://github.com/DCarchimonde/cyclic-peptide-edits/commit/3a931e69d76bae15d8ff113fbf87c55ab5a3eaee}{\texttt{3a931e6}}
+before scoring the measurements. The test asks whether previous
+measurements can be reused in a new series. The six menus cannot
+supply eight independent local reference pairs.
+
+\legendtext{Table 3. External regret, equally weighting three operational backbone groups.}{
+The last column is the expected loss of choosing an option uniformly.
+Both rows refer to the same six external menus.}
+{\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Reference source & Greedy & Exchange & Proposed & Uniform\\
+\midrule
+Townsend & .2757 & .3364 & .2828 & .2914\\
+Kelly & .4141 & .4301 & .4563 & .2914\\
+\bottomrule
+\end{tabular*}\par}
+\fig{.96}{transfer}
+\legendtext{Figure 3. Where transfer succeeded or failed.}{Negative
+changes indicate improvement over uniform choice. The four shaded
+menus share one backbone. ML49 retains a methyl on a non-amide
+linker nitrogen, giving a separate operational group despite its shared
+residue order with ML06. ML03 has a different order.}
+
+The proposed method improved one of four prespecified contrasts.
+With equal weight per parent it improved none. Collapsing the three
+groups to two residue orders preserved the one-of-four outcome.
+The ML03 options differ by 1.06 log units, giving a wrong choice
+substantial weight. The two Kelly controls and the proposed rule
+all lost more than uniform choice on the backbone-weighted average.
+Using Figure 6 of the dissertation changes the ML03 gap to 1.05
+without reversing a comparison.
+\newpage
+\sect{8\quad How much information is missing?}
+After the external comparison, we evaluated Theorem 1 using the same
+fingerprint kernel as the predictor. The diagnostic uses no response
+values. For query Gram $K_{QQ}$, reference Gram $G$ and option-to-reference
+inner products $D_Q$, the Gram of the residual points is
+\[
+ Z=K_{QQ}-D_QG^\dagger D_Q^\top .
+\]
+For two options the radius is half their residual distance. For three
+or four we enumerate the possible supporting faces. For the external
+batch we form all $2^4 3^2=144$ joint choices with the locked weights.
+The maximum-variance characterization of the enclosing ball
+\cite{lim2022} gives a numerical certificate. For any probability
+vector $p$ over joint choices and their residual Gram $Z_*$,
+\[
+ p^\top\diag(Z_*)-p^\top Z_* p
+ \ \le\ R^2\ \le\
+ \max_i \{(Z_*)_{ii}-2(Z_*p)_i+p^\top Z_*p\}.
+\]
+Maximizing the lower expression brought the two radius bounds within
+$4.1\times10^{-8}$ for each donor. Relative spectral cutoffs from
+$10^{-12}$ to $10^{-8}$ gave the same reported values.
+
+\fig{.98}{radius}
+\legendtext{Figure 4. Residual uncertainty under exact linear observations.}{
+Panel a gives the ratio of the residual to initial decision radius for
+each menu, averaging the 20 eligible-pool projections per internal
+parent. Vertical bars mark internal medians. The external points use
+all archived binary references. Panel b evaluates the joint choice over
+the same six external menus with one shared parameter. Units are
+those of the unit-norm score model.}
+
+For internal queries, observing all eligible contrasts left a mean of
+23.3\% and 17.7\% of each initial radius. With all 551 Townsend or
+399 Kelly binary references, the smallest external fractions were
+96.6\% and 93.9\%. We relaxed the purchase cap and the distinct-backbone
+restriction for this calculation. The joint external radius fell from
+0.4270 to 0.4081 and 0.3890. Thus even the complete linear spans remove
+little of the worst-case ambiguity in this kernel.
+
+The geometry also distinguishes average and worst-case performance.
+With the eight selected pairs, the mean internal residual fraction for
+Kelly was 83.3\% versus 81.1\% for exchange, even though the selected
+pairs reduced empirical regret. A smaller worst-case radius need not
+predict a smaller average loss on one observed series.
+\newpage
+\input{external_results}
+\sect{13\quad Discussion}
+A reference pair is useful when its measured contrast informs the
+choice between specific products. Equation (3) rewards agreement
+between two descriptions of that contrast. In the cross-team test,
+optimizing the competing log determinant exactly left the loss gap
+largely intact. This associates the observed difference with the
+objective being optimized. The earlier Kelly ablation also shows that
+the choice of predictor can change the value of the same order.
+
+Two questions lead to different assessments of the benefit. The proposed
+order beat both volume controls for four teams. It beat those controls
+and uniform choice together only for Marelli and Sherbrooke. Thorpe
+contributed the largest improvement against greedy selection, yet its
+loss of .24656 exceeded .19625 for choosing uniformly.
+
+\sub{What changes across collections}
+Within Townsend, excluding one reference family reversed a comparison.
+Across teams, Thorpe and Sherbrooke supplied most of the gain. Removing
+an entire team can change the next team's available measurements.
+That is why a stable average under reweighting can coexist with a
+reversal after rebuilding the orders. When only earlier publications
+could supply references, the predicted ranking sometimes lost more
+permeability than a uniform draw. A laboratory facing a new series
+needs evidence that the available references improve on that simple
+alternative before it can justify the measurement cost.
+
+Theorems 1 and 2 quantify a different risk. The optimum depends on
+the part of the joint decision left unobserved. Shared residual
+directions can make many decisions difficult at once. Even the best
+eight-pair designs left most of that ambiguity intact. An empirical
+ranking may nevertheless work well when the observed outcomes avoid
+the hardest directions. These findings explain why neither
+a volume gain nor a small retrospective loss guarantees transfer.
+
+\sub{Sources of uncertainty}
+The development collections informed method selection. The eight-team
+test uses separate structures and author groups, although the public
+records were available during review. Shared instruments and operators
+could not be resolved from authorship. Thorpe et al.\ acknowledge
+protocol advice from investigators linked to the development series
+\cite{thorpe2024}. No screened outside study alone supplied eight
+eligible binary backbones plus a separate query. The cross-team
+experiment therefore estimates performance with pooled references.
+
+Several distinctions affect individual decisions. The Marelli gaps are
+one reported decimal step. The Hickey pair had recoveries of 26.9\%
+and 12.4\%. Barlow includes a side-chain stereochemical ambiguity.
+Removing Hickey or Barlow separately and rebuilding at seven pairs
+gave .09775 versus .16587 or .07565 versus .11866, respectively,
+for either control. Using higher-precision source means for Chugai,
+Lee and Barlow gave .08017 versus .10754 and .10772 at eight pairs.
+We kept the Ovadia series out because the reported PAMPA tests showed
+no detectable transport for the selected peptides \cite{ovadia11}.
+The Caco-2 observations answer a different question.
+
+\sub{Reproducibility}
+The \href{https://github.com/DCarchimonde/cyclic-peptide-edits/blob/main/B_PAMPA/EXTERNAL_VALIDATION.md}{study archive}
+links each source check to code, orders and outcomes. A separate
+implementation reproduced all 200 development orders and 373,760 scores
+within $6.7\times10^{-16}$. Rebuilding the external fingerprints and
+regression for the saved orders reproduced 5,761 cross-team and 1,998 calendar result rows within
+$5.01\times10^{-13}$.
+
+\input{external_supplement}
+\clearpage
+\begingroup
+\small
+\setlength{\parskip}{2pt}
+\bibliographystyle{unsrt}
+\bibliography{refs,extra,theory,externalrefs}
+\endgroup
+\end{document}

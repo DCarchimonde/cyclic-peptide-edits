@@ -1,0 +1,227 @@
+\sect{9\quad Allocation across research teams}
+\sub{Independent reference and query sources}
+Could a laboratory assemble a useful reference panel from other groups
+once it knows the structures it must rank? We removed both development
+libraries from the reference and query sets. We grouped publications
+linked by shared authors and treated a patent family as one assignee.
+Bockus and Hosono shared authors with the development studies. We excluded
+their series and any overlapping demethylated skeletons, ignoring stereo.
+Every split separated teams, whole structures and stripped backbones
+under both stereochemical and connectivity-only matching.
+
+Nine articles and one patent family yielded eight teams. Chugai, Marelli,
+Wang, Hickey, Lee, Barlow and Thorpe contributed 1, 2, 1, 1, 1, 3 and 3
+menus, respectively
+\cite{chugai13,marelli15,wang15,hickey16,lee18,barlow20,thorpe2024}.
+Le Roux, L'Exact and Ly supplied the 11 Sherbrooke menus
+\cite{leroux20,lexact2023,ly24}. This count includes the six decisions in
+Section 7. The 23 menus contain 52 option slots, 46 distinct products,
+17 stereochemical backbones and 16 connectivities. The source tables
+contain 17 of the common parents. For the remaining six we reconstructed
+the parent from the products. We compared only reported PAMPA values
+within a source, expressed as log$_{10}$ cm/s. Effective and apparent
+permeability can differ across protocols.
+
+\sub{Source review changed the eligible set}
+Before computing the first cross-team losses, we recorded the protocol
+and structure-based orders in commit
+\href{https://github.com/DCarchimonde/cyclic-peptide-edits/commit/dc26f9f432f3789bd9ef93385bafed2b257f621d}{\texttt{dc26f9f}}.
+The initial screen also included Kaneda. A subsequent review of Figure 4
+and Supplementary Table S1 \cite{kaneda18} showed that database entries
+2287 and 2288 pair the structures of 16 and 17 with the measurements of
+15 and 16. Compound 17 lacks a reported value. We removed the pair from
+both roles and computed all schedules again. Some outcomes were known
+from earlier studies and source checks. This retrospective correction
+retains the original policy, endpoints and aggregation.
+
+\sub{One order per held-out team}
+Each fold had 10--19 eligible pairs on 8--15 backbones among the other
+seven teams. We computed $a$ on unlabelled reference menus and used all
+held-out structures together in (3). We selected at most one pair per
+stereochemical backbone. Only the purchased differences entered the
+predictor. We averaged over the eight prefix budgets, then over menus
+within backbone, backbones within source, sources within team and teams.
+A hit is the probability of choosing a measured maximum.
+
+For a stronger volume control we optimized the entire order exactly.
+For feasible subsets $J$, let $f(J)=\log\det A_J$ and set $V(\varnothing)=0$.
+The last purchase gives the recursion
+\[
+ V(J)=f(J)+\max_{j\in J} V(J\setminus\{j\}) .
+\]
+The maximum over eight-pair sets gives the best sum of prefix log determinants.
+Maximizing $f$ separately at each size allows a different panel at
+each budget. Replacing $f$ by $F$ checks our own optimizer.
+
+\sub{Removing teams from both roles}
+As a sensitivity analysis, we removed one team at a time from both the reference pool and scoring. Six pairs were always feasible. At six pairs the proposed method beat both D-optimal controls in five
+of eight rebuilt experiments. Removing Marelli, Thorpe or Sherbrooke
+reversed both comparisons. With all teams retained and one pair per
+connectivity, seven pairs were feasible. Regret was .08679 against
+.10575 for each control.
+\newpage
+\sect{10\quad Where the external gain arose}
+The proposed order reduced average regret by 25.3\% against greedy and
+25.4\% against exchange D-optimal selection. The controls chose identical
+orders in seven folds and differed in one position for Barlow. Both
+fell short of the optimal cumulative log determinant in three folds.
+Exact optimization over 323,299 subsets reproduced all eight proposed orders.
+
+\legendtext{Table 4. Leave-one-team-out performance.}{Random uses
+512 shuffled orders per fold with the same backbone constraint. Uniform
+uses no measurements. The radius heuristic targets the mean of individual menu radii at $\lambda=.25$ by greedy selection and one exchange sweep.}
+{\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrlrr@{}}
+\toprule
+Selection & Regret & Hit (\%) & Selection & Regret & Hit (\%)\\
+\midrule
+Proposed & .08063 & 56.42 & Greedy D-opt & .10794 & 44.70\\
+Radius heuristic & .09668 & 46.61 & Exchange D-opt & .10810 & 45.23\\
+Uniform choice & .12298 & 45.27 & Exact nested D-opt & .10747 & 45.23\\
+Random order & .13339 & 41.96 & Exact per budget & .10622 & 45.49\\
+\bottomrule
+\end{tabular*}\par}
+\fig{.98}{external}
+\legendtext{Figure 5. Empirical and worst-case effects.}{a, Mean regret
+at each prefix. The two volume curves nearly coincide. b, Four teams
+gained, three lost and one tied. c, Smallest joint decision radius at
+eight pairs as a percentage of the initial radius in Section 12.
+Rows in b and c refer to the same teams.}
+
+The mean favoured the proposed order at seven of eight budgets, with
+a reversal at twelve molecules. The two largest gains came from Thorpe
+and Sherbrooke. Removing either team from scoring reduced the improvement
+over greedy from .02732 to .01109 or .01478. It remained positive under
+each single scoring deletion, equal menu weights (.12576 versus .15799
+and .15815), and restriction to recorded parents (.09600 versus .14446
+and .14521). Removing both largest gains from scoring after inspecting
+the results reversed the comparison (.04229 versus .03604 and .03625).
+
+Reference reuse couples folds. We reflected all log measurements of
+each team around its mean in both roles and rescored the $2^8$ sign
+patterns. Under a model invariant to independent team reflections,
+113 of 256 patterns gave an advantage at least as large against each
+control. This diagnostic shows how readily the observed contrast can
+arise when entire teams change direction.
+\newpage
+\sect{11\quad Which collections can supply the references?}
+\sub{A separate decision recovered from the authors' structures}
+Golosov et al.\ \cite{golosov21} released 27 structures, of which the
+database represented 23 by identifier. The authors' molecular file
+(\href{https://doi.org/10.1021/acs.jmedchem.0c01505.s002}{supplement 2})
+and the mirror differ for 2a, 2b and 6a. Using the authors' structures
+recovered one two-option menu, 2a and 2b, with an inferred common
+parent. Table 1 gives log apparent permeabilities of $-4.6$ and $-5.1$.
+We found no shared parent, product or stripped backbone with either
+the development or the eight-team collection.
+
+The eight teams supplied 19 pairs on 15 backbones. The proposed order recovered the better option at four of
+eight prefixes and both D-optimal controls did so at two. Mean regret
+was .2500 versus .3750 for either control. Uniform choice also yielded
+.2500 and the radius heuristic yielded .0625. The endpoint was visible
+during reconciliation. All prefixes describe one decision.
+
+\sub{Replaying the calendar}
+We next pooled the reconciled sources by publication year for a
+retrospective sensitivity analysis. One order per cutoff served all later queries from teams absent through that year. The 2020 pool first reached eight
+distinct stereochemical reference backbones, seven by connectivity.
+The two future teams were Golosov and Thorpe. The later Sherbrooke
+articles were ineligible as future queries because Le Roux appeared in
+2020. After 2021 the only new team was Thorpe.
+
+\legendtext{Table 5. Dependence on the reference source.}{All rows
+average the first eight budgets. Random selects an order. Uniform
+selects an option without using a measured reference. The lower two
+rows use the original 23 menus as one query batch.}
+{\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Reference pool & Teams tested & Proposed & Greedy & Exchange & Random & Uniform\\
+\midrule
+Through 2020 & 2 & .3014 & .4347 & .4347 & .3057 & .2231\\
+Through 2021 & 1 & .2744 & .2306 & .2306 & .2504 & .1963\\
+Through 2023 & 1 & .2253 & .2700 & .2700 & .2478 & .1963\\
+\midrule
+Townsend & 8 & .1068 & .0595 & .0844 & .1106 & .1230\\
+Kelly & 8 & .1106 & .1272 & .1272 & .1322 & .1230\\
+\bottomrule
+\end{tabular*}\par}
+
+With references through 2020, the proposed order beat both controls for each later team.
+Uniform choice had the lowest loss at every cutoff. In the last two
+rows each donor allocates its measurements afresh to the query batch.
+
+\fig{.92}{calendar}
+\legendtext{Figure 6. The same queries can reverse the comparison.}{
+The last two panels reuse the same Thorpe menus. With eight pairs,
+adding L'Exact to the reference pool changed the proposed order's
+regret from .3875 to .0725.}
+\newpage
+\sect{12\quad Can sequential decisions close the gap?}
+Adaptive recovery theory compares sequential and fixed observations
+for estimating operators under uncertainty \cite{osipenko19}. We use
+the zero-observation argument for a different loss. The decision maker
+must choose among alternatives and pays for the utility forgone.
+
+\sub{Theorem 2. A fixed budget with bounded measurement error}
+Let $y_j=\ip{\theta}{v_j}+\epsilon_j$ for a finite reference bank, with
+$\norm{\theta}^2+\norm{\epsilon}_2^2/\lambda\le1$ and $\lambda>0$.
+A deterministic acquisition rule may use past observations to choose
+its next distinct reference. It must end with a feasible $k$-element
+set. Feasibility depends only on the chosen indices, and any feasible
+set may be measured in a fixed order. The terminal recommendation
+may randomize. For the weighted joint loss in Section 2, the minimax
+expected regret is
+\begin{equation}
+  \min_{J\ {\rm feasible},\ |J|=k} R_\lambda(J).
+\end{equation}
+Here $R_\lambda(J)$ is the residual joint radius from Theorem 1 with
+option vectors $(\phi_i,0)$ and observation vectors
+$(v_j,\sqrt{\lambda}\,e_j)$, where the $e_j$ are orthonormal.
+
+\textbf{Proof.} The augmented parameter
+$(\theta,\epsilon/\sqrt{\lambda})$ lies in the unit ball and the
+augmented observations are exact. Follow a deterministic rule along
+the transcript in which every observed value equals zero. Let $J_0$
+be its terminal set. Every parameter in the unit ball orthogonal to
+its augmented span generates this same transcript, by induction on
+the observation index. The zero-observation lower bound of Theorem 1
+therefore gives risk at least $R_\lambda(J_0)$. Measuring a minimizing
+fixed set and applying (2) attains (4). \hfill$\square$
+
+The result concerns one terminal budget. Randomized acquisition can
+change the value. In the noiseless unit disk take two equally weighted
+menus $\{\pm e_1\}$ and $\{\pm e_2\}$ with one coordinate observation.
+A fixed choice leaves radius $1/2$. Choose the observed coordinate
+uniformly after the parameter is fixed, then guess the other sign
+uniformly. Expected regret is
+$(|\theta_1|+|\theta_2|)/4\le\sqrt{2}/4$.
+
+\sub{A numerical bound shared by all candidate panels}
+Let $D_J$ be the matrix of inner products between query options and
+selected reference differences. The residual Gram matrix is
+$Z_J=K_{QQ}-D_J(G_J+\lambda I)^{-1}D_J^\top$.
+Rows of $X$ encode the weighted joint choices. For every probability
+vector $p$ on these rows,
+\[
+ R_\lambda(J)^2\ \ge\
+ \tr\!\left[ Z_J X^\top\{\diag(p)-pp^\top\} X\right].
+\]
+The right side is the average squared distance from the weighted
+centre, which minimizes the average over all centres. It bounds the
+squared enclosing radius from below for every $J$. The greatest
+distance to that centre gives an upper bound. We refine the panel
+with the smallest lower bound, optimize $p$ on an active set of joint
+choices, and apply each new bound to all panels at that budget.
+
+For $\lambda=.25$, the largest numerical gap in radius over 64 problems
+was $6.48\times10^{-8}$. At eight pairs the optimal remaining fraction
+ranged from 96.70\% to 99.98\% (median 99.01\%). The joint ball ties
+score and error magnitudes together. Its radius measures ambiguity in
+feature units, without a calibrated conversion to assay error.
+
+Across the 64 problems, the radius for the proposed panel exceeded the
+best achievable radius by at most 3.12\%. The corresponding upper bound
+was 0.57\% for each D-optimal control. The volume controls thus had smaller maximum deviations from the
+geometric optimum despite higher mean empirical losses.
+\newpage
