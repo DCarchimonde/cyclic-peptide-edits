@@ -1,0 +1,28 @@
+{
+  "problems": 10,
+  "distinct_menus": 4,
+  "orthants": 54272,
+  "cap_checks": 151,
+  "grid": [
+    0.0,
+    1e-09,
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "retention_tolerance": 1e-12,
+  "max_risk_gap": 3.885780586188048e-16,
+  "max_cap_gap": 7.771425647104535e-16,
+  "max_original_delta": 7.649558764200037e-11,
+  "max_excess_lower": 4.320759022791165e-08,
+  "max_all_eta_envelope_gap": 3.885780586188048e-16,
+  "three_pieces": 2,
+  "outcomes_used": false,
+  "ridge": 0.25,
+  "kernel": "original",
+  "rdkit": "2026.09.3"
+}

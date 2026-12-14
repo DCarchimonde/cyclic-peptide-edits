@@ -1,0 +1,643 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=22mm,bottom=23mm,headheight=22pt,headsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,fancyhdr}
+\usepackage[breaklinks=true,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{193858}
+\definecolor{sea}{HTML}{00788C}
+\definecolor{rulegray}{HTML}{A9C7CE}
+\hypersetup{linkcolor=sea,citecolor=sea,urlcolor=sea,pdftitle={When can reference measurements improve on a uniform choice?},pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}DECISION THEORY}
+\fancyhead[R]{\small\sffamily\color{ink}Reference selection}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Research manuscript \quad / \quad 14 December 2026}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height .6pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\linespread{1.18}
+\setlength{\emergencystretch}{1em}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\renewcommand\arraystretch{1.14}
+\newcommand{\sect}[1]{\par{\Large\bfseries\color{ink}#1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\large\bfseries\color{sea}#1\par}\nopagebreak}
+\newcommand{\legendtext}[2]{{\small\textbf{\color{ink}#1}\enspace #2\par}}
+\newcommand{\fig}[2]{\par{\centering\includegraphics[width=#1\linewidth]{figures/#2.pdf}\par}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\given}{\,\vert\,}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\raggedbottom
+\begin{document}
+\newcommand{\proofend}{\hfill\(\square\)}
+\newcommand{\arc}[2]{\href{https://github.com/DCarchimonde/cyclic-peptide-edits/commit/#1}{\texttt{#2}}}
+\newcommand{\plus}{[\,\cdot\,]_+}
+{\fontsize{24.88}{27}\raggedright\selectfont\bfseries\color{ink}
+When can reference measurements\\improve on a uniform choice?\par}
+\vspace{4pt}
+{\large\sffamily\color{sea}Minimax regret with a pointwise baseline constraint\par}
+\vspace{6pt}
+\sub{Abstract}
+Reference measurements can lower average decision loss yet leave a decision maker
+worse off for some plausible scores. We ask when a policy can reduce worst-case
+regret while keeping its expected loss below a specified multiple of a baseline's
+loss at every parameter. For linear scores on a known ball, we give a necessary
+and sufficient condition for strict improvement on a finite menu. A binary decision
+with zero slack requires more than half of the squared score contrast to lie in
+the observed span. When the scale is unknown and loss is normalized by parameter
+norm, the protected value becomes a directed Hausdorff distance. For one randomized
+observation we reduce the entire binary tradeoff to a finite linear program. With $n$ orthogonal references, a symmetric
+family has exactly $\lceil n/2\rceil$ decreasing segments before its plateau.
+
+We examine these results in a retrospective study of cyclic peptide permeability.
+A query-dependent order reduced mean regret from .10794 and .10810 under two
+D-optimal controls to .08063 across eight held-out teams. At three calendar
+cutoffs it lost to a uniform draw. Even the complete reference banks captured
+at most 7.73\% of squared contrast energy in the first design and 0.62\% in
+the second. Randomizing one observation improved the normalized minimax risk
+in all ten calendar instances by at most .000356. The geometry separates the
+observed advantage of an allocation from the improvement it can guarantee.
+
+\sect{1\quad The measurement and the choice}
+A team can consult measured differences between some molecules before
+choosing among other analogues. A measurement budget raises two questions. Which comparisons
+should enter the reference set? How strongly should their signs influence a
+recommendation? An allocation that optimizes the first question under a particular
+predictor may fare poorly when the predictor changes. In particular, a rule that always
+follows the projected winner acts on tiny and large score differences alike.
+Uniform choice provides a benchmark available without any observations.
+
+Robust elicitation links query selection and recommendation \cite{vy21}.
+Baseline regret and policy improvement impose protection against an existing
+rule \cite{gh16,bm25}. Randomized minimax regret has a game formulation
+\cite{mastin2015}, and partial identification can make randomization optimal
+even for binary decisions \cite{cui21,yata2021}. We study the interaction
+between a multiplicative regret constraint, the span of selected measurements
+and knowledge of the score scale. This yields two geometric tests and an exact optimization for one randomized measurement.
+\newpage
+\sect{2\quad A test for strict improvement}
+Let finitely many options have scores $\ip{\phi_i}{x}$ in a real Hilbert space.
+A reference returns $\ip{v_j}{x}$. A fixed panel determines $u=Px$, the
+projection onto its span $V$. For a baseline distribution $p^0$ define
+\[
+ a_i=\phi_i-\sum_jp^0_j\phi_j,\quad C=\operatorname{conv}\{a_i\},\quad
+ A=\operatorname{span}C,\qquad h_C(x)=\max_i\ip{a_i}{x}.
+\]
+A rule returns probabilities $p$ with centered mean $w=\sum_i p_i a_i\in C$.
+Its expected regret is $L=h_C(x)-\ip{w}{x}$ and the baseline's regret is
+$L_0=h_C(x)$. We require $L\le (1+\eta)L_0$ for every $x$, taking expectations
+over all random choices at that fixed $x$. A batch can be treated as one menu
+of tuples, using positive weights to sum their option features.
+
+\sub{Known radius}
+Take $\norm{x}\le1$ and $p^0_i>0$ for all $i$. Write $r=\max_i\norm{a_i}>0$.
+The worst baseline regret is $r$, attained only at $x_i=a_i/r$ for farthest
+actions $\norm{a_i}=r$. For each such action calculate the minimum energy of
+a tie at the same observations,
+\begin{equation}
+ T_i=\min\{\norm{z}^2:Pz=Px_i,\ z\perp A\},
+\end{equation}
+with an infeasible problem valued at infinity.
+
+\textbf{Theorem 1.} With $\eta=0$ a fixed panel permits strictly smaller worst-case
+regret than the baseline if and only if $T_i>1$ for every farthest action.
+
+\textit{Proof.} Suppose a feasible tie $z$ has norm at most one. For $0<t<1$,
+$tz$ is interior and shares its observations with $tx_i$. The rule must have
+nonnegative improvement at all small perturbations of $tz$ in $\ker P$.
+At $tz$ the improvement is zero. Perturbations in both directions force $w\in V$.
+Then $\ip{tx_i}{w}=\ip{tz}{w}=0$, so loss approaches $r$.
+
+Conversely at each worst transcript $Px_i$ the compact convex set of possible
+centered score vectors excludes zero. Strict separation gives a direction with
+positive inner product against every vector in the set. Subtract its coordinate
+sum times $p^0$ to obtain a zero-sum direction with identical inner products.
+A small step from $p^0$ remains feasible and guarantees a positive gain.
+By compactness this fixed step retains a positive lower bound on a neighborhood
+of the transcript. Use the first applicable step in this finite collection and
+the baseline elsewhere. On the union the minimum gain is positive. The remaining
+parameters form a compact set excluding all worst points. Compactness follows
+by restricting to the finite span of the observations and actions.\proofend
+
+\sub{Computing the test}
+Equation (1) is an equality-constrained least-norm problem. It uses option
+and reference vectors alone. Its boundary is strict because an interior
+tie can approach a worst-case transcript arbitrarily closely even when the
+least-energy tie lies exactly on the sphere.
+\newpage
+\sect{3\quad The binary threshold}
+Let $\gamma=\norm{P|_A}^2$. In an eigenbasis of $\Pi_A P\Pi_A$ on $A$, with
+eigenvalues $s_j$ and coordinates $c_{ij}$ of $x_i$, the tie energy is
+$\sum_j c_{ij}^2 s_j/(1-s_j)$. A nonzero coordinate at $s_j=1$ gives infinity.
+Indeed the normalized projected eigenvectors diagonalize $P(I-\Pi_A)P$ on
+the relevant part of $V$, with eigenvalues $1-s_j$. Matching $Px_i$ requires
+coordinates $c_{ij}\sqrt{s_j}$ in that basis. Minimum-norm inversion gives the sum.
+
+If $\gamma\le1/2$, all $T_i\le1$. A decision maker with the entire reference
+bank can simulate any randomized sequential strategy. Thus the same obstruction
+on the full bank applies at every smaller budget. For two choices the span
+is one-dimensional, so the threshold is exact.
+
+\sub{Allowing some loss relative to the baseline}
+Let $a$ now denote a unit binary contrast. Use a uniform baseline and divide
+regret by the original contrast length. Over feasible panels $J$, put
+$e=\max_J\norm{P_Ja}$ and $d=\sqrt{1-e^2}$. Assume each feasible panel can be
+acquired in a fixed order. For $0\le\eta\le1$, deterministic sequential purchases
+and randomized terminal choices have optimal worst regret
+\begin{equation}
+ R_{\rm ball}(\eta)=\tfrac12\max\{d,(1-\eta)\psi(e)\},\qquad
+ \psi(e)=\begin{cases}1&e^2\le1/2,\\2ed&e^2>1/2.\end{cases}
+\end{equation}
+For a fixed panel orient the projected gap toward the winner. If the possible gap
+interval $[m-h,m+h]$ contains both signs, equalize the two endpoint losses and
+clip the bias $2p_{\rm win}-1$ at $\eta$. This gives $\min(\eta,m/h)$ for the
+bias. Select a known winner whenever the interval is one-sided. Appendix A gives
+the matching bounds for sequential designs.
+\fig{.975}{frontier_theory}
+\legendtext{Figure 1.}{Binary regret for a unit contrast. Panel A shades the region
+where exact protection precludes strict improvement. Panel B compares deterministic
+purchases to a special symmetric randomized design from Section 5. The open circle
+shows a limit. Exact observation gives zero loss.}
+\newpage
+\sect{4\quad Unknown scale}
+We now allow every $x\ne0$ and divide both losses by $\norm{x}$. Other formulations
+normalize by the range of utilities \cite{wilson24}. Here observations include
+their magnitudes, while unobserved components may have arbitrarily large norm.
+Write $R=I-P$.
+
+\textbf{Theorem 2.} At transcript $u$, the pointwise cap holds for every completion
+if and only if some $c\in\eta C$ satisfies
+\begin{equation}
+ R(w+c)=0,\qquad \ip{u}{w+c}\ge0 .
+\end{equation}
+Under exact protection the minimax value for this panel is
+\begin{equation}
+ \max_i\operatorname{dist}(a_i,C\cap V).
+\end{equation}
+\textit{Proof.} The constraint requires $\max_{c\in\eta C}\ip{u+z}{w+c}\ge0$
+for every $z\in V^\perp$. Equation (3) suffices. If it fails, strictly separate the
+compact convex set of pairs $(R(w+c),\ip{u}{w+c})$ from the nonnegative vertical ray.
+This gives $z\in V^\perp$ and $t\ge0$ with
+$\max_c\ip{tu+z}{w+c}<0$. For $t>0$ use $z/t$ as the unobserved component.
+For $t=0$ use a sufficiently large multiple of $z$.
+
+At $\eta=0$, choose $w$ maximizing $\ip{u}{w}$ over $D=C\cap V$.
+This achieves the best protected score simultaneously for all completions.
+The resulting maximal normalized loss is the directed Hausdorff distance from
+$C$ to $D$. For each $a_i$, its nearest point $z_i\in D$ bounds the regret
+against $i$ by $\norm{a_i-z_i}$. Equality at a longest nonzero residual follows
+by taking $x=a_i-z_i$ and applying the projection inequality.\proofend
+
+\sub{Binary decisions}
+With $d$ as in Section 3, the optimal risk under deterministic sequential
+acquisition is zero for $d=0$. For $d>0$ it is
+\begin{equation}
+ R_{\rm scale}(\eta)=\max\{d/(1+d),(1-\eta)/2\}.
+\end{equation}
+For a panel with residual $d$, let $q=|\ip{a}{u}|/\norm{u}$, taking $q=0$
+at zero, and $B=\sqrt{q^2+d^2}$. The two possible signs have supremal
+normalized magnitudes $B$ and $d$. To see this, maximize
+$\alpha q+\sqrt{1-\alpha^2}d$ for $0\le\alpha\le1$, where
+$\alpha=\norm{u}/\norm{x}$. For the opposite sign replace $q$ by $-q$.
+Equalizing errors gives winner probability $B/(B+d)$, clipped at
+$(1+\eta)/2$. Split exact ties evenly. Since $B\le1$ this achieves (5).
+For the lower bound, evaluate the rule at $x=a$ (Appendix A).
+
+\sub{Why measurement error matters}
+Let reference $j$ have an additional error coordinate $\sqrt{\lambda}e_j$
+orthogonal to every other error and all action features. Its reading is
+$\ip{v_j}{\theta}+\epsilon_j$ for $x=(\theta,\epsilon/\sqrt{\lambda})$.
+When $\lambda>0$, no nonzero linear combination of observations can cancel
+all these coordinates. Thus $A\cap V=\{0\}$ and exact protection forces the
+baseline score. Positive slack allows a nontrivial policy.
+\newpage
+\sect{5\quad Randomizing the measurement itself}
+Suppose one of $n$ linearly independent references can be acquired. The
+adversary fixes a nonzero parameter before the draw. We consider the
+scale-normalized binary loss of Section 4. Assume first that the unit contrast
+$a$ lies outside the full observation span. For a sign vector $s\in\{-1,1\}^n$
+let $K_s=\{x:s_j\ip{v_j}{x}\ge0\ \forall j\}$ and
+$r_s=\norm{\Pi_{K_s}a}/2$, using nearest-point projection.
+
+\textbf{Theorem 3.} The optimal risk over measurable randomized policies is
+\begin{equation}
+ V(\eta)=\min_{\norm{b}_1\le\eta}\max_s r_s(1-s^\top b)
+ =\max_{\pi\in\Delta}\left\{\sum_s\pi_s r_s-
+ \eta\left\|\sum_s\pi_s r_s s\right\|_\infty\right\}.
+\end{equation}
+Select $j$ with probability $|b_j|$, follow the sign of
+$b_j\ip{v_j}{x}$ and split ties. With the remaining probability, draw an
+arbitrary reference and ignore it, guessing uniformly.
+
+\textit{Proof.} Reflect a policy by negating the observation and reversing
+its choice. Equal mixing preserves the cap and cannot increase maximum risk.
+The conditional biases $f_j$ are now odd and bounded by one. Following the
+invariance principle used in single-observation problems \cite{portnoy19},
+average $f_j(e^t y)$ over $-M\le t\le M$. Both guarantees survive because
+normalized loss is scale invariant. Take a common subsequence along which
+the $n$ averages at $y=1$ converge. Every fixed $y>0$ shifts the interval by
+$\log y$, with vanishing effect. The limiting bias depends only on sign,
+and zero gives zero. Multiplying each limit by the draw probability gives $b_j$.
+
+The full transcript permits both target signs and all strict observation
+sign vectors occur. Thus the cap is exactly $\norm{b}_1\le\eta$. On a cone
+with positive target gap, the error probability is $(1-s^\top b)/2$.
+The supremal positive normalized gap is $2r_s$ by projection. Interior
+perturbations approach boundary values, and actual zero ties average adjacent
+decisions. Reflection covers negative target gaps. Splitting each weight into
+positive and negative parts gives a linear program. Duality yields (6).\proofend
+
+\sub{When the target lies in the full span}
+For $a=\sum_j c_jv_j$, a sign pattern admits a positive target whenever
+$c_js_j>0$ for some $j$. The magnitude at that coordinate can dominate
+the rest. For each $j$ with $c_j\ne0$, the worst compatible signed bias
+is $\operatorname{sign}(c_j)b_j-\sum_{k\ne j}|b_k|$. Require each of these
+expressions to be at least $-\eta$, together with $\norm{b}_1\le1$.
+At zero slack, three or more nonzero coefficients force $b=0$ since
+$2|b_j|\ge\norm{b}_1$ on the support. Two nonzero coefficients require
+equal aligned magnitudes.
+\sub{A sharp example}
+Let $a=(1,0)$ and $v_\pm=(\sqrt{1-d^2},\pm d)$ with $0<d<1$.
+Here the full bank spans the contrast, so the cap in (6) changes. Choosing
+either reference with equal probability and following its sign is protected
+at zero slack. Opposing signs imply a gap at most $d$, and both opposing
+patterns approach this gap. Their signed-rule error probabilities sum to one.
+Thus risk is $d/2$, below $d/(1+d)$ for either fixed measurement without a cap.
+\newpage
+\sect{6\quad A frontier with arbitrarily many pieces}
+For one measurement, does the cap simply truncate the unrestricted gain?
+Consider $n$ orthonormal references $e_1,\ldots,e_n$ and a unit contrast
+$a=\sqrt{c/n}\sum_{j=1}^n e_j+\sqrt{1-c}\,e_{n+1}$ for $0<c<1$.
+
+\textbf{Theorem 4.} The optimal risk $V_n(\eta)$ has exactly $\lceil n/2\rceil$
+strictly decreasing affine pieces followed by a constant. Put
+$u_k=\sqrt{1-ck/n}$. For $0\le k<n/2$, piece $k$ is
+$L_k(\eta)=u_k(1-\eta+2k\eta/n)/2$ and ends at
+\[
+ T_k=\frac{c}{2+c-(4k+2)c/n+2u_k u_{k+1}}.
+\]
+
+\textit{Proof.} Convexity and permutation symmetry in (6) allow $b_j=t/n$
+for all $j$. Negative $t$ loses to zero on the positive orthant. Projection
+zeros the $k$ negative coordinates, giving
+$V_n(\eta)=\min_{0\le t\le\eta}\max_{0\le k\le n}L_k(t)$.
+At fixed $t$ the function $\sqrt{1-cz}(1-t+2tz)$ is strictly concave in
+$z=k/n$. Each increment from $k$ to $k+1$ with $k<n/2$ is affine in $t$,
+negative at zero and positive at one. At one the derivative in $z$ is positive
+through $2/3$, covering these intervals for $n\ge2$. For $n=1$ compare
+the endpoints. The increment vanishes at $T_k$, where the next increment
+is still negative. The maximizing index advances one step at a time.
+After the last crossing the next line is constant or increasing, so the
+smallest attainable value remains fixed.\proofend
+\fig{.97}{frontier_pieces}
+\legendtext{Figure 2.}{Synthetic banks with $c=.75$. A, At $n=3$ the optimum
+changes slope at .18835 and reaches .38927 at .30306. Dashed lines extend
+the three pieces. B, Increasing the bank size changes both the breakpoints and
+the smallest permissible loss. The budget stays at one measurement.}
+
+As $n$ grows the best fixed observation gives $d=\sqrt{1-c/n}$ and risk
+approaching $1/2$. The randomized plateau tends to $\sqrt{1-c/2}/2$,
+as the last crossing approaches $k/n=1/2$. An unrestricted sign program
+with no symmetry constraints reproduced 480 checks on 48 geometries
+within $2.78\times10^{-15}$. The supplement gives the full limiting curve.
+\newpage
+\sect{7\quad A retrospective permeability study}
+\sub{Decisions and provenance}
+A menu consists of distinct products obtained by a single site change of
+the same cyclic parent. We compare positional N-methylation alternatives
+within a source using reported parallel artificial membrane permeability
+assay (PAMPA) values. The loss is the maximum log$_{10}$ permeability
+in cm/s minus the expected log value of the selected product. We use the
+curated records and source corrections of the
+\href{https://github.com/DCarchimonde/cyclic-peptide-edits/blob/544665854d1b6219b9cfeaadc960b7f3b5bf4946/B_PAMPA/EXTERNAL_VALIDATION.md}{archived allocation study}
+and original studies alongside CycPeptMPDB \cite{li2023}. All replays are retrospective.
+
+Townsend and Kelly supplied 1,094 development parents \cite{townsend2020,kelly2021}.
+The studies share investigators. We excluded both studies and linked series from
+the outside reference and target pools. Nine articles and one patent family
+yielded eight teams after grouping shared authors and assignees
+\cite{chugai13,marelli15,wang15,hickey16,lee18,barlow20,leroux20,lexact2023,ly24,thorpe2024}.
+Their 23 menus contain 46 distinct products and 17 stereochemical backbones.
+Six common parents were reconstructed from products. Each fold separated
+the held-out team from its references by molecule and backbone, including
+connectivity-only checks. Thorpe acknowledged protocol advice from a development investigator.
+Golosov \cite{golosov21} supplied one further binary
+decision, analyzed separately.
+
+\sub{Orders, scores and budgets}
+Each purchase reveals the signed difference for two historical options.
+The fingerprint kernel $K$ averages cosine similarities of changes in Morgan
+counts and site-centered counts, scaled by half of one plus the parent
+similarity \cite{rogers2010}. For reference differences with Gram matrix
+$G$, let $M=G+.25 I$. Let $D$ and $H$ contain the cross-products of query
+contrasts with reference contrasts under $K$ and a symmetric ring-token
+kernel. The archived order maximizes increments of
+\[
+ (1-\alpha)\{\log\det M_J+\operatorname{tr}(M_J^{-1}B_J)\}
+  +\alpha\sum_{j\in J}\frac{\norm{\Delta h_j}^2}{M_{jj}},
+ \qquad B=\left[(D^\top W H+H^\top W D)/2\right]_+ .
+\]
+Here $W$ balances parents and their option pairs, $[\,]_+$ clips negative
+eigenvalues and $h$ counts neighboring NH sites. The reference-only weight
+$\alpha$ measures agreement between count and token representations.
+A forward exchange sweep improves the sum over prefixes. Greedy D-opt
+uses the log determinant alone. Exchange D-opt adds the same sweep.
+All three select eight pairs with distinct stereochemical backbones.
+
+At each prefix, the original predictor multiplies option-to-reference
+cross-products by $M_J^{-1}y_J$, using the observed differences $y_J$.
+It chooses the highest score, splitting ties within $10^{-7}$. We average loss
+over prefixes, menus within backbone, backbones within source, sources
+within team and teams. Uniform choice uses no measurements.
+\newpage
+\sect{8\quad What changed with publication timing?}
+Leaving out each team once gave a 25.3\% reduction in mean regret relative
+to greedy D-opt and 25.4\% relative to exchange D-opt. Four teams improved,
+three worsened and one tied. The D-opt orders coincided in seven folds.
+Exact optimization of the cumulative D-opt criterion gave .10747.
+Removing both Thorpe and Sherbrooke from scoring after inspecting the results
+reversed the comparison (.04229 versus .03604 and .03625). Reflecting each
+team's outcomes about its own mean in both roles gave a contrast at least as
+large in 113 of 256 patterns for each control. Reference reuse couples the folds.
+
+\fig{.99}{frontier_replay}
+\legendtext{Figure 3.}{A, Positive bars favor the proposed order over the lower
+loss of the two controls in that fold. B, Each year-end order serves all
+later eligible teams together. The shaded column uses one order for each new
+team at its first eligible publication. Lower loss is better.}
+
+\sub{First appearance}
+At each publication we allowed only earlier references and the current
+target structures. Two new teams had eight distinct earlier binary backbones.
+Golosov had nine reference pairs on 25 February 2021. Thorpe had 17 on
+15 August 2024, including Ly, published in February of that year.
+The original year-end analysis used one joint target batch after 2020,
+then reused Thorpe alone after 2021 and 2023. The two time designs answer
+different questions about what is known when the order is constructed.
+
+\legendtext{Table 1.}{Mean log regret over one to eight pairs. Both D-opt
+procedures returned the same order within each event.}
+{\centering\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Target & Proposed & Greedy & Exchange & Uniform\\\midrule
+Golosov, one menu & .21875 & .50000 & .50000 & .25000\\
+Thorpe, three menus & .21625 & .27000 & .27000 & .19625\\
+Equal team weights & .21750 & .38500 & .38500 & .22313\\
+\bottomrule
+\end{tabular*}\par}
+The .005625 gain over uniform comes from Golosov. A gain of .03125 on this
+single decision outweighed a loss of .02000 on Thorpe. Both target teams
+were already present in the archive. The replay adds chronology to those observations.
+\newpage
+\sect{9\quad How much of each decision is visible?}
+For a joint menu, center $K$ within each parent on both axes to obtain $Q$.
+Let $Z$ contain the centered option-to-reference cross-products. The largest
+eigenvalue of $Q^{\dagger/2}Z(G+\lambda I)^\dagger Z^\top Q^{\dagger/2}$
+on the positive eigenspace of $Q$ equals $\gamma$. All positive tuple weights
+give the same span because two tuples can differ in a single component.
+We let the observer see every eligible binary pair, even repeated backbones.
+At $\lambda=0$ this gives an upper bound on any feasible panel in the same kernel.
+
+\fig{.99}{frontier_geometry}
+\legendtext{Figure 4.}{A, Maximum visible fraction of squared length over
+directions in each query span. The 50\% obstruction in Section 3 lies above
+the plotted range. B, Absolute reduction in normalized minimax risk from
+randomizing one reference at $\lambda=.25$. Each point concerns a single
+binary menu. The vertical scale is logarithmic.}
+
+The largest $\gamma$ was .07731 across eight team splits and .0061744 across
+the three calendar splits. Direct solutions of the tie equations and spectral
+calculations agreed within $1.4\times10^{-16}$ for 170 farthest vertices.
+Thus even unrestricted access to this bank cannot guarantee a smaller worst
+loss at zero slack. The gap between guaranteed and measured performance
+depends on which scores the model permits.
+
+\sub{The randomized frontier}
+With observation vectors $(v_j,\sqrt{\lambda}e_j)$, $\lambda=.25$, the
+parameter includes an error coordinate per reference. All query options
+have zero error coordinates. We solved (6) for ten menu--cutoff instances
+covering four distinct menus and 54,272 sign cones. A second implementation
+enumerated active sets. Unrestricted optima agreed within $7.65\times10^{-11}$.
+The randomized risk was .499354--.499994, compared with .5 for uniform choice.
+Slack $\eta=.0013$ sufficed to retain every optimum within $10^{-12}$.
+
+Eight curves matched $\max\{(1-\eta)/2,V(1)\}$ numerically. Two required a
+third affine piece. For the 2020 bank the largest departures were
+$4.32\times10^{-8}$ on Thorpe and $1.70\times10^{-10}$ on Golosov.
+The decision gain is small even with a separate optimal acquisition for each menu.
+\newpage
+\sect{10\quad Can the decision rule transfer?}
+\sub{Selecting a representation on development data}
+The original predictor sometimes chose between nearly equal scores. For
+Thorpe menu 1.4 its largest absolute margin over the 24 calendar prefixes
+was .0003741 log units, while the reported gap was .63. We therefore tested
+the conditional decision of Section 4 with $\eta=1$, holding every historical
+purchase order fixed. For larger menus we drew a pair uniformly and applied
+the binary rule within it. We integrated these probabilities exactly.
+
+For each of 55 development protocols, we sampled twelve binary reference
+backbones from the other study eight times. We kept the three historical
+allocation algorithms. Five candidate kernels compared fingerprints, ring
+tokens, cosine similarity of the three NH counts, and two equal-weight
+combinations (fingerprints with tokens, and all three views). We minimized the larger of the
+two study-specific regret ratios to uniform, averaging over allocation
+algorithms. The count cosine won at .99547. We fixed the rule and its
+selection procedure before computing its outside losses
+(\arc{e282437edb8c33cd4ea11f8dea4524028a2ed0c3}{e282437}).
+Earlier calendar outcomes motivated this analysis.
+
+\legendtext{Table 2.}{Regret under the proposed purchase order and two
+decisions. Last column gives the lower of the two D-opt losses with the
+same new decision. Lower values are better.}
+{\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Evaluation & Uniform & Original hard & Count cosine & D-opt, count cosine\\\midrule
+Eight teams & .12298 & .08063 & .12306 & .11887\\
+First appearance & .22313 & .21750 & .21721 & .20190\\
+Through 2020 & .22313 & .30141 & .21569 & .20190\\
+Through 2021 & .19625 & .27438 & .19625 & .19625\\
+Through 2023 & .19625 & .22531 & .19625 & .19625\\
+\bottomrule
+\end{tabular*}\par}
+
+\sub{How normalization erased three choices}
+At distances three, two and one, each Thorpe comparison has vectors
+$(0,1,0)$ and $(0,2,0)$ in either order. Cosine normalization makes all six
+options identical. The empirical gaps are .29, .63 and .02. The same
+normalization erased only two otherwise distinct comparisons among 1,394
+development pairs. Two follow-up analyses retained count magnitude, using
+$h/\sqrt{12}$ or the normalized vector $(1,h)$. Both restored distinguishability.
+With the first, regret in 2021 and 2023 increased to .19832 and .19851.
+With the second it increased to .19691 and .19699. Resolving a structural
+difference did not establish the direction of its effect.
+
+An independent implementation using singular value decompositions reproduced
+11,489 saved rows for the five initial views. The maximum discrepancy was
+$3.61\times10^{-12}$ in development and $5.36\times10^{-14}$ outside development.
+\newpage
+\sect{11\quad What a threshold could achieve in hindsight}
+For binary menus let a rule follow the original hard recommendation with
+probability $f(z)$ and otherwise choose uniformly. The common function
+$f$ is nondecreasing in a scalar $z$, satisfies $f(0)=0$ and stays in
+$[0,1]$. We considered the absolute predicted gap, the fraction of squared
+contrast already observed, and the conditional bias $|2p-1|$ from Section 4.
+
+On a finite set of scores such functions are mixtures of positive threshold
+steps and the zero function. Write $G_{kt}$ for the reduction from uniform
+loss using step $t$ on task $k$. The largest attainable minimum reduction is
+\[
+ \max_{\omega\in\Delta}\min_k(G\omega)_k
+ =\min_{\pi\in\Delta}\max_t(\pi^\top G)_t.
+\]
+The dual supplies an upper bound for every monotone rule in the class.
+
+\legendtext{Table 3.}{Fitting on the same three year-end outcomes gives
+an upper bound for that archive. Fitting on development uses two studies
+instead. Entries are minimum reductions from uniform loss over three cutoffs.}
+{\centering\small
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Confidence score & Steps & Fitted on cutoffs & Transported fit\\\midrule
+Absolute gap & 55 & .000625 & .000000\\
+Projected fraction & 55 & .001250 & .000000\\
+Conditional bias & 55 & .016716 & .000000\\
+Mixture of all three & 165 & .016716 & .000000\\
+\bottomrule
+\end{tabular*}\par}
+The calendar optimum for the mixture is $14357/858880$. Its two active
+bias thresholds have weights $342/671$ and $329/671$. Year weights
+$(306,365,0)/671$ certify the upper bound by rational arithmetic on the
+archived decimals. This calculation uses the answers it scores.
+
+We then fit on 182,400 binary development decisions, counting repeated
+budgets, draws and orders, with equal protocol weights in each study.
+The best mixture used a single bias threshold of .00021666. With that
+threshold the proposed order tied uniform at all three cutoffs and yielded
+.12478 across the eight teams, keeping the original choice for larger menus.
+Both development studies, including Kelly (2021), entered calibration
+for every cutoff.
+
+\sub{Predicting abstention without measuring any outcomes}
+For a unit contrast, let $z$ be the fraction of squared length captured by
+the full bank. Since $B\le 1$ in Section 4, the largest conditional bias
+of any prefix is at most $(1-\sqrt{1-z})/(1+\sqrt{1-z})$. To reach a
+threshold $t$ it is necessary that
+\[
+ z\ \ge\ 4t/(1+t)^2 .
+\]
+The development threshold requires $z\ge .00086626$. Even with no ridge
+and all references available, Thorpe reaches at most .00035840 in the three
+calendar pools. Thus every possible order must revert to uniform for these
+nine menu--cutoff instances, whatever differences it observes. The same test
+rules out four of the 19 binary menus in the eight-team study.
+
+\newpage
+\sect{12\quad Discussion}
+The choice of comparator changes the scientific conclusion. A more useful
+allocation for one predictor can still lose to collecting no references.
+A tie in the representation cannot be repaired by buying a longer panel.
+A genuine difference in features may still project almost entirely outside
+the reference span. These two problems require separate diagnostics.
+\sub{Transfer across studies and dates}
+For these data, the practical difference is large. Directly using the
+fingerprint ranking gave the lowest regret of the tested proposed-order
+decisions across teams. The normalized count rule improved one calendar comparison and forced ties
+in the other two. Calibrating the weight on a
+ranking in the two development libraries supplied little guidance at the
+smaller margins seen outside them.
+
+A publication date can change a decision even with the same predictor.
+Ly entered the first-appearance order in seventh position for Thorpe.
+The two preceding annual cutoffs could not include it. The change in the
+Thorpe mean from .22531 with the 2023 pool to .21625 at first appearance
+still left uniform choice ahead at .19625. For the earlier Golosov event,
+requiring eight distinct connectivities instead of stereochemical backbones
+would leave only seven. Its contribution to the two-team average depends on
+the distinction.
+
+\sub{Which guarantees survive a change of scale?}
+The two settings also differ mathematically. With a known radius, an observed
+component leaves a limited residual budget. Under normalization by unknown
+scale, the unobserved component can grow without bound at the same observations.
+If $A\cap V=\{0\}$, equation (3) at zero slack forces the baseline's expected
+score. Positive independent error coordinates imply this intersection is trivial.
+The randomized gain in Section 9 trades a small amount of pointwise protection
+for a small reduction in worst-case risk. These guarantees depend on the feature
+space and the allowed errors. They do not quantify experimental precision.
+
+\sub{Scope and reproducibility}
+Cross-team separation addresses reuse of sources and structures. It leaves
+protocol heterogeneity, repeated references and few distinct target groups. A further screen of 18 supplementary tables across 15 articles
+found six with a PAMPA header. None supplied a new within-parent decision.
+An informative next test would use a new team's alternative sites on
+the same parent and fix the scoring rule before the measurements are revealed.
+
+The \href{https://github.com/DCarchimonde/cyclic-peptide-edits/blob/main/B_PAMPA/DECISION_FRONTIER.md}{replication guide}
+links the dated source audit, all orders, failed transfers, the threshold
+certificates, extended proofs and numerical checks. The
+\href{https://github.com/DCarchimonde/cyclic-peptide-edits/blob/544665854d1b6219b9cfeaadc960b7f3b5bf4946/B_PAMPA/manuscript/Reference_Selection_External.pdf}{earlier manuscript}
+gives the allocation algorithm, curation rules and original controls.
+\newpage
+\sect{Appendix A\quad Sequential lower bounds and certificates}
+\sub{Known radius, equation (2)}
+For the best fixed panel put $z=\norm{Px}$, $m=|\ip{a}{Px}|\le ez$ and
+$h=d\sqrt{1-z^2}$. For $m<h$, substitution of the clipped bias gives
+$\tfrac12\max\{h-m^2/h,(1-\eta)(m+h)\}$. The first term in braces is
+at most $d$. The second, divided by $1-\eta$ when positive, is bounded
+by $\min(ez,h)+h$, maximized at $z=\min(e,d)$. This gives $\psi(e)$.
+
+For any deterministic sequential rule, zero observations allow opposite
+residual completions and force risk at least $d/2$. If $d>0$, run the
+rule at $x=ca$ for $0<c<\min(1,d/e)$, taking $d/e=\infty$ if $e=0$.
+Let $f\le e$ be the projected fraction on this path. Every parameter matching
+its final projection follows the same path by induction. The compatible
+gap interval has endpoints
+\[
+ cf^2\ \pm\sqrt{(1-f^2)(1-c^2f^2)} .
+\]
+Both signs occur. The cap thus forces an error probability at least
+$(1-\eta)/2$ at the positive endpoint. That endpoint equals
+$\cos(\arcsin f-\arcsin(cf))$, decreasing in $f$. Substitute $e$ and let
+$c$ approach its upper limit to obtain $(1-\eta)\psi(e)/2$. If $d=0$,
+the gap can be observed exactly.
+
+\sub{Unknown scale, equation (5)}
+Follow the path at $x=a$, with final projection $P_J$ and probability $p$
+of choosing the first option. Write $\delta=\norm{(I-P_J)a}\ge d>0$.
+All nonzero $x_t=a-t(I-P_J)a$ share that path. Loss is $1-p$ at $t=0$
+and tends to $p\delta$ as $t\to\infty$. The larger is at least
+$\delta/(1+\delta)$. Both signs are possible, so $1-p\ge(1-\eta)/2$.
+
+\sub{Certifying the complete tradeoff in equation (6)}
+Each dual distribution gives an affine lower bound in $\eta$. Interpolating
+primal policies at successive intersections of lower lines gives an affine
+upper bound on that interval. The largest discrepancy occurs at an endpoint.
+For both three-piece cases a triple of sign vectors has both signs in every
+coordinate. With $H=3/\sum_s(1/r_s)$ over the triple, weights $H/(3r_s)$
+give the additional line $H(1-\eta/3)$. The primal and lower envelope agreed
+within $4\times10^{-16}$ for the computed radii. These checks use floating-point
+arithmetic. The repository includes primal designs, dual witnesses, and
+a separate calculation of the radii by nonnegative least squares.
+
+\sub{Numerical tests of the limiting cases}
+With a full bank determining the target, the sign constraints in (6) change.
+The supplement derives them by intersecting the observation sign regions
+with the positive target half-space. Independent linear programs on
+63 synthetic banks, including 48 with zero full-bank residual, verified the
+binary cases. A further 30 finite-menu calculations checked (4), and
+270 transcript tests checked (3). The largest discrepancy across these
+tests was $2.17\times10^{-15}$.
+\newpage
+\begingroup
+\small
+\setlength{\parskip}{1pt}
+\bibliographystyle{unsrt}
+\bibliography{refs,extra,theory,externalrefs,frontierrefs}
+\endgroup
+\end{document}

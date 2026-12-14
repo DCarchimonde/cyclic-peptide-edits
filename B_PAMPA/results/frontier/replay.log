@@ -1,0 +1,19 @@
+RECOMPUTED calendar_margins
+RECOMPUTED frontier_external
+RECOMPUTED publication_replay
+RECOMPUTED uniform_geometry
+RECOMPUTED relative_checks
+RECOMPUTED bias_ceiling
+RECOMPUTED orthogonal_frontier
+RECOMPUTED randomized_contrast
+RECOMPUTED verify_frontier
+RECOMPUTED shrinkage_oracle
+RECOMPUTED capped_reference
+RECOMPUTED monotone_transfer_train
+RECOMPUTED frontier_development
+RECOMPUTED count_resolution
+RECOMPUTED monotone_transfer_transfer
+RECOMPUTED check_randomized_contrast
+FRONTIER_REPLAY_OK jobs=16 matched_tables=47
+FRONTIER_API_OK binary=6 random_menus=48 max_abs_error=1.78e-15
+SCREEN_OK files=18

@@ -1,0 +1,86 @@
+{
+  "finite": {
+    "cases": {
+      "no_improvement": 10,
+      "positive_baseline": 28,
+      "safe": 187,
+      "strict": 20,
+      "violation": 83
+    },
+    "max_abs_errors": {
+      "Hausdorff": 1.0677629317623927e-15,
+      "attainment": 8.881784197001252e-16
+    },
+    "menus": 30,
+    "transcript_tests": 270
+  },
+  "seed": 20261214133,
+  "signed": {
+    "banks": 63,
+    "cap_probes": 1260,
+    "cases": {
+      "one": 15,
+      "positive_full_residual": 15,
+      "three_or_more": 18,
+      "two": 15
+    },
+    "cells": 6591,
+    "examples": {
+      "acute_reversed": {
+        "D": [
+          0.5999999999999999,
+          0.5999999999999999
+        ],
+        "rho": [
+          0.8,
+          0.8
+        ],
+        "risk": 0.30000000000000004,
+        "unsigned_projection_formula": 0.29999999999999993
+      },
+      "obtuse": {
+        "D": [
+          1.0,
+          0.44721359549995804
+        ],
+        "rho": [
+          -0.7071067811865475,
+          0.8944271909999159
+        ],
+        "risk": 0.5,
+        "unsigned_projection_formula": 0.3535533905932738
+      },
+      "right": {
+        "D": [
+          1.0,
+          0.7071067811865476
+        ],
+        "rho": [
+          0.0,
+          0.7071067811865475
+        ],
+        "risk": 0.5,
+        "unsigned_projection_formula": 0.5
+      }
+    },
+    "max_abs_errors": {
+      "LP": 2.1649348980190553e-15,
+      "cap": 2.220446049250313e-16,
+      "classification": 1.6653345369377348e-16,
+      "equal_mixture": 1.1102230246251565e-16,
+      "forced_equalities": 0,
+      "halfspace": 6.661338147750939e-16
+    },
+    "paired_LP_solves": 378,
+    "with_zero_sign": 5547
+  },
+  "slack": [
+    0.0,
+    0.025,
+    0.25,
+    0.5,
+    0.9,
+    1.0
+  ],
+  "tolerance": 2e-08
+}
