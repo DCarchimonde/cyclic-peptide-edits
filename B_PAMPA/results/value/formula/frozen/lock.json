@@ -1,0 +1,9 @@
+{
+  "structural_sha256": "3f2ba2f9fac600a8e1507e9a419dd4ccd9dde70c6f1834f3b839b3ac6543cb95",
+  "rows": 5688,
+  "ridge": 0.125,
+  "scale": 0.4,
+  "manifest": "6a211b13cbd47992eefec46922d30e489fc441a0e86c645bee6ea073ecf87964",
+  "plans": "879552341d670fc0d3dee3880a8c6fdbae1e7d3422f4906c9e3a063f85f2a5a9",
+  "implementation": "8e79b93ab2339b2660787f3a2c6476c4c12c21565088f6ce44e0a0a829fcb2bb"
+}
