@@ -1,0 +1,12 @@
+{
+  "bootstrap_draws": 20000,
+  "fixed": 296,
+  "identity_failures": 0,
+  "lock_sha": "2cd9deaffa684380c5b1192765e89635512e1cce0038b5c76fbe5f79299fb6b0",
+  "lotteries": 12,
+  "menu_checks": 315480,
+  "paired": 84,
+  "permuted": 1024,
+  "seed": 20261214,
+  "source_sha": "4c75af7cbace883dfb0bc0106fc68df99dddb765f37a88938721548982445cad"
+}

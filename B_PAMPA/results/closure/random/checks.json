@@ -1,0 +1,11 @@
+{
+  "scores_sha256": "9f7ea57a2727fcebd21ecd82899f903256d6a68c195516733cce9a155b49619f",
+  "manifest_sha256": "6a211b13cbd47992eefec46922d30e489fc441a0e86c645bee6ea073ecf87964",
+  "assignment_sha256": "879552341d670fc0d3dee3880a8c6fdbae1e7d3422f4906c9e3a063f85f2a5a9",
+  "probability_denominator": 1080,
+  "loss_denominator": 1080000000000,
+  "pooled_uniform_marginal_checks": 246,
+  "singleton_exclusion_count_checks": 246,
+  "loss_histogram_checks": 144,
+  "tie_rule": "archived 1e-7 for scores, exact integer comparison for plan losses"
+}

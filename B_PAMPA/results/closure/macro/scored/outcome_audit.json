@@ -1,0 +1,65 @@
+{
+  "archive": {
+    "at_max": 1,
+    "at_min": 54,
+    "distinct": 880,
+    "maximum": -4.5197058,
+    "minimum": -8.0,
+    "mode": -7.09691,
+    "mode_n": 72,
+    "n": 3600,
+    "quantiles": [
+      -7.5228786,
+      -6.7447276,
+      -6.031517,
+      -5.443396375,
+      -5.02726494
+    ],
+    "sd": 0.7838664203375576
+  },
+  "duplicates": {
+    "keys": 120,
+    "nonzero_range": 118,
+    "note": "Repeated connectivity has no known replicate semantics and was excluded before grouping.",
+    "ranges_q0_q25_q50_q75_q100": [
+      0.0,
+      0.1249385,
+      0.2849815,
+      0.448868225,
+      1.1303334
+    ],
+    "rows": 240,
+    "same_smiles": 120
+  },
+  "groups": {
+    "n": 239,
+    "omit_archive_extrema_left": 225,
+    "omit_selected_extrema_left": 225,
+    "within_range_quantiles": [
+      0.0,
+      0.3193283,
+      0.778151,
+      1.35767125,
+      3.0098758
+    ],
+    "zero_span": 4
+  },
+  "selected": {
+    "at_max": 1,
+    "at_min": 13,
+    "distinct": 430,
+    "maximum": -4.5197058,
+    "minimum": -8.0,
+    "mode": -8.0,
+    "mode_n": 13,
+    "n": 693,
+    "quantiles": [
+      -7.3397942,
+      -6.4814858,
+      -5.7544875,
+      -5.2328444,
+      -4.94561694
+    ],
+    "sd": 0.7830419484728596
+  }
+}

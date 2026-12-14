@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "extreme_rows": [
+      54,
+      1
+    ],
+    "extreme_test_rows": [
+      13,
+      1
+    ],
+    "interior_groups": 225,
+    "max_gap": 1.1303334,
+    "median_gap": 0.2849815,
+    "repeat_sizes": {
+      "1": 3360,
+      "2": 120
+    },
+    "repeated_smiles": 120,
+    "same_value": 2,
+    "ties_at_top": 4,
+    "unique_values": 880
+  },
+  "fixed": {
+    "fields": [
+      "spend",
+      "regret",
+      "hit",
+      "gain",
+      "changed",
+      "guarantee",
+      "complete",
+      "without_archive_extremes",
+      "gain_from_partial",
+      "changed_partial"
+    ],
+    "max_abs_diff": 4.979350265443827e-14,
+    "rows": 296
+  },
+  "lottery": {
+    "fields": [
+      "spend",
+      "regret",
+      "hit",
+      "sets"
+    ],
+    "max_abs_diff": 4.64628335805628e-14,
+    "rows": 12
+  },
+  "permuted": {
+    "fields": [
+      "spend",
+      "regret",
+      "hit",
+      "gain",
+      "changed"
+    ],
+    "max_abs_diff": 4.979350265443827e-14,
+    "rows": 1024
+  }
+}

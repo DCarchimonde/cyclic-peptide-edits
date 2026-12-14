@@ -1,0 +1,15 @@
+{
+  "cells": 192,
+  "menus": 23,
+  "teams": 8,
+  "slots": 52,
+  "products": 46,
+  "max_archive_difference": 4.815037257799304e-13,
+  "precision_products": 11,
+  "max_precision_shift": 0.006509456906057309,
+  "thorpe_products": 6,
+  "positive_gap_count": 14,
+  "verified_profile_positions": 30,
+  "max_shared_correction_at_knots": 9.375000000000008e-05,
+  "sup_shared_correction": 0.00018749999999999933
+}
