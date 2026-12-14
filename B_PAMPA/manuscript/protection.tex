@@ -1,0 +1,154 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=22mm,bottom=24mm,headheight=16pt,headsep=8mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,fancyhdr,microtype}
+\usepackage[colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{193858}\definecolor{sea}{HTML}{00788C}
+\hypersetup{linkcolor=sea,urlcolor=sea,pdftitle={How much improvement can a randomized panel guarantee?},pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}DECISION THEORY}
+\fancyhead[R]{\small\sffamily\color{ink}Direct measurements under a fixed budget}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Technical supplement \quad / \quad 14 December 2026}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\sect}[1]{\par{\Large\bfseries\color{ink}#1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\medskip{\large\bfseries\color{sea}#1\par}\nopagebreak}
+\newcommand{\E}{\mathbb E}\newcommand{\1}{\mathbf1}
+\newcommand{\R}{\mathbb R}\newcommand{\B}{\mathcal B}
+\newcommand{\pos}[1]{[#1]_+}\newcommand{\pfend}{\hfill$\square$}
+\linespread{1.15}\renewcommand\arraystretch{1.14}\raggedbottom
+\begin{document}
+{\fontsize{24.88}{28}\selectfont\bfseries\color{ink}How much improvement can\\a randomized panel guarantee?\par}
+\vspace{3pt}
+The answer depends on whom the panel must match. With ten readings among forty products, a static randomized design guarantees $9/11$ of the certified gain of the best of three listed plans. Against every feasible purchase the sharp guarantee falls to $1/4$, even with sequential measurements. We derive these values and construct exact designs for a separate 693-product archive. The mathematical comparison is uniform in the readings. The applications are retrospective.
+
+\sub{1 \quad The comparison}
+A menu $M$ contains at least two candidates. A baseline distribution $p$ assigns them probabilities, which may include zeros. An unknown vector $x$ contains potential readings. Measuring candidate $i$ reveals $x_i$ with an assumed interval $[x_i-e_i,x_i+e_i]$ of fixed finite half-width $e_i\ge0$. Unread scores may take any value. A panel $S$ incurs the sum of the prices of its distinct products. In a single menu write $S$ for $S\cap M$. Define
+\[
+ G_M(S,x)=\sum_{i\in S}p_i\pos{\max_{j\in S}(x_j-e_j)-x_i-e_i},
+ \qquad G_M(\varnothing,x)=0 .
+\]
+This is the maximum improvement over $p$ guaranteed by the interval model. Indeed any change on an unread candidate admits arbitrarily negative improvement. Among read candidates each unit of probability removed at $i$ contributes at most the best lower endpoint minus $x_i+e_i$. Moving all profitable mass to that best lower endpoint attains the sum. A claim about true utility requires simultaneous interval coverage. None of the widths here has an assigned coverage probability.
+
+Nature fixes all readings before a private random draw. A policy selects a feasible panel, either in advance (static) or one reading at a time (adaptive). We seek the largest $\rho\in[0,1]$ such that, for every $M$ and every $x$,
+\begin{equation}
+ \E G_M(S,x)\ \ge\ \rho\max_{A\in\B}G_M(A,x).
+ \tag{1}
+\end{equation}
+Expectation averages the purchase decisions. This guarantee concerns the available certified gain, which can be zero. It does not promise a realized fraction on every draw or a corresponding fractional reduction in hit errors.
+
+Summing with nonnegative weights bounds the gain of the best \emph{single} listed plan on the full batch. For disjoint menus and positive weights, the corresponding uniform aggregate guarantee implies the menu inequalities for static plans by setting readings elsewhere to zero. With shared products, (1) is the criterion throughout. A pooled objective alone can be weaker.
+\newpage
+
+\sect{2 \quad A finite test for comparison with named plans}
+For any static law $\pi$ on feasible panels, it suffices to check finitely many partitions of each menu, even though the readings range over $\R^{|M|}$. Label each item low, middle or high. A zero-width item must be low or high. Write $L,H$ for the low and high sets and $p(D)=\sum_{i\in D}p_i$. Put
+\[
+ T(S)=p(S\cap L)\,\1\{S\cap H\ne\varnothing\}.
+\]
+\textbf{Proposition 1.} Condition (1) is equivalent to
+\[
+ \sum_S\pi_S T(S)\ \ge\ \rho T(A)
+ \quad\text{for every partition, menu and benchmark }A .
+\]
+\textit{Proof.} At a threshold $t$ put $i$ in $L$ if $x_i+e_i<t$ and in $H$ if $x_i-e_i>t$. Ties occur on a set of measure zero. Since $G_M(S,x)=\int_\R T(S)\,dt$, integration proves sufficiency for each fixed benchmark. Conversely choose $\epsilon>0$ no larger than the smallest positive width, or one if all widths vanish. Set $x_i=-e_i$ on $L$, $x_i=\epsilon+e_i$ on $H$, and $x_i=\epsilon/2$ otherwise. Every middle interval covers $[0,\epsilon]$. All panels give exactly $\epsilon T(S)$ on these readings. This proves necessity without allowing the adversary to change widths. \pfend
+
+\sub{Consequences}
+If every width is positive, the condition reduces to pair coverage. For each $i,j$ with $i\ne j$, $p_i>0$ and $\{i,j\}\subseteq A$ for some $A$, the probability of buying both must be at least $\rho$. To see necessity, choose $L=\{i\}$ and $H=\{j\}$. For sufficiency fix any $j\in A\cap H$, sum the pair inequalities over $i\in A\cap L$ with weights $p_i$ and use nonnegativity. Sufficiency holds even at width zero.
+
+Exact readings may allow substitution. With three uniform candidates, choose $\{1,3\}$ or $\{2,3\}$ equally against $\{1,2\}$. At zero width the expected gain is $(|x_1-x_3|+|x_2-x_3|)/6$, at least half the benchmark by the triangle inequality. Setting $x_3=x_1$ or $x_3=x_2$ bounds every mixture by $1/2$ in the worst case. Any strictly positive common width reduces the best uniform fraction to zero by pair coverage.
+
+For a deterministic panel any positive guarantee requires every item in each active $A\cap M$ (size at least two, positive total prior mass). If a missing item has another donor in this intersection, make it alone extremely high. Otherwise make it alone extremely low. Only the benchmark improves. Conversely including this union guarantees one by monotonicity.
+\newpage
+
+\sect{3 \quad Algorithms and the order of information}
+\sub{A flow test for large menus and explicit panel support}
+For each active benchmark $A$ within one menu and each possible high seed $j\in A$, build a separate network. Introduce nodes $u_i,v_i$ per item and $b_S$ per support panel. Unit-capacity arcs connect the source to $u_j$, every $u_i$ to $v_i$, and $u_i$ to $b_S$ whenever $i\in S$. Add $v_i\to u_i$ with capacity one when $e_i=0$. The remaining arcs are
+\[
+ b_S\longrightarrow v_i\ \text{ of capacity }\pi_Sp_i\quad(i\in S),
+ \qquad v_i\longrightarrow\text{sink of capacity }\rho p_i\quad(i\in A).
+\]
+Require flow of $\rho p(A)$ on each network. Capacities are linear in $\pi,\rho$, so these conditions, conservation and the probability simplex form a linear program.
+
+\textit{Proof.} Any cut crossing a unit arc already has capacity at least the target. Otherwise the source-side $u_i$ define $H$ containing $j$ and sink-side $v_i$ define $L$. The unit arcs force disjoint labels, forbid middle labels on exact items and force $b_S$ to the source side when $S$ meets $H$. Placing other panel nodes on the sink side minimizes the capacity for these labels. This cut has capacity
+\[
+ \sum_S\pi_S T(S)+\rho p(A\setminus L).
+\]
+Every permitted partition with seed $j$ gives such a cut. The max-flow min-cut theorem gives precisely Proposition 1. Benchmarks without a high seed need no constraint. \pfend
+
+\sub{A different flow for many panels and small disjoint menus}
+Process menus in a fixed order. A state comprises the count already spent and the menu index. Each local subset creates an arc to the next layer at its updated count. Send one unit from zero to the exact terminal budget. Every path is a feasible panel and each flow is a mixture of paths by acyclic decomposition. The local marginal of a subset is the sum of the corresponding arc weights, so Proposition 1 is linear in these flows. This method replaces enumeration of global panels by enumeration within each menu.
+
+\sub{Why static laws matter}
+An adaptive policy can fail an unconditional pair requirement and still protect a named benchmark. With $p=(1/2,0,1/2)$, widths one and benchmark $\{1,2\}$, buy $1,3$. Add $2$ with probability one when $x_3>x_1$ and one half otherwise. In the first branch monotonicity suffices. In the second branch buying all three earns at least twice the benchmark, since item 3 can donate at least as much as item 1 to item 2. This example allows up to three purchases. Proposition 1 assumes fixed panel probabilities across states.
+\newpage
+
+\sect{4 \quad A sharp bound against all feasible purchases}
+Let $V$ be the union of the menus. Costs $c_i>0$ are additive over distinct products, $C=\sum_{i\in V} c_i$ and $0<B\le C$. Every menu can separately be bought in full. Take all panels of cost at most $B$ as benchmarks. In each menu the right side of (1) is then $\rho G_M(M,x)$.
+
+\textbf{Theorem 2.} Any policy, including an adaptive one, has $\rho\le B/C$. A static law attains equality if and only if every product has inclusion probability $B/C$ and every menu is either fully measured or untouched almost surely. Thus shared products tie entire connected components together at equality. The statement permits sparse priors, unequal prices and mixed widths.
+
+\textit{Proof of the bound.} Couple runs of a policy using the same random seed. Consider the all-zero readings and let $a_i$ be the probability of ever buying $i$ on that path. For each $i$ choose a menu containing it. If $p_i<1$, raise $x_i$ alone to a level greater than $2\max_j e_j+1$. Otherwise lower it alone by that amount. In either case the full menu has positive gain, while panels missing $i$ have zero gain. The probability of reaching $i$ is still $a_i$, because the readings through the decision to buy it are unchanged. By monotonicity any panel earns at most the full-menu gain. Hence $a_i\ge\rho$ and
+\[
+ \rho C\le\sum_i c_i a_i\le B .
+\]
+This argument also bounds the uniform aggregate fraction against the best single feasible panel for disjoint menus. Only the selected menu can improve in each constructed state.
+
+\textit{Proof of equality for static laws.} All marginal probabilities must equal $B/C$ and the cost must be exactly $B$ almost surely. For every $i$ with $p_i<1$, the high-only state forces the full gain whenever $i$ is included, since missing $i$ earns zero. Thus every other $j$ with $p_j>0$ is included whenever $i$ is included. Equal marginals make these inclusion events equal up to null sets. In each menu fix one $j$ with positive mass. Every other $i$ has $p_i<1$ and is therefore tied to $j$, including when $p_j=1$. Transitivity proves the component claim. Conversely a law with the stated properties has expected gain $(B/C)G_M(M,x)$ in every menu and state. \pfend
+
+\sub{Feasibility matters}
+Two disjoint binary menus under a three-read cap have bound $3/4$. No static equal-marginal whole-menu design spends three. At most one complete menu contributes, and choosing either pair equally attains the static optimum $1/2$. We have not characterized adaptive equality when static equality fails.
+\newpage
+
+\sect{5 \quad Why the comparator changes the answer}
+The forty-product task contains eight binary and eight ternary menus. Consider the pooled ten-read Gaussian-bound, exposure and completion plans under the frozen forward order. Their active union contains four binary menus and one triple. Each of these five menus is fully included in at least one plan. The plans spend $10,10,9$. A single extra read in an untouched menu can pad the last plan without changing its gain. With the kernel prior, the first two plans coincide. A half-and-half mixture of the two distinct plans guarantees $1/2$. Each has an active pair or candidate absent from the other, so the deterministic counterexamples in Section 2 prevent a higher fraction on that support.
+
+\sub{A seven-panel law}
+For each of the four binary menus, omit that pair from the eleven-item union with probability $2/11$ and add one otherwise unused item. For each of the three triple members, omit only that member with probability $1/11$. Each required pair is covered with probability $9/11$. This suffices for all widths. Under a cap the four padding reads, one on each applicable branch, can instead be skipped. Mean cost then falls to $102/11$.
+
+\sub{A matching upper bound}
+Use tests with a single high item and all others low, normalized by full-menu gain. Give one such test with positive gain weight one in each binary. On the triple the two prior vectors are $(1/3,1/3,1/3)$ and $(1/2,1/2,0)$. Give the three tests weights $(1/2,1/2,1/2)$ and $(1/4,1/4,1)$ respectively. A test with high item $j$ earns normalized score
+\[
+ \1\{j\in S\}\sum_{i\in S\setminus\{j\}}p_i/(1-p_j)
+\]
+by the partition construction. The total triple score is $3/2$ for three reads, $1/2$ for two, and zero otherwise. Every ten-read panel thus scores at most $9/2$ against total test weight $11/2$. This proves the sharp static ratio $9/11$ for either prior, including exact readings.
+
+\sub{If singleton reads are forbidden}
+Require \emph{exactly} ten reads with no menu contributing one. A full triple then coexists with at most two active binaries. Three would leave a single unusable slot. Multiply the binary test weights by $3/2$ and the triple test weights by three. The upper bound becomes $(15/2)/(21/2)=5/7$. The original comparators retain their at-most-ten cap, including the nine-read plan. For attainment, each triple omission gets probability $1/7$. With the remaining $4/7$ buy the triple, two of the four active pairs uniformly, and the first inactive triple in manifest order. All required pairs have probability $5/7$. Under a mere cap, omitting padding restores $9/11$.
+
+Against every feasible plan the optimum falls to $1/4$. Choose two menus uniformly in each size class and buy them in full. Theorem 2 gives equality. All these fractions concern improvements against their respective comparators. A larger fraction against a smaller family does not imply lower realized regret.
+\newpage
+
+\sect{6 \quad Exact designs and retrospective results}
+For disjoint menus of unit-cost items let $n_m$ count menus of size $m$ and $r=k/\sum_m mn_m$. We construct random counts $Z_m$ whose expectations are $r n_m$ and whose cost is always $k$. Choose the specified number of menus uniformly without replacement within each size class, independently conditional on the counts.
+
+For $m\ge4$ put $s_m=r\sum_{h\ge m}n_h$. With one uniform $U\in[0,1)$ take $Z_m=\lfloor s_m+U\rfloor-\lfloor s_{m+1}+U\rfloor$. This has the desired mean by linearity. Given residual $b=k-\sum_{m\ge4}mZ_m$, choose $Z_3$ between the bracketing integers of parity $b$ with mean $rn_3$. Put $Z_2=(b-3Z_3)/2$. Its expectation follows from the cost identity. Check every positive-probability count satisfies $0\le Z_m\le n_m$. This sufficient construction can fail on other inputs. All seven archived designs pass with rational probabilities.
+
+\sub{Retrospective regret at point readings}
+\begin{center}\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Task and budget & Purchase law & Fraction & Regret & Hit \\
+\midrule
+40 products, 10 & No purchases & --- & 0.242141 & 0.4111 \\
+ & Gaussian bound or exposure & $0^\mathrm{a}$ & 0.036864 & 0.8278\\
+ & Mix the three listed plans & $1/2^\mathrm{a}$ & 0.068404 & 0.7861\\
+ & Seven panels & $9/11^\mathrm{a}$ & 0.074187 & 0.7520\\
+ & No singletons, exact spend & $5/7^\mathrm{a}$ & 0.092975 & 0.7246\\
+ & Balanced full menus & $1/4^\mathrm{b}$ & 0.181606 & 0.5583\\
+\midrule
+693 products, 173 & Historical baseline & --- & 0.463272 & 0.3787\\
+ & Integrated, historical & $0^\mathrm{b}$ & 0.282430 & 0.5502\\
+ & Balanced full menus & $173/693^\mathrm{b}$ & 0.347621 & 0.5338\\
+ & Same-source baseline & --- & 0.262329 & 0.5397\\
+ & Integrated, same source & $0^\mathrm{b}$ & 0.145538 & 0.6946\\
+ & Balanced full menus & $173/693^\mathrm{b}$ & 0.196842 & 0.6546\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small $^\mathrm{a}$ Against the three named plans. $^\mathrm{b}$ Against all feasible purchases. Regret uses log-base-ten PAMPA values. A hit credits scores within $10^{-7}$ of the recorded maximum. The 40-product comparison weights six sources equally, then their menus equally. The separate \href{https://doi.org/10.1021/acs.jmedchem.1c02090.s001}{693-product study} weights 239 menus equally. The same-source baseline uses 506 additional training labels.}
+
+The fixed plans have lower observed regret here, despite a zero uniform fraction. For exact readings $G_M(M,x)$ equals prior regret, hence balanced regret is exactly $(1-r)$ times prior regret. In the 693-product historical case its standard deviation over purchase draws is 0.017247, conditional on the archived table. These extra designs are post hoc. They do not constitute an independent intervention or a test of a single peptide edit.
+
+{\small\textbf{Related methods.} Randomized robust optimization and balanced sampling are established approaches. See \href{https://doi.org/10.1007/s00453-023-01175-3}{Kawase and Sumita} and \href{https://doi.org/10.1093/biomet/91.4.893}{Deville and Till\'e}. The claims here concern the specific interval gain and comparator families defined in (1).}
+\end{document}
+

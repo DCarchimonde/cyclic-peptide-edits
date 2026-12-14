@@ -1,0 +1,9 @@
+{
+  "lp_comparisons": 216,
+  "positive_threshold_rows": 2816,
+  "deterministic_checks": 864,
+  "max_abs_gap": 2.220446049250313e-16,
+  "substitution_example_exact": 0.5,
+  "substitution_example_positive": -0.0,
+  "adaptive_example_states": 729
+}

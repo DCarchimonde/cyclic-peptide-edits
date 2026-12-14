@@ -1,0 +1,53 @@
+cluster,source,variant,pair_id,name
+2013_CHUGAI,2013_CHUGAI,666,o_05302e7c8470f02782,DP-701
+2013_CHUGAI,2013_CHUGAI,667,o_f93fc122e251a8f86e,DP-702
+2015_Marelli,2015_Marelli,1022,o_c5d6a20ee592ea7959,"NMe(1,5)CHA* (2*)"
+2015_Marelli,2015_Marelli,1020,o_e53f4800244669ea83,"NMe(1,6)CHA* (1*)"
+2015_Marelli,2015_Marelli,1019,o_f5894052c7a2030753,"NMe(1,6)CHA (1)"
+2015_Marelli,2015_Marelli,1021,o_f7f379aff2a14bda10,"NMe(1,5)CHA (2)"
+2015_Wang,2015_Wang,1085,o_95be44dd84eab53bd6,Compound.41
+2015_Wang,2015_Wang,1084,o_ddcd2f8e7c093723fa,Compound.40
+2016_Hickey,2016_Hickey,1833,o_43b828ac8804ce6208,c*[PLL-Sar-F] (13)
+2016_Hickey,2016_Hickey,1834,o_d5a1e1c3d88b169b48,c*[PLLG-MePhe] (14)
+2018_Lee,2018_Lee,2292,o_0d6afdd7787396e742,Compound.11
+2018_Lee,2018_Lee,2291,o_1588b0f660e55bca28,Compound.10
+2018_Lee,2018_Lee,2293,o_445cec7e07e45b9c0b,Compound.12
+2018_Lee,2018_Lee,2294,o_66da5c16c1438d50d3,Compound.13
+2018_Lee,2018_Lee,2290,o_d895e2a202feef3238,Compound.9
+2020_Barlow,2020_Barlow,2396,o_06948c843917ccd6e1,No.3
+2020_Barlow,2020_Barlow,2402,o_557a5d5c69b40f19f9,No.9
+2020_Barlow,2020_Barlow,2401,o_e0ba6c8b2b1c562ff7,No.8
+2020_Barlow,2020_Barlow,2401,o_78fb1854deb41612b2,No.8
+2020_Barlow,2020_Barlow,2400,o_7d629b3523cfa123ab,No.7
+2020_Barlow,2020_Barlow,2400,o_10e681b1a01bd07149,No.7
+2020_Barlow,2020_Barlow,2396,o_e0595b9b162c98c46c,No.3
+Sherbrooke,2020_Le Roux,2490,o_4e915d8a698c167e87,nr.24
+Sherbrooke,2020_Le Roux,2488,o_a71665cdb6c0585f03,nr.22
+Sherbrooke,2020_Le Roux,2504,o_3f1b5a7a3a36ba9f4c,nr.38
+Sherbrooke,2020_Le Roux,2502,o_a65fc13e945653d2eb,nr.36
+Sherbrooke,2023_LExact,3416,o_b85f47eb1af88bbf00,ML53
+Sherbrooke,2023_LExact,3413,o_e73919b52e6c20e776,ML50
+Sherbrooke,2023_LExact,3413,o_dab0ad0bcde1939fa3,ML50
+Sherbrooke,2023_LExact,3414,o_ecbbf34326801d0160,ML51
+Sherbrooke,2023_LExact,3411,o_7d06f5acac0dd66db6,ML48
+Sherbrooke,2023_LExact,3410,o_ce540dd997864255ca,ML47
+Sherbrooke,2023_LExact,3409,o_e16836b88dc57c1905,ML46
+Sherbrooke,2023_LExact,3416,o_94a14e8f78cc940460,ML53
+Sherbrooke,2023_LExact,3414,o_ed0a6dfb169a04c2f6,ML51
+Sherbrooke,2023_LExact,3418,o_191164b650b0bcec97,ML55
+Sherbrooke,2023_LExact,3417,o_1942c0926787102fb5,ML54
+Sherbrooke,2023_LExact,3415,o_7c6ea21aa105b60ca1,ML52
+Sherbrooke,2023_LExact,3431,o_44116dc452c10f27cf,ML43
+Sherbrooke,2023_LExact,3430,o_d4423dbabb9a75aa6e,ML42
+Sherbrooke,2024_Ly,8455,o_4b2dacd9c2377f5c9f,19d
+Sherbrooke,2024_Ly,8454,o_d51481a0077a7e549a,19c
+Sherbrooke,2024_Ly,8450,o_a911f5ac8fca26255f,18d
+Sherbrooke,2024_Ly,8449,o_ae31c10d6e103c8415,18c
+Sherbrooke,2024_Ly,8440,o_665d57d77b661bf4a2,14d
+Sherbrooke,2024_Ly,8439,o_beadec089a590aad82,14c
+2024_Thorpe,2024_Thorpe,4.3,o_22f61eed6ffd439676,4.3
+2024_Thorpe,2024_Thorpe,4.4,o_a0b726598539149a8e,4.4
+2024_Thorpe,2024_Thorpe,1.2,o_520f79fe6eecfa70c0,1.2
+2024_Thorpe,2024_Thorpe,1.3,o_88652a81621dbb17d0,1.3
+2024_Thorpe,2024_Thorpe,5.4,o_02e28a3385054e5f05,5.4
+2024_Thorpe,2024_Thorpe,5.3,o_1bf61bc53cbafd3f1b,5.3

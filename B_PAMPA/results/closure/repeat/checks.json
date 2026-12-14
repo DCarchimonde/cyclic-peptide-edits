@@ -1,0 +1,81 @@
+{
+  "Cooper": {
+    "S3_formula_shared_runs": [
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    "S3_formula_wells": 34,
+    "S4_displayed_digest": "8098958fda8b1b6a638ee7d63a8f88d29e0c08305f27d3d3b95e76af5c4079e4",
+    "S4_formula_shared_runs": [
+      1,
+      1,
+      3,
+      1,
+      1
+    ],
+    "S4_formula_wells": 49,
+    "SD_from_rounded_cells": 11.096108376363311,
+    "manual_exponent_corrections": 1,
+    "max_S3_S4_rounding_in_last_digit": 0.5000000000000375,
+    "retained": 122,
+    "rounding_sensitive_SD": "3",
+    "source_rows": 41,
+    "unfiltered": 163
+  },
+  "NH": {
+    "counts": [
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ]
+    ],
+    "labels": [
+      "MP1",
+      "MP2",
+      "MP3",
+      "MP4",
+      "MP5"
+    ],
+    "scores": [
+      -0.1385454303385225,
+      0.10777996138025409,
+      0.15907531029317,
+      0.10777996138025409,
+      -0.1385454303385225
+    ],
+    "training_overlap": {
+      "backbone": 0,
+      "flat_backbone": 0,
+      "flat_full": 0,
+      "full": 0
+    }
+  },
+  "S4_unresolved_orderings_at_printed_precision": 0,
+  "comparisons": 4940,
+  "nonnegative_if_covered": true,
+  "same_reversals_using_S3_mask_with_S4_precision": true
+}

@@ -1,0 +1,12 @@
+{
+  "archive": 3600,
+  "integer_levels": 879,
+  "max_grid": 3022,
+  "max_linear_residual": 0.0018092075360982562,
+  "max_log_residual": 2.8300860055452404e-07,
+  "menus_with_adjacent": 7,
+  "min_grid": 1,
+  "observed_distinct": 880,
+  "test_distinct": 430,
+  "test_levels": 430
+}

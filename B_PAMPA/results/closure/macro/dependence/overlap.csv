@@ -1,0 +1,5 @@
+fit,scaffold,train_rows,n_train,n_test,common,test_rows_shared,menus_shared,test_nn_median,test_nn_q90,test_nn_max,test_nn_ge_070,test_nn_ge_090,bit_identical_pairs,also_count_identical
+historical,typed,2336,18,420,0,0,0,0.16,0.2037037037037,0.2777777777778,0,0,0,0
+historical,generic,2336,18,233,0,0,0,0.16,0.2037037037037,0.2777777777778,0,0,0,0
+singletons,typed,506,373,420,103,265,156,0.7466666666667,0.8523375834851,1,517,29,2,0
+singletons,generic,506,266,233,118,525,224,0.7466666666667,0.8523375834851,1,517,29,2,0
