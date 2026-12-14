@@ -1,0 +1,4 @@
+parent,c_hours,d_hours,CSV_best,c_minus_d_log10_CSV,c_minus_d_log10_S3,agree,reverse,tied,min_diff,max_diff
+14a,16,17,14d,-0.11,-0.11,6,3,0,-0.33,0.04
+18a,17,16,18c,0.52,0.59,9,0,0,0.41,0.82
+19a,16,16,19c,0.08,0.08,8,1,0,-0.06,0.16

@@ -1,0 +1,65 @@
+pool,source,group_id,leader,margin,kind,recorded,lower_margin,status
+archive,2013_CHUGAI,m_cd2a882a09aa9e345f,666,0.09,,False,,unavailable
+archive,2015_Marelli,m_0a02ff31133dd7c3ff,1020,0.1,SD,True,1.7763568394e-15,touch
+archive,2015_Marelli,m_1b4960ed13ac649f3d,1021,0.1,SD,True,-0.2,reversible
+archive,2015_Wang,m_aa57638e181d5e470b,1084,0.35,SEM,True,0.32,stable
+archive,2016_Hickey,m_a5c29951c63bf0fe15,1833,0.5,,False,,unavailable
+archive,2018_Lee,m_d5223aed6d26047fbf,2291,0.03884975746359,SEM,True,-0.02652390819,reversible
+archive,2020_Barlow,m_2f0c3396951f2259c3,2396,0.007968929671276,SEM,True,-0.02391215740541,reversible
+archive,2020_Barlow,m_6272da3ce37029aa1b,2401,0.1338935792612,SEM,True,0.05368485896278,stable
+archive,2020_Barlow,m_7127ff709a89363b59,2396,0.184060188727,SEM,True,0.144492272984,stable
+archive,2020_Le Roux,m_1bf604d3ceca2e6625,2488,0.1,,False,,unavailable
+archive,2020_Le Roux,m_96a60ef1d63fd00ecf,2502,0.1,,False,,unavailable
+archive,2023_LExact,m_4c8806841d4d530c78,3413,0.29,unknown,True,-0.26,reversible
+archive,2023_LExact,m_6436efdd395a8f6441,3413,0.38,unknown,True,-0.21,reversible
+archive,2023_LExact,m_6c47fbc14b1496faf1,3410,0.59,unknown,True,0,touch
+archive,2023_LExact,m_7adcff1a2a529bb582,3416,0.09,unknown,True,-0.37,reversible
+archive,2023_LExact,m_b40c367b4863cfe010,3418,0.1,unknown,True,-0.42,reversible
+archive,2023_LExact,m_ce21aac79d4a7266ed,3430,1.06,unknown,True,0.92,stable
+archive,2024_Ly,m_107ea539aeffe4dd99,8454,0.08,SD,True,-0.04,reversible
+archive,2024_Ly,m_77868f69e744a9af18,8449,0.59,SD,True,0.38,stable
+archive,2024_Ly,m_f44ba4a3712aaee1da,8440,0.11,SD,True,-0.09,reversible
+archive,2024_Thorpe,m_bc282117befdc1325a,4.3,0.29,SD,True,0.22,stable
+archive,2024_Thorpe,m_de287c71b25bb94fc7,1.2,0.63,SD,True,0.58,stable
+archive,2024_Thorpe,m_efd576102a89bd095f,5.4,0.02,SD,True,-0.07,reversible
+drop_mixed,2013_CHUGAI,m_cd2a882a09aa9e345f,666,0.09,,False,,unavailable
+drop_mixed,2015_Marelli,m_0a02ff31133dd7c3ff,1020,0.1,SD,True,1.7763568394e-15,touch
+drop_mixed,2015_Marelli,m_1b4960ed13ac649f3d,1021,0.1,SD,True,-0.2,reversible
+drop_mixed,2015_Wang,m_aa57638e181d5e470b,1084,0.35,SEM,True,0.32,stable
+drop_mixed,2016_Hickey,m_a5c29951c63bf0fe15,1833,0.5,,False,,unavailable
+drop_mixed,2018_Lee,m_d5223aed6d26047fbf,2291,0.03884975746359,SEM,True,-0.02652390819,reversible
+drop_mixed,2020_Barlow,m_2f0c3396951f2259c3,2396,0.007968929671276,SEM,True,-0.02391215740541,reversible
+drop_mixed,2020_Barlow,m_6272da3ce37029aa1b,2401,0.1338935792612,SEM,True,0.05368485896278,stable
+drop_mixed,2020_Barlow,m_7127ff709a89363b59,2396,0.184060188727,SEM,True,0.144492272984,stable
+drop_mixed,2020_Le Roux,m_1bf604d3ceca2e6625,2488,0.1,,False,,unavailable
+drop_mixed,2020_Le Roux,m_96a60ef1d63fd00ecf,2502,0.1,,False,,unavailable
+drop_mixed,2023_LExact,m_4c8806841d4d530c78,3413,0.29,unknown,True,-0.26,reversible
+drop_mixed,2023_LExact,m_6436efdd395a8f6441,3413,0.38,unknown,True,-0.21,reversible
+drop_mixed,2023_LExact,m_6c47fbc14b1496faf1,3410,0.59,unknown,True,0,touch
+drop_mixed,2023_LExact,m_7adcff1a2a529bb582,3416,0.09,unknown,True,-0.37,reversible
+drop_mixed,2023_LExact,m_b40c367b4863cfe010,3418,0.1,unknown,True,-0.42,reversible
+drop_mixed,2023_LExact,m_ce21aac79d4a7266ed,3430,1.06,unknown,True,0.92,stable
+drop_mixed,2024_Ly,m_107ea539aeffe4dd99,8454,0.08,SD,True,-0.04,reversible
+drop_mixed,2024_Thorpe,m_bc282117befdc1325a,4.3,0.29,SD,True,0.22,stable
+drop_mixed,2024_Thorpe,m_de287c71b25bb94fc7,1.2,0.63,SD,True,0.58,stable
+drop_mixed,2024_Thorpe,m_efd576102a89bd095f,5.4,0.02,SD,True,-0.07,reversible
+drop_Ly,2013_CHUGAI,m_cd2a882a09aa9e345f,666,0.09,,False,,unavailable
+drop_Ly,2015_Marelli,m_0a02ff31133dd7c3ff,1020,0.1,SD,True,1.7763568394e-15,touch
+drop_Ly,2015_Marelli,m_1b4960ed13ac649f3d,1021,0.1,SD,True,-0.2,reversible
+drop_Ly,2015_Wang,m_aa57638e181d5e470b,1084,0.35,SEM,True,0.32,stable
+drop_Ly,2016_Hickey,m_a5c29951c63bf0fe15,1833,0.5,,False,,unavailable
+drop_Ly,2018_Lee,m_d5223aed6d26047fbf,2291,0.03884975746359,SEM,True,-0.02652390819,reversible
+drop_Ly,2020_Barlow,m_2f0c3396951f2259c3,2396,0.007968929671276,SEM,True,-0.02391215740541,reversible
+drop_Ly,2020_Barlow,m_6272da3ce37029aa1b,2401,0.1338935792612,SEM,True,0.05368485896278,stable
+drop_Ly,2020_Barlow,m_7127ff709a89363b59,2396,0.184060188727,SEM,True,0.144492272984,stable
+drop_Ly,2020_Le Roux,m_1bf604d3ceca2e6625,2488,0.1,,False,,unavailable
+drop_Ly,2020_Le Roux,m_96a60ef1d63fd00ecf,2502,0.1,,False,,unavailable
+drop_Ly,2023_LExact,m_4c8806841d4d530c78,3413,0.29,unknown,True,-0.26,reversible
+drop_Ly,2023_LExact,m_6436efdd395a8f6441,3413,0.38,unknown,True,-0.21,reversible
+drop_Ly,2023_LExact,m_6c47fbc14b1496faf1,3410,0.59,unknown,True,0,touch
+drop_Ly,2023_LExact,m_7adcff1a2a529bb582,3416,0.09,unknown,True,-0.37,reversible
+drop_Ly,2023_LExact,m_b40c367b4863cfe010,3418,0.1,unknown,True,-0.42,reversible
+drop_Ly,2023_LExact,m_ce21aac79d4a7266ed,3430,1.06,unknown,True,0.92,stable
+drop_Ly,2024_Thorpe,m_bc282117befdc1325a,4.3,0.29,SD,True,0.22,stable
+drop_Ly,2024_Thorpe,m_de287c71b25bb94fc7,1.2,0.63,SD,True,0.58,stable
+drop_Ly,2024_Thorpe,m_efd576102a89bd095f,5.4,0.02,SD,True,-0.07,reversible
