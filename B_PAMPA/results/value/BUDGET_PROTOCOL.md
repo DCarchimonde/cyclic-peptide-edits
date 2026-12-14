@@ -1,0 +1,15 @@
+# Decision costs after the original reference study
+
+Retrospective follow-up to cb6c3e7. Prior PAMPA results, the diagnostic based on direct coverage, and at this point the development-selected no-purchase prior and reference-only challengers have already been examined. All additional analyses of those populations are exploratory. No new PAMPA outcomes are claimed.
+
+## Comparison
+
+Keep eight held-out source groups, weights, budgets of 2,4,...,16 reference-option units and backbone limits. Report purchase count and loss separately. If direct reads are allowed, their cost in units of one reference option is 1,2,3,4 or 8, or direct reads are unavailable. These are scenarios. Use each published within-source product reading once even when a decision reuses it. An unresolved target without a measurement follows either the uniform or the fixed two-study prior. Include the no-purchase policy, the original order with no prior and after prior updating, complete coverage when affordable, targeted partial direct evaluation, and a joint optimizer permitted to allocate to either action. Include a direct-only optimizer using the identical decision criterion. Retain the original comparison for all cases. Log all cells. No outside losses to optimize the design or tune blending weights. Source-level summary takes precedence over purchase-count replicates.
+
+## New joint method
+
+Use linear Gaussian contrasts with shared covariance K + 0.125 I for the common option kernel K (paired ridge 0.25). Project target slots onto coherent within-menu centered product values when the same product appears in multiple menus. Use fixed prefixes of the original structural order, including zero. Given a prefix, a target's predictor can use the reference contrasts and the direct reads in that target's connected component of products. Direct readings reveal contrasts of measured products within the component, so fewer than two reads there supply no contrast. Compute the analytic reduction in expected binary regret. Sum over unordered pairs within each menu, dividing by size minus one, then use historical menu weights. For menus larger than two this is a ranking surrogate. Enumerate the small local direct subsets, share each measurement across all menus of that component, and solve an integer knapsack over components and reference prefix lengths. Report the loss of the argmax under the chosen design. Include a uniform-centered analysis and a historical-prior analysis. Estimate the signal scale from development contrasts only. Check the optimization by independent small-instance enumeration.
+
+## Transfer beyond PAMPA
+
+On AMLB use the separate archival protocol. Also compare the above joint optimizer against its direct-only counterpart and the fixed no-target-read allocation, at the same nominal unit price. Use zero prior and the fixed primary order. Each component has two options. Direct readouts are from the acquisition folds only. This is evidence about transport to algorithm selection and offers no additional peptide evidence. Evaluate the results on the opposite fold half. Report the fixed algorithm baselines even when superior.
