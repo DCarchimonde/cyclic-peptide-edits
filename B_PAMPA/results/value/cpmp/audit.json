@@ -1,0 +1,70 @@
+{
+  "revision": "551b22beef8df17de59286b4822ef720e0aa4d6f",
+  "sha256": {
+    "algorithm_runs.arff": "ad1c85963b5450cedae431d3b8fd8e93bf009af9518f7d91febad4aad31638ab",
+    "algorithm_runs_test.arff": "c8969ff69bcb570cb028e91dd1f22c3ddf72a9b793f6d876df766e7c5617deef",
+    "cv.arff": "a749247cffb8bf73c5203b798efa9b9f4b8bd7ddc56bfa2ce147ed025732e97c",
+    "feature_values.arff": "f626817d09c5c37504d09cad16a2ae92a6e896f1ffa999237c5e6d6a45d721d5",
+    "feature_values_test.arff": "47ad2848b8eeb342569eae8ac7f2b6d1032252b2bdc83cc0f0d34bcc2a87d7b3",
+    "description.txt": "5de92825d02853f1ce5f38c446bd46a333f98e9e536f501560cc5bd550a4df27"
+  },
+  "features": [
+    "stacks",
+    "tiers",
+    "stack-tier-ratio",
+    "container-density",
+    "empty-stack-pct",
+    "overstowing-stack-pct",
+    "group-same-min",
+    "group-same-max",
+    "group-same-mean",
+    "group-same-stdev",
+    "top-good-min",
+    "top-good-max",
+    "top-good-mean",
+    "top-good-stdev",
+    "overstowage-pct",
+    "bflb"
+  ],
+  "n_train": 527,
+  "n_test": 547,
+  "id_overlap": 0,
+  "full_feature_overlap": 0,
+  "original_feature_matches": [
+    [
+      "cv_data4-4-33",
+      "tdata-4-4-19"
+    ]
+  ],
+  "duplicated_original_train": 0,
+  "duplicated_original_test": 4,
+  "status": {
+    "ok": 1526,
+    "memout": 371,
+    "timeout": 211
+  },
+  "status_test": {
+    "ok": 1969,
+    "timeout": 183,
+    "memout": 36
+  },
+  "full_training_winner": "idastar-symmulgt-transmul",
+  "test_win_shares": {
+    "astar-symmulgt-transmul": 0.19195612431444242,
+    "astar-symmullt-transmul": 0.1910420475319927,
+    "idastar-symmulgt-transmul": 0.45521023765996343,
+    "idastar-symmullt-transmul": 0.16179159049360145
+  },
+  "distinct_fastest": 544,
+  "n_assignments": 24,
+  "solver_slots": [
+    "astar-symmulgt-transmul",
+    "astar-symmullt-transmul",
+    "idastar-symmulgt-transmul",
+    "idastar-symmullt-transmul"
+  ],
+  "collision_bank": 6,
+  "direct_decode_max_abs": 8.881784197001252e-16,
+  "n_banks": 10,
+  "n_panel_replays_including_rebuild": 33
+}

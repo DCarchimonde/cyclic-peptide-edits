@@ -1,0 +1,12 @@
+{
+  "scale": "known unit ball",
+  "outcome_inputs": false,
+  "rdkit": "2026.09.3",
+  "ridge": 0.25,
+  "geometries": 12,
+  "numerical_tolerance": 1e-08,
+  "max_abs_gap": 3.774758283725532e-15,
+  "explicit_test_states": 15742,
+  "deterministic_cells": 64,
+  "strict_cells": 64
+}

@@ -1,0 +1,97 @@
+{
+  "overlap": {
+    "full": 0,
+    "backbone": 0,
+    "flat_full": 0,
+    "flat_backbone": 0
+  },
+  "reports": {
+    "2020_Townsend": {
+      "options": 1357,
+      "menus": 636,
+      "products": 1195,
+      "protocols": 36,
+      "top_ties": 202,
+      "gap_max": 0.2857576127450728,
+      "seed": 20261214,
+      "component_sizes": {
+        "2": 389,
+        "3": 139
+      },
+      "donor_calibration_menus": [
+        101,
+        118,
+        180,
+        20,
+        17,
+        22
+      ],
+      "donor_risks": [
+        0.18732286872024861,
+        0.22666280021834062,
+        0.13343599172603995,
+        0.29142794759825325,
+        0.24417920103509622,
+        0.17133870087336245
+      ],
+      "masks_sha256": {
+        "coverage": "ef34d374c677a0744c89db412b0748fe87bf36e61fa5331aeaf01ab7dc3dd5e8",
+        "ties_first": "a3ff23ff0b51d6d150b43f1503e3051aa9c876aa695f96b32075ec88c56ee76a",
+        "closest": "da018f335ca6168fefdf6f834727d023470ac6f84e89a6610e03229e97c52e60",
+        "largest": "91cac7391376a674dd891819deea0ac964d136dfc4cf571c4f34950beaf61a65",
+        "calibrated": "706dd95f02ef1cd2fc8a212b55f595453d09f07f4cc15fad20e5599cff7487fd",
+        "ties_order": "c4332cc03c252e29dbe168b6d8203a12fa25ee685e383a727fab512e9b4f21f2",
+        "closest_order": "0f7956a72b89b2fbce7cd03d8982430d604c23fdd41f8baac102f2c87d7eff82",
+        "largest_order": "f3e90de2474e0c635132b9931b3486679099bc140455eed82aab4c82a27eb65a",
+        "random_order": "e6699ce3c55205c7fc5321e1b013e7eb8878f8696177ff3149ca5d68350c083e"
+      },
+      "prior_tied_regret": 0.1681023102310231,
+      "prior_unique_regret": 0.136036866359447
+    },
+    "2021_Kelly": {
+      "options": 979,
+      "menus": 458,
+      "products": 773,
+      "protocols": 19,
+      "top_ties": 115,
+      "gap_max": 0.5695269014885885,
+      "seed": 20261215,
+      "component_sizes": {
+        "2": 206,
+        "3": 88,
+        "4": 19,
+        "5": 3,
+        "6": 1
+      },
+      "donor_calibration_menus": [
+        182,
+        4,
+        365,
+        45,
+        21,
+        19
+      ],
+      "donor_risks": [
+        0.1568617061932215,
+        0.10981768493560942,
+        0.07143319357092945,
+        0.23198389555936727,
+        0.17991766416446883,
+        0.20232577893443213
+      ],
+      "masks_sha256": {
+        "coverage": "fe366ce4c32e7064cd7bc03dab056f9ce62abb31463483193295ca74648fd4f1",
+        "ties_first": "c3abf9ef9854eb5c96eb4fba309951f1a2b41382c4b4ce8023f790b9e4f293db",
+        "closest": "384c6eeadb293fecd9d10ee2aa39d0c1611bce42e8da6aeb5c4bf73f68a83e34",
+        "largest": "feb4397c4e28af5bf241de74704772f83e37d8f2b24b525bc116bba2080fc51d",
+        "calibrated": "824058bf4df74aa1eb1880d2d03f463bcaf8daec007dccff3245443d2562adaa",
+        "ties_order": "bfbb322da7db12e046c3f414e73686486dd2ee3d3858c2dcd78f7943b00b3106",
+        "closest_order": "dc269134fcb46503e4bcda248a7648365c4123152eb3ee4ac3f60bf725008320",
+        "largest_order": "2ab41a1c9e184ed28bf760a0a3534e217b0054f53f3463c82fbaf54ee7805a85",
+        "random_order": "7842c336149dc5a3964b4c6e1cc7643e205ffea49cef75bd2ccfb40a3668ceab"
+      },
+      "prior_tied_regret": 0.22247826086956524,
+      "prior_unique_regret": 0.16017492711370263
+    }
+  }
+}

@@ -1,0 +1,224 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=23mm,top=21mm,bottom=23mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,fancyhdr,microtype}
+\usepackage[colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{193858}
+\definecolor{sea}{HTML}{00788C}
+\hypersetup{linkcolor=sea,urlcolor=sea,pdftitle={When one random measurement attains the full-bank minimax value},pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}DECISION THEORY}
+\fancyhead[R]{\small\sffamily\color{ink}Randomized reference designs}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Technical supplement \quad / \quad 14 December 2026}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\sect}[1]{\par{\Large\bfseries\color{ink}#1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\medskip{\large\bfseries\color{sea}#1\par}\nopagebreak}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\R}{\mathbb R}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\conv}{\operatorname{conv}}
+\linespread{1.11}
+\renewcommand\arraystretch{1.1}
+\raggedbottom
+\begin{document}
+{\fontsize{24.88}{28}\selectfont\bfseries\color{ink}
+When one random measurement\\attains the full-bank minimax value\par}
+
+A single reference can serve several decisions. We give finite conditions under which one randomized measurement attains the minimax expected regret of an unrestricted observer, even when the latter can read every reference. Two ingredients matter. The state is fixed before the reference draw, and the rule knows a common bound on its norm. In an orthogonal example the same budget buys much less. A separate retrospective analysis measures the cost of misspecifying the bound.
+
+\sub{1 \quad Setting}
+A state $x\in\R^d$ satisfies $\norm{x}_2\le 1$. For a known bound $B>0$ apply the rule to measurements divided by $B$ and multiply the risk by $B$. Let $\Phi\in\R^{m\times d}$ have one row per option. Partition the options into menus $I_h$ with positive weights $\omega_h$ summing to one. The product $C=\prod_h \omega_h\Delta_{|I_h|}$ has vertices $\mathcal A$. Each $p\in C$ gives the probability $p_i/\omega_h$ of choosing $i\in I_h$. The score of vertex $a$ is $a^\top\Phi x$.
+
+The available scalar observations are $y=Vx$ with unit rows $v_j^\top$ and $G=VV^\top\succ0$. A known nonzero row norm is divided out of both the row and its observation. A policy selects measurements, possibly adaptively, and returns menu choices. Its expected weighted choice vector at $x$ is $\bar p(x)$. Define
+\[
+ {\cal L}(x)=\max_{a\in\mathcal A}(a-\bar p(x))^\top\Phi x,
+ \qquad {\cal R}=\sup_{\norm{x}_2\le1}{\cal L}(x).
+\]
+The supremum is taken after expectation over the policy's randomization. This timing matters even when observations have no stochastic noise. Assume each single reference is feasible. Restrict all policies to observations from the bank. Define
+\[
+ P=V^\top G^{-1}V,\quad W=\Phi V^\top G^{-1},\quad
+ Z=\Phi(I-P)\Phi^\top,\qquad \norm{u}_Z^2=u^\top Zu .
+\]
+
+\sub{2 \quad A common lower bound}
+Take any distribution $\lambda$ on $\mathcal A$, set $p=\sum_a\lambda_a a$, and write
+\[
+ r_-^2=\sum_a\lambda_a\norm{a-p}_Z^2,\qquad
+ R^2=\max_{a\in\mathcal A}\norm{a-p}_Z^2 .
+\]
+On $\ker V$ all observations are zero. Every policy therefore has a constant expected recommendation $c$ on this subspace. Maximizing over its unit ball gives loss $\max_a\norm{a-c}_Z$. Its square is at least $r_-^2+\norm{p-c}_Z^2$ by averaging. Thus $r_-$ bounds even unrestricted, randomized, adaptive observation from below. Maximizing $r_-^2$ over $\lambda$ yields $r_-=R$. Indeed the derivative toward vertex $a$ is $\norm{a-p}_Z^2-r_-^2$, which is nonpositive at a maximum. The following upper bounds work for any feasible witness with $R>0$.
+\newpage
+
+\sect{3 \quad A one-reference rule and two certificates}
+
+Let $L\in\R^{m\times n}$ have zero column sums within each menu and zero rows wherever $p_i=0$. Define
+\[
+ s_j=\max_{i:p_i>0}|L_{ij}|/p_i,\quad D=\sum_j s_j,\quad
+ q_j=s_j/D,\quad c=\min(1,1/D).
+\]
+If $D=0$ draw any reference and return $p$. Otherwise draw $j$ with probability $q_j$, skipping zero probabilities. Read $y_j$ and return weighted marginals
+\[
+       p+\frac{L_{:j}}{q_j}\,\clip(y_j,-c,c).
+\]
+The update lies between $-p_i$ and $p_i$ coordinatewise and has zero menu sums. Its expectation adds $d=L\widetilde y$ to $p$, where $\widetilde y$ clips all coordinates to $[-c,c]$. Computing this expectation in a proof requires no additional measurements at deployment.
+
+\textbf{Theorem 1.} Put $u=a-p$, $E=R W-ZL$ and
+\[
+ J=R^2G^{-1}+R(L^\top W+W^\top L)-L^\top ZL,\qquad
+ K=\frac{\sqrt{\lambda_{\max}(G)\lambda_{\max}(L^\top Z L)}}{R}.
+\]
+The following are sufficient upper certificates.
+\begin{enumerate}
+\item If $D\le1$ and $J\succ0$, then
+\[
+  {\cal R}\le
+  \frac{R^2+\max_{a\in\mathcal A}\{\norm{u}_Z^2+u^\top E J^{-1}E^\top u\}}{2R}.
+\]
+\item If $D>1$ and $KD\le4(\sqrt{2}-1)$, then
+\[
+ {\cal R}\le R+\frac{2}{R}\max_{a\in\mathcal A}
+        \sqrt{u^\top E G E^\top u}.
+\]
+\end{enumerate}
+Whenever either right side equals $r_-$ the randomized one-reference policy is minimax among all policies of every positive reference budget permitting that draw. This includes the observer with the full bank. With an exact expenditure requirement, each possible draw must extend to a feasible panel of the required size. The remaining readings can be ignored.
+
+\textbf{Proof.} Write $t=\norm{Px}_2=\sqrt{y^\top G^{-1}y}$. The loss against vertex $a$ satisfies
+\[
+ 2R{\cal L}_a(x)
+ \le 2R(u-d)^\top W y+\norm{u-d}_Z^2+R^2(1-t^2).
+ \tag{1}
+\]
+Indeed $\Phi Px=W y$. The unobserved contribution is at most $\norm{u-d}_Z\sqrt{1-t^2}$, to which we apply $2ab\le a^2+b^2$. If $D\le1$ then $d=Ly$, as $|y_j|\le t\le1$. Substitution gives $R^2+\norm{u}_Z^2+2u^\top E y-y^\top J y$. Completing the square proves the first bound.
+\newpage
+
+\sect{4 \quad Clipping and construction of the rule}
+
+For the second bound put $e=L(y-\widetilde y)$. The right side of (1) equals
+\[
+ R^2(1-t^2)+\norm{u+e}_Z^2-\norm{Ly}_Z^2+2(u-d)^\top E y .
+ \tag{2}
+\]
+For $t>0$, the coordinate error is at most $(1-c/t)_+|y_j|$. Since $\norm{y}_2\le\sqrt{\lambda_{\max}(G)}\,t$, we obtain
+\[
+ \frac{\norm{e}_Z}{R}
+ \le K(t-1/D)_+
+ \le \frac{KD}{4}t^2
+ \le (\sqrt2-1)t^2
+ \le \sqrt{1+t^2}-1 .
+\]
+The second inequality follows from $(Dt-2)^2\ge0$. The last follows by rationalizing the square root for $0\le t\le1$. At $t=0$ the error is zero. The triangle inequality now gives $\norm{u+e}_Z^2\le R^2(1+t^2)$. Finally, $p+d\in C$ is a convex combination of vertices. Thus $u-d=a-(p+d)$ is the difference of two convex combinations and
+\[
+  |(u-d)^\top E y|\le2\max_{a\in\mathcal A}
+   \sqrt{(a-p)^\top E G E^\top(a-p)}
+\]
+by Cauchy--Schwarz in the observation ellipsoid. Dropping the negative term in (2) and dividing by $2R$ proves the second bound. \hfill$\square$
+
+\sub{A computable choice of slope}
+
+Let the rows of $F$ form a basis of within-menu differences. With strictly positive $p$ and $FZF^\top$ invertible, set
+\[
+ L=R F^\top(FZF^\top)^{-1}F W .
+\]
+Each column has zero sum in each menu and $F E=0$. In particular $u^\top E=0$ for every vertex and $J=R^2G^{-1}+L^\top ZL\succ0$. For an optimal radius witness, either $D\le1$ or the clipping test suffices for exact equality.
+
+At a boundary center use the rows $a-p$ with positive witness weights in place of $F$, and a pseudoinverse. This ensures the required support. Verify the inequalities of Theorem 1 over \emph{all} vertices, since the smaller row space need not contain every $u$. The numerical implementation checks the final inequalities directly even for interior centers. A failed test leaves the value undetermined.
+
+\sub{An example with a strict advantage}
+Consider one binary menu with row difference $(b,b,b,\sqrt{1-3b^2})$ and references $e_1,e_2,e_3$. Then $R=\sqrt{1-3b^2}/2$, $D=3b/\sqrt{1-3b^2}$ and $K=\sqrt{3}b/\sqrt{1-3b^2}$ for $0<b<1/\sqrt3$. At $b=0.35$ the clipping certificate applies with $KD=1.0064$. The rule attains $0.397649$, whereas every fixed singleton has a null-space lower bound $\sqrt{1-b^2}/2=0.468375$.
+\newpage
+
+\sect{5 \quad When the budget still matters}
+
+\textbf{Theorem 2.} Suppose binary menu $i$ has score gap $x_i$ and weight $w_i>0$. A reference reveals its coordinate exactly. Let $\mathcal F$ be any nonempty finite family of admissible terminal panels, with sampling order unrestricted within a panel. Write $H=\conv\{\mathbf1_J:J\in\mathcal F\}$. The optimal randomized adaptive risk is
+\[
+ \frac12\min_{p\in H}\norm{w\odot(1-p)}_2.
+\]
+Here $\odot$ denotes coordinatewise multiplication. An optimal distribution over fixed panels attains this value.
+
+\textbf{Proof.} Choose a distribution realizing a minimizing $p^*$. Select the better option on observed coordinates and guess uniformly on the rest. Its loss is $\sum_i w_i(1-p_i^*)|x_i|/2$, with supremum equal to the claimed expression. Let $b=w\odot(1-p^*)$. For $b=0$ the proof is complete. Otherwise set $t=b/\norm{b}_2$ and independently randomize the signs of the state $x_i=\pm t_i$. In any adaptive history the unobserved signs remain independent fair signs. Conditional loss on terminal panel $J$ is at least $\sum_{i\notin J}w_i t_i/2$. The first-order condition for projection onto the convex set $w\odot(1-H)$ implies
+\[
+ \langle w\odot(1-\mathbf1_J),t\rangle\ge\norm{b}_2.
+\]
+Averaging proves the lower bound for every adaptive policy. \hfill$\square$
+
+With $m$ equal weights $1/m$ and exactly $k$ observations the value is $(m-k)/(2m\sqrt m)$ by symmetry. Every additional coordinate helps. The archive includes unequal costs and mutually exclusive choices as a second numerical check of the primal and dual bounds.
+
+\sub{6 \quad A converging finite approximation for general banks}
+For finite histories with no repeated observations, put $A=\operatorname{span}\{\Phi^\top(a-a'):a,a'\in\mathcal A\}$ and $M=V(I-\Pi_A)V^\top$. Suppose $M\succ0$, as when every observation has its own error coordinate orthogonal to all options. Take grids covering $[-1,1]$ with mesh $h_j$ and containing zero. Let
+\[
+ \delta=\max_{|\epsilon_j|\le h_j/2}\sqrt{\epsilon^\top M^{-1}\epsilon}<1 .
+\]
+The quantity $\norm{h}_2/(2\sqrt{\lambda_{\min}(M)})$ is a valid upper estimate. Let $g$ be the minimax value when nature's full measurement vector is restricted to grid points with $y^\top G^{-1}y\le1$. All completions of each grid point are retained.
+
+\textbf{Proposition 3.} The continuous minimax value $v$ satisfies $g\le v\le g/(1-\delta)$. The grid problem admits a finite second-order cone formulation.
+\newpage
+
+\sect{7 \quad Proof of the approximation and archive checks}
+
+For a grid history assign a realization weight, initially one. Split this weight among permitted next references and terminal actions. Each possible observed value inherits its reference's full outgoing weight since nature controls that value. For each full feasible grid vector $y$, sum terminal action vectors times their weights over compatible paths to form $\bar p(y)$. These flows are linear, conserve total weight one for each $y$, and can be implemented by normalizing at positive-weight histories. A mixture of deterministic decision trees produces the same flows. For each $a,y$ impose
+\[
+ (a-\bar p(y))^\top W y+
+ \sqrt{1-y^\top G^{-1}y}\,\norm{a-\bar p(y)}_Z\le g .
+\]
+The left side maximizes exactly over all completions, using the observation kernel and its complementary projection. Minimizing $g$ gives the finite program and a lower bound by restriction of nature.
+
+In the continuous game round each observed $(1-\delta)y_j$ to its nearest grid value. This is online. The implicit full vector is $y'=(1-\delta)y+\epsilon$, and
+\[
+ x'=(1-\delta)x+(I-\Pi_A)V^\top M^{-1}\epsilon
+\]
+satisfies $Vx'=y'$ and $\norm{x'}_2\le1$. Every score difference is multiplied by $1-\delta$, and the policy sees the same rounded history on $x$ as the grid policy sees on $x'$. This proves the upper bound. \hfill$\square$
+
+The program grows exponentially in bank size. The following archive checks use Theorem 1 directly. They do not discretize observations.
+
+\sub{Original structural comparisons}
+Use the archived structural kernel with one orthogonal error coordinate of length $0.5$ per reference, query errors set to zero. Thus the reference Gram adds $0.25I$ before normalization. Allocate equal weight successively by team, source, backbone and menu. The table shows menus, joint actions, available binary references, slope load $D$, no-observation radius $R_0$, randomized upper bound $U$, and relative reduction from the archived optimal fixed singleton lower bound.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Held team & Menus & Actions & Refs. & $D$ & $R_0$ & $U$ & Gain (\%)\\
+\midrule
+CHUGAI & 1 & 2 & 18 & 0.490 & 0.529488 & 0.522977 & 0.969\\
+Marelli & 2 & 4 & 17 & 0.345 & 0.331970 & 0.331021 & 0.161\\
+Wang & 1 & 2 & 18 & 0.643 & 0.645625 & 0.623588 & 1.395\\
+Hickey & 1 & 2 & 18 & 0.719 & 0.631193 & 0.610199 & 1.294\\
+Lee & 1 & 5 & 19 & 3.184 & 0.637192 & 0.630129 & 0.761\\
+Barlow & 3 & 12 & 17 & 1.706 & 0.338945 & 0.334935 & 0.923\\
+Thorpe & 3 & 8 & 16 & 0.133 & 0.135979 & 0.135956 & 0.010\\
+Sherbrooke & 11 & 4608 & 10 & 0.260 & 0.369450 & 0.366133 & 0.287\\
+\bottomrule
+\end{tabular}
+\end{center}
+\newpage
+
+\sect{8 \quad Structural gains and retrospective performance}
+Lee and Barlow pass the clipping test with $KD$ of 1.236 and 0.653. Sherbrooke requires a boundary center. Three overlapping calendar pools and a recovered menu also pass. Across the twelve geometries, the largest absolute numerical gap between upper and lower witnesses is $3.78\times10^{-15}$. Explicit coordinates and a QR projection reproduce the null-space bound. A further 15,742 state evaluations include an attaining direction for each geometry. These are floating-point checks. The analytic certificates carry the worst-case claim.
+
+At the eight original teams, the mean relative reduction in the radius is 1.433\% from no measurements. Compared with archived lower bounds for optimal fixed panels of one through eight pairs, the corresponding means are 0.725\%, 0.482\%, 0.325\%, 0.248\%, 0.190\%, 0.149\%, 0.120\% and 0.100\%. The smallest absolute difference among 64 comparisons is $1.75\times10^{-7}$. The gains concern worst-case expected loss, conditional on the specified geometry and known scale.
+
+\sub{Does a plausible scale also improve measured regret?}
+
+We apply the saved randomized policies to archived outcomes and average exactly over reference draws and final recommendations. To diagnose model compatibility, stack the unnormalized observation rows and independent within-menu target differences into $T$. Let $z$ contain all corresponding observed contrasts. The minimum compatible norm is $\sqrt{z^\top(TT^\top)^{-1}z}$ when $T$ has full row rank. The calculation uses every potential reference outcome because the same state must explain all branches. It is a retrospective diagnostic. All eight radii are evaluated, with no choice based on test losses.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$B$ & Mean regret & Hit rate & Outside ball & Loss $> B U$ & Clipped mass \\
+\midrule
+0.125 & 0.112917 & 0.4708 & 8 & 6 & 0.599\\
+0.250 & 0.112678 & 0.4724 & 8 & 3 & 0.424\\
+0.500 & 0.117054 & 0.4640 & 8 & 1 & 0.129\\
+1 & 0.120812 & 0.4561 & 8 & 1 & 0.038\\
+2 & 0.122267 & 0.4513 & 2 & 0 & 0.020\\
+4 & 0.122928 & 0.4493 & 0 & 0 & 0\\
+8 & 0.123257 & 0.4485 & 0 & 0 & 0\\
+16 & 0.123421 & 0.4480 & 0 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Regret is in the archived logarithmic endpoint units. The last column is the mean probability that the absolute scaled reading exceeds the clipping threshold. Counts are over eight teams. Minimum compatible norms range from 1.681 to 2.544. The unit bound fails for all teams, with Thorpe exceeding the nominal loss bound. At $B=4$ all teams are compatible and the mean is near the uniform rule's 0.122978. Both archived D-optimal designs yield 0.095972 with their original decoder at this one-pair budget. Neither is beaten at any tested scale. This replay uses historical records and gives no prospective evidence.
+\end{document}

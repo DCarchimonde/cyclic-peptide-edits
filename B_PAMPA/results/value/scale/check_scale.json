@@ -1,0 +1,18 @@
+{
+  "2020_Townsend": {
+    "max_absolute_error": 4.842792833414933e-13,
+    "batches": 9,
+    "coverage_optima": 9,
+    "partial_optima": 9,
+    "individual_decisions": 5724,
+    "whole_menu_comparisons": 81
+  },
+  "2021_Kelly": {
+    "max_absolute_error": 4.3673398231192095e-13,
+    "batches": 9,
+    "coverage_optima": 9,
+    "partial_optima": 9,
+    "individual_decisions": 4122,
+    "whole_menu_comparisons": 81
+  }
+}

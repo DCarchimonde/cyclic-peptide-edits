@@ -1,0 +1,28 @@
+{
+  "2020_Townsend": {
+    "scale": 0.45125032435873863,
+    "components": 528,
+    "local_subsets": 2668,
+    "largest_component": 3,
+    "integer_denominator": "72057594037927936",
+    "exact_cost_optimum_matched": true,
+    "closure_matched": true,
+    "donor": "2021_Kelly",
+    "donor_binary_menus": 399,
+    "menu_decisions_checked": 4401756,
+    "max_pointwise_harm": 4.440892098500626e-16
+  },
+  "2021_Kelly": {
+    "scale": 0.40237170021039187,
+    "components": 317,
+    "local_subsets": 1992,
+    "largest_component": 6,
+    "integer_denominator": "144115188075855872",
+    "exact_cost_optimum_matched": true,
+    "closure_matched": true,
+    "donor": "2020_Townsend",
+    "donor_binary_menus": 551,
+    "menu_decisions_checked": 3169818,
+    "max_pointwise_harm": 4.440892098500626e-16
+  }
+}
