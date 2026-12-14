@@ -1,0 +1,19 @@
+# Transfer of protected direct measurements to hydration energy
+
+## Fixed before inspecting the scores
+
+Use FreeSolv tag v0.52 from MobleyLab/FreeSolv commit 9d8a8097d587a6c084befbb2abde6dd2a0f31ba3. The SHA-256 of database.txt is 2d13f095713bc39b85f85dd7b4e5483fbb12fc694bf253bb1d92a4c4d484f260. Only header fields and structural counts were inspected before writing this specification. The design is an internal retrospective protocol.
+
+Take all structures parsed by RDKit. Group by exact molecular formula from CalcMolFormula and retain every group containing at least two distinct canonical isomeric SMILES. There are 642 distinct structures, 257 singletons and 385 eligible structures in 125 disjoint menus. Use one unit of cost per individual experimental energy revealed and equal weight per menu. Order candidate IDs lexicographically. Prior scores equal the negatives of the existing GAFF-calculated hydration free energies. Higher scores indicate more favorable hydration. Give equal prior mass to all options within 1e-7 of the maximum in each group. Evaluate against the negatives of experimental hydration free energies, in kcal/mol. No model fitting or calibration on the experimental scores is permitted.
+
+## Allocation
+
+The main endpoint is mean menu regret at a cap of floor(0.25 × 385) reads. Also report 0%, 10%, 50%, 75% and 100% caps, with caps rounded down. Report realized read counts, hit proportion, menus whose decision changes, mean realized improvement and mean lower bound. At every cap maximize each objective separately by enumerating subsets within menus and solving a multiple-choice knapsack across menus. Break objective ties within 1e-12 by lower total spend then lexicographically smaller sorted purchased IDs. A purchase of just one option within a menu has no effect. Retain the unmeasured prior as baseline. Also report a separate all-read control at 100% to check the effect of slack.
+
+Three allocation objectives are fixed. Coverage counts fully observed menus. Exposure sums the prior mass observed in menus with at least two reads. The Gaussian objective sums, for each observed incumbent i, its prior probability times the largest expected positive part of the score difference j minus i among purchased alternatives j. Model calculation errors as centered Gaussian with covariance in (kcal/mol)^2 equal to 0.75 times Morgan bit-vector Tanimoto plus 0.25 times identity. Use radius 2, 2048 bits, RDKit defaults. The marginal standard deviation of 1 kcal/mol is a fixed working scale. Use zero radius for allocation throughout. The nominally protective rule acts only after observations, so experimental uncertainties cannot leak into planning.
+
+## Readout
+
+With only the purchased experimental scores visible, move prior mass from each option whose observed upper endpoint falls strictly below the largest observed lower endpoint to the observed option with that lower endpoint. Break equal lower endpoints by ID order. Leave all other mass in place. For each transfer add the transferred probability times the lower endpoint advantage over the old upper endpoint to obtain the guaranteed gain conditional on simultaneous containment. With zero radii, the primary analysis treats reported experimental values as exact readouts. As sensitivity use each measured compound's reported experimental uncertainty as its radius. This is an interval stress assumption without a joint coverage claim. Apply the same allocation to both readouts, verify each menu's gain inequality and verify equality at zero radius.
+
+This experiment examines finite budgets, menu construction and transfer of the readout rule on historical small-molecule hydration data. The constructed choices are hypothetical. No claim of prospective experimental validation or permeability prediction is implied.
