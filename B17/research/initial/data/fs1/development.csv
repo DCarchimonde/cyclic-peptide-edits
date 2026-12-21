@@ -1,0 +1,13 @@
+split,study,method,regret
+Repeated,Townsend,exchange,0.14436802279874
+Repeated,Townsend,greedy,0.14114632468553
+Repeated,Townsend,leading_exchange,0.1284833922956
+Repeated,Kelly,exchange,0.20334293122271
+Repeated,Kelly,greedy,0.20955854257642
+Repeated,Kelly,leading_exchange,0.17108931495633
+Sublibrary,Townsend,exchange,0.15540290880503
+Sublibrary,Townsend,greedy,0.13028498427673
+Sublibrary,Townsend,leading_exchange,0.13043435534591
+Sublibrary,Kelly,exchange,0.20295169213974
+Sublibrary,Kelly,greedy,0.20890966157205
+Sublibrary,Kelly,leading_exchange,0.16561544759825

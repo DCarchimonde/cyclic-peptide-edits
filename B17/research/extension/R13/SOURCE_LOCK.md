@@ -1,0 +1,5 @@
+# Eligibility record before comparing any new outcomes
+
+ExternalPapp is the primary source extension. ChEMBL 37, 92 A-to-B Caco-2 assay IDs taken from the CAPRICHO index. Apply the metadata, quality and identity screens in external/roster.py. Use 68 assay–scaffold groups, 309 products and 39 source documents. The draft structural inventory held 69 groups. Enforcing the strictly positive measurement rule from item 6 by a boolean mask left one three-member group with only two eligible entries and removed it. No filtering by error or by direction of a comparison. Use 10,000 paired document resamples as the principal uncertainty analysis, with paired group resampling as sensitivity. Selection and evaluation use the same archive value. These records have heterogeneous laboratory protocols. ExternalPapp models are the unaltered ExpansionRx Papp ridge model, calibration scale and 88-group out-of-fold calibration, with no fitting to the new compounds.
+
+Roster SHA-256 6d17ab11cd45f5e44a5730fa84fb640904033596375020e9458e4a2e771c84b2. Primary plan SHA-256 1cd6ec57bb73f285c3fa26d307d2a5de8ca70877fc32acf2a5f96477e409426a.

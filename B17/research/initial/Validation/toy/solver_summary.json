@@ -1,0 +1,43 @@
+{
+  "atom_caps": [
+    0,
+    1
+  ],
+  "coin": {
+    "upper": 0.16666666666666685,
+    "value": 0.16666666666665853,
+    "weights": {
+      "LB": 0.5000000000000053,
+      "LC": 0.49999999999999467
+    }
+  },
+  "counts": {
+    "fallback_required": 4,
+    "feasible_schedules": 3362,
+    "games": 200,
+    "infeasible_queries": 1432,
+    "mixed_optimizers_returned": 4,
+    "oracle_vertex_calls": 6960,
+    "other_feasible_queries": 1568,
+    "payoff_cells": 445368,
+    "positive_cancellation": 7,
+    "strict_coarse_upper_bound": 7
+  },
+  "maximum_absolute_errors": {
+    "basis": 2.8796409701215e-16,
+    "bin_edges": 0.0,
+    "cancellation": 1.1102230246251565e-16,
+    "coin_cdf": 7.244205235679146e-15,
+    "coin_values": 8.132383655379272e-15,
+    "coin_weights": 5.329070518200751e-15,
+    "full": 8.881784197001252e-16,
+    "master": 5.551115123125783e-16,
+    "oracle_all_vertices": 1.1102230246251565e-15,
+    "oracle_restricted": 1.3322676295501878e-15,
+    "residual": 0.0,
+    "simplex": 0.0
+  },
+  "seed": 89841,
+  "solver_sha256": "6040270f27fb47b92d0c99a28466f286a0b4b0ad9215146233af7dfa69835b42",
+  "synthetic_instances": 100
+}

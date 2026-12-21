@@ -1,0 +1,10 @@
+{
+  "groups": 68,
+  "candidates": 309,
+  "reads": 136,
+  "skips": 20,
+  "accepted": true,
+  "weighted_forecast_minimum": 0.032498649211540304,
+  "returned_forecast_minimum": 0.032498649211540304,
+  "overlapping_rows": 0
+}

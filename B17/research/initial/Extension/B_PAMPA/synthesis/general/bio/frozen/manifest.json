@@ -1,0 +1,277 @@
+{
+  "files": {
+    "PROTOCOL.md": "7919c5852092247a0daee5237676a0f704edeca969d09e3bb7a56d389e695390",
+    "forest.py": "ba5b64a9a1fd08e9b73ea0ca416a859fa93604d12a0211604f011f4a2cce734d",
+    "lock_bio.py": "f28868a5e798f43470ca48b4953303b872a347e4cbaa34adbd00fc65726aec74",
+    "lock_site.py": "74d7e9349075afab50d8d090e81e684c016b0e2ebe97e7c2f4cfbb481c43445b",
+    "plan.py": "563f5f6e857b8d1c89ad39ac0d52a474a45656a4ce64e1c73ef7302ba030fe24"
+  },
+  "sources": {
+    "bace": [
+      "bace.csv",
+      "f3fb9ce90bada3e2bd6148b0df13f8f8145a357bf87df0dd5b391ede974fc737"
+    ],
+    "caco": [
+      "4259569.tab",
+      "447d9f1af487c06b080145a2361dbe45af5b27afc83e1a975dd29b9ea535d6ab"
+    ],
+    "hep": [
+      "4266187.tab",
+      "2c217f46600c22e107b72faa2bfb1d9bf799213aee47b601f6e0d6d73b68f274"
+    ],
+    "micro": [
+      "4266186.tab",
+      "4c9047dc1860cc05d5bdc09aa9cfef86a40740605c2ff06990b1fceb6085db9d"
+    ],
+    "ppbr": [
+      "6413140.tab",
+      "54c9520f4b6e04419b18bab7335583c3865d86fc53db40f74c2cff1577c8ec1b"
+    ]
+  },
+  "tasks": {
+    "bace_formula": {
+      "distinct_pair": 2,
+      "large": 0,
+      "n": 50,
+      "pair_hash": "ec3adf933e073e02ab0c18a81f28f24d2fd984ca16c7069b5263936c4ad6c7dc",
+      "pairs": 165,
+      "products": 166,
+      "raw": 1513,
+      "scale": 0.8492544908914911,
+      "sets": 320,
+      "sha": "b14579ad40d19ba9d72c82e79f26970ddc7e00026de2fd3bd23a324c9afd08b8",
+      "size_counts": {
+        "3": 40,
+        "4": 6,
+        "5": 3,
+        "7": 1
+      },
+      "species": 1513,
+      "ties": 0,
+      "train": 959,
+      "train_hash": "f03d66eeaf5e615cec8ef4ba9b538429b5ba506807212af15071c4fd4b8a3458",
+      "unique": 1455,
+      "whole": true
+    },
+    "bace_scaffold": {
+      "distinct_pair": 8,
+      "large": 23,
+      "n": 77,
+      "pair_hash": "7e87ce616f3f745f2f193d04352479d9cc54f980d7d7ffc55892494dde7d0e77",
+      "pairs": 85,
+      "products": 355,
+      "raw": 1513,
+      "scale": 0.8955790839158905,
+      "sets": 1896,
+      "sha": "149acd0342ad70f05af97b002ff3681148263e075bfc504de6102b4848cd50ec",
+      "size_counts": {
+        "3": 26,
+        "4": 22,
+        "5": 7,
+        "6": 3,
+        "7": 16,
+        "8": 3
+      },
+      "species": 1513,
+      "ties": 0,
+      "train": 479,
+      "train_hash": "8482df58438fd978e610e37f8d248a208b80529348bdc3e2ee12699b5817c881",
+      "unique": 1455,
+      "whole": true
+    },
+    "caco_formula": {
+      "distinct_pair": 3,
+      "large": 0,
+      "n": 8,
+      "pair_hash": "0eff779ae3fc24dfb8435e3530d6004d4c180681d6deedb81bdd9b0c28ac982b",
+      "pairs": 49,
+      "products": 26,
+      "raw": 910,
+      "scale": 0.37382438248137756,
+      "sets": 44,
+      "sha": "e88c97646efb46b1bb6d09cf5f3367f8de490c3f248e2b55070022d69ed5321c",
+      "size_counts": {
+        "3": 7,
+        "5": 1
+      },
+      "species": 910,
+      "ties": 0,
+      "train": 635,
+      "train_hash": "604404f0175836b0844ac452d26abfca8c6b03364415a3a60060781651e52f51",
+      "unique": 759,
+      "whole": false
+    },
+    "caco_scaffold": {
+      "distinct_pair": 4,
+      "large": 8,
+      "n": 43,
+      "pair_hash": "e75700131ef4cdb078ad48feb33a191cbb1c2fa234e1fa25c8967ca2a6400a4f",
+      "pairs": 65,
+      "products": 189,
+      "raw": 910,
+      "scale": 0.43683206691240956,
+      "sets": 924,
+      "sha": "4ce622458cbc2795d62287ae644aa1a5fb4d074eea321f17c3ba8aa6eddfe035",
+      "size_counts": {
+        "3": 17,
+        "4": 9,
+        "5": 9,
+        "6": 2,
+        "7": 3,
+        "8": 3
+      },
+      "species": 910,
+      "ties": 0,
+      "train": 300,
+      "train_hash": "e4f24d03a8cef0d1d97a7ec68261d08a48d21cd9a63b47eb8bd0a4cf23b1461e",
+      "unique": 759,
+      "whole": true
+    },
+    "hep_formula": {
+      "distinct_pair": 0,
+      "large": 0,
+      "n": 6,
+      "pair_hash": "0aea3e6ce58e92fc1fbe5be6575f4d8ddf440900c6d288e3f2a6aa5c8d4d4de6",
+      "pairs": 36,
+      "products": 18,
+      "raw": 1213,
+      "scale": 1.0982491332643078,
+      "sets": 24,
+      "sha": "ab540c4f65af5605158890dabdc84ca71caf70725e694b420ad8ac46669a2a5b",
+      "size_counts": {
+        "3": 6
+      },
+      "species": 1213,
+      "ties": 0,
+      "train": 709,
+      "train_hash": "340e69d47d704c480d72664370bae2d3e781e518db84854bd493bdf877ba6a74",
+      "unique": 799,
+      "whole": true
+    },
+    "hep_scaffold": {
+      "distinct_pair": 6,
+      "large": 2,
+      "n": 28,
+      "pair_hash": "bb0bbbccfa11719335a3d817240e328a43f87597b91b8c627908e23f1667825d",
+      "pairs": 54,
+      "products": 130,
+      "raw": 1213,
+      "scale": 1.288534598696497,
+      "sets": 784,
+      "sha": "7421b5d318191d88792a849b82588d861891d064f21ac06920fc16f263381ee7",
+      "size_counts": {
+        "3": 12,
+        "4": 4,
+        "5": 2,
+        "6": 5,
+        "7": 2,
+        "8": 3
+      },
+      "species": 1213,
+      "ties": 0,
+      "train": 530,
+      "train_hash": "69e625785eae6e1f8b199b5bd70a6d24eaecbe5a032a94d667d945e6bfe5b0ee",
+      "unique": 799,
+      "whole": true
+    },
+    "micro_formula": {
+      "distinct_pair": 4,
+      "large": 0,
+      "n": 24,
+      "pair_hash": "d1bb7465b9c0900a01da9ce35eac6142e05388d476185dd75611a8b6a56c58bc",
+      "pairs": 59,
+      "products": 81,
+      "raw": 1102,
+      "scale": 1.0679236687144544,
+      "sets": 180,
+      "sha": "7a4556a2184b28afc4f98dd989702337f67864bd3a495de20f65e82d6f92a67a",
+      "size_counts": {
+        "3": 19,
+        "4": 3,
+        "5": 1,
+        "7": 1
+      },
+      "species": 1102,
+      "ties": 0,
+      "train": 876,
+      "train_hash": "6ebe8cf1980f2e18677b8cdd829b2306519fedac935b5b067d2fd2c25de396c6",
+      "unique": 1075,
+      "whole": true
+    },
+    "micro_scaffold": {
+      "distinct_pair": 4,
+      "large": 10,
+      "n": 41,
+      "pair_hash": "277585a3b42a0c62053da722ed5bedc14e0afecdfd050236d30d461c85c0e4dc",
+      "pairs": 70,
+      "products": 181,
+      "raw": 1102,
+      "scale": 1.1254530129115226,
+      "sets": 964,
+      "sha": "23f4f37c65524fdfa16783d8ce716c5ba3be43d773a2d470e8e15efa53e96900",
+      "size_counts": {
+        "3": 15,
+        "4": 13,
+        "5": 4,
+        "6": 3,
+        "7": 2,
+        "8": 4
+      },
+      "species": 1102,
+      "ties": 0,
+      "train": 581,
+      "train_hash": "ceb3f1fa75b3b9e8f8f1d2015266e6f4dc0ed4215936831cae43b75fbf229009",
+      "unique": 1075,
+      "whole": true
+    },
+    "ppbr_formula": {
+      "distinct_pair": 2,
+      "large": 0,
+      "n": 16,
+      "pair_hash": "050e5aa64b21696889f4be0902e2508b4d41031d8a62317ed6a062b03bf29189",
+      "pairs": 98,
+      "products": 58,
+      "raw": 2828,
+      "scale": 13.279466853659178,
+      "sets": 136,
+      "sha": "d91890887ffae5501c554399f1ca6589d0bf0a5eae22bb64c2c449a2686ae39d",
+      "size_counts": {
+        "3": 10,
+        "4": 4,
+        "6": 2
+      },
+      "species": 1614,
+      "ties": 0,
+      "train": 1292,
+      "train_hash": "c3b133c400d3f81d6beea2ddaaea3a1b0ed732d32d0c846f71f79d3b1f7a223c",
+      "unique": 1546,
+      "whole": true
+    },
+    "ppbr_scaffold": {
+      "distinct_pair": 10,
+      "large": 15,
+      "n": 72,
+      "pair_hash": "ab15bd5b7ca8b88162797f0c7e5be21e7fbdbd9291a182b8b505b96fd16eab0c",
+      "pairs": 93,
+      "products": 313,
+      "raw": 2828,
+      "scale": 15.193367968145779,
+      "sets": 1432,
+      "sha": "d12e4edd6c251392b5d167332df3ebca5f35120a67c98e00be9ea0477fe9338d",
+      "size_counts": {
+        "3": 28,
+        "4": 19,
+        "5": 9,
+        "6": 8,
+        "7": 4,
+        "8": 4
+      },
+      "species": 1614,
+      "ties": 0,
+      "train": 839,
+      "train_hash": "77f32757728de30f9c59f6ed6110d4f4257276666ae5b45f282b36bd5fa099b9",
+      "unique": 1546,
+      "whole": true
+    }
+  }
+}

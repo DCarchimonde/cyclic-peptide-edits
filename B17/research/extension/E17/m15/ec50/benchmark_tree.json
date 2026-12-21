@@ -1,0 +1,160 @@
+{
+  "commit": "7e6de0bd2968c56589c580f2a397f01c531ede26",
+  "entries": [
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL1862_Ki.csv",
+      "sha": "936c1d3d7fdec2536562ee5bbfc6241f8af7b387",
+      "size": 75166
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL1871_Ki.csv",
+      "sha": "5e8cb42371b242eaf880b4b552f0e597421f60c3",
+      "size": 80732
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL2034_Ki.csv",
+      "sha": "2f256b4793835df9ffb4b9563888c15103ce1994",
+      "size": 85670
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL2047_EC50.csv",
+      "sha": "42d850b52eed61f9408ed2e9cf7c08ff3012c1b3",
+      "size": 75522
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL204_Ki.csv",
+      "sha": "c8dc06a01deb8715bb1c20d6902c8153542ca62d",
+      "size": 321335
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL2147_Ki.csv",
+      "sha": "dc0f53a33c0dc9c0782ed91ca6cff0cbfc4fa18a",
+      "size": 146214
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL214_Ki.csv",
+      "sha": "a977136eec376608e1b4900c543c087b9f56f171",
+      "size": 331012
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL218_EC50.csv",
+      "sha": "288e76782fe32de43d5de2d4fe59a8142abb9f54",
+      "size": 112664
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL219_Ki.csv",
+      "sha": "61d787dfb2bf7b1eb7704bf2d9b86aae6e599049",
+      "size": 178991
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL228_Ki.csv",
+      "sha": "c1546c7aae93722bcc54ce00be39e03bbf6d03ad",
+      "size": 164414
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL231_Ki.csv",
+      "sha": "c84930bf12b524d05fd3993d58d2c03af51b8f24",
+      "size": 96780
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL233_Ki.csv",
+      "sha": "9ada0080c0ae0ef8a8f9eba82081723bc5ccbe5b",
+      "size": 378735
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL234_Ki.csv",
+      "sha": "2d53a5619c954b5f9e9ce51e956ecff97c70a3fd",
+      "size": 370354
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL235_EC50.csv",
+      "sha": "b5fc2c369cdf94d554806727a4257dbff034bba5",
+      "size": 252464
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL236_Ki.csv",
+      "sha": "aafef9aab045b1124bc85c3336e4106afae19f63",
+      "size": 330367
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL237_EC50.csv",
+      "sha": "5268da7c41c6042a71b3745de673be041a2a6134",
+      "size": 121657
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL237_Ki.csv",
+      "sha": "0cc4d618ad859c00fc01e773039bdc9b9673ed58",
+      "size": 319940
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL238_Ki.csv",
+      "sha": "2c12cb17f2f602d3e54c8f5a7aeae51997d99e49",
+      "size": 100573
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL239_EC50.csv",
+      "sha": "4c99d84c82f31c2b32b2b6e69bc7f47ecea339b7",
+      "size": 181036
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL244_Ki.csv",
+      "sha": "8f3111311dd4b088ca43fa357fe3c7221a643621",
+      "size": 358300
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL262_Ki.csv",
+      "sha": "203d66210158e761bf51988aa98811a8adc7b5cb",
+      "size": 80861
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL264_Ki.csv",
+      "sha": "456241df4a1eb6cb24c180e476953a041955db32",
+      "size": 272929
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL2835_Ki.csv",
+      "sha": "b9c407453701a9bdd8d188d9dfbbe6ed9a7b78f9",
+      "size": 70762
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL287_Ki.csv",
+      "sha": "4803e13838931a46d8636b73b2f50f2c20c745e4",
+      "size": 121021
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL2971_Ki.csv",
+      "sha": "456675630696f7abd4c3cff77799d69b8e1520c1",
+      "size": 104956
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL3979_EC50.csv",
+      "sha": "ae4329e35eff568d3c461774d8bd5b41973bb110",
+      "size": 121434
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL4005_Ki.csv",
+      "sha": "e99738e680defb7a83652e841615e49ca338ffbf",
+      "size": 101360
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL4203_Ki.csv",
+      "sha": "7cf83bf8e626c74f480151cffd34b12b7d9256b1",
+      "size": 67450
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL4616_EC50.csv",
+      "sha": "773e506f4b8492b4921a7b13096c1e68a862a45f",
+      "size": 84510
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/CHEMBL4792_Ki.csv",
+      "sha": "24e577afbe90dc29d28321600298693bd56d2dd2",
+      "size": 154935
+    },
+    {
+      "path": "MoleculeACE/Data/benchmark_data/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    }
+  ]
+}

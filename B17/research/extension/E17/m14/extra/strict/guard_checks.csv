@@ -1,0 +1,3 @@
+panel,policy,docs,groups,draws,unique_including_full,forecast_minimum,accepted,min_bound,exact_checks,fallbacks,min_groups,max_groups,schedule_sha256
+PappExtra,guard,106,118,10000,10001,0.02356617489079267,1,0.01257672555106026,1,0,108,134,67a46d2fd2ff8f5fc151359f34022ccafab3a3ceab76f5078ed8949f4724bae2
+PappExtra,new,106,118,10000,10001,0.03353482999121121,1,0.021257137345532705,1,0,108,134,e6ebecb09f0618b6dd1aade4f7aedeeac512a824194ab11bf223891479d41950

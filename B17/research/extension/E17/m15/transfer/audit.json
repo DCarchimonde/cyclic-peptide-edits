@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "description": 9878,
+    "units": 249,
+    "special": 339,
+    "type_or_censor": 457,
+    "overlap": 429,
+    "old_doc": 2365,
+    "structure": 113,
+    "human": 13,
+    "repeated": 267,
+    "nonpositive": 22,
+    "size": 1645,
+    "reused_core": 6,
+    "kept": 484
+  },
+  "groups": 121,
+  "assays": 108,
+  "documents": 108,
+  "units": {
+    "10'-6 cm/s": 136,
+    "10^-6 cm/s": 172,
+    "ucm/s": 111,
+    "nm/s": 65
+  },
+  "sizes": {
+    "4": 38,
+    "6": 7,
+    "3": 54,
+    "5": 15,
+    "7": 3,
+    "8": 4
+  }
+}

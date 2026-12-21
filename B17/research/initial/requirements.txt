@@ -1,0 +1,6 @@
+# Figure environment tested with CPython 3.12.16
+matplotlib==3.10.8
+numpy==2.3.5
+pandas==2.2.3
+fonttools==4.61.1
+threadpoolctl==3.6.0

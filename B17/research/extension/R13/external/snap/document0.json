@@ -1,0 +1,144 @@
+{
+  "documents": [
+    {
+      "document_chembl_id": "CHEMBL1141560",
+      "year": 2008,
+      "doi": "10.1016/j.bmcl.2007.11.059",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 18061445
+    },
+    {
+      "document_chembl_id": "CHEMBL1143871",
+      "year": 2008,
+      "doi": "10.1016/j.bmc.2007.09.039",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 17936633
+    },
+    {
+      "document_chembl_id": "CHEMBL1144857",
+      "year": 2008,
+      "doi": "10.1016/j.bmc.2008.01.055",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 18276145
+    },
+    {
+      "document_chembl_id": "CHEMBL1145649",
+      "year": 2008,
+      "doi": "10.1016/j.bmcl.2008.04.005",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 18442904
+    },
+    {
+      "document_chembl_id": "CHEMBL1155911",
+      "year": 2008,
+      "doi": "10.1016/j.bmcl.2008.06.102",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 18640835
+    },
+    {
+      "document_chembl_id": "CHEMBL1154516",
+      "year": 2009,
+      "doi": "10.1016/j.bmcl.2008.11.049",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 19046881
+    },
+    {
+      "document_chembl_id": "CHEMBL1649066",
+      "year": 2011,
+      "doi": "10.1021/jm100978n",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 21128663
+    },
+    {
+      "document_chembl_id": "CHEMBL1777722",
+      "year": 2011,
+      "doi": "10.1016/j.bmcl.2011.04.023",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 21543226
+    },
+    {
+      "document_chembl_id": "CHEMBL2169886",
+      "year": 2012,
+      "doi": "10.1021/jm300967g",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 22924734
+    },
+    {
+      "document_chembl_id": "CHEMBL2311383",
+      "year": 2013,
+      "doi": "10.1021/jm301661h",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 23245208
+    },
+    {
+      "document_chembl_id": "CHEMBL2396628",
+      "year": 2013,
+      "doi": "10.1021/jm400209h",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 23735006
+    },
+    {
+      "document_chembl_id": "CHEMBL2401653",
+      "year": 2013,
+      "doi": "10.1016/j.ejmech.2013.04.007",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 23747805
+    },
+    {
+      "document_chembl_id": "CHEMBL3098054",
+      "year": 2014,
+      "doi": "10.1016/j.bmc.2013.11.037",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 24332858
+    },
+    {
+      "document_chembl_id": "CHEMBL3286091",
+      "year": 2014,
+      "doi": "10.1021/jm500432n",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 24809953
+    },
+    {
+      "document_chembl_id": "CHEMBL3286179",
+      "year": 2014,
+      "doi": "10.1021/ml400526d",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 24900876
+    },
+    {
+      "document_chembl_id": "CHEMBL3297733",
+      "year": 2013,
+      "doi": "10.1016/j.bmc.2013.09.054",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 24139169
+    },
+    {
+      "document_chembl_id": "CHEMBL3425496",
+      "year": 2015,
+      "doi": "10.1016/j.ejmech.2015.04.049",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 25974856
+    },
+    {
+      "document_chembl_id": "CHEMBL3774338",
+      "year": 2016,
+      "doi": "10.1021/acs.jmedchem.5b01635",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 26741168
+    },
+    {
+      "document_chembl_id": "CHEMBL3774357",
+      "year": 2016,
+      "doi": "10.1016/j.bmcl.2016.01.062",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": 26852363
+    },
+    {
+      "document_chembl_id": "CHEMBL3785091",
+      "year": 2016,
+      "doi": "10.1039/C5MD00479A",
+      "doc_type": "PUBLICATION",
+      "pubmed_id": null
+    }
+  ]
+}

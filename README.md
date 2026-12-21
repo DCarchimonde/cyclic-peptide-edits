@@ -4,8 +4,25 @@
 |---|---|---|---|
 | [R0_Cho](R0_Cho/README.md) | 按 Cho 等的结构筛选门槛重评分六个归档 TREM2 复合物，实验参照为 TP4 | `cyc_r0` | `R0_01_Rescore` |
 | [B_PAMPA](B_PAMPA/README.md) | 给同一母体的多个主链 N-甲基化位点排序，与实测 PAMPA 通透性比较 | `cyc_b` | `B_01_Quick` |
+| [B17](B17/README.md) | 固定测量预算下的分子筛选，比较平均选择损失与精确命中 | `b17_replay` | `python -B verify.py` |
 
-## Windows 首次运行
+## B17 论文复现
+
+[英文复现指南](B17/README.md) · [20 张图的 Python 源码](B17/plots/) · [绘图数据对照表](B17/plots/Data_Map.csv) · [需在本地准备的输入](B17/LOCAL_INPUTS.tsv)
+
+在仓库根目录打开 Anaconda Prompt，单独设置 B17 环境。下方原有的 `SETUP_WINDOWS.cmd B` 只用于早期 B_PAMPA 工程。
+
+```bat
+cd B17
+conda create -n b17_replay python=3.12 pip -y
+conda activate b17_replay
+python -m pip install -r research\requirements.txt
+python -B verify.py
+```
+
+回放成功时末行显示 `B17_REPLAY_OK`。运行 `python -B plots\Run_All.py` 可用公开输入重绘 18 张图。图 4 和图 S2 需按[本地重建说明](B17/plots/README.md)补齐 4 份数据。完整模型重拟合另需按来源说明获取数据。
+
+## R0_Cho 和 B_PAMPA 的 Windows 首次运行
 
 在 Anaconda Prompt 中执行。以下命令把仓库放在 `D:\Research`，使用已安装的 Git for Windows 和 Conda。
 

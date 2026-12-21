@@ -1,0 +1,6 @@
+{
+  "static_penalty_comparisons": 57600,
+  "deterministic_adaptive_pairs": 65536,
+  "mixed_adaptive_pairs": 11025,
+  "synthetic_profiles_per_check": 81
+}

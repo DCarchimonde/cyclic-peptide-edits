@@ -1,0 +1,36 @@
+{
+  "flat": 0,
+  "fold_size": [
+    82,
+    81,
+    81,
+    81,
+    81
+  ],
+  "groups": 385,
+  "hashes": {
+    "PROTOCOL.md": "faee9372d7d9210e44128e332e62a77d12aae23eb4b9b1faaf9a550ce84d5f87",
+    "aggregate.py": "018f46e353ab75a1bf49bbb8fa2fc90a2007692e962ef33d4c18f1c4cc5118af",
+    "policies.py": "1d8f6d10a53af327b9f642bd706285dc2e15cf3356a2722d1ac10f3b836a8104",
+    "replay.py": "7130a1d6c6b7b078939abc0c7d067d71c8c2e82152affeb4ab7b23e62bd518ee"
+  },
+  "largest": 4,
+  "overlap": {
+    "davis": {
+      "ligands": 3,
+      "same_prefix": 390
+    },
+    "kiba": {
+      "ligands": 1,
+      "same_prefix": 0
+    }
+  },
+  "range": [
+    0.0,
+    100.0
+  ],
+  "shape": [
+    406,
+    640
+  ]
+}

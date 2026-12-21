@@ -1,0 +1,7 @@
+path	sha256	purpose
+research/extension/R13/Validation/raw/biogen.csv	2cfabc2667740c224487876c33b23124159ef43294e0f9e4d926cb6276c95a3b	fetch from original provider or local cache
+research/initial/Validation/raw/biogen.csv	2cfabc2667740c224487876c33b23124159ef43294e0f9e4d926cb6276c95a3b	fetch from original provider or local cache
+research/initial/data/f1/comparisons.csv	af86b2264f16abf802ddc1df71ea69522c7bc82d5950d20e7e1c2c45f364ac46	fetch from original provider or local cache
+research/initial/data/f1/example.json	385ed878c09e315214de64942cf952416ded7940fc9432c3fc4dc93949fd7bf9	fetch from original provider or local cache
+research/initial/data/f1/structure.json	2e4ba0c7ce122fd642fa928a690bad12f5036b73e9433d4b66439175bc6aea79	fetch from original provider or local cache
+research/initial/data/f4/positions.json	ac30a22e1606a5cf454234e336e5d1f99937ddb7c09c03536c6312d9376a374d	fetch from original provider or local cache

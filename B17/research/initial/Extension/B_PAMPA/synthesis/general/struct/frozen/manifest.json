@@ -1,0 +1,83 @@
+{
+  "aq": {
+    "complete": 79,
+    "iterations": {
+      "common": 208,
+      "full": 246,
+      "mean": 82,
+      "path": 80,
+      "plus_draw1": 211,
+      "plus_draw2": 214,
+      "plus_mean": 215,
+      "plus_path": 214
+    },
+    "missing_groups": 0,
+    "test": {
+      "double": 291
+    },
+    "ties": {
+      "common": 0,
+      "full": 0,
+      "mean": 0,
+      "path": 0,
+      "plus_draw1": 0,
+      "plus_draw2": 0,
+      "plus_mean": 0,
+      "plus_path": 0
+    },
+    "train": {
+      "double": 3074,
+      "failed": 24,
+      "single": 50,
+      "size": 225
+    }
+  },
+  "generation": {
+    "cache": "fbae0c829b56731b60f5ed6ae5205e3a094cb1e2d6ed7d7b9d740bea3c7f6a47",
+    "code": "a920ac286815da5c2c5345629d62423886665ffc2df4afefe5e1d5d2a05a379f",
+    "counts": {
+      "double": 11827,
+      "failed": 40,
+      "single": 196,
+      "size": 1208
+    },
+    "protocol": "eaa29457eece56f55e9ee09ca343e846c0454c8f224b6db09b9b1d9f86e2e8b2",
+    "rdkit": "2026.09.3"
+  },
+  "orders": "159b0d63c49c87c5ed83296de5ab69736b8d2d8542f8af010d9d020ce8fab431",
+  "planner": "0cf09d09e8b6b55925c146e7fd9818a1f14f4df23498510313dcb8b0fb7f0ae6",
+  "site": {
+    "complete": 378,
+    "iterations": {
+      "common": 281,
+      "full": 320,
+      "mean": 127,
+      "path": 123,
+      "plus_draw1": 323,
+      "plus_draw2": 321,
+      "plus_mean": 324,
+      "plus_path": 323
+    },
+    "missing_groups": 0,
+    "test": {
+      "double": 1266,
+      "single": 4
+    },
+    "ties": {
+      "common": 0,
+      "full": 0,
+      "mean": 0,
+      "path": 3,
+      "plus_draw1": 0,
+      "plus_draw2": 0,
+      "plus_mean": 0,
+      "plus_path": 0
+    },
+    "train": {
+      "double": 7979,
+      "failed": 16,
+      "single": 146,
+      "size": 992
+    }
+  }
+}

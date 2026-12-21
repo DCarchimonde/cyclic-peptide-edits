@@ -1,0 +1,10 @@
+{
+  "Datasets.xlsx": "a5f998a690ff48d820afe11b23d2522e95ff11764f6d13c773749750f3ea8d42",
+  "advance/positions/frozen/manifest.json": "1cff43536883b646ae2152204c296b303fa79b34b0154a25f9de3f149b7c5689",
+  "advance/positions/frozen/site.json": "88409ad1c1a15a7e170114ed12a8d11321b8aa940f292738406c36431aed55fc",
+  "general/struct/frozen/orders.csv": "159b0d63c49c87c5ed83296de5ab69736b8d2d8542f8af010d9d020ce8fab431",
+  "general/struct/out/group.csv": "099aaac07e3368f1bd2c6407ef79fc0caee667c8701b84f1c1f581ab78e042d6",
+  "general/struct/out/summary.csv": "1f4739c55c6cdd6f7f3a4f52fbc4db02e8554b6e370aa8a63515fe4eb921ea30",
+  "general/struct/out/contrast.csv": "45c0a4121ef3e80d29c05fe4cd91eeb0d773539eff2fbf94af1d26f0997ae723",
+  "general/struct/out/stability.csv": "26211ab924371d6aa0630fcb169be6ff3247fc0d530dd8fca562ce2e8eb90deb"
+}

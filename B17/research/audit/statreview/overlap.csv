@@ -1,0 +1,11 @@
+panel_A,panel_B,shared_test_connectivity_keys,shared_test_scaffolds,shared_ChEMBL_documents
+Wang,Papp,0,0,
+Wang,ExternalPapp,0,1,
+Wang,PappStrict,0,0,
+Wang,PappExtra,0,0,
+Papp,ExternalPapp,0,0,
+Papp,PappStrict,0,0,
+Papp,PappExtra,0,0,
+ExternalPapp,PappStrict,0,0,0
+ExternalPapp,PappExtra,0,0,0
+PappStrict,PappExtra,473,118,106

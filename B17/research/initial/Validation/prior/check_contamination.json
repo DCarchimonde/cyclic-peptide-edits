@@ -1,0 +1,7 @@
+{
+  "static_plans": 7,
+  "adverse_tables": 648,
+  "penalty_vertices": 8,
+  "mixture_fraction_checks": 140,
+  "separate_minima_strictly_looser": 81
+}

@@ -1,0 +1,7 @@
+RDKit 2026.09.3
+LOG HLM_CLint (mL/min/kg) {'nonmissing': 3087, 'missing': 434, 'train': 2420, 'calibration': 172, 'groups': 56, 'products': 223}
+LOG MDR1-MDCK ER (B-A/A-B) {'nonmissing': 2642, 'missing': 879, 'train': 2124, 'calibration': 145, 'groups': 41, 'products': 157}
+LOG SOLUBILITY PH 6.8 (ug/mL) {'nonmissing': 2173, 'missing': 1348, 'train': 1718, 'calibration': 119, 'groups': 41, 'products': 160}
+LOG PLASMA PROTEIN BINDING (HUMAN) (% unbound) {'nonmissing': 194, 'missing': 3327, 'train': 163, 'calibration': 9, 'groups': 4, 'products': 12}
+LOG PLASMA PROTEIN BINDING (RAT) (% unbound) {'nonmissing': 168, 'missing': 3353, 'train': 139, 'calibration': 8, 'groups': 3, 'products': 12}
+LOG RLM_CLint (mL/min/kg) {'nonmissing': 3054, 'missing': 467, 'train': 2389, 'calibration': 171, 'groups': 56, 'products': 224}

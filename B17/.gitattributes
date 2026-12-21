@@ -1,0 +1,4 @@
+# Replay checks use the original file bytes on every OS.
+research/** -text
+plots/** -text
+* -text

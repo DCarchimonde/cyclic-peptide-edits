@@ -1,0 +1,9 @@
+{
+  "directed_instances": 140,
+  "directed_marginals": 35140,
+  "nominal_instances": 140,
+  "nominal_marginals": 35140,
+  "nominal_loss_forest": "5/64",
+  "nominal_loss_pairs": "3/64",
+  "feasible_count_vectors": 20
+}

@@ -1,0 +1,586 @@
+{
+  "original": {
+    "group_instances": 261,
+    "distinct_scaffolds": 221,
+    "slots": 1168,
+    "distinct_keys": 1032,
+    "scaffold_multiplicities": {
+      "1": 190,
+      "2": 22,
+      "3": 9
+    },
+    "key_multiplicities": {
+      "1": 925,
+      "2": 78,
+      "3": 29
+    }
+  },
+  "new": {
+    "group_instances": 484,
+    "distinct_scaffolds": 182,
+    "slots": 2093,
+    "distinct_keys": 842,
+    "scaffold_multiplicities": {
+      "1": 51,
+      "2": 32,
+      "3": 43,
+      "4": 40,
+      "5": 16
+    },
+    "key_multiplicities": {
+      "1": 283,
+      "2": 163,
+      "3": 162,
+      "4": 172,
+      "5": 62
+    }
+  },
+  "shared": {
+    "shared_typed_scaffolds": 4,
+    "shared_keys": 0
+  },
+  "all": {
+    "group_instances": 745,
+    "distinct_scaffolds": 399,
+    "slots": 3261,
+    "distinct_keys": 1874,
+    "scaffold_multiplicities": {
+      "1": 239,
+      "2": 51,
+      "3": 49,
+      "4": 43,
+      "5": 17
+    },
+    "key_multiplicities": {
+      "1": 1208,
+      "2": 241,
+      "3": 191,
+      "4": 172,
+      "5": 62
+    }
+  },
+  "within_source": {
+    "bace": {
+      "group_instances": 77,
+      "distinct_scaffolds": 77,
+      "slots": 355,
+      "distinct_keys": 355,
+      "scaffold_multiplicities": {
+        "1": 77
+      },
+      "key_multiplicities": {
+        "1": 355
+      }
+    },
+    "caco": {
+      "group_instances": 43,
+      "distinct_scaffolds": 43,
+      "slots": 189,
+      "distinct_keys": 189,
+      "scaffold_multiplicities": {
+        "1": 43
+      },
+      "key_multiplicities": {
+        "1": 189
+      }
+    },
+    "hep": {
+      "group_instances": 28,
+      "distinct_scaffolds": 28,
+      "slots": 130,
+      "distinct_keys": 130,
+      "scaffold_multiplicities": {
+        "1": 28
+      },
+      "key_multiplicities": {
+        "1": 130
+      }
+    },
+    "micro": {
+      "group_instances": 41,
+      "distinct_scaffolds": 41,
+      "slots": 181,
+      "distinct_keys": 181,
+      "scaffold_multiplicities": {
+        "1": 41
+      },
+      "key_multiplicities": {
+        "1": 181
+      }
+    },
+    "ppbr": {
+      "group_instances": 72,
+      "distinct_scaffolds": 72,
+      "slots": 313,
+      "distinct_keys": 313,
+      "scaffold_multiplicities": {
+        "1": 72
+      },
+      "key_multiplicities": {
+        "1": 313
+      }
+    },
+    "Papp": {
+      "group_instances": 74,
+      "distinct_scaffolds": 74,
+      "slots": 337,
+      "distinct_keys": 337,
+      "scaffold_multiplicities": {
+        "1": 74
+      },
+      "key_multiplicities": {
+        "1": 337
+      }
+    },
+    "KSOL": {
+      "group_instances": 105,
+      "distinct_scaffolds": 105,
+      "slots": 460,
+      "distinct_keys": 460,
+      "scaffold_multiplicities": {
+        "1": 105
+      },
+      "key_multiplicities": {
+        "1": 460
+      }
+    },
+    "Efflux": {
+      "group_instances": 74,
+      "distinct_scaffolds": 74,
+      "slots": 337,
+      "distinct_keys": 337,
+      "scaffold_multiplicities": {
+        "1": 74
+      },
+      "key_multiplicities": {
+        "1": 337
+      }
+    },
+    "HLM": {
+      "group_instances": 35,
+      "distinct_scaffolds": 35,
+      "slots": 152,
+      "distinct_keys": 152,
+      "scaffold_multiplicities": {
+        "1": 35
+      },
+      "key_multiplicities": {
+        "1": 152
+      }
+    },
+    "MLM": {
+      "group_instances": 59,
+      "distinct_scaffolds": 59,
+      "slots": 268,
+      "distinct_keys": 268,
+      "scaffold_multiplicities": {
+        "1": 59
+      },
+      "key_multiplicities": {
+        "1": 268
+      }
+    },
+    "BioER": {
+      "group_instances": 41,
+      "distinct_scaffolds": 41,
+      "slots": 157,
+      "distinct_keys": 157,
+      "scaffold_multiplicities": {
+        "1": 41
+      },
+      "key_multiplicities": {
+        "1": 157
+      }
+    },
+    "BioHLM": {
+      "group_instances": 55,
+      "distinct_scaffolds": 55,
+      "slots": 218,
+      "distinct_keys": 218,
+      "scaffold_multiplicities": {
+        "1": 55
+      },
+      "key_multiplicities": {
+        "1": 218
+      }
+    },
+    "BioSOL": {
+      "group_instances": 41,
+      "distinct_scaffolds": 41,
+      "slots": 164,
+      "distinct_keys": 164,
+      "scaffold_multiplicities": {
+        "1": 41
+      },
+      "key_multiplicities": {
+        "1": 164
+      }
+    }
+  },
+  "pairwise": {
+    "bace__caco": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "bace__hep": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "bace__micro": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "bace__ppbr": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 2
+    },
+    "caco__hep": {
+      "shared_typed_scaffolds": 2,
+      "shared_keys": 2
+    },
+    "caco__micro": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "caco__ppbr": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 2
+    },
+    "hep__micro": {
+      "shared_typed_scaffolds": 15,
+      "shared_keys": 60
+    },
+    "hep__ppbr": {
+      "shared_typed_scaffolds": 13,
+      "shared_keys": 45
+    },
+    "micro__ppbr": {
+      "shared_typed_scaffolds": 17,
+      "shared_keys": 54
+    },
+    "Papp__bace": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "Papp__caco": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "Papp__hep": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "Papp__micro": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "Papp__ppbr": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "KSOL__bace": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "KSOL__caco": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "KSOL__hep": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "KSOL__micro": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "KSOL__ppbr": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "KSOL__Papp": {
+      "shared_typed_scaffolds": 65,
+      "shared_keys": 276
+    },
+    "KSOL__MLM": {
+      "shared_typed_scaffolds": 49,
+      "shared_keys": 207
+    },
+    "Efflux__bace": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "Efflux__caco": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "Efflux__hep": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "Efflux__micro": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "Efflux__ppbr": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "Efflux__Papp": {
+      "shared_typed_scaffolds": 74,
+      "shared_keys": 337
+    },
+    "Efflux__KSOL": {
+      "shared_typed_scaffolds": 65,
+      "shared_keys": 276
+    },
+    "Efflux__HLM": {
+      "shared_typed_scaffolds": 29,
+      "shared_keys": 118
+    },
+    "Efflux__MLM": {
+      "shared_typed_scaffolds": 49,
+      "shared_keys": 215
+    },
+    "HLM__bace": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "HLM__caco": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "HLM__hep": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "HLM__micro": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "HLM__ppbr": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "HLM__Papp": {
+      "shared_typed_scaffolds": 29,
+      "shared_keys": 118
+    },
+    "HLM__KSOL": {
+      "shared_typed_scaffolds": 24,
+      "shared_keys": 100
+    },
+    "HLM__MLM": {
+      "shared_typed_scaffolds": 23,
+      "shared_keys": 84
+    },
+    "MLM__bace": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "MLM__caco": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "MLM__hep": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "MLM__micro": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "MLM__ppbr": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "MLM__Papp": {
+      "shared_typed_scaffolds": 49,
+      "shared_keys": 215
+    },
+    "BioER__bace": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioER__caco": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioER__hep": {
+      "shared_typed_scaffolds": 2,
+      "shared_keys": 0
+    },
+    "BioER__micro": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioER__ppbr": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioER__Papp": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioER__KSOL": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioER__Efflux": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioER__HLM": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioER__MLM": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioER__BioHLM": {
+      "shared_typed_scaffolds": 39,
+      "shared_keys": 139
+    },
+    "BioER__BioSOL": {
+      "shared_typed_scaffolds": 30,
+      "shared_keys": 97
+    },
+    "BioHLM__bace": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioHLM__caco": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioHLM__hep": {
+      "shared_typed_scaffolds": 2,
+      "shared_keys": 0
+    },
+    "BioHLM__micro": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioHLM__ppbr": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioHLM__Papp": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioHLM__KSOL": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioHLM__Efflux": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioHLM__HLM": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioHLM__MLM": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioHLM__BioSOL": {
+      "shared_typed_scaffolds": 36,
+      "shared_keys": 119
+    },
+    "BioSOL__bace": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioSOL__caco": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioSOL__hep": {
+      "shared_typed_scaffolds": 2,
+      "shared_keys": 0
+    },
+    "BioSOL__micro": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioSOL__ppbr": {
+      "shared_typed_scaffolds": 1,
+      "shared_keys": 0
+    },
+    "BioSOL__Papp": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioSOL__KSOL": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioSOL__Efflux": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioSOL__HLM": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    },
+    "BioSOL__MLM": {
+      "shared_typed_scaffolds": 0,
+      "shared_keys": 0
+    }
+  },
+  "remove_new_groups_1_based": {
+    "Papp": [],
+    "KSOL": [],
+    "Efflux": [],
+    "HLM": [],
+    "MLM": [],
+    "BioER": [
+      19,
+      32,
+      33
+    ],
+    "BioHLM": [
+      21,
+      26,
+      46,
+      47
+    ],
+    "BioSOL": [
+      15,
+      20,
+      33,
+      34
+    ]
+  },
+  "papp_efflux_matched": {
+    "same_group_sets_and_source_rows": 74,
+    "same_full_ranking": 20
+  },
+  "new_after_deletions": {
+    "group_instances": 473,
+    "distinct_scaffolds": 178,
+    "slots": 2040,
+    "distinct_keys": 814,
+    "scaffold_multiplicities": {
+      "1": 51,
+      "2": 31,
+      "3": 40,
+      "4": 40,
+      "5": 16
+    },
+    "key_multiplicities": {
+      "1": 271,
+      "2": 156,
+      "3": 153,
+      "4": 172,
+      "5": 62
+    }
+  },
+  "after_deletion_shared": {
+    "shared_typed_scaffolds": 0,
+    "shared_keys": 0
+  }
+}

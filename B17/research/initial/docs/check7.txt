@@ -1,0 +1,15 @@
+Independent reconstruction of paired threshold contrasts
+
+Run from the figure package with a B_PAMPA checkout containing the S25–S31 analysis overlay.
+
+python -B plots/source_check7.py /path/to/B_PAMPA
+
+The defaults expect the five original files under B_PAMPA/runs/bio and the kinase files under B_PAMPA/runs/general, with data/davis, data/kiba and the binary Table S4 workbook named kin2. Change these parent directories with --bio-cache and --panel-cache. Use Python 3.12, NumPy, RDKit, openpyxl and threadpoolctl in the reference environment. Enable Python assertions. The script reads existing local caches only. It never loads executable pickle objects.
+
+The audit checked original file hashes, frozen scaffold plans, ligand selection, sequence components and kinase name blocks. It replayed saved decisions against original measurement tables without refitting or invoking the analysis code. Decimal arithmetic used the supplied table values or decimal representations of stored numbers, including a fresh logarithm for Davis and the inverse hyperbolic sine for clearance. A skipped scaffold retained its initial leader. Each kinase recommendation took the largest score among its measured items.
+
+Across 261 endpoint–scaffold groups (221 distinct scaffolds), 379 Davis targets, 117 KIBA targets and 406 PKIS2 assays, 15,215 policy results yielded 11,346 paired rows. The maximum absolute difference from the stored regret was below 5.0 × 10⁻¹¹. All 3,970 threshold intervals matched direct counts. Recomputed source values preserved the ordering of the count changes. The checks also reproduced exact hits, paired signs, area decompositions, the ratios for nondegenerate comparisons and the pointwise hit intervals and uniform radii from 10,000 paired block resamples per comparison.
+
+Of 46 descriptive comparisons, 24 had both signs, 17 favored A weakly at all cuts, four favored B weakly at all cuts and one was identical. A and B refer to the input columns, independent of the orientation of the ratio calculation. The hit and mean-regret preferences were strictly opposite in 10 comparisons. For PKIS2 guard against greedy at two reads, all paired regrets were equal. Both slope ratios have zero numerator and denominator there. Interpret the contrast as a tie with no finite restriction. These 46 comparisons reuse datasets, budgets and policies.
+
+This audit checks arithmetic on observed scores and archived decisions. It cannot establish the repeatability of an assay or performance on future independent targets.
